@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install pinned packages
+        run: pip install -r code/requirements.txt
+      - name: Download public inputs
+        run: python code/get_data.py
+      - name: Run every test
+        run: cd code && python -m pytest -rs
