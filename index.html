@@ -51,6 +51,10 @@ code{font-family:var(--mono);font-size:.9em}
 .diamond{position:absolute;right:max(-120px,calc(50% - 760px));top:50%;width:min(600px,70vw);height:auto;transform:translateY(-50%);opacity:.16;pointer-events:none}
 .eyebrow{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#a9c4e8}
 .hero h1{margin:0 0 18px;font-size:clamp(42px,7.2vw,76px);line-height:1;letter-spacing:-.035em}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,5vw,64px);align-items:center}
+.portrait{margin:0;width:clamp(220px,24vw,300px);aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:4px solid rgb(255 255 255/.85);box-shadow:0 24px 60px rgb(0 0 0/.35);background:#173e6c}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr;gap:22px}.portrait{order:-1;width:120px;aspect-ratio:1;border-radius:50%;border-width:3px}.portrait img{object-position:50% 22%}}
 .lead{max-width:660px;margin:0 0 12px;font-size:clamp(17px,2vw,20px);line-height:1.55;color:#dce7f5}
 .role{margin:0 0 30px;font-size:15px;color:#a9c4e8}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
@@ -155,6 +159,7 @@ dialog[open]{animation:pop .22s ease-out}
 .figs b{display:block;font-size:26px;line-height:1.15;letter-spacing:-.02em}
 .figs span{font-size:14.5px;color:var(--mute)}
 .note{font-size:14px;color:var(--mute)}
+.dbody img{display:block;width:100%;height:auto;margin-top:14px;border:1px solid var(--line);border-radius:8px;background:#fff}
 details.file{margin:10px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
 details.file summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 14px;cursor:pointer;list-style:none}
 details.file summary::-webkit-details-marker{display:none}
@@ -217,7 +222,8 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 
 <header class="hero" id="top">
 <svg class="diamond" viewBox="0 0 400 400" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M200 360 L40 200 A226 226 0 0 1 360 200 Z"/><path d="M200 330 L120 250 L200 170 L280 250 Z"/><circle cx="200" cy="250" r="9"/><path d="M200 360 L20 180 M200 360 L380 180" stroke-dasharray="4 8"/><rect x="194" y="324" width="12" height="12" transform="rotate(45 200 330)"/><rect x="114" y="244" width="12" height="12" transform="rotate(45 120 250)"/><rect x="194" y="164" width="12" height="12" transform="rotate(45 200 170)"/><rect x="274" y="244" width="12" height="12" transform="rotate(45 280 250)"/></svg>
-<div class="wrap">
+<div class="wrap hero-grid">
+<div class="hero-text">
 <p class="eyebrow">Baseball operations · Club compliance · Sports law</p>
 <h1>Henrik Israelian</h1>
 <p class="lead">I work in business immigration law and I am moving into baseball operations. I check data against its sources, track the rules that decide how a roster gets built and write about MLB’s labor fight.</p>
@@ -227,6 +233,8 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <a class="btn ghost" href="mailto:henrikisraelian01@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/henrik-israelian-123961368" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm7 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.15-.02-2.64-1.6-2.64-1.62 0-1.86 1.26-1.86 2.56v4.92h-4v-11Z"/></svg>LinkedIn</a>
 </div>
+</div>
+<figure class="portrait"><img src="img/henrik.jpg" alt="Henrik Israelian" width="720" height="900" fetchpriority="high"></figure>
 </div>
 </header>
 
@@ -246,7 +254,8 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <p>I work in business immigration at Vasilescu Law Firm. I support attorneys on petitions for athletes and executives as well as physicians, researchers and engineers. Most of my work is in EB-1A, EB-1B, O-1 and P-1 petitions and adjustment of status cases. That means building the written record that goes to USCIS and preparing exhibit packages. It also means helping respond to Requests for Evidence and tracking every deadline so nothing slips.</p>
 <p>I want to bring that same attention to rules into baseball operations. I have followed MLB's collective bargaining for years, and I am drawn to the side of the game where the rules decide how a roster gets built. Service time, option years and Rule 5 eligibility all shape what a front office can do before a player takes the field. So do the 40-man roster, arbitration and the competitive balance tax. Over the past year I have put that interest into my own baseball projects, which you can open below.</p>
 <p>The largest is <a href="#salary-floor">A High Salary Floor, No Salary Cap</a>, a 166-page paper I wrote as owners pushed for a salary cap in the 2026 talks. It argues for a funded minimum payroll instead. I built a 19-table SQLite database for the evidence and used Python to run regressions on 570 team-seasons. I also measured how well 118 championship teams in four leagues kept their rosters together. Payroll level is tied to winning, but a club's payroll changes from one year to the next did not reliably move its wins. Capped leagues also did not keep their title teams together any better than MLB did. The code and an interactive version of the financing plan are in <a href="#floor-models">Models Behind the Salary Floor Paper</a>.</p>
-<p>My newest project is a <a href="#scott-dq">Statcast data-quality audit of Christian Scott</a>, the Mets right-hander. I pulled all 2,753 regular-season pitches he threw in 2024 and 2026 and ran 17 checks on them in Python and SQL. The checks found a full start at Angel Stadium where the park recorded no spin on any pitch. They also caught impossible spin readings and four pitch tags that his movement did not support. Once the file was clean, it matched his official 2026 line of 110.0 innings, 134 strikeouts and 47 walks. From there I made the case for a 2027 breakout. His strikeout rate rose from 19.8% in 2024 to 28.3% in 2026, and his four-seam fastball gained 1.3 mph. I write and test code with AI coding tools, and I check what they produce against the source before I trust it.</p>
+<p>My newest study is <a href="#mtl-study">Sacré Bleu! Where Are the Expos?</a> It makes the case for Major League Baseball’s return to Montreal. It tests the Expos’ attendance and payroll history against 28 years of National League data and compares Montreal with the other five leading expansion candidates. It also includes a ten-season financial model that I built in Excel and checked in Python.</p>
+<p>Another recent project is a <a href="#scott-dq">Statcast data-quality audit of Christian Scott</a>, the Mets right-hander. I pulled all 2,753 regular-season pitches he threw in 2024 and 2026 and ran 17 checks on them in Python and SQL. The checks found a full start at Angel Stadium where the park recorded no spin on any pitch. They also caught impossible spin readings and four pitch tags that his movement did not support. Once the file was clean, it matched his official 2026 line of 110.0 innings, 134 strikeouts and 47 walks. From there I made the case for a 2027 breakout. His strikeout rate rose from 19.8% in 2024 to 28.3% in 2026, and his four-seam fastball gained 1.3 mph. I write and test code with AI coding tools, and I check what they produce against the source before I trust it.</p>
 <p>On the roster side, I wrote ten-page roster and payroll reports on the <a href="#nym-report">Mets</a> and <a href="#nyy-report">Yankees</a> and on three of their rivals in the <a href="#bos-report">Red Sox</a>, <a href="#phi-report">Phillies</a> and <a href="#tor-report">Blue Jays</a>. Each one covers the club's Rule 5 decisions, 40-man roster and option years. Each also prices the payroll under the old tax rules and under the owners' proposed cap. In the Phillies report I explain why they protected only Bryan Rincon and filled their lineup with three one-year deals. Those deals bridge 2027 without adding to 2028, when more than $137 million comes off their books.</p>
 <p>Some of my baseball writing comes straight out of my legal work. I wrote a 12-page <a href="#imm-explainer">explainer</a> on how clubs get international players, coaches and staff authorized to work in the United States. There is also a <a href="#arb-brief">mock salary arbitration brief</a> for the club's side of Francisco Alvarez's 2027 case and a one-page <a href="#cba-cheat">cheat sheet</a> on roster and payroll rules. In November and December I ran a Substack, <a href="#ce-lw1">Clause &amp; Effect</a>, that explained the owners' proposal and the competitive balance tax for fans. Its other posts covered the Rule 5 deadline and what Congress can actually do about a lockout. Right now I am building a <a href="#compliance-tool">roster compliance tool</a> that applies CBA rules to roster data and answers rules questions in plain English.</p>
 <p>My interest in the business of the game goes back to college. In 2023 I presented research on regional sports networks, media rights and revenue sharing at the St. John's Spring Symposium. I graduated cum laude from St. John's University in Legal Studies, and I am now earning a Master of Legal Studies at Seton Hall University School of Law. My concentration there is Sports and Entertainment Law Compliance. I am also a member of SABR. What I want next is a job in baseball operations where I do this kind of work every day.</p>
@@ -257,7 +266,7 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <div><dt>Studying</dt><dd>Master of Legal Studies, Sports and Entertainment Law Compliance, Seton Hall University School of Law</dd></div>
 <div><dt>Tools</dt><dd>Python, SQL, Westlaw, LexisNexis</dd></div>
 <div><dt>Member</dt><dd>Society for American Baseball Research (SABR)</dd></div>
-<div><dt>Languages</dt><dd>Armenian, Farsi</dd></div>
+<div><dt>Languages</dt><dd>Armenian</dd></div>
 <div><dt>Based in</dt><dd>New York City area</dd></div>
 </dl>
 <div class="btns"><a class="btn solid" href="mailto:henrikisraelian01@gmail.com">Email me</a><a class="btn line" href="https://www.linkedin.com/in/henrik-israelian-123961368" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
@@ -305,7 +314,7 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <li><b>Legal and compliance:</b> EB-1A, EB-1B, O-1, P-1, NIW, J-1, F-1 and adjustment of status petitions, Requests for Evidence and Notices of Intent to Deny, regulatory compliance, deadline management</li>
 <li><b>Research and analysis:</b> labor economics, regression analysis, data quality checks and reconciliation, policy analysis, legal research and writing</li>
 <li><b>Tools:</b> Python (pandas, statsmodels), SQL (SQLite), AI coding tools and language models, Westlaw, LexisNexis, Bluebook, Microsoft Office</li>
-<li><b>Languages:</b> Armenian, Farsi</li>
+<li><b>Languages:</b> Armenian</li>
 </ul></div>
 </div>
 </section>
@@ -420,6 +429,8 @@ function dqInit(root){dqMon(root.querySelector('#dq-mon'));dqMove(root.querySele
 
 const groups=[
 {name:'Independent research',items:[
+{id:'mtl-study',t:'Sacré Bleu! Where Are the Expos? The Case for Baseball in Montreal',s:'Expansion study · December 2026 · 20 pages',icon:'bars',tag:'New',
+d:`<p>A study of whether Montreal can support a Major League Baseball club again, written as MLB prepares to choose two expansion cities before January 2029. It combines the Expos’ season-by-season record, today’s market data and a ten-season financial model built in Excel and checked in Python.</p><div class="figs"><div><b>4.6M</b><span>metro population, July 2025</span></div><div><b>14th</b><span>among MLB metro areas if it joined</span></div><div><b>41%</b><span>Expos attendance gap after 1994, after accounting for winning</span></div><div><b>$4.27B</b><span>base-case owner outlay</span></div></div><h3>What I did</h3><ul><li>Loaded the Lahman Baseball Database into SQLite and measured every Expos season against the National League average.</li><li>Fit a regression on 358 NL team-seasons from 1977 to 2004 to test whether the post-strike collapse was about the city or the club.</li><li>Built an attendance path from the 1993 and 1998 expansion clubs and measured the new-ballpark lift across 20 clubs that opened parks from 1991 to 2010.</li><li>Built a ten-season model from reported benchmarks. They include Sportico’s revenue mix, Forbes revenue and operating income, AP payrolls and the owners’ payroll floor. Revenue and costs are split by currency.</li><li>Ran three scenarios, a currency test and an owner-return test. The Excel version uses live formulas and matches the Python version in all three scenarios.</li><li>Scored Montreal against the five other leading candidates and ran 100,000 random weightings.</li></ul><h3>Main findings</h3><p>Montreal is the largest market in the race, about 1.55 times the size of Orlando. The Expos drew 128 percent of the NL average from 1979 to 1983 and about 41 percent less than their winning predicted after the 1994 strike. In the base case a Montreal club earns about $117 million in its fourth season, and the currency risk is smaller than it was for the Expos. The entry price is the hard part. The owner’s return stays under 7 percent even if franchise values keep growing at their recent pace.</p><img src="img/mtl_att.jpg" alt="Expos attendance per home game against the National League average, 1969 to 2004" loading="lazy"><p class="note">Expos attendance per home game against the NL average, 1969 to 2004. My calculations from the Lahman Baseball Database.</p><img src="img/mtl_value.jpg" alt="Owner outlay compared with the franchise value needed for a 7 percent return" loading="lazy"><p class="note">The franchise-value test in the base case. Every input and its source is in the Excel model.</p><p class="note">20 pages with Chicago-style footnotes and a full bibliography.</p>`},
 {id:'salary-floor',t:'A High Salary Floor, No Salary Cap',s:'Independent research · December 2026',icon:'bars',
 d:`<p>A study of MLB labor economics using 20 years of team data, written as the 2026 bargaining fight heads toward a possible salary cap. It argues for a funded minimum payroll instead of a hard cap.</p>
 <div class="figs"><div><b>600</b><span>franchise-seasons, 2006 to 2025</span></div><div><b>6.69</b><span>more wins per 162 games when relative payroll doubles</span></div><div><b>$180M to $225M</b><span>proposed floor over five years</span></div></div>
@@ -491,7 +502,7 @@ media_aid = earmark * (1 - n / 30)               # net of each club's forgone sh
 assessment = need - media_aid</code></pre>
 <h3>Data</h3>
 <ul><li>Opening Day payroll and team records from Mark Roepke’s payroll_per_win repository on GitHub.</li><li>Player appearances from the Lahman Baseball Database and public roster archives for the NBA, NFL and NHL.</li><li>The 2026 Spotrac CBT snapshot reproduced by Pro Baseball Business, and 2025 Forbes revenue estimates.</li></ul>
-<p class="note">Full scripts are in <a href="#code-floor">Salary Floor Models: Python and SQL</a>. Full citations are in the paper. The calculation code was written with AI coding tools. The policy design, data choices and conclusions are mine.</p></div>`},
+<p class="note">Full scripts are in <a href="#code-floor">Salary Floor Models: Python and SQL</a>. Full citations are in the paper. I designed the policy and the models, chose the data, set the checks and verified every number against its source. I used AI coding tools to write the calculation code.</p></div>`},
 {id:'scott-dq',t:'Statcast Data Quality Audit: Christian Scott',s:'Python, SQL and a 2027 breakout case',icon:'check',tag:'New',init:dqInit,
 d:`<div class="fv"><p>A data-quality audit of every regular-season pitch Christian Scott threw in 2024 and 2026, followed by a case for a 2027 breakout built on the cleaned file. The checks follow the routine a club’s data operations group runs on incoming Statcast data. I validate the tracking and reconcile it against official totals and other ID systems. Then I monitor each outing and turn every fix into code that can run again.</p>
 <div class="figs"><div><b>2,753</b><span>pitches checked</span></div><div><b>17 of 17</b><span>checks closed</span></div><div><b>110.0</b><span>innings matched to the official line</span></div><div><b>246 of 246</b><span>player IDs matched</span></div></div>
@@ -613,7 +624,7 @@ HAVING no_spin &gt; 0
 ORDER BY game_date;</code></pre>
 <h3>Data</h3>
 <ul><li>Pitch-level data from Baseball Savant Statcast Search, regular season 2024 and 2026. Every retag and blanked value keeps its original beside it, with the reason.</li><li>Player IDs from the Chadwick Bureau register on GitHub.</li><li>Official line and published figures from MLB.com.</li></ul>
-<p class="note">Full scripts are in <a href="#code-statcast">Statcast Audit Pipeline: Python and SQL</a>. The code was written with AI coding tools. The checks, the verdicts on each flag and the analysis are mine.</p></div>`},
+<p class="note">Full scripts are in <a href="#code-statcast">Statcast Audit Pipeline: Python and SQL</a>. I designed the audit, chose the data, set the checks and verified every number against its source. I made the call on each flag. I used AI coding tools to write the scripts.</p></div>`},
 {id:'compliance-tool',t:'MLB Roster and Transaction Compliance Tool',s:'Independent project · in progress',icon:'check',tag:'In progress',
 d:`<p>A tool modeled on the rules in MLB's collective bargaining agreement that tracks a roster the way a club's baseball operations staff would.</p>
 <h3>What it covers</h3><ul><li>Service time and the thresholds that drive arbitration and free agency</li><li>Option years and how many remain for each player</li><li>Rule 5 eligibility based on signing age and seasons</li><li>40-man roster status</li><li>Competitive balance tax payroll</li></ul>
@@ -666,6 +677,1151 @@ d:`<p>As Senior Student Senator and Chair of the Government Affairs Committee, I
 d:`<p>Independent research presented at the St. John's Spring Symposium on copyright and trademark protection in the fashion industry.</p>`}
 ]},
 {name:'Code',items:[
+{id:'code-montreal',t:'Montreal Study: Python and SQL',s:'Eleven scripts, a SQL file and the Excel builder',icon:'bars',
+d:`<p>The full pipeline behind <a href="#mtl-study">Sacré Bleu! Where Are the Expos?</a> It starts with the Lahman Baseball Database and ends with the Excel model. Every script was rerun from scratch for this site and reproduced the numbers in the report.</p><h3>Files</h3><details class="file"><summary><code>load_lahman.py</code><span>Loads the teams, salaries, homegames and parks tables from the Lahman MySQL dump into SQLite</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/load_lahman.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/load_lahman.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Load selected Lahman tables from the Webucator MySQL dump into SQLite.&quot;&quot;&quot;
+import re, sqlite3, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+SRC = HERE / &#x27;data&#x27; / &#x27;lahman.sql&#x27;          # updated-lahman-mysql.sql from the Webucator repository (see README)
+OUT = HERE / &#x27;lahman.sqlite&#x27;
+KEEP = [&#x27;teams&#x27;, &#x27;salaries&#x27;, &#x27;homegames&#x27;, &#x27;parks&#x27;, &#x27;teamsfranchises&#x27;]
+sql = open(SRC, encoding=&#x27;utf-8&#x27;, errors=&#x27;replace&#x27;).read()
+
+def columns(t):
+    m = re.search(r&quot;CREATE TABLE \`?%s\`? \\((.*?)\\n\\)&quot; % t, sql, re.S)
+    cols = []
+    for line in m.group(1).split(&#x27;\\n&#x27;):
+        line = line.strip()
+        mm = re.match(r&quot;\`?([A-Za-z0-9_.]+)\`?\\s&quot;, line)
+        if mm and not line.upper().startswith((&#x27;PRIMARY&#x27;, &#x27;KEY&#x27;, &#x27;UNIQUE&#x27;, &#x27;CONSTRAINT&#x27;, &#x27;INDEX&#x27;, &#x27;FOREIGN&#x27;)):
+            cols.append(mm.group(1))
+    return cols
+
+def rows(t):
+    for m in re.finditer(r&quot;INSERT INTO \`%s\`(?: \\([^)]*\\))? VALUES\\s*(.*?);\\n&quot; % t, sql, re.S):
+        body = m.group(1); i = 0; n = len(body)
+        while i &lt; n:
+            if body[i] != &#x27;(&#x27;:
+                i += 1; continue
+            i += 1; vals = []; cur = &#x27;&#x27;; inq = False; quoted = False
+            while i &lt; n:
+                c = body[i]
+                if inq:
+                    if c == &#x27;\\\\&#x27; and i + 1 &lt; n:
+                        cur += body[i + 1]; i += 2; continue
+                    if c == &quot;&#x27;&quot;:
+                        if i + 1 &lt; n and body[i + 1] == &quot;&#x27;&quot;:
+                            cur += &quot;&#x27;&quot;; i += 2; continue
+                        inq = False; i += 1; continue
+                    cur += c; i += 1; continue
+                if c == &quot;&#x27;&quot;:
+                    inq = True; quoted = True; i += 1; continue
+                if c in &#x27;,)&#x27;:
+                    v = cur.strip()
+                    if quoted: vals.append(cur)
+                    elif v.upper() == &#x27;NULL&#x27; or v == &#x27;&#x27;: vals.append(None)
+                    else:
+                        try: vals.append(int(v))
+                        except ValueError:
+                            try: vals.append(float(v))
+                            except ValueError: vals.append(v)
+                    cur = &#x27;&#x27;; quoted = False; i += 1
+                    if c == &#x27;)&#x27;: break
+                    continue
+                cur += c; i += 1
+            yield vals
+
+con = sqlite3.connect(OUT)
+for t in KEEP:
+    cols = columns(t)
+    con.execute(f&#x27;DROP TABLE IF EXISTS {t}&#x27;)
+    con.execute(f&#x27;CREATE TABLE {t} ({&quot;, &quot;.join(chr(34)+c+chr(34) for c in cols)})&#x27;)
+    data = list(rows(t))
+    bad = [r for r in data if len(r) != len(cols)]
+    assert not bad, (t, len(cols), bad[:2])
+    con.executemany(f&#x27;INSERT INTO {t} VALUES ({&quot;,&quot;.join(&quot;?&quot;*len(cols))})&#x27;, data)
+    print(t, len(cols), &#x27;cols&#x27;, len(data), &#x27;rows&#x27;)
+con.commit()
+print(con.execute(&#x27;SELECT MIN(yearID), MAX(yearID) FROM teams&#x27;).fetchone(), con.execute(&#x27;SELECT MIN(yearID), MAX(yearID) FROM salaries&#x27;).fetchone())
+print(con.execute(&quot;SELECT yearID, teamID, W, L, attendance, park FROM teams WHERE franchID=&#x27;WSN&#x27; ORDER BY yearID LIMIT 3&quot;).fetchall())
+</code></pre></details><details class="file"><summary><code>expos_analysis.py</code><span>Expos attendance and payroll by season and era, plus the post-1994 regression on 358 NL team-seasons</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/expos_analysis.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/expos_analysis.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Part II of the Montreal study: what the Expos record shows.
+
+Uses the Lahman Baseball Database (teams, salaries, homegames tables).
+Outputs: expos_seasons.csv, payroll_ranks.csv, expos_results.json
+&quot;&quot;&quot;
+import json, sqlite3
+import numpy as np, pandas as pd
+import statsmodels.formula.api as smf
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+con = sqlite3.connect(HERE / &#x27;lahman.sqlite&#x27;)
+R = {}
+
+t = pd.read_sql(&quot;&quot;&quot;SELECT yearID AS year, lgID AS lg, teamID AS team, franchID AS franch,
+                          G, Ghome, W, L, attendance, park
+                   FROM teams WHERE yearID BETWEEN 1969 AND 2019&quot;&quot;&quot;, con)
+t[&#x27;wpct&#x27;] = t.W / (t.W + t.L)
+t[&#x27;apg&#x27;] = t.attendance / t.Ghome                      # attendance per home game
+mlb = t.groupby(&#x27;year&#x27;).apply(lambda g: g.attendance.sum() / g.Ghome.sum()).rename(&#x27;mlb_apg&#x27;)
+nl = t[t.lg == &#x27;NL&#x27;].groupby(&#x27;year&#x27;).apply(lambda g: g.attendance.sum() / g.Ghome.sum()).rename(&#x27;nl_apg&#x27;)
+t = t.join(mlb, on=&#x27;year&#x27;).join(nl, on=&#x27;year&#x27;)
+t[&#x27;rel_mlb&#x27;] = t.apg / t.mlb_apg
+t[&#x27;nl_rank&#x27;] = t[t.lg == &#x27;NL&#x27;].groupby(&#x27;year&#x27;).apg.rank(ascending=False, method=&#x27;min&#x27;)
+t[&#x27;nl_teams&#x27;] = t[t.lg == &#x27;NL&#x27;].groupby(&#x27;year&#x27;).team.transform(&#x27;count&#x27;)
+
+ex = t[t.franch == &#x27;WSN&#x27;].copy()
+ex[&#x27;rel_nl&#x27;] = ex.apg / ex.nl_apg
+ex[[&#x27;year&#x27;, &#x27;team&#x27;, &#x27;W&#x27;, &#x27;L&#x27;, &#x27;wpct&#x27;, &#x27;Ghome&#x27;, &#x27;attendance&#x27;, &#x27;apg&#x27;, &#x27;nl_apg&#x27;, &#x27;rel_nl&#x27;, &#x27;nl_rank&#x27;, &#x27;nl_teams&#x27;, &#x27;park&#x27;]].to_csv(HERE / &#x27;expos_seasons.csv&#x27;, index=False)
+mon = ex[ex.team == &#x27;MON&#x27;]
+
+def era(a, b):
+    e = mon[mon.year.between(a, b)]
+    return dict(seasons=int(len(e)), wpct=round(float((e.W.sum()) / (e.W.sum() + e.L.sum())), 3),
+                apg=round(float(e.attendance.sum() / e.Ghome.sum())), rel_nl=round(float(e.attendance.sum() / e.Ghome.sum() / (e.nl_apg * e.Ghome).sum() * e.Ghome.sum()), 3),
+                avg_rank=round(float(e.nl_rank.mean()), 1))
+R[&#x27;eras&#x27;] = {&#x27;Jarry Park 1969-76&#x27;: era(1969, 1976), &#x27;Olympic Stadium 1977-93&#x27;: era(1977, 1993), &#x27;Peak 1979-83&#x27;: era(1979, 1983),
+             &#x27;After the strike 1995-2004&#x27;: era(1995, 2004), &#x27;Final four 2001-04&#x27;: era(2001, 2004)}
+R[&#x27;two_million&#x27;] = mon[mon.attendance &gt;= 2_000_000].year.tolist()
+R[&#x27;best_rank_years&#x27;] = mon[mon.nl_rank &lt;= 3][[&#x27;year&#x27;, &#x27;nl_rank&#x27;]].astype(int).values.tolist()
+R[&#x27;last_place_years&#x27;] = mon[mon.nl_rank == mon.nl_teams][[&#x27;year&#x27;]].astype(int).year.tolist()
+r94 = mon[mon.year == 1994].iloc[0]
+R[&#x27;y1994&#x27;] = dict(W=int(r94.W), L=int(r94.L), wpct=round(float(r94.wpct), 3), apg=round(float(r94.apg)), nl_rank=int(r94.nl_rank))
+w = ex[ex.team == &#x27;WAS&#x27;]
+R[&#x27;washington_2005_2019&#x27;] = dict(apg=round(float(w.attendance.sum() / w.Ghome.sum())), rel_nl=round(float((w.apg / w.nl_apg).mean()), 3))
+R[&#x27;mon_1969_2004_total_att&#x27;] = int(mon.attendance.sum())
+
+# ---- Did Montreal stop showing up, or stop being given a reason to? ----
+# Panel of NL clubs 1977-2004 (Olympic Stadium era and the same league)
+p = t[(t.lg == &#x27;NL&#x27;) &amp; t.year.between(1977, 2004)].copy().sort_values([&#x27;franch&#x27;, &#x27;year&#x27;])
+p[&#x27;ln_rel&#x27;] = np.log(p.apg / p.nl_apg)
+p[&#x27;lag_wpct&#x27;] = p.groupby(&#x27;franch&#x27;).wpct.shift()
+p[&#x27;mon_post94&#x27;] = ((p.franch == &#x27;WSN&#x27;) &amp; (p.year &gt;= 1995)).astype(int)
+p = p.dropna(subset=[&#x27;lag_wpct&#x27;])
+m = smf.ols(&#x27;ln_rel ~ wpct + lag_wpct + mon_post94 + C(franch) + C(year)&#x27;, data=p).fit(cov_type=&#x27;cluster&#x27;, cov_kwds={&#x27;groups&#x27;: pd.factorize(p.franch)[0]})
+b = m.params[&#x27;mon_post94&#x27;]; lo, hi = m.conf_int().loc[&#x27;mon_post94&#x27;]
+R[&#x27;post94_model&#x27;] = dict(n=int(m.nobs), coef=round(float(b), 3), pct=round(float(np.expm1(b) * 100), 1), lo_pct=round(float(np.expm1(lo) * 100), 1),
+                         hi_pct=round(float(np.expm1(hi) * 100), 1), wpct=round(float(m.params[&#x27;wpct&#x27;]), 3), lag_wpct=round(float(m.params[&#x27;lag_wpct&#x27;]), 3),
+                         ten_wins=round(float(np.expm1((m.params[&#x27;wpct&#x27;] + m.params[&#x27;lag_wpct&#x27;]) * 10 / 162) * 100), 1), r2=round(float(m.rsquared), 3))
+# Expos-only: attendance vs winning before the strike
+pre = p[(p.franch == &#x27;WSN&#x27;) &amp; (p.year &lt;= 1993)]
+mp = smf.ols(&#x27;ln_rel ~ wpct + lag_wpct&#x27;, data=pre).fit()
+R[&#x27;expos_pre94_fit&#x27;] = dict(n=int(mp.nobs), wpct=round(float(mp.params[&#x27;wpct&#x27;]), 2), lag=round(float(mp.params[&#x27;lag_wpct&#x27;]), 2), r2=round(float(mp.rsquared), 2))
+
+# ---- Payroll (Lahman salaries cover 1985-2016) ----
+s = pd.read_sql(&quot;SELECT yearID AS year, teamID AS team, SUM(salary) AS payroll FROM salaries GROUP BY yearID, teamID&quot;, con)
+s[&#x27;rank&#x27;] = s.groupby(&#x27;year&#x27;).payroll.rank(ascending=False, method=&#x27;min&#x27;)
+s[&#x27;teams&#x27;] = s.groupby(&#x27;year&#x27;).team.transform(&#x27;count&#x27;)
+s[&#x27;rel&#x27;] = s.payroll / s.groupby(&#x27;year&#x27;).payroll.transform(&#x27;mean&#x27;)
+sm = s[s.team.isin([&#x27;MON&#x27;, &#x27;WAS&#x27;])].sort_values(&#x27;year&#x27;)
+sm.to_csv(HERE / &#x27;payroll_ranks.csv&#x27;, index=False)
+mp_ = sm[sm.team == &#x27;MON&#x27;]
+R[&#x27;payroll&#x27;] = dict(years=f&quot;{int(mp_.year.min())}-{int(mp_.year.max())}&quot;, bottom5=int((mp_[&#x27;rank&#x27;] &gt; mp_.teams - 5).sum()), seasons=int(len(mp_)),
+                    last_or_next=int((mp_[&#x27;rank&#x27;] &gt;= mp_.teams - 1).sum()), avg_rel=round(float(mp_.rel.mean()), 2),
+                    rel_1995_2004=round(float(mp_[mp_.year &gt;= 1995].rel.mean()), 2),
+                    y1994=dict(payroll=int(mp_[mp_.year == 1994].payroll.iloc[0]), rank=int(mp_[mp_.year == 1994][&#x27;rank&#x27;].iloc[0]), teams=int(mp_[mp_.year == 1994].teams.iloc[0])),
+                    y2004=dict(payroll=int(mp_[mp_.year == 2004].payroll.iloc[0]), rank=int(mp_[mp_.year == 2004][&#x27;rank&#x27;].iloc[0])))
+
+# ---- San Juan ----
+hg = pd.read_sql(&quot;SELECT yearkey AS year, parkkey AS park, games, attendance FROM homegames WHERE teamkey=&#x27;MON&#x27; AND yearkey IN (2003, 2004)&quot;, con)
+R[&#x27;homegames_2003_04&#x27;] = hg.to_dict(&#x27;records&#x27;)
+json.dump(R, open(HERE / &#x27;expos_results.json&#x27;, &#x27;w&#x27;), indent=1)
+print(json.dumps(R, indent=1))
+</code></pre></details><details class="file"><summary><code>expansion_curves.py</code><span>Attendance paths for the 1993 and 1998 expansion clubs and for 20 clubs that opened new ballparks</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/expansion_curves.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/expansion_curves.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Attendance paths for expansion clubs and for clubs that opened new ballparks.
+
+Every figure is attendance per home game divided by the MLB average per game that season,
+so league-wide swings (strikes, the 2020-21 seasons) wash out.
+Outputs: curves.csv, curves.json
+&quot;&quot;&quot;
+import json, sqlite3
+import numpy as np, pandas as pd
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+con = sqlite3.connect(HERE / &#x27;lahman.sqlite&#x27;)
+t = pd.read_sql(&quot;SELECT yearID AS year, teamID AS team, franchID AS franch, Ghome, W, L, attendance FROM teams WHERE yearID BETWEEN 1960 AND 2019&quot;, con)
+t[&#x27;apg&#x27;] = t.attendance / t.Ghome
+t[&#x27;mlb&#x27;] = t.groupby(&#x27;year&#x27;).apg.transform(lambda s: s.mean())
+t[&#x27;rel&#x27;] = t.apg / t.groupby(&#x27;year&#x27;).apply(lambda g: g.attendance.sum() / g.Ghome.sum()).reindex(t.year).values
+out = {}
+
+# 1) Expansion clubs, seasons 1 to 10
+EXP = {&#x27;Colorado Rockies (1993)&#x27;: (&#x27;COL&#x27;, 1993), &#x27;Florida Marlins (1993)&#x27;: (&#x27;FLA&#x27;, 1993),
+       &#x27;Arizona Diamondbacks (1998)&#x27;: (&#x27;ARI&#x27;, 1998), &#x27;Tampa Bay Devil Rays (1998)&#x27;: (&#x27;TBD&#x27;, 1998),
+       &#x27;Seattle Mariners (1977)&#x27;: (&#x27;SEA&#x27;, 1977), &#x27;Toronto Blue Jays (1977)&#x27;: (&#x27;TOR&#x27;, 1977)}
+rows = []
+for name, (fr, y0) in EXP.items():
+    d = t[(t.franch == fr) &amp; t.year.between(y0, y0 + 9)].sort_values(&#x27;year&#x27;)
+    for i, r in enumerate(d.itertuples(), 1):
+        rows.append(dict(club=name, season=i, year=r.year, apg=round(r.apg), rel=round(r.rel, 3), wpct=round(r.W / (r.W + r.L), 3)))
+ec = pd.DataFrame(rows)
+modern = ec[ec.club.str.contains(&#x27;199&#x27;)]
+curve = modern.groupby(&#x27;season&#x27;).rel.median().round(3)
+out[&#x27;expansion_modern_curve&#x27;] = curve.to_dict()
+out[&#x27;expansion_first_year&#x27;] = ec[ec.season == 1][[&#x27;club&#x27;, &#x27;year&#x27;, &#x27;apg&#x27;, &#x27;rel&#x27;]].to_dict(&#x27;records&#x27;)
+out[&#x27;expansion_y1_y10_drop_pct&#x27;] = round(float((curve.loc[10] / curve.loc[1] - 1) * 100), 1)
+
+# 2) New ballparks opened 1991-2012: attendance relative to MLB, years -2 to +7
+#    (Opening years from each club&#x27;s park change in the Lahman homegames table.)
+hg = pd.read_sql(&quot;SELECT yearkey AS year, teamkey AS team, parkkey AS park, games FROM homegames WHERE yearkey BETWEEN 1985 AND 2019&quot;, con)
+main = hg.sort_values(&#x27;games&#x27;).groupby([&#x27;year&#x27;, &#x27;team&#x27;]).tail(1)        # park with most home games
+first_use = hg.groupby(&#x27;park&#x27;).year.min()
+opens = []
+for team, g in main.sort_values(&#x27;year&#x27;).groupby(&#x27;team&#x27;):
+    prev = None
+    for r in g.itertuples():
+        if prev is not None and r.park != prev and first_use[r.park] == r.year and 1991 &lt;= r.year &lt;= 2012:
+            opens.append((team, r.year, r.park))
+        prev = r.park
+op = pd.DataFrame(opens, columns=[&#x27;team&#x27;, &#x27;year&#x27;, &#x27;park&#x27;])
+# drop expansion clubs&#x27; first parks (no &quot;before&quot; years) and temporary parks
+op = op[~op.team.isin([&#x27;ARI&#x27;, &#x27;TBA&#x27;, &#x27;FLO&#x27;, &#x27;COL&#x27;]) | op.year.isin([1995])]
+rows = []
+for r in op.itertuples():
+    fr = t[(t.team == r.team) &amp; (t.year == r.year)].franch.iloc[0]
+    base = t[(t.franch == fr) &amp; t.year.between(r.year - 3, r.year - 1)]
+    if len(base) &lt; 2: continue
+    b = base.rel.mean()
+    for k in range(-3, 8):
+        x = t[(t.franch == fr) &amp; (t.year == r.year + k)]
+        if len(x): rows.append(dict(team=r.team, open=r.year, k=k, rel=float(x.rel.iloc[0]), idx=float(x.rel.iloc[0] / b)))
+pk = pd.DataFrame(rows)
+out[&#x27;new_parks&#x27;] = op[op.team.isin(pk.team)].values.tolist()
+out[&#x27;new_park_index&#x27;] = pk.groupby(&#x27;k&#x27;).idx.median().round(3).to_dict()
+out[&#x27;new_park_n&#x27;] = int(pk.team.nunique())
+ec.to_csv(HERE / &#x27;curves.csv&#x27;, index=False)
+pk.to_csv(HERE / &#x27;new_parks.csv&#x27;, index=False)
+json.dump(out, open(HERE / &#x27;curves.json&#x27;, &#x27;w&#x27;), indent=1, default=int)
+print(json.dumps(out, indent=1, default=int))
+print(ec.pivot(index=&#x27;season&#x27;, columns=&#x27;club&#x27;, values=&#x27;rel&#x27;).round(2))
+</code></pre></details><details class="file"><summary><code>market_model.py</code><span>Montreal against MLB metros and the five other candidates, the scorecard and 100,000 random weightings</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/market_model.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/market_model.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Part III and V: Montreal&#x27;s market against MLB&#x27;s other expansion candidates.
+
+Inputs are typed in from public sources (listed in SOURCES below) so the script runs on its own.
+Outputs: markets.csv, mlb_markets.csv, market_results.json
+&quot;&quot;&quot;
+import json, math
+import numpy as np, pandas as pd
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+
+SOURCES = {
+ &#x27;us_pop&#x27;: &#x27;U.S. Census Bureau, Vintage 2025 metropolitan statistical area estimates (July 1, 2025) and 2020 Census base&#x27;,
+ &#x27;ca_pop&#x27;: &#x27;Statistics Canada, Table 17-10-0148-01 (July 1 estimates, 2021 boundaries), released January 14, 2026&#x27;,
+ &#x27;readiness&#x27;: &#x27;Jeff Passan, ESPN (republished by TSN), September 8, 2026: owner / stadium funding / stadium site&#x27;,
+ &#x27;teams&#x27;: &#x27;NFL, NBA, NHL clubs in each market as of 2026&#x27;,
+}
+# market: (pop_now, pop_base, years_between, big4_teams, owner, funding, site, lat, lon, media_rank)
+CAND = {
+ &#x27;Montreal&#x27;:       (4_597_837, 4_330_143, 4.0, 1, 0, 0, 0.0, 45.5019, -73.5674, None),
+ &#x27;Orlando&#x27;:        (2_957_672, 2_673_376, 5.25, 1, 0, 0, 0.5, 28.5384, -81.3789, 15),
+ &#x27;Portland&#x27;:       (2_542_282, 2_512_859, 5.25, 1, 0, 1, 1.0, 45.5152, -122.6784, 23),
+ &#x27;Nashville&#x27;:      (2_197_416, 2_014_444, 5.25, 2, 0, 0, 0.0, 36.1627, -86.7816, 25),
+ &#x27;Raleigh&#x27;:        (1_595_720, 1_413_982, 5.25, 1, 1, 0, 0.0, 35.7796, -78.6382, 22),
+ &#x27;Salt Lake City&#x27;: (1_308_377, 1_257_936, 5.25, 2, 1, 1, 1.0, 40.7608, -111.8910, 28),
+}
+# MLB ballparks for the 2028 map (A&#x27;s in Las Vegas)
+PARKS = {&#x27;Toronto&#x27;: (43.6414, -79.3894), &#x27;Boston&#x27;: (42.3467, -71.0972), &#x27;New York (AL)&#x27;: (40.8296, -73.9262), &#x27;New York (NL)&#x27;: (40.7571, -73.8458),
+ &#x27;Philadelphia&#x27;: (39.9061, -75.1665), &#x27;Baltimore&#x27;: (39.2839, -76.6217), &#x27;Washington&#x27;: (38.8730, -77.0074), &#x27;Pittsburgh&#x27;: (40.4469, -80.0057),
+ &#x27;Cleveland&#x27;: (41.4962, -81.6852), &#x27;Detroit&#x27;: (42.3390, -83.0485), &#x27;Cincinnati&#x27;: (39.0979, -84.5082), &#x27;Atlanta&#x27;: (33.8908, -84.4678),
+ &#x27;Miami&#x27;: (25.7781, -80.2196), &#x27;Tampa Bay&#x27;: (27.7682, -82.6534), &#x27;Chicago (NL)&#x27;: (41.9484, -87.6553), &#x27;Chicago (AL)&#x27;: (41.8299, -87.6338),
+ &#x27;Milwaukee&#x27;: (43.0280, -87.9712), &#x27;Minnesota&#x27;: (44.9817, -93.2776), &#x27;St. Louis&#x27;: (38.6226, -90.1928), &#x27;Kansas City&#x27;: (39.0517, -94.4803),
+ &#x27;Houston&#x27;: (29.7573, -95.3555), &#x27;Texas&#x27;: (32.7473, -97.0847), &#x27;Colorado&#x27;: (39.7559, -104.9942), &#x27;Arizona&#x27;: (33.4455, -112.0667),
+ &#x27;Las Vegas (Athletics, 2028)&#x27;: (36.1027, -115.1734), &#x27;San Diego&#x27;: (32.7076, -117.1570), &#x27;Los Angeles (NL)&#x27;: (34.0739, -118.2400),
+ &#x27;Los Angeles (AL)&#x27;: (33.8003, -117.8827), &#x27;San Francisco&#x27;: (37.7786, -122.3893), &#x27;Seattle&#x27;: (47.5914, -122.3325)}
+
+def km(a, b):
+    la1, lo1, la2, lo2 = map(math.radians, (*a, *b))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 2 * 6371 * math.asin(math.sqrt(h))
+
+rows = []
+for m, (p, p0, yrs, t4, o, f, s, la, lo, mr) in CAND.items():
+    d = sorted(((km((la, lo), xy), n) for n, xy in PARKS.items()), key=lambda x: x[0])
+    rows.append(dict(market=m, pop=p, cagr=round(((p / p0) ** (1 / yrs) - 1) * 100, 2), big4=t4, owner=o, funding=f, site=s,
+                     readiness=o + f + s, nearest_park=d[0][1], nearest_km=round(d[0][0]), second_park=d[1][1], second_km=round(d[1][0]), media_rank=mr))
+M = pd.DataFrame(rows)
+M.to_csv(HERE / &#x27;markets.csv&#x27;, index=False)
+
+# Montreal against the 27 existing MLB metro areas (two-team markets counted once)
+MLB = {&#x27;New York&#x27;: (20_112_448, 2), &#x27;Los Angeles&#x27;: (12_844_441, 2), &#x27;Chicago&#x27;: (9_434_123, 2), &#x27;Dallas-Fort Worth&#x27;: (8_477_157, 1),
+ &#x27;Houston&#x27;: (7_904_627, 1), &#x27;Toronto&#x27;: (7_108_874, 1), &#x27;Atlanta&#x27;: (6_482_182, 1), &#x27;Washington&#x27;: (6_465_724, 1), &#x27;Miami&#x27;: (6_391_072, 1),
+ &#x27;Philadelphia&#x27;: (6_329_118, 1), &#x27;Phoenix&#x27;: (5_228_938, 1), &#x27;Boston&#x27;: (5_034_221, 1), &#x27;San Francisco-Oakland&#x27;: (4_630_041, 1),
+ &#x27;Detroit&#x27;: (4_390_913, 1), &#x27;Seattle&#x27;: (4_161_883, 1), &#x27;Minneapolis-St. Paul&#x27;: (3_790_295, 1), &#x27;Tampa-St. Petersburg&#x27;: (3_418_895, 1),
+ &#x27;San Diego&#x27;: (3_282_248, 1), &#x27;Denver&#x27;: (3_092_037, 1), &#x27;Baltimore&#x27;: (2_857_781, 1), &#x27;St. Louis&#x27;: (2_814_421, 1), &#x27;Pittsburgh&#x27;: (2_421_992, 1),
+ &#x27;Las Vegas&#x27;: (2_407_226, 1), &#x27;Cincinnati&#x27;: (2_312_858, 1), &#x27;Kansas City&#x27;: (2_270_682, 1), &#x27;Cleveland&#x27;: (2_165_775, 1), &#x27;Milwaukee&#x27;: (1_575_010, 1)}
+mk = pd.DataFrame([dict(market=k, pop=v[0], clubs=v[1], per_club=v[0] / v[1]) for k, v in MLB.items()])
+mk.to_csv(HERE / &#x27;mlb_markets.csv&#x27;, index=False)
+mtl = CAND[&#x27;Montreal&#x27;][0]
+R = {&#x27;sources&#x27;: SOURCES, &#x27;candidates&#x27;: M.to_dict(&#x27;records&#x27;)}
+R[&#x27;mtl_rank_among_mlb_metros&#x27;] = int((mk[&#x27;pop&#x27;] &gt; mtl).sum() + 1)
+R[&#x27;mlb_metros&#x27;] = int(len(mk))
+R[&#x27;mlb_metros_smaller_than_mtl&#x27;] = int((mk[&#x27;pop&#x27;] &lt; mtl).sum())
+R[&#x27;mtl_vs_next_candidate&#x27;] = round(mtl / M[M.market != &#x27;Montreal&#x27;][&#x27;pop&#x27;].max(), 2)
+R[&#x27;mtl_vs_smallest_mlb&#x27;] = round(mtl / mk[&#x27;pop&#x27;].min(), 2)
+R[&#x27;median_mlb_per_club&#x27;] = round(float(mk.per_club.median()))
+R[&#x27;mtl_vs_median_per_club&#x27;] = round(mtl / mk.per_club.median(), 2)
+
+# ---- Scorecard ----
+# Five measures, each standardized across the six candidates.
+Mi = M.set_index(&#x27;market&#x27;)
+X = pd.DataFrame({&#x27;size&#x27;: np.log(Mi[&#x27;pop&#x27;]), &#x27;growth&#x27;: Mi.cagr, &#x27;competition&#x27;: -Mi.big4,
+                  &#x27;room&#x27;: np.log(Mi.nearest_km), &#x27;readiness&#x27;: Mi.readiness})
+Z = (X - X.mean()) / X.std(ddof=0)
+R[&#x27;z&#x27;] = Z.round(2).to_dict(&#x27;index&#x27;)
+def rank_with(w):
+    s = Z.values @ np.array(w)
+    return pd.Series(s, index=Z.index).rank(ascending=False, method=&#x27;min&#x27;)
+R[&#x27;rank_equal_weights&#x27;] = rank_with([.2] * 5).astype(int).to_dict()
+R[&#x27;rank_market_only&#x27;] = rank_with([.25, .25, .25, .25, 0]).astype(int).to_dict()
+R[&#x27;rank_mlb_style&#x27;] = rank_with([.15, .10, .05, .10, .60]).astype(int).to_dict()   # readiness-heavy, like the owners&#x27; stated test
+rng = np.random.default_rng(20261225)
+W = rng.dirichlet(np.ones(5), 100_000)
+S = Z.values @ W.T                                   # markets x draws
+ranks = (-S).argsort(axis=0).argsort(axis=0) + 1
+R[&#x27;monte_carlo&#x27;] = {m: dict(first=round(float((ranks[i] == 1).mean() * 100), 1), top2=round(float((ranks[i] &lt;= 2).mean() * 100), 1),
+                            median_rank=float(np.median(ranks[i]))) for i, m in enumerate(Z.index)}
+# What readiness weight does Montreal need to fall out of the top two?
+for wr in np.arange(0, 0.81, 0.05):
+    rest = (1 - wr) / 4
+    r = rank_with([rest, rest, rest, rest, wr])[&#x27;Montreal&#x27;]
+    if r &gt; 2:
+        R[&#x27;mtl_drops_below_top2_at_readiness_weight&#x27;] = round(float(wr), 2); break
+# East slot only: Montreal, Nashville, Raleigh and Orlando (Manfred wants one East and one West club)
+east = [&#x27;Montreal&#x27;, &#x27;Nashville&#x27;, &#x27;Raleigh&#x27;, &#x27;Orlando&#x27;]
+ZE = Z.loc[east]; SE = ZE.values @ W.T; rE = (-SE).argsort(axis=0).argsort(axis=0) + 1
+R[&#x27;monte_carlo_east&#x27;] = {m: dict(first=round(float((rE[i] == 1).mean() * 100), 1)) for i, m in enumerate(east)}
+json.dump(R, open(HERE / &#x27;market_results.json&#x27;, &#x27;w&#x27;), indent=1, default=str)
+print(M.to_string()); print(json.dumps({k: v for k, v in R.items() if k not in (&#x27;candidates&#x27;, &#x27;sources&#x27;)}, indent=1))
+</code></pre></details><details class="file"><summary><code>forbes_multiples.py</code><span>Forbes 2026 values and value-to-revenue multiples</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/forbes_multiples.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/forbes_multiples.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Forbes 2026 MLB valuations: value-to-revenue multiples used in the owner-return test.
+Source: Forbes MLB valuations 2026 (values in US$ billions, 2025-season revenue in US$ millions).&quot;&quot;&quot;
+import pandas as pd
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+F = [(&#x27;New York Yankees&#x27;, 8.5, 710), (&#x27;Los Angeles Dodgers&#x27;, 7.8, 850), (&#x27;Boston Red Sox&#x27;, 5.25, 567), (&#x27;Chicago Cubs&#x27;, 5.0, 599),
+     (&#x27;San Francisco Giants&#x27;, 4.05, 477), (&#x27;New York Mets&#x27;, 3.5, 553), (&#x27;Philadelphia Phillies&#x27;, 3.4, 539), (&#x27;Atlanta Braves&#x27;, 3.35, 524),
+     (&#x27;Houston Astros&#x27;, 3.2, 464), (&#x27;San Diego Padres&#x27;, 3.1, 452), (&#x27;Los Angeles Angels&#x27;, 2.8, 377), (&#x27;St. Louis Cardinals&#x27;, 2.75, 350),
+     (&#x27;Texas Rangers&#x27;, 2.7, 398), (&#x27;Toronto Blue Jays&#x27;, 2.5, 445), (&#x27;Seattle Mariners&#x27;, 2.35, 390), (&#x27;Washington Nationals&#x27;, 2.15, 215),
+     (&#x27;Baltimore Orioles&#x27;, 2.1, 355), (&#x27;Athletics&#x27;, 2.0, 320), (&#x27;Arizona Diamondbacks&#x27;, 1.96, 234), (&#x27;Chicago White Sox&#x27;, 1.94, 239),
+     (&#x27;Milwaukee Brewers&#x27;, 1.9, 354), (&#x27;Detroit Tigers&#x27;, 1.8, 363), (&#x27;Minnesota Twins&#x27;, 1.71, 315), (&#x27;Tampa Bay Rays&#x27;, 1.7, 290),
+     (&#x27;Colorado Rockies&#x27;, 1.68, 319), (&#x27;Cleveland Guardians&#x27;, 1.68, 337), (&#x27;Kansas City Royals&#x27;, 1.64, 330), (&#x27;Pittsburgh Pirates&#x27;, 1.62, 330),
+     (&#x27;Cincinnati Reds&#x27;, 1.6, 336), (&#x27;Miami Marlins&#x27;, 1.5, 320)]
+d = pd.DataFrame(F, columns=[&#x27;team&#x27;, &#x27;value_bn&#x27;, &#x27;revenue_m&#x27;]); d[&#x27;mult&#x27;] = d.value_bn * 1000 / d.revenue_m
+d.to_csv(HERE / &#x27;forbes_2026.csv&#x27;, index=False)
+low = d.nsmallest(10, &#x27;value_bn&#x27;)
+print(&#x27;average value $%.3fB | median revenue $%.0fM | median multiple %.2fx | ten least valuable %.2fx&#x27; % (d.value_bn.mean(), d.revenue_m.median(), d.mult.median(), low.mult.median()))
+</code></pre></details><details class="file"><summary><code>benchmarks.py</code><span>Every reported revenue and cost benchmark behind the model, each with its source, plus the non-player cost table</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/benchmarks.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/benchmarks.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Reported benchmarks behind the Part IV financial model.
+
+Every revenue and cost input in finance_model.py comes from this file. Each number carries
+its source. Outputs: benchmarks.json and cost_benchmark.csv (used by the Excel workbook).
+&quot;&quot;&quot;
+import json, statistics
+import pandas as pd
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+
+B = {}
+# ---- League revenue mix, 2025 season ----
+# Sportico estimate of MLB team revenue, 2025 season: $13.2B, split 33% seating and suites,
+# 25% central revenue (league media, sponsorship and merchandise, net of revenue sharing),
+# 17% local media, 14% team sponsorship, 12% concessions, parking and other.
+# Reported by George Priestman, GiveMeSport, November 17, 2026.
+B[&#x27;league_rev_2025&#x27;] = 13_200.0
+B[&#x27;share&#x27;] = dict(seating=0.33, central=0.25, local_media=0.17, sponsorship=0.14, other=0.12)
+B[&#x27;clubs_now&#x27;], B[&#x27;clubs_after&#x27;] = 30, 32
+# MLB 2025 paid attendance: 71,409,421 (MLB.com and AP, September 2025)
+B[&#x27;fans_2025&#x27;] = 71_409_421
+B[&#x27;seat_per_fan_usd&#x27;] = B[&#x27;league_rev_2025&#x27;] * 1e6 * B[&#x27;share&#x27;][&#x27;seating&#x27;] / B[&#x27;fans_2025&#x27;]
+B[&#x27;other_per_fan_usd&#x27;] = B[&#x27;league_rev_2025&#x27;] * 1e6 * B[&#x27;share&#x27;][&#x27;other&#x27;] / B[&#x27;fans_2025&#x27;]
+B[&#x27;sponsorship_usd&#x27;] = B[&#x27;league_rev_2025&#x27;] * B[&#x27;share&#x27;][&#x27;sponsorship&#x27;] / B[&#x27;clubs_now&#x27;]
+B[&#x27;central_usd_30&#x27;] = B[&#x27;league_rev_2025&#x27;] * B[&#x27;share&#x27;][&#x27;central&#x27;] / B[&#x27;clubs_now&#x27;]
+B[&#x27;central_usd_32&#x27;] = B[&#x27;central_usd_30&#x27;] * B[&#x27;clubs_now&#x27;] / B[&#x27;clubs_after&#x27;]   # same pie, 32 ways
+
+# ---- Local media ----
+# Cardinals expect to net about $20M from local TV in 2026 after moving to MLB Media
+# (Drew Lerner, Awful Announcing, February 5, 2026).
+# Ampere Analysis: MLB regional rights worth about $1.6B in 2026 (InsiderSport, October 19, 2026).
+# MLB&#x27;s bargaining proposal would pool all local media revenue and share it equally.
+B[&#x27;local_media_mlbmedia&#x27;] = 20.0
+B[&#x27;local_media_pooled&#x27;] = 1_600.0 / B[&#x27;clubs_now&#x27;]
+
+# ---- Central-fund holdback ----
+# The 1998 expansion clubs gave up $5M a year from the central fund for their first five seasons
+# (SABR, Tampa Bay Rays team ownership history; Sports Business Daily, March 10, 1995).
+B[&#x27;holdback_usd&#x27;], B[&#x27;holdback_seasons&#x27;] = 5.0, 5
+
+# ---- League revenue growth ----
+# Forbes league revenue: $8.4B for the 2015 season (Forbes, 2016) and $12.352B for the 2025 season
+# (sum of the 30 Forbes 2026 revenues in forbes_2026.csv).
+forbes = pd.read_csv(HERE / &#x27;forbes_2026.csv&#x27;)
+B[&#x27;forbes_rev_2015&#x27;] = 8_400.0
+B[&#x27;forbes_rev_2025&#x27;] = float(forbes.revenue_m.sum())
+B[&#x27;rev_growth&#x27;] = (B[&#x27;forbes_rev_2025&#x27;] / B[&#x27;forbes_rev_2015&#x27;]) ** 0.1 - 1
+
+# ---- Non-player costs ----
+# For the ten least valuable clubs in Forbes 2026 (2025 season): revenue minus operating income
+# minus final 2025 luxury-tax payroll (AP, December 2025). What is left is everything a club
+# spends that is not major league payroll.
+cost = pd.DataFrame([
+    # team, Forbes revenue, Forbes operating income, AP 2025 luxury-tax payroll (US$M)
+    (&#x27;Milwaukee Brewers&#x27;, 354, 47, 143.503166), (&#x27;Detroit Tigers&#x27;, 363, 27, 188.162067),
+    (&#x27;Minnesota Twins&#x27;, 315, 11, 141.653205), (&#x27;Tampa Bay Rays&#x27;, 290, 31, 103.438452),
+    (&#x27;Colorado Rockies&#x27;, 319, 20, 146.730542), (&#x27;Cleveland Guardians&#x27;, 337, 53, 128.186431),
+    (&#x27;Kansas City Royals&#x27;, 330, 25, 180.975889), (&#x27;Pittsburgh Pirates&#x27;, 330, 48, 108.626221),
+    (&#x27;Cincinnati Reds&#x27;, 336, 26, 144.256289), (&#x27;Miami Marlins&#x27;, 320, 53, 86.926975)],
+    columns=[&#x27;team&#x27;, &#x27;revenue&#x27;, &#x27;operating_income&#x27;, &#x27;payroll_2025&#x27;])
+cost[&#x27;nonplayer&#x27;] = cost.revenue - cost.operating_income - cost.payroll_2025
+cost.to_csv(HERE / &#x27;cost_benchmark.csv&#x27;, index=False)
+B[&#x27;nonplayer_usd&#x27;] = float(statistics.median(cost.nonplayer))
+
+# ---- Payroll ----
+# Owners&#x27; November 2026 proposal: $180.2M floor in 2028 on a luxury-tax payroll basis (MLB.com,
+# November 4, 2026). MLB says player pay would grow at the same rate as league revenue
+# (Mark Feinsand, MLB.com, July 31, 2026).
+B[&#x27;payroll_floor&#x27;], B[&#x27;payroll_year&#x27;] = 180.2, 2028
+
+# ---- Ballpark ----
+# Rays, Tampa: $2.36B with $876M public (MLB.com, Dec. 2026; Bay News 9, Aug. 28, 2026).
+# Athletics, Las Vegas: about $2B with up to $380M public (AP, Dec. 2025).
+B[&#x27;parks&#x27;] = {&#x27;Rays&#x27;: (2360.0, 876.0), &#x27;Athletics&#x27;: (2000.0, 380.0)}
+B[&#x27;stadium&#x27;] = statistics.mean(c for c, _ in B[&#x27;parks&#x27;].values())
+B[&#x27;public_share_as&#x27;] = 380.0 / 2000.0
+B[&#x27;public_share_rays&#x27;] = 876.0 / 2360.0
+
+# ---- Exchange rate used to set Canadian-dollar prices ----
+B[&#x27;fx_set&#x27;] = 0.6911          # Bank of Canada, December 16, 2026
+
+json.dump(B, open(HERE / &#x27;benchmarks.json&#x27;, &#x27;w&#x27;), indent=1)
+if __name__ == &#x27;__main__&#x27;:
+    for k, v in B.items():
+        print(f&#x27;{k:22} {v}&#x27;)
+    print(cost.round(1).to_string(index=False))
+</code></pre></details><details class="file"><summary><code>finance_model.py</code><span>The ten-season financial model, scenarios, currency test and owner-return test</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/finance_model.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/finance_model.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Part IV: a ten-season financial model of a Montreal expansion club (2032-2041).
+
+Every input is listed in INPUTS with its basis. The Excel workbook implements the same
+formulas, and this script is used to check it. Outputs: finance_results.json
+&quot;&quot;&quot;
+import json
+import numpy as np, pandas as pd
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+curves = json.load(open(HERE / &#x27;curves.json&#x27;))
+CURVE_RAW = [curves[&#x27;expansion_modern_curve&#x27;][str(i)] for i in range(1, 11)]   # median of the 1993 and 1998 clubs, seasons 1-10
+# Seasons 2-9 use a three-season average so one-off spikes (Coors Field&#x27;s 1995 opening, Arizona&#x27;s 2002 title defense)
+# do not drive single years of the projection. Seasons 1 and 10 keep their raw values.
+CURVE = [CURVE_RAW[0]] + [sum(CURVE_RAW[i - 1:i + 2]) / 3 for i in range(1, 9)] + [CURVE_RAW[9]]
+
+BM = json.load(open(HERE / &#x27;benchmarks.json&#x27;))       # reported benchmarks, see benchmarks.py
+
+# Demand scenarios come from the spread among the four modern expansion clubs: the bear case draws like
+# the 1993 Marlins relative to the median club over ten seasons, the bull case like the 1998 Diamondbacks.
+_m = pd.read_csv(HERE / &#x27;curves.csv&#x27;); _m = _m[_m.club.str.contains(&#x27;199&#x27;)].groupby(&#x27;club&#x27;).rel.mean() / (sum(CURVE_RAW) / 10)
+DEMAND_BEAR = round(float(_m[&#x27;Florida Marlins (1993)&#x27;]), 2)
+DEMAND_BULL = round(float(_m[&#x27;Arizona Diamondbacks (1998)&#x27;]), 2)
+
+INPUTS = dict(                     # base case. Money in US$ millions unless noted. Benchmarks are 2025-season levels.
+    first_season=2032, base_year=2025, mlb_avg_att=29_471, capacity=33_000, home_games=81,
+    demand_factor=1.00,                                # scenario scaler on the expansion curve
+    fx=0.6911,                                         # US$ per C$ used in the projection (Bank of Canada, Dec. 16, 2026)
+    fx_set=BM[&#x27;fx_set&#x27;],                               # rate used once to turn U.S. benchmarks into Canadian-dollar prices
+    seat_usd=BM[&#x27;seat_per_fan_usd&#x27;],                   # seating and suites per fan (Sportico mix, 2025)
+    other_usd=BM[&#x27;other_per_fan_usd&#x27;],                 # concessions, parking and other per fan
+    sponsor_usd=BM[&#x27;sponsorship_usd&#x27;],                 # team sponsorship per club
+    local_media_usd=BM[&#x27;local_media_mlbmedia&#x27;],        # local media, MLB Media level (Cardinals, 2026)
+    central_usd=BM[&#x27;central_usd_32&#x27;],                  # central revenue per club, 2025 pie split 32 ways
+    holdback=BM[&#x27;holdback_usd&#x27;], holdback_seasons=BM[&#x27;holdback_seasons&#x27;],   # 1998 expansion terms
+    rev_growth=BM[&#x27;rev_growth&#x27;],                       # Forbes league revenue, 2015 to 2025 seasons
+    payroll_floor=BM[&#x27;payroll_floor&#x27;], payroll_year=BM[&#x27;payroll_year&#x27;],     # grows with league revenue
+    nonplayer_usd=BM[&#x27;nonplayer_usd&#x27;],                 # median of the ten least valuable clubs, 2025
+    fee=2500.0, stadium=BM[&#x27;stadium&#x27;], public_share=BM[&#x27;public_share_as&#x27;], exit_multiple=4.98, disc=0.07)
+SCEN = {&#x27;Bear&#x27;: dict(demand_factor=DEMAND_BEAR, local_media_usd=10.0, central_usd=BM[&#x27;central_usd_32&#x27;], public_share=0.0, exit_multiple=4.69),
+        &#x27;Base&#x27;: {},
+        &#x27;Bull&#x27;: dict(demand_factor=DEMAND_BULL, local_media_usd=BM[&#x27;local_media_pooled&#x27;], central_usd=BM[&#x27;central_usd_30&#x27;], public_share=BM[&#x27;public_share_rays&#x27;], exit_multiple=6.32)}
+
+def run(over=None, fx=None):
+    p = dict(INPUTS, **(over or {}))
+    if fx is not None: p[&#x27;fx&#x27;] = fx
+    rows = []
+    for i in range(10):
+        year = p[&#x27;first_season&#x27;] + i
+        g_r = (1 + p[&#x27;rev_growth&#x27;]) ** (year - p[&#x27;base_year&#x27;])          # benchmark level grown to the season
+        g_p = (1 + p[&#x27;rev_growth&#x27;]) ** (year - p[&#x27;payroll_year&#x27;])       # payroll floor grown from 2028
+        demand = p[&#x27;mlb_avg_att&#x27;] * CURVE[i] * p[&#x27;demand_factor&#x27;]
+        att = min(p[&#x27;capacity&#x27;], demand)
+        fans = att * p[&#x27;home_games&#x27;] / 1e6
+        gate = fans * (p[&#x27;seat_usd&#x27;] + p[&#x27;other_usd&#x27;]) / p[&#x27;fx_set&#x27;] * g_r                # C$M
+        cad_rev = gate + (p[&#x27;sponsor_usd&#x27;] + p[&#x27;local_media_usd&#x27;]) / p[&#x27;fx_set&#x27;] * g_r
+        central = p[&#x27;central_usd&#x27;] * g_r - (p[&#x27;holdback&#x27;] if i &lt; p[&#x27;holdback_seasons&#x27;] else 0.0)
+        rev_usd = cad_rev * p[&#x27;fx&#x27;] + central
+        nonplayer_cad = p[&#x27;nonplayer_usd&#x27;] / p[&#x27;fx_set&#x27;] * g_r
+        payroll = p[&#x27;payroll_floor&#x27;] * g_p
+        cost_usd = payroll + nonplayer_cad * p[&#x27;fx&#x27;]
+        rows.append(dict(season=year, att=round(att), fans_m=fans, cad_rev=cad_rev, central=central, rev_usd=rev_usd,
+                         payroll=payroll, nonplayer_cad=nonplayer_cad, nonplayer_usd=nonplayer_cad * p[&#x27;fx&#x27;], op_inc=rev_usd - cost_usd))
+    d = pd.DataFrame(rows)
+    outlay = p[&#x27;fee&#x27;] + p[&#x27;stadium&#x27;] * (1 - p[&#x27;public_share&#x27;])
+    exit_v = d.rev_usd.iloc[-1] * p[&#x27;exit_multiple&#x27;]
+    cf = [-outlay] + d.op_inc.tolist(); cf[-1] += exit_v
+    irr = np.nan
+    lo, hi = -0.5, 0.5
+    f = lambda r: sum(c / (1 + r) ** t for t, c in enumerate(cf))
+    if f(lo) * f(hi) &lt; 0:
+        for _ in range(200):
+            mid = (lo + hi) / 2
+            if f(lo) * f(mid) &lt;= 0: hi = mid
+            else: lo = mid
+        irr = mid
+    npv = f(p[&#x27;disc&#x27;])
+    return d, dict(outlay=outlay, exit_value=exit_v, irr=irr, npv=npv, rev_y1=d.rev_usd.iloc[0], rev_y4=d.rev_usd.iloc[3], rev_y10=d.rev_usd.iloc[-1],
+                   oi_y1=d.op_inc.iloc[0], oi_y4=d.op_inc.iloc[3], oi_y10=d.op_inc.iloc[-1], oi_sum=d.op_inc.sum(),
+                   att_y1=int(d.att.iloc[0]), att_y4=int(d.att.iloc[3]), att_y10=int(d.att.iloc[-1]),
+                   cad_share_y4=d.cad_rev.iloc[3] * p[&#x27;fx&#x27;] / d.rev_usd.iloc[3])
+
+R = {&#x27;inputs&#x27;: INPUTS, &#x27;scenarios&#x27;: SCEN, &#x27;curve&#x27;: CURVE, &#x27;curve_raw&#x27;: CURVE_RAW, &#x27;demand_ratios&#x27;: {k: round(float(v), 3) for k, v in _m.items()}}
+for k, v in SCEN.items():
+    d, s = run(v)
+    R[k] = {a: (round(float(b), 3) if isinstance(b, (float, np.floating)) else b) for a, b in s.items()}
+    if k == &#x27;Base&#x27;: R[&#x27;base_table&#x27;] = d.round(2).to_dict(&#x27;records&#x27;)
+# FX: operating income in season 4 at different exchange rates
+R[&#x27;fx_grid&#x27;] = {f&#x27;{x:.2f}&#x27;: round(float(run(None, x)[1][&#x27;oi_y4&#x27;]), 1) for x in [0.62, 0.66, 0.6911, 0.72, 0.75, 0.80]}
+b0, b1 = run(None, 0.6911)[1][&#x27;oi_y4&#x27;], run(None, 0.7011)[1][&#x27;oi_y4&#x27;]
+R[&#x27;fx_per_cent&#x27;] = round(float(b1 - b0), 2)
+# break-even exchange rate in season 4
+lo, hi = 0.2, 1.5
+for _ in range(100):
+    mid = (lo + hi) / 2
+    if run(None, mid)[1][&#x27;oi_y4&#x27;] &lt; 0: lo = mid
+    else: hi = mid
+R[&#x27;fx_breakeven_y4&#x27;] = round(mid, 4)
+# Value test: revenue needed for the franchise to be worth the fee
+R[&#x27;rev_needed_small_mult&#x27;] = round(INPUTS[&#x27;fee&#x27;] / 4.98)
+R[&#x27;rev_needed_all_mult&#x27;] = round(INPUTS[&#x27;fee&#x27;] / 6.32)
+# IRR grid: fee x exit multiple
+R[&#x27;irr_grid&#x27;] = {f&#x27;{fee:.0f}&#x27;: {f&#x27;{m:.2f}&#x27;: round(float(run(dict(fee=fee, exit_multiple=m))[1][&#x27;irr&#x27;]) * 100, 1) for m in [4.69, 4.98, 5.5, 6.32, 7.0]} for fee in [2000, 2250, 2500, 2750, 3000]}
+# Attendance needed at base prices for operating break-even in season 4
+for a in range(10000, 40001, 250):
+    if run(dict(capacity=a, demand_factor=5))[1][&#x27;oi_y4&#x27;] &gt;= 0:
+        R[&#x27;att_breakeven_y4&#x27;] = a; break
+# ---- Value view: the bet an expansion owner makes ----
+# Forbes average team value: $1.3B in 2016 (AP, March 23, 2016) and $2.908B in 2026 (mean of the 30 Forbes 2026 values)
+R[&#x27;value_cagr_2016_2026&#x27;] = round(((2.908 / 1.3) ** 0.1 - 1) * 100, 2)
+R[&#x27;mult_2016&#x27;] = round(1300 / (8400 / 30), 2)       # 2015-season league revenue $8.4B (Forbes, 2016)
+R[&#x27;mult_2026&#x27;] = round(2908 / 411.7, 2)             # mean value / mean revenue, Forbes 2026
+def irr_of(cf):
+    f = lambda r: sum(c / (1 + r) ** t for t, c in enumerate(cf))
+    lo, hi = -0.9, 1.0
+    for _ in range(200):
+        mid = (lo + hi) / 2
+        if f(lo) * f(mid) &lt;= 0: hi = mid
+        else: lo = mid
+    return mid
+for name, over in [(&#x27;Base&#x27;, {}), (&#x27;Bear&#x27;, SCEN[&#x27;Bear&#x27;]), (&#x27;Bull&#x27;, SCEN[&#x27;Bull&#x27;])]:
+    d, s_ = run(over)
+    p = dict(INPUTS, **over)
+    outlay = s_[&#x27;outlay&#x27;]; ois = d.op_inc.tolist()
+    pv_oi = sum(o / 1.07 ** (t + 1) for t, o in enumerate(ois))
+    need = (outlay - pv_oi) * 1.07 ** 10                     # exit value needed for a 7% return
+    g = (2.908 / 1.3) ** 0.1 - 1
+    v_path = p[&#x27;fee&#x27;] * (1 + g) ** 10                         # fee compounding at the 2016-26 pace
+    cf = [-outlay] + ois; cf[-1] += v_path
+    R[name][&#x27;exit_needed_7pct&#x27;] = round(need)
+    R[name][&#x27;exit_if_value_grows&#x27;] = round(v_path)
+    R[name][&#x27;irr_if_value_grows&#x27;] = round(irr_of(cf) * 100, 1)
+    R[name][&#x27;growth_needed_7pct&#x27;] = round(((need / p[&#x27;fee&#x27;]) ** 0.1 - 1) * 100, 1)
+    R[name][&#x27;mult_needed_7pct&#x27;] = round(need / d.rev_usd.iloc[-1], 2)
+json.dump(R, open(HERE / &#x27;finance_results.json&#x27;, &#x27;w&#x27;), indent=1, default=float)
+print(json.dumps({k: v for k, v in R.items() if k not in (&#x27;base_table&#x27;,)}, indent=1, default=float))
+print(pd.DataFrame(R[&#x27;base_table&#x27;]).to_string())
+</code></pre></details><details class="file"><summary><code>build_db.py</code><span>Collects every table into montreal.sqlite</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/build_db.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/build_db.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Collect every table behind the Montreal study into one SQLite file (montreal.sqlite).&quot;&quot;&quot;
+import sqlite3, pandas as pd
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+con = sqlite3.connect(HERE / &#x27;montreal.sqlite&#x27;)
+for name in [&#x27;expos_seasons&#x27;, &#x27;payroll_ranks&#x27;, &#x27;curves&#x27;, &#x27;new_parks&#x27;, &#x27;markets&#x27;, &#x27;mlb_markets&#x27;, &#x27;forbes_2026&#x27;, &#x27;cost_benchmark&#x27;]:
+    pd.read_csv(HERE / f&#x27;{name}.csv&#x27;).to_sql(name, con, if_exists=&#x27;replace&#x27;, index=False)
+ex = pd.DataFrame([
+    (2014, &#x27;New York Mets&#x27;, None, None, 96350, &#x27;CBC, March 2015 (two-game total)&#x27;),
+    (2015, &#x27;Cincinnati Reds&#x27;, 46314, 50231, 96545, &#x27;TSN / Canadian Press, April 3-4, 2015&#x27;),
+    (2016, &#x27;Boston Red Sox&#x27;, 52682, 53420, 106102, &#x27;CBS Sports, April 2016&#x27;),
+    (2017, &#x27;Pittsburgh Pirates&#x27;, 43180, 52202, 95382, &#x27;ESPN box scores, March 31 and April 1, 2017&#x27;),
+    (2018, &#x27;St. Louis Cardinals&#x27;, 25335, 25636, 50971, &#x27;CBC (game 1); game 2 derived from the 11-game total in CTV, March 26, 2019&#x27;),
+    (2019, &#x27;Milwaukee Brewers&#x27;, 24482, None, None, &#x27;CTV / Canadian Press, March 26, 2019 (game 1)&#x27;)],
+    columns=[&#x27;year&#x27;, &#x27;opponent&#x27;, &#x27;game1&#x27;, &#x27;game2&#x27;, &#x27;total&#x27;, &#x27;source&#x27;])
+ex.to_sql(&#x27;exhibitions&#x27;, con, if_exists=&#x27;replace&#x27;, index=False)
+print({r[0]: con.execute(f&#x27;SELECT COUNT(*) FROM &quot;{r[0]}&quot;&#x27;).fetchone()[0] for r in con.execute(&quot;SELECT name FROM sqlite_master WHERE type=&#x27;table&#x27;&quot;)})
+</code></pre></details><details class="file"><summary><code>queries.sql</code><span>Seven SQL queries behind figures in the report, including window functions</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/queries.sql" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/queries.sql" download>Download</a></div><pre><code>-- 1. Expos attendance by era, weighted by home games, with average NL rank
+SELECT CASE WHEN year &lt;= 1976 THEN &#x27;1 Jarry Park 1969-76&#x27;
+            WHEN year &lt;= 1993 THEN &#x27;2 Olympic Stadium 1977-93&#x27;
+            WHEN year = 1994  THEN &#x27;3 Strike season 1994&#x27;
+            ELSE &#x27;4 After the strike 1995-2004&#x27; END            AS era,
+       COUNT(*)                                                 AS seasons,
+       ROUND(SUM(attendance) * 1.0 / SUM(Ghome))                AS per_game,
+       ROUND(SUM(attendance) * 1.0 / SUM(nl_apg * Ghome), 3)    AS share_of_nl_avg,
+       ROUND(AVG(nl_rank), 1)                                   AS avg_nl_rank
+FROM expos_seasons
+WHERE team = &#x27;MON&#x27;
+GROUP BY era
+ORDER BY era;
+
+-- 2. Seasons the Expos finished last in NL attendance, with their record
+SELECT year, W, L, ROUND(apg) AS per_game, CAST(nl_rank AS INT) AS nl_rank, CAST(nl_teams AS INT) AS teams
+FROM expos_seasons
+WHERE team = &#x27;MON&#x27; AND nl_rank = nl_teams
+ORDER BY year;
+
+-- 3. Payroll: Expos rank each season and a running count of bottom-five finishes
+SELECT year, ROUND(payroll / 1e6, 1) AS payroll_m, CAST(&quot;rank&quot; AS INT) AS mlb_rank, CAST(teams AS INT) AS teams,
+       SUM(CASE WHEN &quot;rank&quot; &gt; teams - 5 THEN 1 ELSE 0 END) OVER (ORDER BY year) AS bottom5_running
+FROM payroll_ranks
+WHERE team = &#x27;MON&#x27;
+ORDER BY year;
+
+-- 4. Montreal&#x27;s population against the 27 MLB metro areas
+SELECT market, pop, clubs, RANK() OVER (ORDER BY pop DESC) AS pop_rank
+FROM (SELECT market, pop, clubs FROM mlb_markets
+      UNION ALL
+      SELECT &#x27;Montreal (candidate)&#x27;, pop, 0 FROM markets WHERE market = &#x27;Montreal&#x27;)
+ORDER BY pop DESC;
+
+-- 5. Expansion clubs: attendance against the MLB average, season by season
+SELECT season, ROUND(AVG(rel), 3) AS mean_rel, ROUND(MIN(rel), 3) AS low, ROUND(MAX(rel), 3) AS high, COUNT(*) AS clubs
+FROM curves
+WHERE club LIKE &#x27;%199%&#x27;
+GROUP BY season
+ORDER BY season;
+
+-- 6. Forbes 2026: value-to-revenue multiple for the ten least valuable clubs
+SELECT team, value_bn, revenue_m, ROUND(mult, 2) AS multiple
+FROM forbes_2026
+ORDER BY value_bn
+LIMIT 10;
+
+-- 7. Exhibition crowds at Olympic Stadium
+SELECT year, opponent, game1, game2, total FROM exhibitions ORDER BY year;
+</code></pre></details><details class="file"><summary><code>sql_checks.py</code><span>Runs queries.sql against montreal.sqlite</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/sql_checks.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/sql_checks.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Run queries.sql against montreal.sqlite and print each result.&quot;&quot;&quot;
+import sqlite3, pandas as pd
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+con = sqlite3.connect(HERE / &#x27;montreal.sqlite&#x27;)
+for q in [x.strip() for x in open(HERE / &#x27;queries.sql&#x27;).read().split(&#x27;;&#x27;) if x.strip()]:
+    title = q.splitlines()[0]
+    print(&#x27;\\n&#x27; + title); print(pd.read_sql(q, con).to_string(index=False))
+</code></pre></details><details class="file"><summary><code>charts.py</code><span>The nine charts in the report</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/charts.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/charts.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Charts for the Montreal report (PNG, 200 dpi).&quot;&quot;&quot;
+import json
+import numpy as np, pandas as pd
+import matplotlib; matplotlib.use(&#x27;Agg&#x27;)
+import matplotlib.pyplot as plt
+from pathlib import Path
+HERE = Path(__file__).resolve().parent; OUT = HERE / &#x27;charts&#x27;; OUT.mkdir(exist_ok=True)
+plt.rcParams.update({&#x27;font.family&#x27;: &#x27;Liberation Serif&#x27;, &#x27;font.size&#x27;: 10.5, &#x27;axes.spines.top&#x27;: False, &#x27;axes.spines.right&#x27;: False,
+                     &#x27;axes.edgecolor&#x27;: &#x27;#9CA3AF&#x27;, &#x27;axes.labelcolor&#x27;: &#x27;#374151&#x27;, &#x27;xtick.color&#x27;: &#x27;#374151&#x27;, &#x27;ytick.color&#x27;: &#x27;#374151&#x27;})
+BLUE, RED, GRAY, INK, MUTE = &#x27;#1F4E9C&#x27;, &#x27;#C8102E&#x27;, &#x27;#C9CED6&#x27;, &#x27;#1F2937&#x27;, &#x27;#6B7280&#x27;
+CAT = [&#x27;#257de0&#x27;, &#x27;#f47230&#x27;, &#x27;#00b894&#x27;, &#x27;#d29b00&#x27;, &#x27;#e24d8b&#x27;, &#x27;#6a4ce2&#x27;]
+ex = pd.read_csv(HERE / &#x27;expos_seasons.csv&#x27;); mon = ex[ex.team == &#x27;MON&#x27;]
+pay = pd.read_csv(HERE / &#x27;payroll_ranks.csv&#x27;); pay = pay[pay.team == &#x27;MON&#x27;]
+fin = json.load(open(HERE / &#x27;finance_results.json&#x27;)); mk = json.load(open(HERE / &#x27;market_results.json&#x27;))
+cur = pd.read_csv(HERE / &#x27;curves.csv&#x27;); cj = json.load(open(HERE / &#x27;curves.json&#x27;))
+
+def save(fig, name):
+    fig.savefig(OUT / name, dpi=200, bbox_inches=&#x27;tight&#x27;); plt.close(fig)
+
+# 1. Attendance per game vs NL average
+fig, ax = plt.subplots(figsize=(7.2, 3.3))
+cols = [RED if y == 1994 else (BLUE if y &lt;= 1993 else &#x27;#7F9CC9&#x27;) for y in mon.year]
+ax.bar(mon.year, mon.apg / 1000, color=cols, width=0.78)
+ax.plot(mon.year, mon.nl_apg / 1000, color=INK, lw=1.6, label=&#x27;NL average per game&#x27;)
+ax.set_ylabel(&#x27;Attendance per home game (thousands)&#x27;); ax.set_xlim(1968, 2005)
+ax.axvline(1976.5, color=MUTE, lw=0.8, ls=&#x27;:&#x27;); ax.text(1972.5, 21.5, &#x27;Jarry Park&#x27;, ha=&#x27;center&#x27;, color=MUTE, fontsize=9)
+ax.text(1981, 33.5, &#x27;Olympic Stadium&#x27;, ha=&#x27;center&#x27;, color=MUTE, fontsize=9)
+ax.annotate(&#x27;1994: best record\\nin baseball, 11th in\\nNL attendance&#x27;, xy=(1994, 24.5), xytext=(1997.3, 22.5), fontsize=8.5, color=RED,
+            arrowprops=dict(arrowstyle=&#x27;-&#x27;, color=RED, lw=0.8))
+ax.legend(frameon=False, loc=&#x27;upper left&#x27;, fontsize=9, bbox_to_anchor=(0, 0.93)); ax.set_ylim(0, 36)
+save(fig, &#x27;mtl_att.png&#x27;)
+
+# 2. Payroll relative to MLB average
+fig, ax = plt.subplots(figsize=(7.2, 2.9))
+ax.bar(pay.year, pay.rel * 100, color=[RED if y == 1994 else BLUE for y in pay.year], width=0.75)
+ax.axhline(100, color=INK, lw=1); ax.text(1984.6, 103, &#x27;MLB average&#x27;, fontsize=9, color=INK)
+for y, r, rk, n in zip(pay.year, pay.rel, pay[&#x27;rank&#x27;], pay.teams):
+    if rk == n: ax.text(y, r * 100 + 3, &#x27;last&#x27;, ha=&#x27;center&#x27;, fontsize=7.5, color=RED)
+ax.set_ylabel(&#x27;Expos payroll as % of\\nMLB average&#x27;); ax.set_ylim(0, 120); ax.set_xlim(1984.3, 2004.7); ax.set_xticks(range(1985, 2005, 2))
+save(fig, &#x27;mtl_pay.png&#x27;)
+
+# 3. Exhibition crowds
+exh = [(2014, 96350, &#x27;Mets&#x27;), (2015, 96545, &#x27;Reds&#x27;), (2016, 106102, &#x27;Red Sox&#x27;), (2017, 95382, &#x27;Pirates&#x27;), (2018, 50971, &#x27;Cardinals&#x27;)]
+fig, ax = plt.subplots(figsize=(7.2, 2.6))
+ax.bar([e[0] for e in exh], [e[1] / 2000 for e in exh], color=BLUE, width=0.6)
+for y, t, o in exh: ax.text(y, t / 2000 + 1, f&#x27;{t/2000:,.0f}K\\nvs. {o}&#x27;, ha=&#x27;center&#x27;, fontsize=8.5, color=INK)
+ax.bar([2019], [24.482], color=&#x27;#7F9CC9&#x27;, width=0.6); ax.text(2019, 25.5, &#x27;24K\\nGame 1 only&#x27;, ha=&#x27;center&#x27;, fontsize=8.5, color=INK)
+ax.set_ylabel(&#x27;Average per game (thousands)&#x27;); ax.set_ylim(0, 66); ax.set_xticks(range(2014, 2020))
+save(fig, &#x27;mtl_exh.png&#x27;)
+
+# 4. Montreal against MLB metros and the other candidates
+mm = pd.read_csv(HERE / &#x27;mlb_markets.csv&#x27;); cand = pd.read_csv(HERE / &#x27;markets.csv&#x27;)
+rows = [(r.market, r[&#x27;pop&#x27;], &#x27;mlb&#x27;) for _, r in mm.iterrows() if r[&#x27;pop&#x27;] &lt; 7_200_000] + [(r.market + &#x27; *&#x27;, r[&#x27;pop&#x27;], &#x27;cand&#x27; if r.market != &#x27;Montreal&#x27; else &#x27;mtl&#x27;) for _, r in cand.iterrows()]
+rows.sort(key=lambda x: x[1])
+fig, ax = plt.subplots(figsize=(7.2, 6.4))
+ax.barh(range(len(rows)), [r[1] / 1e6 for r in rows], color=[RED if r[2] == &#x27;mtl&#x27; else (&#x27;#7F9CC9&#x27; if r[2] == &#x27;cand&#x27; else GRAY) for r in rows], height=0.7)
+ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows], fontsize=8.6)
+for i, r in enumerate(rows): ax.text(r[1] / 1e6 + 0.05, i, f&#x27;{r[1]/1e6:.2f}M&#x27;, va=&#x27;center&#x27;, fontsize=7.6, color=INK)
+ax.set_xlabel(&#x27;Metro population, July 1, 2025 (millions)&#x27;); ax.set_xlim(0, 8.2)
+ax.text(8.1, 0.2, &#x27;* expansion candidate\\nGray: current MLB market&#x27;, ha=&#x27;right&#x27;, fontsize=8.5, color=MUTE)
+save(fig, &#x27;mtl_pop.png&#x27;)
+
+# 5. Expansion attendance curves
+fig, ax = plt.subplots(figsize=(7.2, 3.2))
+for i, (club, g) in enumerate(cur[cur.club.str.contains(&#x27;199&#x27;)].groupby(&#x27;club&#x27;)):
+    ax.plot(g.season, g.rel, color=CAT[i], lw=1.4, marker=&#x27;o&#x27;, ms=3, label=club)
+fr_ = json.load(open(HERE / &#x27;finance_results.json&#x27;))
+ax.plot(range(1, 11), fr_[&#x27;curve_raw&#x27;], color=INK, lw=1.2, ls=&#x27;--&#x27;, label=&#x27;Median of the four&#x27;)
+ax.plot(range(1, 11), fr_[&#x27;curve&#x27;], color=INK, lw=2.6, label=&#x27;Smoothed path used in the model&#x27;)
+ax.axhline(1, color=MUTE, lw=0.8, ls=&#x27;:&#x27;); ax.text(10.1, 1.0, &#x27;MLB\\naverage&#x27;, fontsize=8.5, color=MUTE, va=&#x27;center&#x27;)
+ax.set_xlabel(&#x27;Season of play&#x27;); ax.set_ylabel(&#x27;Attendance per game ÷\\nMLB average&#x27;); ax.set_xticks(range(1, 11))
+ax.legend(frameon=False, fontsize=8.2, ncol=3, loc=&#x27;upper center&#x27;, bbox_to_anchor=(0.5, -0.2)); ax.set_ylim(0.3, 2.0)
+save(fig, &#x27;mtl_curves.png&#x27;)
+
+# 6. Base, bear and bull operating income
+fig, ax = plt.subplots(figsize=(7.2, 3.0))
+yrs = list(range(2032, 2042))
+import importlib.util, sys
+spec = importlib.util.spec_from_file_location(&#x27;fm&#x27;, HERE / &#x27;finance_model.py&#x27;)
+src = open(HERE / &#x27;finance_model.py&#x27;).read().split(&#x27;R = {&#x27;)[0]
+ns = {&#x27;__file__&#x27;: str(HERE / &#x27;finance_model.py&#x27;)}; exec(src, ns)
+for i, (nm, ov) in enumerate([(&#x27;Bear&#x27;, ns[&#x27;SCEN&#x27;][&#x27;Bear&#x27;]), (&#x27;Base&#x27;, {}), (&#x27;Bull&#x27;, ns[&#x27;SCEN&#x27;][&#x27;Bull&#x27;])]):
+    d, _ = ns[&#x27;run&#x27;](ov)
+    ax.plot(yrs, d.op_inc, color=[RED, INK, BLUE][i], lw=2 if nm == &#x27;Base&#x27; else 1.4, marker=&#x27;o&#x27;, ms=3, label=f&#x27;{nm} case&#x27;)
+ax.axhline(0, color=MUTE, lw=0.8); ax.set_ylabel(&#x27;Operating income (US$M)&#x27;); ax.set_xticks(yrs)
+ax.legend(frameon=False, fontsize=9, ncol=3, loc=&#x27;upper center&#x27;, bbox_to_anchor=(0.5, -0.12))
+save(fig, &#x27;mtl_oi.png&#x27;)
+
+# 7. Currency sensitivity
+fig, ax = plt.subplots(figsize=(7.2, 2.7))
+xs = np.arange(0.60, 0.851, 0.01); ys = [ns[&#x27;run&#x27;](None, x)[1][&#x27;oi_y4&#x27;] for x in xs]
+ax.plot(xs, ys, color=BLUE, lw=2)
+for x, lab in [(0.6911, &#x27;Dec. 2026\\n0.69&#x27;), (0.63, &#x27;When Brochu sold\\nin 1999, about 0.63&#x27;), (0.80, &#x27;0.80&#x27;)]:
+    y = ns[&#x27;run&#x27;](None, x)[1][&#x27;oi_y4&#x27;]; ax.plot(x, y, &#x27;o&#x27;, color=RED if x &lt; 0.65 else INK, ms=5); ax.text(x, y + (max(ys) - min(ys)) * (0.12 if x &lt; 0.65 else 0.07), lab, ha=&#x27;center&#x27;, fontsize=8.3)
+ax.set_xlabel(&#x27;US dollars per Canadian dollar&#x27;); ax.set_ylabel(&#x27;Season 4 operating\\nincome (US$M)&#x27;); ax.set_ylim(min(ys) - (max(ys) - min(ys)) * 0.1, max(ys) + (max(ys) - min(ys)) * 0.32)
+save(fig, &#x27;mtl_fx.png&#x27;)
+
+# 8. Monte Carlo rank shares
+mc = mk[&#x27;monte_carlo&#x27;]; order = sorted(mc, key=lambda m: -mc[m][&#x27;top2&#x27;])
+fig, ax = plt.subplots(figsize=(7.2, 2.8))
+first = [mc[m][&#x27;first&#x27;] for m in order]; second = [mc[m][&#x27;top2&#x27;] - mc[m][&#x27;first&#x27;] for m in order]
+ax.barh(range(len(order)), first, color=BLUE, height=0.6, label=&#x27;Ranked first&#x27;)
+ax.barh(range(len(order)), second, left=first, color=&#x27;#7F9CC9&#x27;, height=0.6, label=&#x27;Ranked second&#x27;)
+for i, m in enumerate(order): ax.text(mc[m][&#x27;top2&#x27;] + 1, i, f&quot;{mc[m][&#x27;top2&#x27;]:.0f}%&quot;, va=&#x27;center&#x27;, fontsize=9, color=INK)
+ax.set_yticks(range(len(order))); ax.set_yticklabels(order); ax.invert_yaxis(); ax.set_xlim(0, 100)
+ax.set_xlabel(&#x27;Share of 100,000 random weightings&#x27;); ax.legend(frameon=False, fontsize=9, loc=&#x27;lower right&#x27;)
+save(fig, &#x27;mtl_mc.png&#x27;)
+
+# 9. Value test
+b = fin[&#x27;Base&#x27;]
+fig, ax = plt.subplots(figsize=(7.2, 2.5))
+items = [(&#x27;Owner outlay\\n(fee + private stadium)&#x27;, b[&#x27;outlay&#x27;]), (&#x27;Value in 2041 at today\\&#x27;s\\nsmall-market multiple&#x27;, b[&#x27;exit_value&#x27;]),
+         (&#x27;Value in 2041 if it grows\\nat the 2016-26 pace&#x27;, b[&#x27;exit_if_value_grows&#x27;]), (&#x27;Value needed for a\\n7% annual return&#x27;, b[&#x27;exit_needed_7pct&#x27;])]
+ax.barh(range(4), [v / 1000 for _, v in items], color=[INK, GRAY, &#x27;#7F9CC9&#x27;, RED], height=0.6)
+for i, (_, v) in enumerate(items): ax.text(v / 1000 + 0.1, i, f&#x27;\${v/1000:.1f}B&#x27;, va=&#x27;center&#x27;, fontsize=9.5)
+ax.set_yticks(range(4)); ax.set_yticklabels([n for n, _ in items], fontsize=9); ax.invert_yaxis(); ax.set_xlim(0, 9.5)
+ax.set_xlabel(&#x27;US$ billions (base case)&#x27;)
+save(fig, &#x27;mtl_value.png&#x27;)
+print(&#x27;charts done&#x27;)
+</code></pre></details><details class="file"><summary><code>build_excel.py</code><span>Builds the Excel model with openpyxl, with live formulas, data validation and charts</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/build_excel.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/build_excel.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Build Montreal_MLB_Expansion_Model.xlsx with live formulas.&quot;&quot;&quot;
+import json
+import pandas as pd
+from openpyxl import Workbook
+from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+from openpyxl.chart import BarChart, LineChart, Reference
+from openpyxl.worksheet.datavalidation import DataValidation
+from openpyxl.comments import Comment
+from openpyxl.utils import get_column_letter as L
+from pathlib import Path
+HERE = Path(__file__).resolve().parent; OUT = HERE / &#x27;output&#x27; / &#x27;Montreal_MLB_Expansion_Model.xlsx&#x27;
+fin = json.load(open(HERE / &#x27;finance_results.json&#x27;)); mk = json.load(open(HERE / &#x27;market_results.json&#x27;))
+cur = pd.read_csv(HERE / &#x27;curves.csv&#x27;); ex = pd.read_csv(HERE / &#x27;expos_seasons.csv&#x27;); pay = pd.read_csv(HERE / &#x27;payroll_ranks.csv&#x27;)
+forbes = pd.read_csv(HERE / &#x27;forbes_2026.csv&#x27;); markets = pd.read_csv(HERE / &#x27;markets.csv&#x27;); mlbm = pd.read_csv(HERE / &#x27;mlb_markets.csv&#x27;)
+
+F = &#x27;Arial&#x27;
+BLUE = Font(name=F, size=10, color=&#x27;0000FF&#x27;); BLACK = Font(name=F, size=10); GREEN = Font(name=F, size=10, color=&#x27;008000&#x27;)
+BOLD = Font(name=F, size=10, bold=True); TITLE = Font(name=F, size=14, bold=True, color=&#x27;1F3A5F&#x27;); SUB = Font(name=F, size=10, italic=True, color=&#x27;555555&#x27;)
+HDR = Font(name=F, size=10, bold=True, color=&#x27;FFFFFF&#x27;); HFILL = PatternFill(&#x27;solid&#x27;, fgColor=&#x27;1F3A5F&#x27;); YEL = PatternFill(&#x27;solid&#x27;, fgColor=&#x27;FFFF00&#x27;)
+GRAYF = PatternFill(&#x27;solid&#x27;, fgColor=&#x27;F2F4F7&#x27;); THIN = Border(bottom=Side(style=&#x27;thin&#x27;, color=&#x27;D0D5DD&#x27;))
+USD = &#x27;$#,##0.0;($#,##0.0);-&#x27;; USD0 = &#x27;$#,##0;($#,##0);-&#x27;; CAD = &#x27;&quot;C$&quot;#,##0.0;(&quot;C$&quot;#,##0.0);-&#x27;; PCT = &#x27;0.0%;(0.0%);-&#x27;; X = &#x27;0.00&quot;x&quot;&#x27;; NUM = &#x27;#,##0;(#,##0);-&#x27;
+
+wb = Workbook()
+def sheet(name, title, sub, widths):
+    ws = wb.create_sheet(name)
+    ws[&#x27;A1&#x27;] = title; ws[&#x27;A1&#x27;].font = TITLE; ws[&#x27;A2&#x27;] = sub; ws[&#x27;A2&#x27;].font = SUB
+    for i, w in enumerate(widths, 1): ws.column_dimensions[L(i)].width = w
+    ws.sheet_view.showGridLines = False
+    return ws
+def header(ws, row, labels, col=1):
+    for j, t in enumerate(labels):
+        c = ws.cell(row=row, column=col + j, value=t); c.font = HDR; c.fill = HFILL; c.alignment = Alignment(horizontal=&#x27;center&#x27;, vertical=&#x27;center&#x27;, wrap_text=True)
+def put(ws, ref, v, font=BLACK, fmt=None, fill=None):
+    c = ws[ref]; c.value = v; c.font = font
+    if fmt: c.number_format = fmt
+    if fill: c.fill = fill
+    return c
+def chart_fix(ch):
+    ch.roundedCorners = False
+    if ch.legend is not None: ch.legend.overlay = False
+    for t in (ch.title, ch.x_axis.title, ch.y_axis.title):
+        if t is not None: t.overlay = False
+    ch.x_axis.delete = False; ch.y_axis.delete = False
+
+# ---------------- README ----------------
+rd = wb.active; rd.title = &#x27;README&#x27;; rd.sheet_view.showGridLines = False
+rd.column_dimensions[&#x27;A&#x27;].width = 24; rd.column_dimensions[&#x27;B&#x27;].width = 100
+rd[&#x27;A1&#x27;] = &#x27;Montreal and the Expos: MLB Expansion Model&#x27;; rd[&#x27;A1&#x27;].font = TITLE
+rd[&#x27;A2&#x27;] = &#x27;Henrik Israelian, independent research, December 2026. All money in millions unless a cell says otherwise.&#x27;; rd[&#x27;A2&#x27;].font = SUB
+rows = [(&#x27;How to use&#x27;, &#x27;Pick Bear, Base or Bull in Inputs!B5. Change any blue cell on the Inputs sheet and every other sheet updates.&#x27;),
+        (&#x27;Blue text&#x27;, &#x27;Typed-in inputs and data, each with its basis or source beside it.&#x27;),
+        (&#x27;Black text&#x27;, &#x27;Formulas. Do not type over them.&#x27;),
+        (&#x27;Green text&#x27;, &#x27;A formula that pulls a value from another sheet.&#x27;),
+        (&#x27;Yellow fill&#x27;, &#x27;Key assumptions worth testing first.&#x27;),
+        (&#x27;Inputs&#x27;, &#x27;Scenario selector, scenario levers, the reported benchmarks behind every revenue and cost line, and the few assumptions that remain (marked as mine).&#x27;),
+        (&#x27;Attendance&#x27;, &#x27;Ten-season attendance path built from how the 1993 and 1998 expansion clubs drew (Lahman Baseball Database).&#x27;),
+        (&#x27;Projection&#x27;, &#x27;Revenue, costs and operating income for 2032 to 2041 in each season\\&#x27;s own dollars, split by currency.&#x27;),
+        (&#x27;Returns&#x27;, &#x27;Owner outlay, exit value, IRR and the franchise-value test.&#x27;),
+        (&#x27;FX&#x27;, &#x27;How season-four operating income moves with the Canadian dollar, plus the break-even rate.&#x27;),
+        (&#x27;Scorecard&#x27;, &#x27;Montreal against the five other leading candidates. Edit the weights to test your own view.&#x27;),
+        (&#x27;Expos_History&#x27;, &#x27;Every Expos season, 1969 to 2004, with attendance against the NL average and payroll rank.&#x27;),
+        (&#x27;Comparables&#x27;, &#x27;Forbes 2026 values and multiples, the non-player cost benchmark, MLB metro populations, ballpark costs, past expansion fees and exhibition crowds.&#x27;),
+        (&#x27;Sources&#x27;, &#x27;Full list of sources.&#x27;),
+        (&#x27;Code&#x27;, &#x27;The Python and SQL that produced the history, curves and scorecard are on the portfolio site under Code.&#x27;)]
+for i, (a, b) in enumerate(rows, 4):
+    rd.cell(row=i, column=1, value=a).font = BOLD; c = rd.cell(row=i, column=2, value=b); c.font = BLACK; c.alignment = Alignment(wrap_text=True)
+rd[&#x27;A5&#x27;].font = Font(name=F, size=10, bold=True, color=&#x27;0000FF&#x27;); rd[&#x27;A8&#x27;].fill = YEL; rd[&#x27;A7&#x27;].font = Font(name=F, size=10, bold=True, color=&#x27;008000&#x27;)
+
+# ---------------- Inputs ----------------
+ip = sheet(&#x27;Inputs&#x27;, &#x27;Inputs&#x27;, &#x27;Change blue cells only. Scenario levers switch with the selector in B5. Money in US$ millions unless a unit says otherwise.&#x27;, [46, 14, 12, 12, 12, 78])
+put(ip, &#x27;A5&#x27;, &#x27;Scenario&#x27;, BOLD); c = put(ip, &#x27;B5&#x27;, &#x27;Base&#x27;, BLUE, fill=YEL); c.alignment = Alignment(horizontal=&#x27;center&#x27;)
+dv = DataValidation(type=&#x27;list&#x27;, formula1=&#x27;&quot;Bear,Base,Bull&quot;&#x27;, allow_blank=False); ip.add_data_validation(dv); dv.add(&#x27;B5&#x27;)
+put(ip, &#x27;A6&#x27;, &#x27;Scenario number (helper)&#x27;, BLACK); put(ip, &#x27;B6&#x27;, &#x27;=MATCH(B5,$C$8:$E$8,0)&#x27;, BLACK)
+base = fin[&#x27;inputs&#x27;]; bm = json.load(open(HERE / &#x27;benchmarks.json&#x27;))
+LEV = [&#x27;demand_factor&#x27;, &#x27;local_media_usd&#x27;, &#x27;central_usd&#x27;, &#x27;public_share&#x27;, &#x27;exit_multiple&#x27;]
+ROW = {k: 9 + i for i, k in enumerate(LEV)}
+# fixed and derived rows, laid out first so formulas can point at them
+FIX = [(&#x27;First season of play&#x27;, &#x27;first_season&#x27;, base[&#x27;first_season&#x27;], &#x27;0&#x27;, &#x27;year&#x27;, &#x27;Passan (ESPN, Sept. 8, 2026) and the Toronto Star (Dec. 2026) both expect new clubs around 2032.&#x27;),
+       (&#x27;Benchmark season&#x27;, &#x27;base_year&#x27;, base[&#x27;base_year&#x27;], &#x27;0&#x27;, &#x27;year&#x27;, &#x27;Revenue and cost benchmarks are 2025-season levels. Each line grows from here to the season it is used in. 2026 figures are used as they are, which understates them by about one year of growth.&#x27;),
+       (&#x27;MLB average attendance per game, 2025&#x27;, &#x27;mlb_avg_att&#x27;, base[&#x27;mlb_avg_att&#x27;], NUM, &#x27;fans&#x27;, &#x27;MLB: 71,409,421 fans in 2,423 openings, 29,471 per game (MLB.com and AP, Sept. 2025).&#x27;),
+       (&#x27;MLB paid attendance, 2025&#x27;, &#x27;fans_2025&#x27;, bm[&#x27;fans_2025&#x27;], NUM, &#x27;fans&#x27;, &#x27;Same source.&#x27;),
+       (&#x27;Ballpark capacity&#x27;, &#x27;capacity&#x27;, base[&#x27;capacity&#x27;], NUM, &#x27;seats&#x27;, &quot;Athletics&#x27; Las Vegas park: 33,000. Bronfman&#x27;s 2019 Montreal plan: 32,000. Rays&#x27; Tampa park: 31,000.&quot;),
+       (&#x27;Home games&#x27;, &#x27;home_games&#x27;, base[&#x27;home_games&#x27;], NUM, &#x27;games&#x27;, &#x27;Regular season.&#x27;),
+       (&#x27;Exchange rate in the projection&#x27;, &#x27;fx&#x27;, base[&#x27;fx&#x27;], &#x27;0.0000&#x27;, &#x27;US$ per C$&#x27;, &#x27;Bank of Canada, Dec. 16, 2026: CAD/USD 0.6911. Change this to test currency risk.&#x27;),
+       (&#x27;Rate used to set Canadian-dollar prices&#x27;, &#x27;fx_set&#x27;, base[&#x27;fx_set&#x27;], &#x27;0.0000&#x27;, &#x27;US$ per C$&#x27;, &#x27;U.S. benchmarks are turned into Canadian-dollar prices once, at this rate. After that, Canadian-dollar lines stay fixed in C$ and move with the rate above.&#x27;),
+       (&#x27;MLB team revenue, 2025&#x27;, &#x27;league_rev&#x27;, bm[&#x27;league_rev_2025&#x27;], USD0, &#x27;US$M&#x27;, &#x27;Sportico estimate, 2025 season (GiveMeSport, Nov. 17, 2026).&#x27;),
+       (&#x27;Share: seating and suites&#x27;, &#x27;sh_seat&#x27;, bm[&#x27;share&#x27;][&#x27;seating&#x27;], &#x27;0%&#x27;, &#x27;of revenue&#x27;, &#x27;Sportico revenue mix, 2025 season.&#x27;),
+       (&#x27;Share: concessions, parking and other&#x27;, &#x27;sh_other&#x27;, bm[&#x27;share&#x27;][&#x27;other&#x27;], &#x27;0%&#x27;, &#x27;of revenue&#x27;, &#x27;Sportico revenue mix, 2025 season.&#x27;),
+       (&#x27;Share: team sponsorship&#x27;, &#x27;sh_spons&#x27;, bm[&#x27;share&#x27;][&#x27;sponsorship&#x27;], &#x27;0%&#x27;, &#x27;of revenue&#x27;, &#x27;Sportico revenue mix, 2025 season. SponsorUnited put team sponsorship at $2.05B in 2025, a close match.&#x27;),
+       (&#x27;Share: central revenue&#x27;, &#x27;sh_central&#x27;, bm[&#x27;share&#x27;][&#x27;central&#x27;], &#x27;0%&#x27;, &#x27;of revenue&#x27;, &#x27;Sportico: league media, sponsorship and merchandise, net of revenue sharing.&#x27;),
+       (&#x27;Clubs today&#x27;, &#x27;clubs_now&#x27;, bm[&#x27;clubs_now&#x27;], &#x27;0&#x27;, &#x27;clubs&#x27;, &#x27;&#x27;),
+       (&#x27;Clubs after expansion&#x27;, &#x27;clubs_after&#x27;, bm[&#x27;clubs_after&#x27;], &#x27;0&#x27;, &#x27;clubs&#x27;, &#x27;Central revenue is split 32 ways in the bear and base cases.&#x27;),
+       (&#x27;Central-fund holdback per season&#x27;, &#x27;holdback&#x27;, bm[&#x27;holdback_usd&#x27;], USD, &#x27;US$M&#x27;, &#x27;The 1998 expansion clubs gave up $5M a year from the central fund for five seasons (SABR; Sports Business Daily, Mar. 10, 1995).&#x27;),
+       (&#x27;Holdback seasons&#x27;, &#x27;holdback_seasons&#x27;, bm[&#x27;holdback_seasons&#x27;], &#x27;0&#x27;, &#x27;seasons&#x27;, &#x27;Same terms as 1998.&#x27;),
+       (&#x27;Forbes league revenue, 2015 season&#x27;, &#x27;rev2015&#x27;, bm[&#x27;forbes_rev_2015&#x27;], USD0, &#x27;US$M&#x27;, &#x27;Forbes: $9.03B in 2016, up 7.5% on 2015 (CBS Sports, Apr. 11, 2017), so about $8.4B in 2015.&#x27;),
+       (&#x27;Forbes league revenue, 2025 season&#x27;, &#x27;rev2025&#x27;, &#x27;=SUM(Comparables!C5:C34)&#x27;, USD0, &#x27;US$M&#x27;, &#x27;Sum of the 30 Forbes 2026 revenues (Comparables).&#x27;),
+       (&#x27;League revenue growth&#x27;, &#x27;rev_growth&#x27;, None, PCT, &#x27;per year&#x27;, &#x27;Ten-year growth in Forbes league revenue. Revenue lines, payroll and non-player costs all grow at this rate.&#x27;),
+       (&#x27;Payroll floor&#x27;, &#x27;payroll_floor&#x27;, bm[&#x27;payroll_floor&#x27;], USD, &#x27;US$M&#x27;, &quot;Owners&#x27; Nov. 2026 proposal: $180.2M floor in 2028, luxury-tax basis (MLB.com, Nov. 4, 2026). MLB says player pay would grow with league revenue (MLB.com, July 31, 2026).&quot;),
+       (&#x27;Payroll floor year&#x27;, &#x27;payroll_year&#x27;, bm[&#x27;payroll_year&#x27;], &#x27;0&#x27;, &#x27;year&#x27;, &#x27;&#x27;),
+       (&#x27;Non-player costs per club, 2025&#x27;, &#x27;nonplayer_usd&#x27;, &#x27;=Comparables!N37&#x27;, USD, &#x27;US$M&#x27;, &#x27;Median of the ten least valuable clubs: Forbes revenue minus operating income minus 2025 luxury-tax payroll (Comparables).&#x27;),
+       (&#x27;Expansion fee&#x27;, &#x27;fee&#x27;, base[&#x27;fee&#x27;], USD0, &#x27;US$M&#x27;, &#x27;Passan (Sept. 2026): about $2.5B. Forbes (Apr. 2026): $2B to $2.5B.&#x27;),
+       (&#x27;Ballpark cost&#x27;, &#x27;stadium&#x27;, &#x27;=AVERAGE(Comparables!K5:K6)&#x27;, USD0, &#x27;US$M&#x27;, &quot;Average of the Rays&#x27; Tampa park ($2.36B) and the Athletics&#x27; Las Vegas park (about $2B).&quot;),
+       (&#x27;Target return (discount rate)&#x27;, &#x27;disc&#x27;, base[&#x27;disc&#x27;], PCT, &#x27;per year&#x27;, &quot;My assumption for an owner&#x27;s required return.&quot;)]
+r0 = 17
+for i, (lab, key, *_r) in enumerate(FIX): ROW[key] = r0 + 1 + i
+DER = [(&#x27;Seating and suites per fan, 2025&#x27;, &#x27;seat_usd&#x27;, &#x27;=Inputs!B{league_rev}*Inputs!B{sh_seat}*1000000/Inputs!B{fans_2025}&#x27;, &#x27;$0.00&#x27;, &#x27;US$&#x27;, &#x27;Seating and suites revenue divided by paid attendance.&#x27;),
+       (&#x27;Seating and suites per fan, 2025&#x27;, &#x27;seat_cad&#x27;, &#x27;=B{seat_usd}/B{fx_set}&#x27;, &#x27;&quot;C$&quot;0.00&#x27;, &#x27;C$&#x27;, &#x27;&#x27;),
+       (&#x27;Concessions, parking and other per fan, 2025&#x27;, &#x27;other_usd&#x27;, &#x27;=Inputs!B{league_rev}*Inputs!B{sh_other}*1000000/Inputs!B{fans_2025}&#x27;, &#x27;$0.00&#x27;, &#x27;US$&#x27;, &#x27;Treated as spending per fan.&#x27;),
+       (&#x27;Concessions, parking and other per fan, 2025&#x27;, &#x27;other_cad&#x27;, &#x27;=B{other_usd}/B{fx_set}&#x27;, &#x27;&quot;C$&quot;0.00&#x27;, &#x27;C$&#x27;, &#x27;&#x27;),
+       (&#x27;Team sponsorship per club, 2025&#x27;, &#x27;sponsor_usd&#x27;, &#x27;=B{league_rev}*B{sh_spons}/B{clubs_now}&#x27;, USD, &#x27;US$M&#x27;, &#x27;League average.&#x27;),
+       (&#x27;Team sponsorship per club, 2025&#x27;, &#x27;sponsor_cad&#x27;, &#x27;=B{sponsor_usd}/B{fx_set}&#x27;, CAD, &#x27;C$M&#x27;, &#x27;&#x27;),
+       (&#x27;Central revenue per club, 30 clubs&#x27;, &#x27;central_30&#x27;, &#x27;=B{league_rev}*B{sh_central}/B{clubs_now}&#x27;, USD, &#x27;US$M&#x27;, &#x27;Used in the bull case.&#x27;),
+       (&#x27;Central revenue per club, 32 clubs&#x27;, &#x27;central_32&#x27;, &#x27;=B{central_30}*B{clubs_now}/B{clubs_after}&#x27;, USD, &#x27;US$M&#x27;, &#x27;Used in the bear and base cases.&#x27;),
+       (&#x27;Local media, live scenario&#x27;, &#x27;local_cad&#x27;, &#x27;=B{local_media_usd}/B{fx_set}&#x27;, CAD, &#x27;C$M&#x27;, &#x27;&#x27;),
+       (&#x27;Non-player costs per club, 2025&#x27;, &#x27;nonplayer_cad&#x27;, &#x27;=B{nonplayer_usd}/B{fx_set}&#x27;, CAD, &#x27;C$M&#x27;, &#x27;&#x27;)]
+d0 = r0 + len(FIX) + 2
+for i, (lab, key, *_r) in enumerate(DER): ROW[key] = d0 + 1 + i
+def fill(s): return s.format(**ROW) if isinstance(s, str) else s
+header(ip, 8, [&#x27;Scenario lever&#x27;, &#x27;Live value&#x27;, &#x27;Bear&#x27;, &#x27;Base&#x27;, &#x27;Bull&#x27;, &#x27;Basis&#x27;])
+LEVDEF = [(&#x27;Demand factor on the attendance path&#x27;, &#x27;0.00&#x27;, [fin[&#x27;scenarios&#x27;][&#x27;Bear&#x27;][&#x27;demand_factor&#x27;], 1.0, fin[&#x27;scenarios&#x27;][&#x27;Bull&#x27;][&#x27;demand_factor&#x27;]],
+           &#x27;Spread among the four modern expansion clubs. Bear draws like the 1993 Marlins against the median club over ten seasons, bull like the 1998 Diamondbacks (Attendance sheet).&#x27;),
+          (&#x27;Local media, 2025 level (US$M)&#x27;, USD, [10.0, bm[&#x27;local_media_mlbmedia&#x27;], &#x27;=1600/B{clubs_now}&#x27;],
+           &#x27;Base: the Cardinals expect about $20M in 2026 under MLB Media (Awful Announcing, Feb. 5, 2026). Bull: an equal share of $1.6B in 2026 regional rights (Ampere) if local rights are pooled, as MLB has proposed. Bear: my stress case, half the base, for a rights deal carved out of the Blue Jays\\&#x27; territory.&#x27;),
+          (&#x27;Central revenue per club, 2025 level (US$M)&#x27;, USD, [&#x27;=B{central_32}&#x27;, &#x27;=B{central_32}&#x27;, &#x27;=B{central_30}&#x27;],
+           &#x27;Sportico central revenue per club. Bear and base split the 2025 pie 32 ways. Bull assumes new national deals grow enough to cover two more clubs.&#x27;),
+          (&#x27;Public share of ballpark cost&#x27;, PCT, [0, &#x27;=Comparables!M6&#x27;, &#x27;=Comparables!M5&#x27;],
+           &#x27;Bear: none, as the National Assembly asked in 2019. Base: the Athletics\\&#x27; share (about 19%). Bull: the Rays\\&#x27; share (about 37%).&#x27;),
+          (&#x27;Exit multiple (value / revenue)&#x27;, X, [4.69, 4.98, 6.32], &#x27;Forbes 2026: Marlins 4.69x (low), median of ten least valuable clubs 4.98x, league median 6.32x. See Comparables.&#x27;)]
+for k, (lab, fmt, vals, basis) in zip(LEV, LEVDEF):
+    i = ROW[k]; put(ip, f&#x27;A{i}&#x27;, lab); put(ip, f&#x27;B{i}&#x27;, f&#x27;=INDEX(C{i}:E{i},$B$6)&#x27;, BLACK, fmt)
+    for j, v in enumerate(vals):
+        isf = isinstance(v, str)
+        put(ip, f&#x27;{&quot;CDE&quot;[j]}{i}&#x27;, fill(v), (GREEN if &#x27;Comparables&#x27; in v else BLACK) if isf else BLUE, fmt, YEL if j == 1 else None)
+    put(ip, f&#x27;F{i}&#x27;, basis).alignment = Alignment(wrap_text=True)
+header(ip, r0, [&#x27;Benchmark or fixed input&#x27;, &#x27;Value&#x27;, &#x27;Unit&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;Basis or source&#x27;])
+for lab, key, v, fmt, unit, basis in FIX:
+    i = ROW[key]
+    if key == &#x27;rev_growth&#x27;: v = f&#x27;=(B{ROW[&quot;rev2025&quot;]}/B{ROW[&quot;rev2015&quot;]})^(1/10)-1&#x27;
+    font = GREEN if isinstance(v, str) and &#x27;Comparables&#x27; in v else (BLACK if isinstance(v, str) else BLUE)
+    put(ip, f&#x27;A{i}&#x27;, lab); put(ip, f&#x27;B{i}&#x27;, v, font, fmt, YEL if key in (&#x27;capacity&#x27;, &#x27;fx&#x27;, &#x27;fee&#x27;, &#x27;disc&#x27;) else None)
+    put(ip, f&#x27;C{i}&#x27;, unit, SUB); put(ip, f&#x27;F{i}&#x27;, basis).alignment = Alignment(wrap_text=True)
+header(ip, d0, [&#x27;Derived from the benchmarks&#x27;, &#x27;Value&#x27;, &#x27;Unit&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;How&#x27;])
+for lab, key, fml, fmt, unit, how in DER:
+    i = ROW[key]; put(ip, f&#x27;A{i}&#x27;, lab); put(ip, f&#x27;B{i}&#x27;, fill(fml).replace(&#x27;Inputs!&#x27;, &#x27;&#x27;), BLACK, fmt); put(ip, f&#x27;C{i}&#x27;, unit, SUB); put(ip, f&#x27;F{i}&#x27;, how).alignment = Alignment(wrap_text=True)
+r = d0 + len(DER) + 2
+header(ip, r, [&#x27;Franchise value history&#x27;, &#x27;Value&#x27;, &#x27;Unit&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;Source&#x27;]); r += 1
+put(ip, f&#x27;A{r}&#x27;, &#x27;Forbes average MLB team value, 2016&#x27;); put(ip, f&#x27;B{r}&#x27;, 1.3, BLUE, &#x27;$0.00&#x27;); put(ip, f&#x27;C{r}&#x27;, &#x27;US$B&#x27;, SUB); put(ip, f&#x27;F{r}&#x27;, &#x27;AP via CBS News, March 23, 2016.&#x27;); ROW[&#x27;v2016&#x27;] = r; r += 1
+put(ip, f&#x27;A{r}&#x27;, &#x27;Forbes average MLB team value, 2026&#x27;); put(ip, f&#x27;B{r}&#x27;, &#x27;=Comparables!C35&#x27;, GREEN, &#x27;$0.00&#x27;); put(ip, f&#x27;C{r}&#x27;, &#x27;US$B&#x27;, SUB); put(ip, f&#x27;F{r}&#x27;, &#x27;Mean of the 30 Forbes 2026 values (Comparables).&#x27;); ROW[&#x27;v2026&#x27;] = r; r += 1
+put(ip, f&#x27;A{r}&#x27;, &#x27;Average annual value growth, 2016 to 2026&#x27;); put(ip, f&#x27;B{r}&#x27;, f&#x27;=(B{r-1}/B{r-2})^(1/10)-1&#x27;, BLACK, PCT); ROW[&#x27;vgrowth&#x27;] = r
+import math
+for rr in range(9, r + 1):
+    txt = ip[f&#x27;F{rr}&#x27;].value or &#x27;&#x27;
+    lines = max(1, math.ceil(len(str(txt)) / 80))
+    ip.row_dimensions[rr].height = max(20, 13.5 * lines + 6)
+def I(key): return f&quot;Inputs!$B\${ROW[key]}&quot;
+
+# ---------------- Attendance ----------------
+at = sheet(&#x27;Attendance&#x27;, &#x27;Attendance path&#x27;, &#x27;Attendance per game divided by the MLB average, seasons 1 to 10 of the 1993 and 1998 expansion clubs (Lahman Baseball Database).&#x27;, [10, 10, 13, 13, 13, 13, 4, 14, 14, 14, 14, 14, 16, 14, 14])
+header(at, 4, [&#x27;Season&#x27;, &#x27;Year&#x27;, &#x27;Colorado\\n(1993)&#x27;, &#x27;Florida\\n(1993)&#x27;, &#x27;Arizona\\n(1998)&#x27;, &#x27;Tampa Bay\\n(1998)&#x27;, &#x27;&#x27;, &#x27;Median of\\nthe four&#x27;, &#x27;Path used\\n(3-season avg)&#x27;, &#x27;Demand per\\ngame&#x27;, &#x27;Paid per\\ngame&#x27;, &#x27;Fans\\n(millions)&#x27;])
+at.row_dimensions[4].height = 30
+piv = cur[cur.club.str.contains(&#x27;199&#x27;)].pivot(index=&#x27;season&#x27;, columns=&#x27;club&#x27;, values=&#x27;rel&#x27;)
+order = [&#x27;Colorado Rockies (1993)&#x27;, &#x27;Florida Marlins (1993)&#x27;, &#x27;Arizona Diamondbacks (1998)&#x27;, &#x27;Tampa Bay Devil Rays (1998)&#x27;]
+for s in range(1, 11):
+    r = 4 + s
+    put(at, f&#x27;A{r}&#x27;, s); put(at, f&#x27;B{r}&#x27;, f&#x27;={I(&quot;first_season&quot;)}+A{r}-1&#x27;, GREEN, &#x27;0&#x27;)
+    for j, club in enumerate(order): put(at, f&#x27;{&quot;CDEF&quot;[j]}{r}&#x27;, float(piv.loc[s, club]), BLUE, &#x27;0.000&#x27;)
+    put(at, f&#x27;H{r}&#x27;, f&#x27;=MEDIAN(C{r}:F{r})&#x27;, BLACK, &#x27;0.000&#x27;)
+    put(at, f&#x27;I{r}&#x27;, f&#x27;=H{r}&#x27; if s in (1, 10) else f&#x27;=AVERAGE(H{r-1}:H{r+1})&#x27;, BLACK, &#x27;0.000&#x27;)
+    put(at, f&#x27;J{r}&#x27;, f&#x27;={I(&quot;mlb_avg_att&quot;)}*I{r}*{I(&quot;demand_factor&quot;)}&#x27;, BLACK, NUM)
+    put(at, f&#x27;K{r}&#x27;, f&#x27;=MIN({I(&quot;capacity&quot;)},J{r})&#x27;, BLACK, NUM)
+    put(at, f&#x27;L{r}&#x27;, f&#x27;=K{r}*{I(&quot;home_games&quot;)}/1000000&#x27;, BLACK, &#x27;0.00&#x27;)
+put(at, &#x27;A15&#x27;, &#x27;Ten-season average vs median&#x27;, BOLD)
+for j in range(4): put(at, f&#x27;{&quot;CDEF&quot;[j]}15&#x27;, f&#x27;=AVERAGE({&quot;CDEF&quot;[j]}5:{&quot;CDEF&quot;[j]}14)/AVERAGE($H$5:$H$14)&#x27;, BLACK, &#x27;0.000&#x27;)
+at[&#x27;A17&#x27;] = &#x27;Seasons 1 and 10 use the raw median. Seasons 2 to 9 average the season before, the season itself and the season after, so one-off spikes such as Coors Field\\&#x27;s 1995 opening do not drive a single year. Row 15 gives each club\\&#x27;s ten-season average against the median. The bear and bull demand factors come from Florida and Arizona.&#x27;; at[&#x27;A17&#x27;].font = SUB
+ch = LineChart(); ch.title = &#x27;Expansion clubs: attendance vs MLB average&#x27;; ch.y_axis.title = &#x27;Ratio to MLB average&#x27;; ch.x_axis.title = &#x27;Season&#x27;
+ch.add_data(Reference(at, min_col=3, max_col=6, min_row=4, max_row=14), titles_from_data=True); ch.add_data(Reference(at, min_col=9, min_row=4, max_row=14), titles_from_data=True)
+ch.set_categories(Reference(at, min_col=1, min_row=5, max_row=14)); ch.height = 8; ch.width = 18; chart_fix(ch); at.add_chart(ch, &#x27;A19&#x27;)
+
+# ---------------- Projection ----------------
+pj = sheet(&#x27;Projection&#x27;, &#x27;Ten-season projection&#x27;, &#x27;Revenue and costs by currency, in each season\\&#x27;s own dollars. US$ and C$ in millions.&#x27;, [46] + [12] * 10)
+header(pj, 4, [&#x27;Season&#x27;] + [str(s) for s in range(1, 11)])
+LINES = [(5, &#x27;Year&#x27;, lambda c, s: f&#x27;=INDEX(Attendance!$B$5:$B$14,{s})&#x27;, &#x27;0&#x27;, GREEN),
+         (6, &#x27;Growth factor from the 2025 benchmark&#x27;, lambda c, s: f&#x27;=(1+{I(&quot;rev_growth&quot;)})^({c}5-{I(&quot;base_year&quot;)})&#x27;, &#x27;0.000&#x27;, BLACK),
+         (7, &#x27;Growth factor from the 2028 payroll floor&#x27;, lambda c, s: f&#x27;=(1+{I(&quot;rev_growth&quot;)})^({c}5-{I(&quot;payroll_year&quot;)})&#x27;, &#x27;0.000&#x27;, BLACK),
+         (8, &#x27;Central-fund holdback (US$M)&#x27;, lambda c, s: f&#x27;=IF({s}&lt;={I(&quot;holdback_seasons&quot;)},{I(&quot;holdback&quot;)},0)&#x27;, USD, BLACK),
+         (10, &#x27;Paid attendance per game&#x27;, lambda c, s: f&#x27;=INDEX(Attendance!$K$5:$K$14,{s})&#x27;, NUM, GREEN),
+         (11, &#x27;Fans (millions)&#x27;, lambda c, s: f&#x27;=INDEX(Attendance!$L$5:$L$14,{s})&#x27;, &#x27;0.00&#x27;, GREEN),
+         (12, &#x27;Seating and suites (C$M)&#x27;, lambda c, s: f&#x27;={c}11*{I(&quot;seat_cad&quot;)}*{c}6&#x27;, CAD, BLACK),
+         (13, &#x27;Concessions, parking and other (C$M)&#x27;, lambda c, s: f&#x27;={c}11*{I(&quot;other_cad&quot;)}*{c}6&#x27;, CAD, BLACK),
+         (14, &#x27;Team sponsorship (C$M)&#x27;, lambda c, s: f&#x27;={I(&quot;sponsor_cad&quot;)}*{c}6&#x27;, CAD, BLACK),
+         (15, &#x27;Local media (C$M)&#x27;, lambda c, s: f&#x27;={I(&quot;local_cad&quot;)}*{c}6&#x27;, CAD, BLACK),
+         (16, &#x27;Canadian-dollar revenue (C$M)&#x27;, lambda c, s: f&#x27;=SUM({c}12:{c}15)&#x27;, CAD, BLACK),
+         (17, &#x27;Canadian-dollar revenue in US$M&#x27;, lambda c, s: f&#x27;={c}16*{I(&quot;fx&quot;)}&#x27;, USD, BLACK),
+         (18, &#x27;Central revenue less holdback (US$M)&#x27;, lambda c, s: f&#x27;={I(&quot;central_usd&quot;)}*{c}6-{c}8&#x27;, USD, BLACK),
+         (19, &#x27;Total revenue (US$M)&#x27;, lambda c, s: f&#x27;={c}17+{c}18&#x27;, USD, BOLD),
+         (21, &#x27;Player payroll at the floor (US$M)&#x27;, lambda c, s: f&#x27;={I(&quot;payroll_floor&quot;)}*{c}7&#x27;, USD, BLACK),
+         (22, &#x27;Non-player costs (C$M)&#x27;, lambda c, s: f&#x27;={I(&quot;nonplayer_cad&quot;)}*{c}6&#x27;, CAD, BLACK),
+         (23, &#x27;Non-player costs in US$M&#x27;, lambda c, s: f&#x27;={c}22*{I(&quot;fx&quot;)}&#x27;, USD, BLACK),
+         (24, &#x27;Total costs (US$M)&#x27;, lambda c, s: f&#x27;={c}21+{c}23&#x27;, USD, BOLD),
+         (26, &#x27;Operating income (US$M)&#x27;, lambda c, s: f&#x27;={c}19-{c}24&#x27;, USD, BOLD),
+         (27, &#x27;Operating margin&#x27;, lambda c, s: f&#x27;=IF({c}19=0,0,{c}26/{c}19)&#x27;, PCT, BLACK),
+         (28, &#x27;Share of revenue earned in C$&#x27;, lambda c, s: f&#x27;=IF({c}19=0,0,{c}17/{c}19)&#x27;, PCT, BLACK),
+         (29, &#x27;Total revenue in 2025 dollars (US$M)&#x27;, lambda c, s: f&#x27;={c}19/{c}6&#x27;, USD, BLACK)]
+for r, lab, fn, fmt, font in LINES:
+    put(pj, f&#x27;A{r}&#x27;, lab, BOLD if font is BOLD else BLACK)
+    for s in range(1, 11):
+        c = L(s + 1); put(pj, f&#x27;{c}{r}&#x27;, fn(c, s), font, fmt)
+    if r in (19, 24, 26):
+        for s in range(1, 12): pj.cell(row=r, column=s).fill = GRAYF
+pj.freeze_panes = &#x27;B5&#x27;
+ch = BarChart(); ch.type = &#x27;col&#x27;; ch.title = &#x27;Operating income (US$M)&#x27;; ch.add_data(Reference(pj, min_col=2, max_col=11, min_row=26), from_rows=True, titles_from_data=False)
+ch.set_categories(Reference(pj, min_col=2, max_col=11, min_row=5)); ch.legend = None; ch.height = 7.5; ch.width = 18; chart_fix(ch); pj.add_chart(ch, &#x27;A32&#x27;)
+
+# ---------------- Returns ----------------
+rt = sheet(&#x27;Returns&#x27;, &#x27;Owner returns&#x27;, &#x27;What an owner pays, what the club earns and what it would need to be worth.&#x27;, [50, 14] + [11] * 10)
+put(rt, &#x27;A4&#x27;, &#x27;Expansion fee (US$M)&#x27;); put(rt, &#x27;B4&#x27;, f&#x27;={I(&quot;fee&quot;)}&#x27;, GREEN, USD0)
+put(rt, &#x27;A5&#x27;, &#x27;Private share of ballpark cost (US$M)&#x27;); put(rt, &#x27;B5&#x27;, f&#x27;={I(&quot;stadium&quot;)}*(1-{I(&quot;public_share&quot;)})&#x27;, GREEN, USD0)
+put(rt, &#x27;A6&#x27;, &#x27;Owner outlay (US$M)&#x27;, BOLD); put(rt, &#x27;B6&#x27;, &#x27;=B4+B5&#x27;, BOLD, USD0)
+put(rt, &#x27;A7&#x27;, &#x27;Revenue in season 10 (US$M)&#x27;); put(rt, &#x27;B7&#x27;, &#x27;=Projection!K19&#x27;, GREEN, USD)
+put(rt, &#x27;A8&#x27;, &#x27;Exit value at the scenario multiple (US$M)&#x27;); put(rt, &#x27;B8&#x27;, f&#x27;=B7*{I(&quot;exit_multiple&quot;)}&#x27;, BLACK, USD0)
+header(rt, 10, [&#x27;Cash flow (US$M)&#x27;, &#x27;Year 0&#x27;] + [f&#x27;Season {s}&#x27; for s in range(1, 11)])
+put(rt, &#x27;A11&#x27;, &#x27;Operating income&#x27;); put(rt, &#x27;B11&#x27;, 0, BLACK, USD)
+for s in range(1, 11): put(rt, f&#x27;{L(s+2)}11&#x27;, f&#x27;=INDEX(Projection!$B$26:$K$26,{s})&#x27;, GREEN, USD)
+put(rt, &#x27;A12&#x27;, &#x27;Outlay and exit at the scenario multiple&#x27;); put(rt, &#x27;B12&#x27;, &#x27;=-B6&#x27;, BLACK, USD)
+for s in range(1, 11): put(rt, f&#x27;{L(s+2)}12&#x27;, f&#x27;={L(s+2)}11&#x27; + (&#x27;+$B$8&#x27; if s == 10 else &#x27;&#x27;), BLACK, USD)
+put(rt, &#x27;A13&#x27;, &#x27;Outlay and exit if value grows at the 2016-26 pace&#x27;); put(rt, &#x27;B13&#x27;, &#x27;=-B6&#x27;, BLACK, USD)
+for s in range(1, 11): put(rt, f&#x27;{L(s+2)}13&#x27;, f&#x27;={L(s+2)}11&#x27; + (&#x27;+$B$20&#x27; if s == 10 else &#x27;&#x27;), BLACK, USD)
+put(rt, &#x27;A15&#x27;, &#x27;IRR, exit at the scenario multiple&#x27;, BOLD); put(rt, &#x27;B15&#x27;, &#x27;=IFERROR(IRR(B12:L12,-0.05),&quot;n/a&quot;)&#x27;, BOLD, PCT)
+put(rt, &#x27;A16&#x27;, &#x27;NPV at the target return (US$M)&#x27;); put(rt, &#x27;B16&#x27;, f&#x27;=B12+NPV({I(&quot;disc&quot;)},C12:L12)&#x27;, BLACK, USD0)
+put(rt, &#x27;A18&#x27;, &#x27;Franchise-value test&#x27;, BOLD)
+put(rt, &#x27;A19&#x27;, &#x27;Average annual value growth, 2016-26&#x27;); put(rt, &#x27;B19&#x27;, f&#x27;={I(&quot;vgrowth&quot;)}&#x27;, GREEN, PCT)
+put(rt, &#x27;A20&#x27;, &#x27;Fee grown at that pace for ten seasons (US$M)&#x27;); put(rt, &#x27;B20&#x27;, &#x27;=B4*(1+B19)^10&#x27;, BLACK, USD0)
+put(rt, &#x27;A21&#x27;, &#x27;IRR if the value grows at that pace&#x27;, BOLD); put(rt, &#x27;B21&#x27;, &#x27;=IFERROR(IRR(B13:L13,0.03),&quot;n/a&quot;)&#x27;, BOLD, PCT)
+put(rt, &#x27;A22&#x27;, &#x27;Value needed in season 10 for the target return (US$M)&#x27;); put(rt, &#x27;B22&#x27;, f&#x27;=(B6-NPV({I(&quot;disc&quot;)},C11:L11))*(1+{I(&quot;disc&quot;)})^10&#x27;, BLACK, USD0)
+put(rt, &#x27;A23&#x27;, &#x27;Annual growth from the fee needed to reach it&#x27;); put(rt, &#x27;B23&#x27;, &#x27;=(B22/B4)^(1/10)-1&#x27;, BLACK, PCT)
+put(rt, &#x27;A24&#x27;, &#x27;Multiple of season-10 revenue that implies&#x27;); put(rt, &#x27;B24&#x27;, &#x27;=B22/B7&#x27;, BLACK, X)
+put(rt, &#x27;A26&#x27;, &#x27;Revenue the club needs to be worth the fee&#x27;, BOLD)
+put(rt, &#x27;A27&#x27;, &#x27;At the median multiple of the ten least valuable clubs (US$M)&#x27;); put(rt, &#x27;B27&#x27;, &#x27;=B4/Comparables!C37&#x27;, BLACK, USD0)
+put(rt, &#x27;A28&#x27;, &#x27;At the league median multiple (US$M)&#x27;); put(rt, &#x27;B28&#x27;, &#x27;=B4/Comparables!C36&#x27;, BLACK, USD0)
+put(rt, &#x27;A30&#x27;, &#x27;The ballpark is counted as a cost with no value at exit, which is conservative. Exit value covers the club only.&#x27;, SUB)
+
+# ---------------- FX ----------------
+fx = sheet(&#x27;FX&#x27;, &#x27;Currency sensitivity&#x27;, &#x27;Season-4 operating income at different exchange rates. Payroll is in US dollars and most local revenue is in Canadian dollars.&#x27;, [26, 22, 4, 46, 16])
+header(fx, 4, [&#x27;US$ per C$&#x27;, &#x27;Season-4 operating income (US$M)&#x27;])
+for i, rate in enumerate([round(0.60 + 0.01 * k, 2) for k in range(26)], 5):  # 0.60 to 0.85
+    put(fx, f&#x27;A{i}&#x27;, rate, BLUE, &#x27;0.00&#x27;); put(fx, f&#x27;B{i}&#x27;, f&#x27;=(Projection!$E$16-Projection!$E$22)*A{i}+Projection!$E$18-Projection!$E$21&#x27;, BLACK, USD)
+put(fx, &#x27;D5&#x27;, &#x27;Net Canadian-dollar position, season 4 (C$M)&#x27;); put(fx, &#x27;E5&#x27;, &#x27;=Projection!E16-Projection!E22&#x27;, GREEN, CAD)
+put(fx, &#x27;D6&#x27;, &#x27;Change in operating income per US cent (US$M)&#x27;); put(fx, &#x27;E6&#x27;, &#x27;=E5*0.01&#x27;, BLACK, USD)
+put(fx, &#x27;D7&#x27;, &#x27;Break-even exchange rate, season 4&#x27;); put(fx, &#x27;E7&#x27;, &#x27;=IF(E5=0,0,(Projection!E21-Projection!E18)/E5)&#x27;, BLACK, &#x27;0.000&#x27;)
+put(fx, &#x27;D8&#x27;, &#x27;Exchange rate in the live model&#x27;); put(fx, &#x27;E8&#x27;, f&#x27;={I(&quot;fx&quot;)}&#x27;, GREEN, &#x27;0.0000&#x27;)
+put(fx, &#x27;D10&#x27;, &#x27;Reference: the Canadian dollar was about 63 US cents when Claude Brochu sold his stake in 1999 (SABR).&#x27;, SUB)
+ch = LineChart(); ch.title = &#x27;Season-4 operating income by exchange rate&#x27;; ch.y_axis.title = &#x27;US$M&#x27;; ch.x_axis.title = &#x27;US$ per C$&#x27;
+ch.add_data(Reference(fx, min_col=2, min_row=4, max_row=30), titles_from_data=True); ch.set_categories(Reference(fx, min_col=1, min_row=5, max_row=30))
+ch.legend = None; ch.height = 7.5; ch.width = 16; chart_fix(ch); fx.add_chart(ch, &#x27;D12&#x27;)
+
+# ---------------- Scorecard ----------------
+sc = sheet(&#x27;Scorecard&#x27;, &#x27;Expansion scorecard&#x27;, &#x27;Six leading candidates (Passan, ESPN, Sept. 8, 2026). Edit the weights in row 15 to test your own view.&#x27;, [18, 13, 13, 9, 10, 9, 9, 9, 10, 26, 11, 4, 11, 11, 11, 11, 11, 10, 7])
+header(sc, 4, [&#x27;Market&#x27;, &#x27;Population 2025&#x27;, &#x27;Base population&#x27;, &#x27;Years&#x27;, &#x27;Annual growth&#x27;, &#x27;Big-four teams&#x27;, &#x27;Owner&#x27;, &#x27;Funding&#x27;, &#x27;Site&#x27;, &#x27;Nearest MLB park&#x27;, &#x27;Distance (km)&#x27;, &#x27;&#x27;,
+               &#x27;Size z&#x27;, &#x27;Growth z&#x27;, &#x27;Competition z&#x27;, &#x27;Room z&#x27;, &#x27;Readiness z&#x27;, &#x27;Score&#x27;, &#x27;Rank&#x27;])
+sc.row_dimensions[4].height = 30
+for i, m in enumerate(markets.itertuples(), 5):
+    base_pop = {&#x27;Montreal&#x27;: 4330143, &#x27;Orlando&#x27;: 2673376, &#x27;Portland&#x27;: 2512859, &#x27;Nashville&#x27;: 2014444, &#x27;Raleigh&#x27;: 1413982, &#x27;Salt Lake City&#x27;: 1257936}[m.market]
+    yrs = 4.0 if m.market == &#x27;Montreal&#x27; else 5.25
+    put(sc, f&#x27;A{i}&#x27;, m.market, BOLD if m.market == &#x27;Montreal&#x27; else BLACK); put(sc, f&#x27;B{i}&#x27;, int(m.pop), BLUE, NUM); put(sc, f&#x27;C{i}&#x27;, base_pop, BLUE, NUM); put(sc, f&#x27;D{i}&#x27;, yrs, BLUE, &#x27;0.00&#x27;)
+    put(sc, f&#x27;E{i}&#x27;, f&#x27;=(B{i}/C{i})^(1/D{i})-1&#x27;, BLACK, &#x27;0.00%&#x27;); put(sc, f&#x27;F{i}&#x27;, int(m.big4), BLUE, &#x27;0&#x27;)
+    put(sc, f&#x27;G{i}&#x27;, int(m.owner), BLUE, &#x27;0&#x27;); put(sc, f&#x27;H{i}&#x27;, int(m.funding), BLUE, &#x27;0&#x27;); put(sc, f&#x27;I{i}&#x27;, float(m.site), BLUE, &#x27;0.0&#x27;)
+    put(sc, f&#x27;J{i}&#x27;, m.nearest_park, BLUE); put(sc, f&#x27;K{i}&#x27;, int(m.nearest_km), BLUE, NUM)
+    put(sc, f&#x27;M{i}&#x27;, f&#x27;=(LN(B{i})-AVERAGE(LN_B))/STDEVP(LN_B)&#x27;.replace(&#x27;AVERAGE(LN_B)&#x27;, &#x27;SUMPRODUCT(LN($B$5:$B$10))/6&#x27;).replace(&#x27;STDEVP(LN_B)&#x27;, &#x27;SQRT(SUMPRODUCT((LN($B$5:$B$10)-SUMPRODUCT(LN($B$5:$B$10))/6)^2)/6)&#x27;), BLACK, &#x27;0.00&#x27;)
+    put(sc, f&#x27;N{i}&#x27;, f&#x27;=(E{i}-AVERAGE($E$5:$E$10))/STDEVP($E$5:$E$10)&#x27;, BLACK, &#x27;0.00&#x27;)
+    put(sc, f&#x27;O{i}&#x27;, f&#x27;=(AVERAGE($F$5:$F$10)-F{i})/STDEVP($F$5:$F$10)&#x27;, BLACK, &#x27;0.00&#x27;)
+    put(sc, f&#x27;P{i}&#x27;, f&#x27;=(LN(K{i})-SUMPRODUCT(LN($K$5:$K$10))/6)/SQRT(SUMPRODUCT((LN($K$5:$K$10)-SUMPRODUCT(LN($K$5:$K$10))/6)^2)/6)&#x27;, BLACK, &#x27;0.00&#x27;)
+    put(sc, f&#x27;Q{i}&#x27;, f&#x27;=(SUM(G{i}:I{i})-SUMPRODUCT($G$5:$I$10)/6)/SQRT(SUMPRODUCT(($G$5:$G$10+$H$5:$H$10+$I$5:$I$10-SUMPRODUCT($G$5:$I$10)/6)^2)/6)&#x27;, BLACK, &#x27;0.00&#x27;)
+    put(sc, f&#x27;R{i}&#x27;, f&#x27;=SUMPRODUCT(M{i}:Q{i},$M$15:$Q$15)&#x27;, BOLD, &#x27;0.00&#x27;); put(sc, f&#x27;S{i}&#x27;, f&#x27;=RANK(R{i},$R$5:$R$10)&#x27;, BOLD, &#x27;0&#x27;)
+header(sc, 4, [&#x27;Score: equal&#x27;, &#x27;Score: market&#x27;, &#x27;Score: MLB-style&#x27;], col=21)
+for cc in &#x27;UVW&#x27;: sc.column_dimensions[cc].width = 12
+put(sc, &#x27;A12&#x27;, &#x27;Measures: size is the log of population, growth is annual population growth, competition rewards fewer NFL/NBA/NHL clubs, room is the log of the distance to the nearest MLB park, readiness is owner + stadium funding + stadium site (Passan; Orlando\\&#x27;s site was &quot;proposed&quot; and scores 0.5). Each is turned into a z-score across the six markets.&#x27;, SUB)
+put(sc, &#x27;L15&#x27;, &#x27;Weights&#x27;, BOLD)
+for j, w in enumerate([0.2] * 5): put(sc, f&#x27;{&quot;MNOPQ&quot;[j]}15&#x27;, w, BLUE, &#x27;0%&#x27;, YEL)
+put(sc, &#x27;R15&#x27;, &#x27;=SUM(M15:Q15)&#x27;, BLACK, &#x27;0%&#x27;); put(sc, &#x27;S15&#x27;, &#x27;=IF(ROUND(R15,4)=1,&quot;OK&quot;,&quot;Weights must sum to 100%&quot;)&#x27;, BLACK)
+header(sc, 17, [&#x27;Preset weights&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;Size&#x27;, &#x27;Growth&#x27;, &#x27;Competition&#x27;, &#x27;Room&#x27;, &#x27;Readiness&#x27;, &#x27;Montreal rank&#x27;, &#x27;&#x27;])
+presets = [(&#x27;Equal weights&#x27;, [0.2] * 5, mk[&#x27;rank_equal_weights&#x27;][&#x27;Montreal&#x27;]), (&#x27;Market only (no readiness)&#x27;, [0.25, 0.25, 0.25, 0.25, 0], mk[&#x27;rank_market_only&#x27;][&#x27;Montreal&#x27;]),
+           (&#x27;Readiness-heavy, like MLB\\&#x27;s stated test&#x27;, [0.15, 0.10, 0.05, 0.10, 0.60], mk[&#x27;rank_mlb_style&#x27;][&#x27;Montreal&#x27;])]
+for i, (nm, w, rk) in enumerate(presets, 18):
+    put(sc, f&#x27;A{i}&#x27;, nm)
+    for j, x in enumerate(w): put(sc, f&#x27;{&quot;MNOPQ&quot;[j]}{i}&#x27;, x, BLUE, &#x27;0%&#x27;)
+    hc = &#x27;UVW&#x27;[i - 18]
+    for k in range(5, 11): put(sc, f&#x27;{hc}{k}&#x27;, f&#x27;=SUMPRODUCT($M{k}:$Q{k},$M\${i}:$Q\${i})&#x27;, BLACK, &#x27;0.00&#x27;)
+    put(sc, f&#x27;R{i}&#x27;, f&#x27;=RANK({hc}5,{hc}$5:{hc}$10)&#x27;, BOLD, &#x27;0&#x27;)
+header(sc, 23, [&#x27;Monte Carlo (from market_model.py)&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;Ranked first&#x27;, &#x27;Top two&#x27;, &#x27;Median rank&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;, &#x27;&#x27;])
+for i, (m, v) in enumerate(sorted(mk[&#x27;monte_carlo&#x27;].items(), key=lambda kv: -kv[1][&#x27;top2&#x27;]), 24):
+    put(sc, f&#x27;A{i}&#x27;, m); put(sc, f&#x27;M{i}&#x27;, v[&#x27;first&#x27;] / 100, BLUE, &#x27;0.0%&#x27;); put(sc, f&#x27;N{i}&#x27;, v[&#x27;top2&#x27;] / 100, BLUE, &#x27;0.0%&#x27;); put(sc, f&#x27;O{i}&#x27;, v[&#x27;median_rank&#x27;], BLUE, &#x27;0.0&#x27;)
+put(sc, &#x27;A30&#x27;, &#x27;100,000 random sets of weights drawn evenly over all possible weightings (Dirichlet with all parameters 1), seed 20261225. Values pasted from the Python run.&#x27;, SUB)
+
+# ---------------- Expos_History ----------------
+eh = sheet(&#x27;Expos_History&#x27;, &#x27;The Expos record, 1969 to 2004&#x27;, &#x27;Lahman Baseball Database. NL average and rank are per home game.&#x27;, [8, 6, 6, 9, 9, 12, 11, 12, 11, 9, 7, 26])
+header(eh, 4, [&#x27;Year&#x27;, &#x27;W&#x27;, &#x27;L&#x27;, &#x27;Win %&#x27;, &#x27;Home games&#x27;, &#x27;Attendance&#x27;, &#x27;Per game&#x27;, &#x27;NL avg per game&#x27;, &#x27;Share of NL avg&#x27;, &#x27;NL rank&#x27;, &#x27;NL teams&#x27;, &#x27;Park&#x27;])
+mon = ex[ex.team == &#x27;MON&#x27;].reset_index(drop=True)
+for i, r in mon.iterrows():
+    rr = 5 + i
+    put(eh, f&#x27;A{rr}&#x27;, str(int(r.year)), BLUE); put(eh, f&#x27;B{rr}&#x27;, int(r.W), BLUE); put(eh, f&#x27;C{rr}&#x27;, int(r.L), BLUE); put(eh, f&#x27;D{rr}&#x27;, f&#x27;=B{rr}/(B{rr}+C{rr})&#x27;, BLACK, &#x27;.000&#x27;)
+    put(eh, f&#x27;E{rr}&#x27;, int(r.Ghome), BLUE); put(eh, f&#x27;F{rr}&#x27;, int(r.attendance), BLUE, NUM); put(eh, f&#x27;G{rr}&#x27;, f&#x27;=F{rr}/E{rr}&#x27;, BLACK, NUM)
+    put(eh, f&#x27;H{rr}&#x27;, round(float(r.nl_apg)), BLUE, NUM); put(eh, f&#x27;I{rr}&#x27;, f&#x27;=G{rr}/H{rr}&#x27;, BLACK, &#x27;0%&#x27;); put(eh, f&#x27;J{rr}&#x27;, int(r.nl_rank), BLUE); put(eh, f&#x27;K{rr}&#x27;, int(r.nl_teams), BLUE); put(eh, f&#x27;L{rr}&#x27;, r.park, BLUE)
+last = 4 + len(mon)
+put(eh, f&#x27;A{last+2}&#x27;, &#x27;Total attendance, 1969-2004&#x27;, BOLD); put(eh, f&#x27;F{last+2}&#x27;, f&#x27;=SUM(F5:F{last})&#x27;, BOLD, NUM)
+put(eh, f&#x27;A{last+3}&#x27;, &#x27;Seasons last in NL attendance&#x27;, BOLD); put(eh, f&#x27;F{last+3}&#x27;, f&#x27;=SUMPRODUCT((J5:J{last}=K5:K{last})*1)&#x27;, BOLD, &#x27;0&#x27;)
+p0 = last + 6
+header(eh, p0, [&#x27;Year&#x27;, &#x27;Payroll (US$M)&#x27;, &#x27;MLB rank&#x27;, &#x27;Teams&#x27;, &#x27;% of MLB avg&#x27;])
+pm = pay[pay.team == &#x27;MON&#x27;].reset_index(drop=True)
+for i, r in pm.iterrows():
+    rr = p0 + 1 + i
+    put(eh, f&#x27;A{rr}&#x27;, str(int(r.year)), BLUE); put(eh, f&#x27;B{rr}&#x27;, round(r.payroll / 1e6, 2), BLUE, USD); put(eh, f&#x27;C{rr}&#x27;, int(r[&#x27;rank&#x27;]), BLUE); put(eh, f&#x27;D{rr}&#x27;, int(r.teams), BLUE); put(eh, f&#x27;E{rr}&#x27;, round(float(r.rel), 3), BLUE, &#x27;0%&#x27;)
+pl = p0 + len(pm)
+put(eh, f&#x27;A{pl+2}&#x27;, &#x27;Seasons in the bottom five&#x27;, BOLD); put(eh, f&#x27;C{pl+2}&#x27;, f&#x27;=SUMPRODUCT((C{p0+1}:C{pl}&gt;D{p0+1}:D{pl}-5)*1)&#x27;, BOLD, &#x27;0&#x27;)
+ch = BarChart(); ch.type = &#x27;col&#x27;; ch.title = &#x27;Expos attendance per game vs NL average&#x27;; ch.y_axis.title = &#x27;Fans per game&#x27;
+ch.add_data(Reference(eh, min_col=7, min_row=4, max_row=last), titles_from_data=True)
+ln = LineChart(); ln.add_data(Reference(eh, min_col=8, min_row=4, max_row=last), titles_from_data=True)
+ch.set_categories(Reference(eh, min_col=1, min_row=5, max_row=last)); ch += ln; ch.height = 9; ch.width = 22; chart_fix(ch); eh.add_chart(ch, &#x27;N4&#x27;)
+
+# ---------------- Comparables ----------------
+cp = sheet(&#x27;Comparables&#x27;, &#x27;Comparables&#x27;, &#x27;Forbes 2026 values, MLB metro populations, ballpark costs, expansion fees and exhibition crowds.&#x27;, [26, 12, 12, 12, 4, 26, 14, 8, 4, 30, 12, 12, 14, 10])
+header(cp, 4, [&#x27;Club (Forbes 2026)&#x27;, &#x27;Value (US$B)&#x27;, &#x27;Revenue (US$M)&#x27;, &#x27;Value / revenue&#x27;])
+fb = forbes.sort_values(&#x27;value_bn&#x27;, ascending=False).reset_index(drop=True)
+for i, r in fb.iterrows():
+    rr = 5 + i; put(cp, f&#x27;A{rr}&#x27;, r.team, BLUE); put(cp, f&#x27;B{rr}&#x27;, float(r.value_bn), BLUE, &#x27;$0.00&#x27;); put(cp, f&#x27;C{rr}&#x27;, int(r.revenue_m), BLUE, USD0); put(cp, f&#x27;D{rr}&#x27;, f&#x27;=B{rr}*1000/C{rr}&#x27;, BLACK, X)
+put(cp, &#x27;A35&#x27;, &#x27;Average value (US$B)&#x27;, BOLD); put(cp, &#x27;C35&#x27;, &#x27;=AVERAGE(B5:B34)&#x27;, BOLD, &#x27;$0.00&#x27;)
+put(cp, &#x27;A36&#x27;, &#x27;Median multiple, all 30&#x27;, BOLD); put(cp, &#x27;C36&#x27;, &#x27;=MEDIAN(D5:D34)&#x27;, BOLD, X)
+put(cp, &#x27;A37&#x27;, &#x27;Median multiple, ten least valuable&#x27;, BOLD); put(cp, &#x27;C37&#x27;, &#x27;=MEDIAN(D25:D34)&#x27;, BOLD, X)
+put(cp, &#x27;A38&#x27;, &#x27;Mean revenue (US$M)&#x27;, BOLD); put(cp, &#x27;C38&#x27;, &#x27;=AVERAGE(C5:C34)&#x27;, BOLD, USD0)
+put(cp, &#x27;A39&#x27;, &#x27;Source: Forbes MLB valuations, 2026 (values as of March 2026, 2025-season revenue).&#x27;, SUB)
+header(cp, 4, [&#x27;Metro (MLB markets)&#x27;, &#x27;Population 2025&#x27;, &#x27;MLB clubs&#x27;], col=6)
+for i, r in mlbm.sort_values(&#x27;pop&#x27;, ascending=False).reset_index(drop=True).iterrows():
+    rr = 5 + i; put(cp, f&#x27;F{rr}&#x27;, r.market, BLUE); put(cp, f&#x27;G{rr}&#x27;, int(r[&#x27;pop&#x27;]), BLUE, NUM); put(cp, f&#x27;H{rr}&#x27;, int(r.clubs), BLUE)
+put(cp, &#x27;F33&#x27;, &#x27;Montreal (CMA)&#x27;, BOLD); put(cp, &#x27;G33&#x27;, 4597837, BLUE, NUM)
+put(cp, &#x27;F34&#x27;, &#x27;Montreal rank among these&#x27;, BOLD); put(cp, &#x27;G34&#x27;, &#x27;=COUNTIF(G5:G31,&quot;&gt;&quot;&amp;G33)+1&#x27;, BOLD, &#x27;0&#x27;)
+put(cp, &#x27;F35&#x27;, &#x27;U.S.: Census Vintage 2025 MSA estimates. Canada: Statistics Canada Table 17-10-0148-01. Definitions differ slightly.&#x27;, SUB)
+header(cp, 4, [&#x27;Ballpark&#x27;, &#x27;Cost (US$M)&#x27;, &#x27;Public (US$M)&#x27;, &#x27;Public share&#x27;, &#x27;Seats&#x27;], col=10)
+parks = [(&#x27;Rays, Tampa (approved 2026, opens 2029)&#x27;, 2360, 876, 31000), (&#x27;Athletics, Las Vegas (opens 2028)&#x27;, 2000, 380, 33000)]
+for i, (n, c, p, s) in enumerate(parks, 5):
+    put(cp, f&#x27;J{i}&#x27;, n, BLUE); put(cp, f&#x27;K{i}&#x27;, c, BLUE, USD0); put(cp, f&#x27;L{i}&#x27;, p, BLUE, USD0); put(cp, f&#x27;M{i}&#x27;, f&#x27;=L{i}/K{i}&#x27;, BLACK, PCT); put(cp, f&#x27;N{i}&#x27;, s, BLUE, NUM)
+put(cp, &#x27;J7&#x27;, &#x27;Sources: MLB.com (Dec. 2026) and Bay News 9 (Aug. 2026) for Tampa; AP via CBS News (Dec. 2025) for Las Vegas.&#x27;, SUB)
+header(cp, 9, [&#x27;Expansion fee history&#x27;, &#x27;Fee (US$M)&#x27;, &#x27;First season&#x27;], col=10)
+for i, (n, f_, y) in enumerate([(&#x27;Montreal Expos&#x27;, 10, 1969), (&#x27;Colorado and Florida&#x27;, 95, 1993), (&#x27;Arizona and Tampa Bay&#x27;, 130, 1998), (&#x27;Next expansion (reported range)&#x27;, 2500, 2032)], 10):
+    put(cp, f&#x27;J{i}&#x27;, n, BLUE); put(cp, f&#x27;K{i}&#x27;, f_, BLUE, USD0); put(cp, f&#x27;L{i}&#x27;, y, BLUE, &#x27;0&#x27;)
+put(cp, &#x27;J14&#x27;, &#x27;Sources: SABR (Expos); ESPN (1993 and 1998); Passan, ESPN (2026).&#x27;, SUB)
+header(cp, 16, [&#x27;Olympic Stadium exhibitions&#x27;, &#x27;Game 1&#x27;, &#x27;Game 2&#x27;, &#x27;Total&#x27;], col=10)
+for i, (y, o, g1, g2, t) in enumerate([(2014, &#x27;Mets&#x27;, None, None, 96350), (2015, &#x27;Reds&#x27;, 46314, 50231, None), (2016, &#x27;Red Sox&#x27;, 52682, 53420, None),
+                                         (2017, &#x27;Pirates&#x27;, 43180, 52202, None), (2018, &#x27;Cardinals&#x27;, 25335, 25636, None), (2019, &#x27;Brewers&#x27;, 24482, None, None)], 17):
+    put(cp, f&#x27;J{i}&#x27;, f&#x27;{y} vs. {o}&#x27;, BLUE); put(cp, f&#x27;K{i}&#x27;, g1, BLUE, NUM); put(cp, f&#x27;L{i}&#x27;, g2, BLUE, NUM)
+    put(cp, f&#x27;M{i}&#x27;, t if t else (f&#x27;=K{i}+L{i}&#x27; if g2 else None), BLUE if t else BLACK, NUM)
+put(cp, &#x27;J23&#x27;, &#x27;2018 game 2 is derived from CTV\\&#x27;s 11-game total (469,832 through March 25, 2019). 2019 game 2 not found.&#x27;, SUB)
+header(cp, 26, [&#x27;Non-player cost benchmark&#x27;, &#x27;Revenue (US$M)&#x27;, &#x27;Operating income (US$M)&#x27;, &#x27;2025 payroll (US$M)&#x27;, &#x27;Non-player (US$M)&#x27;], col=10)
+cp.row_dimensions[26].height = 30
+cb = pd.read_csv(HERE / &#x27;cost_benchmark.csv&#x27;)
+for i, r in cb.iterrows():
+    rr = 27 + i
+    put(cp, f&#x27;J{rr}&#x27;, r.team, BLUE); put(cp, f&#x27;K{rr}&#x27;, int(r.revenue), BLUE, USD0); put(cp, f&#x27;L{rr}&#x27;, int(r.operating_income), BLUE, USD0)
+    put(cp, f&#x27;M{rr}&#x27;, round(float(r.payroll_2025), 6), BLUE, USD); put(cp, f&#x27;N{rr}&#x27;, f&#x27;=K{rr}-L{rr}-M{rr}&#x27;, BLACK, USD)
+put(cp, &#x27;J37&#x27;, &#x27;Median of the ten&#x27;, BOLD); put(cp, &#x27;N37&#x27;, &#x27;=MEDIAN(N27:N36)&#x27;, BOLD, USD)
+put(cp, &#x27;J38&#x27;, &#x27;Forbes 2026 revenue and operating income (2025 season). Final 2025 luxury-tax payrolls from the AP (Dec. 2025), which include $17.2M per club for benefits.&#x27;, SUB)
+
+# ---------------- Sources ----------------
+so = sheet(&#x27;Sources&#x27;, &#x27;Sources&#x27;, &#x27;Full citations are in the report bibliography.&#x27;, [6, 120])
+SRC = [&#x27;Lahman Baseball Database (Sean Lahman), via the Webucator MySQL edition, github.com/WebucatorTraining/lahman-baseball-mysql&#x27;,
+       &#x27;Jeff Passan, &quot;Breaking Down the Candidates for MLB\\&#x27;s Next Expansion Teams,&quot; ESPN, republished by TSN, September 8, 2026&#x27;,
+       &#x27;Maury Brown, &quot;MLB 32 Team Expansion Timeline and Cities Best Positioned to Land a Franchise,&quot; Forbes, April 29, 2026&#x27;,
+       &#x27;Forbes MLB valuations 2026, as listed in &quot;Forbes List of the Most Valuable MLB Teams,&quot; Wikipedia (retrieved December 2026)&#x27;,
+       &#x27;AP via CBS News, Forbes average MLB team value of $1.3 billion, March 23, 2016&#x27;,
+       &#x27;U.S. Census Bureau, Vintage 2025 metropolitan area population estimates (released March 26, 2026)&#x27;,
+       &#x27;Statistics Canada, Table 17-10-0148-01, population estimates by CMA, July 1, 2025 (released January 14, 2026)&#x27;,
+       &#x27;Bank of Canada, daily exchange rates, December 16, 2026&#x27;,
+       &#x27;MLB.com, &quot;MLB Increases Cap and Floor in Latest Proposal, Sets 2028 Target,&quot; November 4, 2026&#x27;,
+       &#x27;Associated Press, MLB 2025 attendance (71,409,421 fans, 29,471 per game), September 2025&#x27;,
+       &#x27;MLB.com, &quot;Rays Take Big Steps Toward Ballpark Groundbreaking,&quot; December 2026&#x27;,
+       &#x27;Associated Press, &quot;Athletics\\&#x27; $2 Billion Las Vegas Stadium on Track for 2028 Opening,&quot; December 2025&#x27;,
+       &#x27;SABR BioProject, &quot;Montreal Expos Team Ownership History&quot;&#x27;,
+       &#x27;CBC, TSN, CTV, CBS Sports and ESPN game reports on the 2014-2019 Olympic Stadium exhibitions&#x27;,
+       &#x27;George Priestman, &quot;US Professional Sports Leagues Ranked by Revenue,&quot; GiveMeSport, November 17, 2026 (Sportico 2025 revenue estimates and mix)&#x27;,
+       &#x27;Associated Press, &quot;2025 Major League Baseball Luxury Tax Payrolls List,&quot; December 2025&#x27;,
+       &#x27;Drew Lerner, &quot;Cardinals Expecting Two-Thirds Reduction in Local Media Revenue,&quot; Awful Announcing, February 5, 2026&#x27;,
+       &#x27;InsiderSport, &quot;MLB Regional Broadcast Rights Worth $1.6bn,&quot; October 19, 2026 (Ampere Analysis)&#x27;,
+       &#x27;Mark Feinsand, &quot;Details of MLB\\&#x27;s Proposed Salary Cap and Floor System,&quot; MLB.com, July 31, 2026&#x27;,
+       &#x27;Steve Rennie, &quot;Tampa Bay Rays Team Ownership History,&quot; SABR BioProject (1998 central-fund holdback)&#x27;,
+       &#x27;CBS Sports, Forbes 2017 MLB valuations: $9.03 billion league revenue in 2016, up 7.5%, April 11, 2017&#x27;,
+       &#x27;SponsorUnited, &quot;MLB 2025 Sponsorship Intelligence Report,&quot; October 28, 2025&#x27;]
+for i, s_ in enumerate(SRC, 4): put(so, f&#x27;A{i}&#x27;, i - 3, BOLD); put(so, f&#x27;B{i}&#x27;, s_)
+
+wb.move_sheet(&#x27;Sources&#x27;, offset=0)
+OUT.parent.mkdir(exist_ok=True); wb.save(OUT); print(&#x27;saved&#x27;, OUT)
+</code></pre></details><h3>Data</h3><ul><li>Download <code>updated-lahman-mysql.sql</code> from the <a href="https://github.com/WebucatorTraining/lahman-baseball-mysql" target="_blank" rel="noopener">Webucator Lahman repository</a> and save it as <code>data/lahman.sql</code>.</li><li><a href="code/montreal-study/data/montreal.sqlite" download>montreal.sqlite</a> holds every derived table, so the SQL runs without the download.</li><li>Market, Forbes, ballpark and revenue benchmark figures are typed into the scripts with their sources.</li></ul><h3>Run it</h3><pre><code>pip install pandas numpy statsmodels matplotlib openpyxl
+python load_lahman.py
+python expos_analysis.py
+python expansion_curves.py
+python market_model.py
+python forbes_multiples.py
+python benchmarks.py
+python finance_model.py
+python build_db.py
+python sql_checks.py
+python charts.py
+python build_excel.py</code></pre><p class="note">I designed the study, chose the data, set the checks and verified every number against its source. I used AI coding tools to write the scripts.</p>`},
 {id:'code-floor',t:'Salary Floor Models: Python and SQL',s:'models.py · change_model.py',icon:'bars',
 d:`<p>These two scripts rebuild the numbers on the <a href="#floor-models">salary floor models card</a> from source files. Both were rerun for this site, and their output matches the figures on that card and in the paper.</p><h3>Files</h3><details class="file"><summary><code>models.py</code><span>Payroll and wins regressions, title-team retention with bootstrap intervals, and the floor financing model</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/salary-floor/models.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/salary-floor/models.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Independent reproduction of the three models behind
 &quot;What MLB Clubs Spend Off the Field: A High Salary Floor, No Salary Cap&quot;.
@@ -810,7 +1966,7 @@ ORDER BY one_year_pct;&quot;&quot;&quot;
 print(pd.read_sql(q,con).to_string(index=False))
 </code></pre></details><h3>Data</h3><ul><li>Opening Day payrolls, wins and playoff teams come from the data folder of Mark Roepke’s public <a href="https://github.com/markroepke/payroll_per_win/tree/main/data" target="_blank" rel="noopener">payroll_per_win</a> repository. Save <code>payrolls_opening_day.csv</code>, <code>wins_by_season.csv</code> and <code>playoff_teams.csv</code> in <code>data/</code>.</li><li><a href="code/salary-floor/data/championship_cohorts.csv" download>championship_cohorts.csv</a> holds title-team roster counts for four leagues from 1995 to 2025.</li><li><a href="code/salary-floor/data/club_inputs_2026.csv" download>club_inputs_2026.csv</a> holds the 2026 CBT payroll estimates and 2025 revenue the calculator uses.</li></ul><h3>Run it</h3><pre><code>pip install pandas numpy statsmodels
 python models.py        # regressions, retention and floor financing
-python change_model.py  # year-to-year model and SQL summary</code></pre><p class="note">Written with AI coding tools and checked line by line against the paper. Results are written to <code>output/</code>.</p>`},
+python change_model.py  # year-to-year model and SQL summary</code></pre><p class="note">I set the checks and verified every result against the paper, line by line. I used AI coding tools to write the scripts. Results are written to <code>output/</code>.</p>`},
 {id:'code-statcast',t:'Statcast Audit Pipeline: Python and SQL',s:'Four scripts, run in order',icon:'check',
 d:`<p>The pipeline behind the <a href="#scott-dq">Christian Scott audit</a>. It follows the routine a data operations group runs on incoming tracking data. The scripts run in order, and each one writes its results to <code>output/</code>. All four were rerun for this site and matched the audit card.</p><h3>Files</h3><details class="file"><summary><code>1_dq_checks.py</code><span>First pass. Validation checks, innings rebuilt from the game state and an ID match against the Chadwick register</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-audit/1_dq_checks.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-audit/1_dq_checks.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Statcast data-quality audit: Christian Scott, 2024 and 2026 regular season.
 
@@ -1246,12 +2402,12 @@ print(pd.DataFrame(S[&#x27;scenario&#x27;]).to_string())
 python 1_dq_checks.py
 python 2_reconcile.py
 python 3_sql_checks.py
-python 4_breakout.py</code></pre><p class="note">Written with AI coding tools. The checks, the verdicts on each flag and the analysis are mine.</p>`}
+python 4_breakout.py</code></pre><p class="note">I designed the audit, chose the data, set the checks and verified every number against its source. I made the call on each flag. I used AI coding tools to write the scripts.</p>`}
 ]}
 ];
 
-const META={"salary-floor": {"kind": "Research paper", "meta": "166 pages · PDF", "exec": "files/High_Salary_Floor_Executive_Summary.pdf", "code": "code-floor", "blurb": "Twenty years of MLB team data and a case for a funded minimum payroll instead of a hard cap.", "pdf": "files/High_Salary_Floor_No_Salary_Cap_Full_Paper.pdf", "img": "img/salary-floor.jpg"}, "floor-models": {"kind": "Interactive model", "meta": "Python · SQL · live calculator", "code": "code-floor", "preview": "scatter", "art": "Salary floor models", "blurb": "A floor calculator plus the payroll and wins model and the title-team retention model behind the paper."}, "scott-dq": {"kind": "Data quality audit", "meta": "Python · SQL · Statcast", "code": "code-statcast", "preview": "movement", "art": "Christian Scott, 2024 and 2026", "blurb": "Seventeen checks on 2,753 Statcast pitches, matched to his official line, then a case for a 2027 breakout."}, "compliance-tool": {"kind": "Tool in progress", "meta": "Rules engine · AI assistant", "art": "Roster compliance", "blurb": "A CBA rules layer that tracks service time, option years, Rule 5 eligibility and CBT payroll."}, "nym-report": {"kind": "Club report · Mets", "meta": "10 pages · PDF", "blurb": "One of seven ranked Rule 5 prospects protected and $734 million committed in the week before the lockout.", "pdf": "files/Mets_Roster_and_Payroll_Report.pdf", "img": "img/nym-report.jpg"}, "nyy-report": {"kind": "Club report · Yankees", "meta": "10 pages · PDF", "blurb": "An unranked outfielder protected over ranked prospects and two relievers with no options left.", "pdf": "files/Yankees_Roster_and_Payroll_Report.pdf", "img": "img/nyy-report.jpg"}, "bos-report": {"kind": "Club report · Red Sox", "meta": "10 pages · PDF", "blurb": "No ranked prospects protected and a roster crunch from seven players coming back from the injured list.", "pdf": "files/Red_Sox_Roster_and_Payroll_Report.pdf", "img": "img/bos-report.jpg"}, "phi-report": {"kind": "Club report · Phillies", "meta": "10 pages · PDF", "blurb": "Only Bryan Rincon protected and three one-year deals that bridge 2027 without adding to 2028.", "pdf": "files/Phillies_Roster_and_Payroll_Report.pdf", "img": "img/phi-report.jpg"}, "tor-report": {"kind": "Club report · Blue Jays", "meta": "10 pages · PDF", "blurb": "A full 40-man roster at the deadline and three free agents signed with $26 million in bonuses.", "pdf": "files/Blue_Jays_Roster_and_Payroll_Report.pdf", "img": "img/tor-report.jpg"}, "imm-explainer": {"kind": "Explainer", "meta": "12 pages · PDF", "blurb": "How clubs get international players, coaches and staff authorized to work in the United States.", "pdf": "files/Athlete_Immigration_Explainer.pdf", "img": "img/imm-explainer.jpg"}, "arb-brief": {"kind": "Mock arbitration brief", "meta": "11 pages · PDF", "blurb": "The club side of Francisco Alvarez’s 2027 salary case, argued at $3.9 million.", "pdf": "files/Mock_Arbitration_Brief_Francisco_Alvarez.pdf", "img": "img/arb-brief.jpg"}, "cba-cheat": {"kind": "Cheat sheet", "meta": "1 page · PDF", "blurb": "The roster and payroll rules a front office uses every day, sourced on one page.", "pdf": "files/CBA_Roster_and_Payroll_Rules_Cheat_Sheet.pdf", "img": "img/cba-cheat.jpg"}, "ce-lw1": {"kind": "Lockout Watch #1", "meta": "9 pages · PDF", "blurb": "What owners proposed, why players object and what could happen once the agreement expired.", "pdf": "files/Clause_and_Effect_Lockout_Watch_1.pdf", "img": "img/ce-lw1.jpg"}, "ce-cba": {"kind": "The Rulebook", "meta": "10 pages · PDF", "blurb": "A beginner’s guide to the collective bargaining agreement and the competitive balance tax.", "pdf": "files/Clause_and_Effect_Rulebook_CBA_and_CBT.pdf", "img": "img/ce-cba.jpg"}, "ce-r5": {"kind": "The Rulebook", "meta": "6 pages · PDF", "blurb": "The 40-man roster, Rule 5 eligibility and the November 17 deadline to protect prospects.", "pdf": "files/Clause_and_Effect_Rulebook_Rule_5_Deadline.pdf", "img": "img/ce-r5.jpg"}, "ce-lw2": {"kind": "Lockout Watch #2", "meta": "6 pages · PDF", "blurb": "What Congress can and cannot do about a lockout, from hearings to the antitrust exemption.", "pdf": "files/Clause_and_Effect_Lockout_Watch_2.pdf", "img": "img/ce-lw2.jpg"}, "petitions": {"kind": "Legal work", "meta": "Vasilescu Law Firm", "art": "Petitions and evidence", "blurb": "Building the written record for athlete and extraordinary-ability petitions to USCIS."}, "rsn": {"kind": "Presentation · 2023", "meta": "Spring Symposium", "art": "Regional sports networks", "blurb": "Regional sports network instability, media rights and revenue sharing heading into the next CBA."}, "moot": {"kind": "Honor", "meta": "St. John's University", "art": "Moot Cup", "blurb": "Finalist arguing First Amendment and privacy issues around officials’ use of social media."}, "senate": {"kind": "Leadership", "meta": "2023 to 2024", "art": "Student Senate", "blurb": "Wrote and passed student senate legislation and organized voter drives, debates and forums."}, "fashion": {"kind": "Presentation · 2022", "meta": "Spring Symposium", "art": "Fashion law", "blurb": "Copyright and trademark protection in the fashion industry."}, "code-floor": {"kind": "Code", "meta": "2 scripts · 2 data files", "art": "models.py", "github": "code/salary-floor", "blurb": "The Python and SQL that rebuild every number on the salary floor models card from source files."}, "code-statcast": {"kind": "Code", "meta": "4 scripts", "art": "1_dq_checks.py", "github": "code/statcast-audit", "blurb": "Four scripts that validate, reconcile, query and analyze a pitcher’s Statcast file."}};
-const SECTIONS=[["grid-research", ["salary-floor", "floor-models", "scott-dq", "compliance-tool"]], ["grid-reports", ["nym-report", "nyy-report", "bos-report", "phi-report", "tor-report"]], ["grid-practice", ["imm-explainer", "arb-brief", "cba-cheat"]], ["grid-news", ["ce-lw1", "ce-cba", "ce-r5", "ce-lw2"]], ["grid-code", ["code-floor", "code-statcast"]], ["grid-exp", ["petitions", "rsn", "moot", "senate", "fashion"]]];
+const META={"mtl-study": {"kind": "Expansion study", "meta": "20 pages · PDF · Excel model", "xlsx": "files/Montreal_MLB_Expansion_Model.xlsx", "code": "code-montreal", "blurb": "The case for MLB’s return to Montreal, from the Expos record, today’s market and a ten-season financial model.", "pdf": "files/Montreal_Expansion_Study.pdf", "img": "img/mtl-study.jpg"}, "salary-floor": {"kind": "Research paper", "meta": "166 pages · PDF", "exec": "files/High_Salary_Floor_Executive_Summary.pdf", "code": "code-floor", "blurb": "Twenty years of MLB team data and a case for a funded minimum payroll instead of a hard cap.", "pdf": "files/High_Salary_Floor_No_Salary_Cap_Full_Paper.pdf", "img": "img/salary-floor.jpg"}, "floor-models": {"kind": "Interactive model", "meta": "Python · SQL · live calculator", "code": "code-floor", "preview": "scatter", "art": "Salary floor models", "blurb": "A floor calculator plus the payroll and wins model and the title-team retention model behind the paper."}, "scott-dq": {"kind": "Data quality audit", "meta": "Python · SQL · Statcast", "code": "code-statcast", "preview": "movement", "art": "Christian Scott, 2024 and 2026", "blurb": "Seventeen checks on 2,753 Statcast pitches, matched to his official line, then a case for a 2027 breakout."}, "compliance-tool": {"kind": "Tool in progress", "meta": "Rules engine · AI assistant", "art": "Roster compliance", "blurb": "A CBA rules layer that tracks service time, option years, Rule 5 eligibility and CBT payroll."}, "nym-report": {"kind": "Club report · Mets", "meta": "10 pages · PDF", "blurb": "One of seven ranked Rule 5 prospects protected and $734 million committed in the week before the lockout.", "pdf": "files/Mets_Roster_and_Payroll_Report.pdf", "img": "img/nym-report.jpg"}, "nyy-report": {"kind": "Club report · Yankees", "meta": "10 pages · PDF", "blurb": "An unranked outfielder protected over ranked prospects and two relievers with no options left.", "pdf": "files/Yankees_Roster_and_Payroll_Report.pdf", "img": "img/nyy-report.jpg"}, "bos-report": {"kind": "Club report · Red Sox", "meta": "10 pages · PDF", "blurb": "No ranked prospects protected and a roster crunch from seven players coming back from the injured list.", "pdf": "files/Red_Sox_Roster_and_Payroll_Report.pdf", "img": "img/bos-report.jpg"}, "phi-report": {"kind": "Club report · Phillies", "meta": "10 pages · PDF", "blurb": "Only Bryan Rincon protected and three one-year deals that bridge 2027 without adding to 2028.", "pdf": "files/Phillies_Roster_and_Payroll_Report.pdf", "img": "img/phi-report.jpg"}, "tor-report": {"kind": "Club report · Blue Jays", "meta": "10 pages · PDF", "blurb": "A full 40-man roster at the deadline and three free agents signed with $26 million in bonuses.", "pdf": "files/Blue_Jays_Roster_and_Payroll_Report.pdf", "img": "img/tor-report.jpg"}, "imm-explainer": {"kind": "Explainer", "meta": "12 pages · PDF", "blurb": "How clubs get international players, coaches and staff authorized to work in the United States.", "pdf": "files/Athlete_Immigration_Explainer.pdf", "img": "img/imm-explainer.jpg"}, "arb-brief": {"kind": "Mock arbitration brief", "meta": "11 pages · PDF", "blurb": "The club side of Francisco Alvarez’s 2027 salary case, argued at $3.9 million.", "pdf": "files/Mock_Arbitration_Brief_Francisco_Alvarez.pdf", "img": "img/arb-brief.jpg"}, "cba-cheat": {"kind": "Cheat sheet", "meta": "1 page · PDF", "blurb": "The roster and payroll rules a front office uses every day, sourced on one page.", "pdf": "files/CBA_Roster_and_Payroll_Rules_Cheat_Sheet.pdf", "img": "img/cba-cheat.jpg"}, "ce-lw1": {"kind": "Lockout Watch #1", "meta": "9 pages · PDF", "blurb": "What owners proposed, why players object and what could happen once the agreement expired.", "pdf": "files/Clause_and_Effect_Lockout_Watch_1.pdf", "img": "img/ce-lw1.jpg"}, "ce-cba": {"kind": "The Rulebook", "meta": "10 pages · PDF", "blurb": "A beginner’s guide to the collective bargaining agreement and the competitive balance tax.", "pdf": "files/Clause_and_Effect_Rulebook_CBA_and_CBT.pdf", "img": "img/ce-cba.jpg"}, "ce-r5": {"kind": "The Rulebook", "meta": "6 pages · PDF", "blurb": "The 40-man roster, Rule 5 eligibility and the November 17 deadline to protect prospects.", "pdf": "files/Clause_and_Effect_Rulebook_Rule_5_Deadline.pdf", "img": "img/ce-r5.jpg"}, "ce-lw2": {"kind": "Lockout Watch #2", "meta": "6 pages · PDF", "blurb": "What Congress can and cannot do about a lockout, from hearings to the antitrust exemption.", "pdf": "files/Clause_and_Effect_Lockout_Watch_2.pdf", "img": "img/ce-lw2.jpg"}, "petitions": {"kind": "Legal work", "meta": "Vasilescu Law Firm", "art": "Petitions and evidence", "blurb": "Building the written record for athlete and extraordinary-ability petitions to USCIS."}, "rsn": {"kind": "Presentation · 2023", "meta": "Spring Symposium", "art": "Regional sports networks", "blurb": "Regional sports network instability, media rights and revenue sharing heading into the next CBA."}, "moot": {"kind": "Honor", "meta": "St. John's University", "art": "Moot Cup", "blurb": "Finalist arguing First Amendment and privacy issues around officials’ use of social media."}, "senate": {"kind": "Leadership", "meta": "2023 to 2024", "art": "Student Senate", "blurb": "Wrote and passed student senate legislation and organized voter drives, debates and forums."}, "fashion": {"kind": "Presentation · 2022", "meta": "Spring Symposium", "art": "Fashion law", "blurb": "Copyright and trademark protection in the fashion industry."}, "code-floor": {"kind": "Code", "meta": "2 scripts · 2 data files", "art": "models.py", "github": "code/salary-floor", "blurb": "The Python and SQL that rebuild every number on the salary floor models card from source files."}, "code-montreal": {"kind": "Code", "meta": "11 scripts · SQL · Excel builder", "art": "expos_analysis.py", "github": "code/montreal-study", "blurb": "The Python and SQL behind the Montreal study, from loading the Lahman database to building the Excel model."}, "code-statcast": {"kind": "Code", "meta": "4 scripts", "art": "1_dq_checks.py", "github": "code/statcast-audit", "blurb": "Four scripts that validate, reconcile, query and analyze a pitcher’s Statcast file."}};
+const SECTIONS=[["grid-research", ["mtl-study", "salary-floor", "floor-models", "scott-dq", "compliance-tool"]], ["grid-reports", ["nym-report", "nyy-report", "bos-report", "phi-report", "tor-report"]], ["grid-practice", ["imm-explainer", "arb-brief", "cba-cheat"]], ["grid-news", ["ce-lw1", "ce-cba", "ce-r5", "ce-lw2"]], ["grid-code", ["code-montreal", "code-floor", "code-statcast"]], ["grid-exp", ["petitions", "rsn", "moot", "senate", "fashion"]]];
 const all={};groups.forEach(g=>g.items.forEach(p=>all[p.id]=p));
 
 /* small previews drawn from the real data for the two interactive cards */
@@ -1276,6 +2432,7 @@ SECTIONS.forEach(([el,ids])=>{const n=document.getElementById(el);if(n)n.innerHT
 const dlg=document.getElementById('dlg'),body=document.getElementById('dlgBody');
 const open=id=>{const p=all[id];if(!p)return;const m=META[id]||{};let a='';
  if(m.pdf)a+=`<a class="btn solid" href="${m.pdf}" target="_blank" rel="noopener">Read the PDF ↗</a><a class="btn line" href="${m.pdf}" download>Download</a>`;
+ if(m.xlsx)a+=`<a class="btn line" href="${m.xlsx}" download>Excel model</a>`;
  if(m.exec)a+=`<a class="btn line" href="${m.exec}" target="_blank" rel="noopener">Executive summary ↗</a>`;
  if(m.code)a+=`<a class="btn line" href="#${m.code}">See the code</a>`;
  if(m.github)a+=`<a class="btn line" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/tree/main/${m.github}" target="_blank" rel="noopener">Folder on GitHub ↗</a>`;

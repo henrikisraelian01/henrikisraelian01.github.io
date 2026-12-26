@@ -1,6 +1,6 @@
 # Henrik Israelian · Baseball Operations Portfolio
 
-My portfolio: MLB labor research, a Statcast data quality audit in Python and SQL, five club roster and payroll reports, and writing on the collective bargaining agreement.
+My baseball operations portfolio. It covers MLB labor research and a Statcast data quality audit in Python and SQL, plus a Montreal expansion study, five club roster and payroll reports and writing on the CBA.
 
 **Live site:** https://henrikisraelian01.github.io
 
@@ -9,9 +9,9 @@ My portfolio: MLB labor research, a Statcast data quality audit in Python and SQ
 | Path | What it holds |
 |---|---|
 | `index.html` | The whole site. All styling and scripts are inside this one file. |
-| `files/` | Full PDFs of the 166-page salary floor paper, its executive summary and the five club reports. Also the athlete immigration explainer, the mock arbitration brief, the CBA cheat sheet and four Clause & Effect articles. |
+| `files/` | Full PDFs of the Montreal expansion study and its Excel model, the 166-page salary floor paper, its executive summary and the five club reports. Also the athlete immigration explainer, the mock arbitration brief, the CBA cheat sheet and four Clause & Effect articles. |
 | `img/` | Cover previews for the PDF cards. |
-| `code/` | The Python and SQL behind the salary floor models and the Statcast audit. See `code/README.md`. |
+| `code/` | The Python and SQL behind the Montreal study, the salary floor models and the Statcast audit. See `code/README.md`. |
 
 ## Publishing on GitHub Pages
 
