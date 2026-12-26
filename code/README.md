@@ -1,10 +1,18 @@
 # Code
 
-Python and SQL behind three projects on the site. Every script was rerun before publishing, and the output matched the figures shown on the site.
+Python and SQL behind four projects on the site. Every project has tests that pin its published figures, a data dictionary and run steps.
 
 ```
-pip install -r requirements.txt
+pip install -r requirements.txt     # exact versions the results were produced with
+python get_data.py                  # every public input, from public GitHub repositories
+python -m pytest                    # 48 tests. See REPRODUCE.md for what to expect
 ```
+
+[REPRODUCE.md](REPRODUCE.md) walks through a full rebuild, project by project.
+
+## statcast-league/
+
+The Christian Scott audit rebuilt to run on every pitcher in a season. It flags spin outages by park, pitch tags the movement doesn't support and outing-level shifts, and it gives each shift a verdict. It also separates park-wide tracking shifts from real changes in a pitcher. The full season runs in Google Colab with `statcast_league_audit.ipynb`. On Scott's file it gives the same answers as the hand-built audit. See its [README](statcast-league/README.md) and [data dictionary](statcast-league/DATA_DICTIONARY.md).
 
 ## montreal-study/
 
@@ -23,8 +31,9 @@ Everything behind *Sacré Bleu! Where Are the Expos?*, the Montreal expansion st
 | `queries.sql` and `sql_checks.py` | Seven SQL queries behind figures in the report |
 | `charts.py` | The nine charts in the report |
 | `build_excel.py` | Builds the Excel model with openpyxl, with live formulas, data validation and charts |
+| `tests/` | Checks the shipped database and rebuilds the whole study, then compares every headline number with the report |
 
-**Data.** Download `updated-lahman-mysql.sql` from [WebucatorTraining/lahman-baseball-mysql](https://github.com/WebucatorTraining/lahman-baseball-mysql) and save it as `montreal-study/data/lahman.sql`. The folder already holds `montreal.sqlite` with every derived table. Market, Forbes, ballpark and revenue benchmark figures are typed into the scripts with their sources.
+**Data.** `python get_data.py` downloads `updated-lahman-mysql.sql` from [WebucatorTraining/lahman-baseball-mysql](https://github.com/WebucatorTraining/lahman-baseball-mysql) to `montreal-study/data/lahman.sql`. The folder already holds `montreal.sqlite` with every derived table. Market, Forbes, ballpark and revenue benchmark figures are typed into the scripts with their sources. Every table is defined in [DATA_DICTIONARY.md](montreal-study/DATA_DICTIONARY.md).
 
 ## salary-floor/
 
@@ -34,8 +43,9 @@ Models behind *What MLB Clubs Spend Off the Field: A High Salary Floor, No Salar
 |---|---|
 | `models.py` | Payroll and wins regressions for 2006 to 2025 without 2020, title-team retention with 10,000 bootstrap resamples and the salary floor financing model |
 | `change_model.py` | Year-to-year payroll and win changes, how payroll responds to winning, and a SQL summary of title-team retention |
+| `tests/` | Reruns both scripts and checks the regression, payroll groups and retention figures against the paper |
 
-**Data.** Download `payrolls_opening_day.csv`, `wins_by_season.csv` and `playoff_teams.csv` from the data folder of [markroepke/payroll_per_win](https://github.com/markroepke/payroll_per_win/tree/main/data) and save them in `salary-floor/data/`. The folder already holds `championship_cohorts.csv` (title-team roster counts for four leagues, 1995 to 2025) and `club_inputs_2026.csv` (2026 CBT payroll estimates and 2025 revenue by club). Results go to `salary-floor/output/`.
+**Data.** `python get_data.py` downloads `payrolls_opening_day.csv`, `wins_by_season.csv` and `playoff_teams.csv` from [markroepke/payroll_per_win](https://github.com/markroepke/payroll_per_win/tree/main/data) into `salary-floor/data/`. The folder already holds `championship_cohorts.csv` (title-team roster counts for four leagues, 1995 to 2025) and `club_inputs_2026.csv` (2026 CBT payroll estimates and 2025 revenue by club), plus `mlb_evidence.sqlite`, the paper's 19-table evidence database. Results go to `salary-floor/output/`. See [DATA_DICTIONARY.md](salary-floor/DATA_DICTIONARY.md).
 
 ## statcast-audit/
 
@@ -47,7 +57,8 @@ A data quality audit of every regular-season pitch Christian Scott threw in 2024
 | `2_reconcile.py` | Second pass. Pitch retags, blanked spin values and flags, with every original value kept beside the fix |
 | `3_sql_checks.py` | Loads the clean file into SQLite and runs the duplicate, season total and spin gap queries |
 | `4_breakout.py` | Builds the 2027 breakout case from the reconciled file |
+| `tests/` | Reruns all four scripts and checks the issue log, the innings reconciliation, the retags and the published figures |
 
-**Data.** Export the pitch-level CSV for Christian Scott (2024 and 2026 regular seasons) from [Baseball Savant Statcast Search](https://baseballsavant.mlb.com/statcast_search) and save it as `statcast-audit/data/savant_data.csv`. Download the `people-*.csv` files from the [Chadwick Bureau register](https://github.com/chadwickbureau/register) into `statcast-audit/data/chadwick/`. Results go to `statcast-audit/output/`.
+**Data.** Export the pitch-level CSV for Christian Scott (2024 and 2026 regular seasons) from [Baseball Savant Statcast Search](https://baseballsavant.mlb.com/statcast_search) and save it as `statcast-audit/data/savant_data.csv`. `python get_data.py` downloads the `people-*.csv` files from the [Chadwick Bureau register](https://github.com/chadwickbureau/register) into `statcast-audit/data/chadwick/`. Results go to `statcast-audit/output/`. See [DATA_DICTIONARY.md](statcast-audit/DATA_DICTIONARY.md).
 
 I designed each study, chose the data, set the checks and verified every number against its source. I used AI coding tools to write the scripts.

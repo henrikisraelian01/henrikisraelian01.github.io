@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Henrik Israelian | Baseball Operations Portfolio</title>
-<meta name="description" content="Henrik Israelian's portfolio: MLB labor research, a Statcast data quality audit in Python and SQL, club roster and payroll reports, and writing on the CBA.">
+<meta name="description" content="Henrik Israelian's baseball operations portfolio: roster and CBA compliance, a league-wide Statcast data audit in Python, club roster and payroll reports, and MLB labor research.">
 <meta name="author" content="Henrik Israelian">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Henrik Israelian | Baseball Operations Portfolio">
-<meta property="og:description" content="MLB labor research, a Statcast data quality audit, club roster and payroll reports, and writing on the CBA.">
+<meta property="og:description" content="Roster and CBA compliance, a league-wide Statcast data audit, club roster and payroll reports, and MLB labor research.">
 <meta name="theme-color" content="#0b1d36">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2747'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EHI%3C/text%3E%3C/svg%3E">
 <style>
@@ -52,12 +52,17 @@ code{font-family:var(--mono);font-size:.9em}
 .eyebrow{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#a9c4e8}
 .hero h1{margin:0 0 18px;font-size:clamp(42px,7.2vw,76px);line-height:1;letter-spacing:-.035em}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,5vw,64px);align-items:center}
-.portrait{margin:0;width:clamp(220px,24vw,300px);aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:4px solid rgb(255 255 255/.85);box-shadow:0 24px 60px rgb(0 0 0/.35);background:#173e6c}
+.portrait{margin:0;width:clamp(220px,22vw,280px);aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:4px solid rgb(255 255 255/.85);box-shadow:0 24px 60px rgb(0 0 0/.35);background:#173e6c}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 @media (max-width:820px){.hero-grid{grid-template-columns:1fr;gap:22px}.portrait{order:-1;width:120px;aspect-ratio:1;border-radius:50%;border-width:3px}.portrait img{object-position:50% 22%}}
 .lead{max-width:660px;margin:0 0 12px;font-size:clamp(17px,2vw,20px);line-height:1.55;color:#dce7f5}
 .role{margin:0 0 30px;font-size:15px;color:#a9c4e8}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
+.hero .btns{gap:8px}
+.hero .btn{padding:0 15px;font-size:14.5px}
+.hero .btn svg{width:16px;height:16px}
+.hero .btns.links{margin-top:10px}
+.hero .btns.links .btn{min-height:40px;padding:0 14px;font-size:14px;border-color:rgb(255 255 255/.28)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid transparent;font:600 15px/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:background .15s,transform .15s,border-color .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn svg{width:17px;height:17px;flex:none}
@@ -116,6 +121,43 @@ section{padding-top:clamp(52px,7vw,84px);scroll-margin-top:64px}
 .cmeta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
 .cmeta .go{color:var(--accent);font-weight:600;white-space:nowrap}
 .repo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:18px;padding:16px 18px;background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);font-size:15px;color:var(--mute)}
+
+/* featured projects */
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+@media (max-width:980px){.feat{grid-template-columns:1fr}}
+.fcard{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.fcard.sig{border-color:color-mix(in srgb,var(--red) 50%,var(--line));box-shadow:var(--shadow)}
+.fhead{display:block;color:inherit;text-decoration:none}
+.fcard .media{aspect-ratio:16/9}
+.media.stack{display:flex;justify-content:center;align-items:flex-start;gap:4%;padding:22px 6% 0;background:var(--surface-2)}
+.media.stack img{flex:1 1 0;width:0;height:auto;aspect-ratio:480/621;object-fit:cover;object-position:top;border-radius:5px 5px 0 0;background:#fff;box-shadow:0 6px 20px -8px rgb(15 23 42/.5);transition:transform .3s}
+.media.stack img:nth-child(2){transform:translateY(-8px)}
+.fcard:hover .media.stack img{transform:translateY(-4px)}
+.fcard:hover .media.stack img:nth-child(2){transform:translateY(-12px)}
+.fbody{display:flex;flex-direction:column;gap:10px;flex:1;padding:18px 20px 20px}
+.fbody h3{margin:0;font-size:21px;line-height:1.25;letter-spacing:-.015em}
+.fbody h3 a{color:inherit;text-decoration:none}
+.fbody h3 a:hover{color:var(--accent)}
+.fbody p{margin:0;color:var(--mute);font-size:15px;line-height:1.55}
+.fbody ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.5}
+.fbody li+li{margin-top:5px}
+.flinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.chip{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+.chip:hover{border-color:var(--accent)}
+.chip.main{background:var(--accent);color:var(--on-accent);border-color:transparent}
+
+/* how I work */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;counter-reset:step}
+.steps li{counter-increment:step;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px 18px 68px}
+.steps li::before{content:counter(step);position:absolute;left:20px;top:18px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-weight:700;font-size:15px}
+.steps strong{display:block;margin-bottom:4px;font-size:16.5px;line-height:1.35}
+.steps span{display:block;color:var(--mute);font-size:15px;line-height:1.55}
+@media (max-width:820px){.steps{grid-template-columns:1fr}}
+.ai{margin-top:18px}
+.ai ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px;line-height:1.55}
+.ai li+li{margin-top:6px}
+.ai .panel p{margin:14px 0 0;font-size:14px;color:var(--mute)}
+.repo .chips{display:flex;flex-wrap:wrap;gap:8px}
 
 /* education, skills, contact */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -208,12 +250,13 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <div class="wrap">
 <a class="brand" href="#top"><span class="mono" aria-hidden="true">HI</span>Henrik Israelian</a>
 <ul>
-<li><a href="#about">About</a></li>
+<li><a href="#featured">Featured</a></li>
 <li><a href="#research">Research</a></li>
 <li><a href="#reports">Reports</a></li>
 <li><a href="#writing">Writing</a></li>
+<li><a href="#process">How I work</a></li>
 <li><a href="#code">Code</a></li>
-<li><a href="#experience">Experience</a></li>
+<li><a href="#about">About</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
 <button class="theme" id="theme" type="button" aria-label="Switch between light and dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button>
@@ -224,14 +267,18 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <svg class="diamond" viewBox="0 0 400 400" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M200 360 L40 200 A226 226 0 0 1 360 200 Z"/><path d="M200 330 L120 250 L200 170 L280 250 Z"/><circle cx="200" cy="250" r="9"/><path d="M200 360 L20 180 M200 360 L380 180" stroke-dasharray="4 8"/><rect x="194" y="324" width="12" height="12" transform="rotate(45 200 330)"/><rect x="114" y="244" width="12" height="12" transform="rotate(45 120 250)"/><rect x="194" y="164" width="12" height="12" transform="rotate(45 200 170)"/><rect x="274" y="244" width="12" height="12" transform="rotate(45 280 250)"/></svg>
 <div class="wrap hero-grid">
 <div class="hero-text">
-<p class="eyebrow">Baseball operations · Club compliance · Sports law</p>
+<p class="eyebrow">Baseball operations · Roster rules · Club compliance · Sports law</p>
 <h1>Henrik Israelian</h1>
-<p class="lead">I work in business immigration law and I am moving into baseball operations. I check data against its sources, track the rules that decide how a roster gets built and write about MLB’s labor fight.</p>
-<p class="role">Senior Legal Assistant, Business Immigration at Vasilescu Law Firm · Master of Legal Studies student at Seton Hall Law</p>
+<p class="lead">Legal and compliance professional focused on baseball operations research. I study roster rules, player transactions and the collective bargaining agreement, and I check data against its sources before anyone relies on it. My work turns that research into tools a front office can use, from payroll models to automated data audits.</p>
+<p class="role">Senior Legal Assistant, Vasilescu Law Firm · Master of Legal Studies candidate, Seton Hall Law · SABR member</p>
 <div class="btns">
-<a class="btn primary" href="#research">See my work</a>
-<a class="btn ghost" href="mailto:henrikisraelian01@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+<a class="btn primary" href="#featured">View featured projects</a>
+<a class="btn ghost" href="files/Henrik_Israelian_Resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download résumé</a>
+</div>
+<div class="btns links">
+<a class="btn ghost" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>GitHub</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/henrik-israelian-123961368" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm7 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.15-.02-2.64-1.6-2.64-1.62 0-1.86 1.26-1.86 2.56v4.92h-4v-11Z"/></svg>LinkedIn</a>
+<a class="btn ghost" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contact</a>
 </div>
 </div>
 <figure class="portrait"><img src="img/henrik.jpg" alt="Henrik Israelian" width="720" height="900" fetchpriority="high"></figure>
@@ -241,49 +288,25 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <main id="main">
 <div class="wrap">
 <div class="stats">
-<a href="#salary-floor"><b>166</b><span>pages of research on a salary floor</span></a>
-<a href="#scott-dq"><b>2,753</b><span>Statcast pitches audited</span></a>
-<a href="#reports"><b>5</b><span>club roster and payroll reports</span></a>
-<a href="#writing"><b>4</b><span>newsletter articles on the CBA</span></a>
+<a href="#floor-models"><b>570</b><span>MLB team-seasons analyzed</span></a>
+<a href="#scott-dq"><b>2,753</b><span>Statcast pitch records audited</span></a>
+<a href="#code-floor"><b>19</b><span>tables in my SQLite evidence database</span></a>
+<a href="#reports"><b>5</b><span>club roster and payroll evaluations</span></a>
 </div>
 
-<section id="about">
-<div class="sec-head"><p class="kicker">About</p><h2>About me</h2></div>
-<div class="about">
-<div class="prose">
-<p>I work in business immigration at Vasilescu Law Firm. I support attorneys on petitions for athletes and executives as well as physicians, researchers and engineers. Most of my work is in EB-1A, EB-1B, O-1 and P-1 petitions and adjustment of status cases. That means building the written record that goes to USCIS and preparing exhibit packages. It also means helping respond to Requests for Evidence and tracking every deadline so nothing slips.</p>
-<p>I want to bring that same attention to rules into baseball operations. I have followed MLB's collective bargaining for years, and I am drawn to the side of the game where the rules decide how a roster gets built. Service time, option years and Rule 5 eligibility all shape what a front office can do before a player takes the field. So do the 40-man roster, arbitration and the competitive balance tax. Over the past year I have put that interest into my own baseball projects, which you can open below.</p>
-<p>The largest is <a href="#salary-floor">A High Salary Floor, No Salary Cap</a>, a 166-page paper I wrote as owners pushed for a salary cap in the 2026 talks. It argues for a funded minimum payroll instead. I built a 19-table SQLite database for the evidence and used Python to run regressions on 570 team-seasons. I also measured how well 118 championship teams in four leagues kept their rosters together. Payroll level is tied to winning, but a club's payroll changes from one year to the next did not reliably move its wins. Capped leagues also did not keep their title teams together any better than MLB did. The code and an interactive version of the financing plan are in <a href="#floor-models">Models Behind the Salary Floor Paper</a>.</p>
-<p>My newest study is <a href="#mtl-study">Sacré Bleu! Where Are the Expos?</a> It makes the case for Major League Baseball’s return to Montreal. It tests the Expos’ attendance and payroll history against 28 years of National League data and compares Montreal with the other five leading expansion candidates. It also includes a ten-season financial model that I built in Excel and checked in Python.</p>
-<p>Another recent project is a <a href="#scott-dq">Statcast data-quality audit of Christian Scott</a>, the Mets right-hander. I pulled all 2,753 regular-season pitches he threw in 2024 and 2026 and ran 17 checks on them in Python and SQL. The checks found a full start at Angel Stadium where the park recorded no spin on any pitch. They also caught impossible spin readings and four pitch tags that his movement did not support. Once the file was clean, it matched his official 2026 line of 110.0 innings, 134 strikeouts and 47 walks. From there I made the case for a 2027 breakout. His strikeout rate rose from 19.8% in 2024 to 28.3% in 2026, and his four-seam fastball gained 1.3 mph. I write and test code with AI coding tools, and I check what they produce against the source before I trust it.</p>
-<p>On the roster side, I wrote ten-page roster and payroll reports on the <a href="#nym-report">Mets</a> and <a href="#nyy-report">Yankees</a> and on three of their rivals in the <a href="#bos-report">Red Sox</a>, <a href="#phi-report">Phillies</a> and <a href="#tor-report">Blue Jays</a>. Each one covers the club's Rule 5 decisions, 40-man roster and option years. Each also prices the payroll under the old tax rules and under the owners' proposed cap. In the Phillies report I explain why they protected only Bryan Rincon and filled their lineup with three one-year deals. Those deals bridge 2027 without adding to 2028, when more than $137 million comes off their books.</p>
-<p>Some of my baseball writing comes straight out of my legal work. I wrote a 12-page <a href="#imm-explainer">explainer</a> on how clubs get international players, coaches and staff authorized to work in the United States. There is also a <a href="#arb-brief">mock salary arbitration brief</a> for the club's side of Francisco Alvarez's 2027 case and a one-page <a href="#cba-cheat">cheat sheet</a> on roster and payroll rules. In November and December I ran a Substack, <a href="#ce-lw1">Clause &amp; Effect</a>, that explained the owners' proposal and the competitive balance tax for fans. Its other posts covered the Rule 5 deadline and what Congress can actually do about a lockout. Right now I am building a <a href="#compliance-tool">roster compliance tool</a> that applies CBA rules to roster data and answers rules questions in plain English.</p>
-<p>My interest in the business of the game goes back to college. In 2023 I presented research on regional sports networks, media rights and revenue sharing at the St. John's Spring Symposium. I graduated cum laude from St. John's University in Legal Studies, and I am now earning a Master of Legal Studies at Seton Hall University School of Law. My concentration there is Sports and Entertainment Law Compliance. I am also a member of SABR. What I want next is a job in baseball operations where I do this kind of work every day.</p>
-</div>
-<aside class="facts" aria-label="Quick facts">
-<dl>
-<div><dt>Now</dt><dd>Senior Legal Assistant, Business Immigration, Vasilescu Law Firm</dd></div>
-<div><dt>Studying</dt><dd>Master of Legal Studies, Sports and Entertainment Law Compliance, Seton Hall University School of Law</dd></div>
-<div><dt>Tools</dt><dd>Python, SQL, Westlaw, LexisNexis</dd></div>
-<div><dt>Member</dt><dd>Society for American Baseball Research (SABR)</dd></div>
-<div><dt>Languages</dt><dd>Armenian</dd></div>
-<div><dt>Based in</dt><dd>New York City area</dd></div>
-</dl>
-<div class="btns"><a class="btn solid" href="mailto:henrikisraelian01@gmail.com">Email me</a><a class="btn line" href="https://www.linkedin.com/in/henrik-israelian-123961368" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-</aside>
-</div>
+<section id="featured">
+<div class="sec-head"><p class="kicker">Featured projects</p><h2>Start here</h2><p>Three projects that show the work I want to do for a club. Each link opens the full write-up with its files and code.</p></div>
+<div class="feat" id="feat"></div>
 </section>
 
 <section id="research">
-<div class="sec-head"><p class="kicker">Research and data</p><h2>Independent research</h2><p>Labor economics and data work built from public sources, with the code to back it up.</p></div>
+<div class="sec-head"><p class="kicker">Research and data</p><h2>Independent research</h2><p>Data audits, labor economics and market research built from public sources, with the code to back it up.</p></div>
 <div class="grid" id="grid-research"></div>
 </section>
-
 <section id="reports">
 <div class="sec-head"><p class="kicker">Club reports</p><h2>Roster and payroll reports</h2><p>Ten-page reports from December 2026 on each club’s Rule 5 decisions, 40-man roster and options. Each one also prices the payroll under the old tax rules and the owners’ proposed cap.</p></div>
 <div class="grid" id="grid-reports"></div>
 </section>
-
 <section id="writing">
 <div class="sec-head"><p class="kicker">Writing</p><h2>Rules, briefs and the newsletter</h2><p>Practice pieces that draw on my legal work, plus the four posts from my Substack, Clause &amp; Effect.</p></div>
 <div class="sub">Practice pieces</div>
@@ -291,18 +314,71 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <div class="sub">Clause &amp; Effect newsletter, archived</div>
 <div class="grid" id="grid-news"></div>
 </section>
-
-<section id="code">
-<div class="sec-head"><p class="kicker">Code</p><h2>Python and SQL</h2><p>The scripts behind my research. Each file opens here, so you can read the code without leaving the page.</p></div>
-<div class="grid" id="grid-code"></div>
-<div class="repo"><span>All files, data notes and run steps are also in this site’s GitHub repository.</span><a class="btn line" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/tree/main/code" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>Browse on GitHub</a></div>
+<section id="process">
+<div class="sec-head"><p class="kicker">Process</p><h2>How I work</h2><p>Every project on this page follows the same routine. I decide what the work has to prove and which data can prove it. AI coding tools write most of the code. I check what they produce against the source, and nothing goes up until the numbers match.</p></div>
+<ol class="steps">
+<li><strong>Start with the question</strong><span>I write down what a project has to show before I touch any data. For the Montreal study the question was whether the Expos’ collapse after 1994 came from the city or the club.</span></li>
+<li><strong>Choose the data and record its source</strong><span>I use public sources a front office would recognize, like the Lahman database, Baseball Savant and the Chadwick register. Any figure I enter by hand sits in the code next to its citation.</span></li>
+<li><strong>Decide what clean data looks like</strong><span>Before any analysis I set the checks the data has to pass. The Scott audit had 17 of them, from duplicate pitches to spin readings no pitcher can produce.</span></li>
+<li><strong>Write the code with AI tools</strong><span>I describe each step to an AI coding tool and review what it writes. I run the code, read the output and push back when something looks off. The thresholds, the flags and the final calls stay with me.</span></li>
+<li><strong>Use AI as a second reader</strong><span>I also ask AI tools to look for mistakes in my code and in my reasoning. They catch things I miss, but I confirm every point myself before I change anything.</span></li>
+<li><strong>Check every number against its source</strong><span>Results have to match published figures before I trust them. When counting outs from plate appearances gave Scott 108.2 innings instead of his official 110.0, I traced the gap to outs made on the bases and fixed the count.</span></li>
+<li><strong>Rerun from a clean copy</strong><span>Each project runs again from scratch in an empty folder with pinned package versions. That catches any step that depends on a file I forgot to include.</span></li>
+<li><strong>Lock the results with tests</strong><span>Automated tests pin every published number. There are 48 of them across the four code projects, and a change that moves a figure on this site makes one fail.</span></li>
+</ol>
+<div class="two ai">
+<div class="panel"><h3>What AI tools do</h3><ul>
+<li>Write first drafts of scripts from my descriptions</li>
+<li>Speed up code that works but runs slowly, so a full season of pitches runs in seconds</li>
+<li>Draft tests and documentation, which I then edit</li>
+<li>Review my code and my reasoning for mistakes</li>
+</ul></div>
+<div class="panel"><h3>What I do</h3><ul>
+<li>Pick the question, the data and the sources</li>
+<li>Set every threshold and decide what counts as an error</li>
+<li>Review each flag and make the call on it</li>
+<li>Verify each number against its source before it is published</li>
+<li>Decide what goes on this site and what it says</li>
+</ul></div>
+</div>
+<div class="repo"><span>Everything needed to rerun my work is in the repository. That includes the tests and a data dictionary for each project. It also has pinned package versions and step-by-step instructions.</span><div class="chips">
+<a class="chip" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/REPRODUCE.md" target="_blank" rel="noopener">How to reproduce</a>
+<a class="chip" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/requirements.txt" target="_blank" rel="noopener">Pinned versions</a>
+<a class="chip" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/README.md" target="_blank" rel="noopener">Data dictionaries</a>
+<a class="chip" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/get_data.py" target="_blank" rel="noopener">Data downloader</a>
+</div></div>
 </section>
 
+<section id="code">
+<div class="sec-head"><p class="kicker">Code</p><h2>Python and SQL</h2><p>The scripts behind my research, with the tests that check them. Each file opens here, so you can read the code without leaving the page.</p></div>
+<div class="grid" id="grid-code"></div>
+<div class="repo"><span>All files, tests, data dictionaries and run steps are also in this site’s GitHub repository.</span><a class="btn line" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/tree/main/code" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>Browse on GitHub</a></div>
+</section>
+<section id="about">
+<div class="sec-head"><p class="kicker">About</p><h2>About me</h2></div>
+<div class="about">
+<div class="prose">
+<p>I work in business immigration at Vasilescu Law Firm. I support attorneys on petitions for athletes and executives as well as researchers and physicians. Most of my cases are EB-1A, EB-1B, O-1 and P-1 petitions. The job is building a written record that holds up to review. I check every exhibit against its source, reconcile expert letters so the facts agree and track deadlines across dozens of active matters.</p>
+<p>I want to bring that work into baseball operations. The rules that shape a roster are the kind of rules I already work with every day. Service time, option years, Rule 5 eligibility and the competitive balance tax all decide what a front office can do before a player takes the field. Over the past year I have put that interest into research, club reports and code, and all of it opens on this page.</p>
+<p>This fall I started a Master of Legal Studies at Seton Hall University School of Law, with a concentration in sports and entertainment law compliance. I am a member of SABR. I also spend a lot of my own time with Statcast data on Baseball Savant, studying how pitch shapes and velocity show up in results.</p>
+</div>
+<aside class="facts" aria-label="Quick facts">
+<dl>
+<div><dt>Now</dt><dd>Senior Legal Assistant, Business Immigration, Vasilescu Law Firm</dd></div>
+<div><dt>Studying</dt><dd>Master of Legal Studies, Sports and Entertainment Law Compliance, Seton Hall University School of Law</dd></div>
+<div><dt>Tools</dt><dd>Python, SQL, pytest, Excel, Westlaw, LexisNexis</dd></div>
+<div><dt>Member</dt><dd>Society for American Baseball Research (SABR)</dd></div>
+<div><dt>Languages</dt><dd>Armenian</dd></div>
+<div><dt>Based in</dt><dd>New York City area</dd></div>
+</dl>
+<div class="btns"><a class="btn solid" href="mailto:henrikisraelian01@gmail.com">Email me</a><a class="btn line" href="files/Henrik_Israelian_Resume.pdf" download>Résumé</a><a class="btn line" href="https://www.linkedin.com/in/henrik-israelian-123961368" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+</aside>
+</div>
+</section>
 <section id="experience">
 <div class="sec-head"><p class="kicker">Experience</p><h2>Experience and activities</h2></div>
 <div class="grid" id="grid-exp"></div>
 </section>
-
 <section id="education">
 <div class="two">
 <div class="panel"><h3>Education and honors</h3><div class="edu">
@@ -318,10 +394,9 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 </ul></div>
 </div>
 </section>
-
 <div class="contact" id="contact">
 <div><h2>Let’s talk baseball operations.</h2><p>I am looking for a role where careful work with rules and data helps a club make decisions.</p></div>
-<div class="btns"><a class="btn primary" href="mailto:henrikisraelian01@gmail.com">henrikisraelian01@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/henrik-israelian-123961368" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+<div class="btns"><a class="btn primary" href="mailto:henrikisraelian01@gmail.com">henrikisraelian01@gmail.com</a><a class="btn ghost" href="files/Henrik_Israelian_Resume.pdf" download>Résumé</a><a class="btn ghost" href="https://www.linkedin.com/in/henrik-israelian-123961368" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
 </div>
 </div>
 </main>
@@ -624,7 +699,9 @@ HAVING no_spin &gt; 0
 ORDER BY game_date;</code></pre>
 <h3>Data</h3>
 <ul><li>Pitch-level data from Baseball Savant Statcast Search, regular season 2024 and 2026. Every retag and blanked value keeps its original beside it, with the reason.</li><li>Player IDs from the Chadwick Bureau register on GitHub.</li><li>Official line and published figures from MLB.com.</li></ul>
-<p class="note">Full scripts are in <a href="#code-statcast">Statcast Audit Pipeline: Python and SQL</a>. I designed the audit, chose the data, set the checks and verified every number against its source. I made the call on each flag. I used AI coding tools to write the scripts.</p></div>`},
+<p>I have since rebuilt these checks to run on every pitcher in a season. See <a href="#league-audit">League-Wide Statcast Audit Pipeline</a>.</p><p class="note">Full scripts are in <a href="#code-statcast">Statcast Audit Pipeline: Python and SQL</a>. I designed the audit, chose the data, set the checks and verified every number against its source. I made the call on each flag. I used AI coding tools to write the scripts.</p></div>`},
+{id:'league-audit',t:'League-Wide Statcast Audit Pipeline',s:'Signature project · Python · pytest · Google Colab',icon:'check',tag:'New',
+d:`<div class="fv"><p>The checks from my <a href="#scott-dq">Christian Scott audit</a>, rebuilt to run on every pitcher in a season at once. The Scott audit asked whether one pitcher’s file could be trusted. This pipeline asks the same question of a full season of Statcast data. Then it ranks parks, games and pitchers by how much of their data needs a second look.</p><div class="figs"><div><b>13</b><span>checks on every pitch, outing and park</span></div><div><b>5 sec</b><span>to audit a 646,287-pitch test season</span></div><div><b>27</b><span>automated tests</span></div><div><b>Exact</b><span>match to my hand-built audit on Scott’s file</span></div></div><h3>Why I built it</h3><p>A club’s data operations staff doesn’t audit one pitcher at a time. It checks every pitch that comes in, game after game. Doing the Scott audit by hand showed me which checks find real problems and which calls need a person. This pipeline runs the checks on its own and sends a person only the cases the rules can’t explain.</p><h3>What it checks</h3><div class="tblwrap"><table class="dq-log"><thead><tr><th>ID</th><th>Check</th><th>What it looks for</th></tr></thead><tbody><tr><td>LQ-01</td><td>Duplicate pitches</td><td>Two rows with the same game, plate appearance and pitch number</td></tr><tr><td>LQ-02</td><td>Missing tracking</td><td>Rows with no speed, spin or movement, which are usually pitch clock calls</td></tr><tr><td>LQ-03</td><td>Spin coverage</td><td>Tracked pitches with no spin, rolled up by outing, game and park</td></tr><tr><td>LQ-04</td><td>Schema drift</td><td>Columns that are empty in every row</td></tr><tr><td>LQ-05</td><td>Implausible spin</td><td>Spin under 500 rpm on anything but a knuckleball. The value is blanked and the original kept</td></tr><tr><td>LQ-06</td><td>Value ranges</td><td>Any tracking value outside physical limits, from speed and spin to arm angle</td></tr><tr><td>LQ-07</td><td>Field agreement</td><td>The two horizontal break fields disagreeing once the sign is flipped for the pitcher’s hand</td></tr><tr><td>LQ-08</td><td>Pitch sequence</td><td>A plate appearance that skips a pitch number, or a count past 3 balls or 2 strikes</td></tr><tr><td>LQ-09</td><td>Pitch tags</td><td>A pitch much closer to another of the pitcher’s pitch types than to its own tag</td></tr><tr><td>LQ-10</td><td>Outing shifts</td><td>An outing where his main fastball moved 2 inches or changed 1.5 mph from his season average</td></tr><tr><td>LQ-11</td><td>Innings logic</td><td>Innings rebuilt from the game state against a count of plate appearance results</td></tr><tr><td>LQ-12</td><td>Official totals</td><td>Innings, starts, strikeouts and walks against official lines</td></tr><tr><td>LQ-13</td><td>Player IDs</td><td>Every pitcher, batter and fielder against the Chadwick register, plus pitchers who share a name</td></tr></tbody></table></div><h3>How a flagged outing gets its verdict</h3><p>The rules run in this order, and the first one that fits wins.</p><ol><li>The game was at Coors Field. The verdict is “Legitimate,” because thin air changes movement for every pitcher.</li><li>The park recorded no spin for any of his pitches that day. The verdict is “Likely capture issue.”</li><li>Most pitchers in the same game moved the same way. The verdict is “Likely park calibration.” One pitcher’s file could never show this.</li><li>At least 75 percent of his other pitch types moved with the fastball. The verdict is “Likely tracking calibration.”</li><li>Anything else gets “Needs video.” Only these outings go to a person.</li></ol><h3>What the Scott audit taught the pipeline</h3><p>My first script blamed the tracking for his July 8, 2024 start at PNC Park, because his other pitches moved an inch on average. When I reviewed the outing, only his four-seam and splitter had changed. His slider and sweeper held. A calibration error moves every pitch, so the change came from him. That is why rule 4 asks for most of his pitch types to move before it blames the tracking. On Scott’s file the pipeline now reaches the verdict I reached by hand.</p><p>Innings taught a second lesson. Counting outs from plate appearance results gave Scott 108.2 innings in 2026 instead of 110.0, because caught stealing and pickoffs never show up as a result. The pipeline counts outs from the game state instead, and his line matches.</p><h3>How it runs</h3><ul><li><code>fetch_season.py</code> downloads a regular season from Baseball Savant one week at a time. If the connection drops, it picks up where it stopped.</li><li><code>run_audit.py</code> runs every check and writes 13 output files. They include an issue log, a pitcher report, a park report and an outing monitor with a verdict on every flag.</li><li>The <a href="https://colab.research.google.com/github/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/statcast_league_audit.ipynb" target="_blank" rel="noopener">Colab notebook</a> does both in a browser, with no setup. It shows the tables and charts and zips the results.</li><li>Every threshold lives in <code>config.py</code> with the reason for it.</li></ul><h3>How it is tested</h3><p>The unit tests build small tables where the right answer is known and check each rule against them. One is a game where a runner is caught stealing, so the results show 2 outs and the game state shows 3. Another is a slider tagged as a four-seamer. A third is a game where four pitchers’ fastballs all move 3 inches. A second set of tests runs the pipeline on Scott’s real file. It requires the same answers as the hand-built audit, from the May 1, 2026 spin outage to his 110.0 innings. Both sets pass on pandas 3.0.5 and 2.2.3.</p><h3>Status</h3><p>The pipeline is built and tested. I ran it on a synthetic season the size of a real one. It had 646,287 pitches, 820 pitchers and 2,430 games, and the audit finished in about five seconds using under 1 GB of memory. The first full-season run, on 2026, is next. Its park and pitcher rankings will be added here.</p><h3>Known limits</h3><ul><li>Savant has no park column, so the park comes from the home team. Games at neutral sites carry the home club’s park.</li><li>The tag check judges each pitcher against himself. It can’t catch a whole pitch type that was labeled wrong all season.</li><li>Official scoring can charge a walk to a pitcher who left mid-count. Those cases show up as mismatches in LQ-12 and need a person.</li></ul><p class="note">Full scripts are in <a href="#code-league">League Audit Pipeline: Python</a>. I designed the checks, set the thresholds and verified the results against my hand-built audit. I used AI coding tools to write the scripts.</p></div>`},
 {id:'compliance-tool',t:'MLB Roster and Transaction Compliance Tool',s:'Independent project · in progress',icon:'check',tag:'In progress',
 d:`<p>A tool modeled on the rules in MLB's collective bargaining agreement that tracks a roster the way a club's baseball operations staff would.</p>
 <h3>What it covers</h3><ul><li>Service time and the thresholds that drive arbitration and free agency</li><li>Option years and how many remain for each player</li><li>Rule 5 eligibility based on signing age and seasons</li><li>40-man roster status</li><li>Competitive balance tax payroll</li></ul>
@@ -1810,7 +1887,223 @@ for i, s_ in enumerate(SRC, 4): put(so, f&#x27;A{i}&#x27;, i - 3, BOLD); put(so,
 
 wb.move_sheet(&#x27;Sources&#x27;, offset=0)
 OUT.parent.mkdir(exist_ok=True); wb.save(OUT); print(&#x27;saved&#x27;, OUT)
-</code></pre></details><h3>Data</h3><ul><li>Download <code>updated-lahman-mysql.sql</code> from the <a href="https://github.com/WebucatorTraining/lahman-baseball-mysql" target="_blank" rel="noopener">Webucator Lahman repository</a> and save it as <code>data/lahman.sql</code>.</li><li><a href="code/montreal-study/data/montreal.sqlite" download>montreal.sqlite</a> holds every derived table, so the SQL runs without the download.</li><li>Market, Forbes, ballpark and revenue benchmark figures are typed into the scripts with their sources.</li></ul><h3>Run it</h3><pre><code>pip install pandas numpy statsmodels matplotlib openpyxl
+</code></pre></details><details class="file"><summary><code>tests/test_montreal.py</code><span>Tests that check the shipped database, then rebuild the whole study and compare every headline number with the report</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/tests/test_montreal.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/tests/test_montreal.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Tests for the Montreal expansion study.
+
+The database checks run on the shipped data/montreal.sqlite. The full rebuild runs every script in a
+temporary copy and needs data/lahman.sql (python ../get_data.py downloads it). Each expected number is
+the one printed in the report, so a change to any script that moves a published figure fails here.
+&quot;&quot;&quot;
+import json, shutil, sqlite3, subprocess, sys
+from pathlib import Path
+import pandas as pd
+import pytest
+
+HERE = Path(__file__).resolve().parents[1]
+DB = HERE / &#x27;data&#x27; / &#x27;montreal.sqlite&#x27;
+LAHMAN = HERE / &#x27;data&#x27; / &#x27;lahman.sql&#x27;
+ORDER = [&#x27;load_lahman&#x27;, &#x27;expos_analysis&#x27;, &#x27;expansion_curves&#x27;, &#x27;market_model&#x27;, &#x27;forbes_multiples&#x27;, &#x27;benchmarks&#x27;, &#x27;finance_model&#x27;, &#x27;build_db&#x27;, &#x27;sql_checks&#x27;]
+
+
+def run(folder, scripts):
+    for s in scripts:
+        r = subprocess.run([sys.executable, f&#x27;{s}.py&#x27;], cwd=folder, capture_output=True, text=True)
+        assert r.returncode == 0, f&#x27;{s}.py failed:\\n{r.stderr[-2000:]}&#x27;
+
+
+# ---------- the shipped database
+@pytest.fixture(scope=&#x27;module&#x27;)
+def con():
+    return sqlite3.connect(DB)
+
+
+def test_database_has_every_table(con):
+    tables = {r[0] for r in con.execute(&quot;select name from sqlite_master where type=&#x27;table&#x27;&quot;)}
+    assert {&#x27;expos_seasons&#x27;, &#x27;payroll_ranks&#x27;, &#x27;curves&#x27;, &#x27;new_parks&#x27;, &#x27;markets&#x27;, &#x27;mlb_markets&#x27;, &#x27;forbes_2026&#x27;, &#x27;cost_benchmark&#x27;, &#x27;exhibitions&#x27;} &lt;= tables
+
+
+def era(e, a, b):
+    z = e[e.year.between(a, b)]
+    apg = z.attendance.sum() / z.Ghome.sum()
+    nl = (z.nl_apg * z.Ghome).sum() / z.Ghome.sum()                 # NL average weighted by home games, as in expos_analysis.py
+    return round(apg), round(apg / nl * 100)
+
+
+def test_expos_attendance_eras(con):
+    e = pd.read_sql(&quot;select * from expos_seasons where team = &#x27;MON&#x27;&quot;, con)
+    assert (e.year.min(), e.year.max(), len(e)) == (1969, 2004, 36)
+    assert era(e, 1979, 1983) == (27662, 128)
+    assert era(e, 1995, 2004) == (12835, 44)
+    last = e[e.year.between(1998, 2004)]
+    assert (last.nl_rank == last.nl_teams).all()                     # last in NL attendance every year from 1998 to 2004
+
+
+def test_market_rank(con):
+    mlb = pd.read_sql(&#x27;select * from mlb_markets&#x27;, con)
+    mtl = pd.read_sql(&quot;select pop from markets where market like &#x27;Montreal%&#x27;&quot;, con)[&#x27;pop&#x27;].iloc[0]
+    assert mtl == 4597837
+    assert (mlb[&#x27;pop&#x27;] &gt; mtl).sum() + 1 == 14                         # 14th among MLB metros if it joined
+
+
+def test_cost_benchmark_median(con):
+    c = pd.read_sql(&#x27;select * from cost_benchmark&#x27;, con)
+    nonplayer = c.revenue - c.operating_income - c.payroll_2025
+    assert len(c) == 10 and round(nonplayer.median(), 2) == 159.08
+
+
+# ---------- benchmarks only (no download needed)
+def test_benchmarks(tmp_path):
+    shutil.copytree(HERE, tmp_path / &#x27;m&#x27;, ignore=shutil.ignore_patterns(&#x27;tests&#x27;, &#x27;__pycache__&#x27;))
+    run(tmp_path / &#x27;m&#x27;, [&#x27;forbes_multiples&#x27;, &#x27;benchmarks&#x27;])
+    b = json.load(open(tmp_path / &#x27;m&#x27; / &#x27;benchmarks.json&#x27;))
+    assert round(b[&#x27;seat_per_fan_usd&#x27;], 2) == 61.00 and round(b[&#x27;other_per_fan_usd&#x27;], 2) == 22.18
+    assert round(b[&#x27;sponsorship_usd&#x27;], 1) == 61.6 and b[&#x27;central_usd_32&#x27;] == pytest.approx(103.125)
+    assert round(b[&#x27;rev_growth&#x27;], 4) == 0.0393 and b[&#x27;stadium&#x27;] == 2180.0
+    assert round(b[&#x27;public_share_as&#x27;], 2) == 0.19 and round(b[&#x27;public_share_rays&#x27;], 2) == 0.37
+
+
+# ---------- full rebuild from the Lahman dump
+@pytest.fixture(scope=&#x27;module&#x27;)
+def rebuilt(tmp_path_factory):
+    if not LAHMAN.exists():
+        pytest.skip(&#x27;data/lahman.sql not downloaded (run python ../get_data.py)&#x27;)
+    tmp = tmp_path_factory.mktemp(&#x27;mtl&#x27;) / &#x27;m&#x27;
+    shutil.copytree(HERE, tmp, ignore=shutil.ignore_patterns(&#x27;tests&#x27;, &#x27;__pycache__&#x27;, &#x27;output&#x27;, &#x27;charts&#x27;))
+    run(tmp, ORDER)
+    return tmp
+
+
+def test_post_strike_gap(rebuilt):
+    m = json.load(open(rebuilt / &#x27;expos_results.json&#x27;))[&#x27;post94_model&#x27;]
+    assert m[&#x27;n&#x27;] == 358                                               # NL team-seasons, 1977 to 2004
+    assert (m[&#x27;pct&#x27;], m[&#x27;lo_pct&#x27;], m[&#x27;hi_pct&#x27;]) == (-41.0, -47.6, -33.6)
+    assert round(m[&#x27;ten_wins&#x27;]) == 25                                  # ten more wins, about 25 percent more fans
+
+
+def test_finance_base_case(rebuilt):
+    f = json.load(open(rebuilt / &#x27;finance_results.json&#x27;))
+    b = f[&#x27;Base&#x27;]
+    assert round(b[&#x27;outlay&#x27;], 1) == 4265.8
+    assert round(b[&#x27;rev_y4&#x27;]) == 587 and round(b[&#x27;oi_y4&#x27;]) == 117 and round(b[&#x27;oi_sum&#x27;]) == 735
+    assert (b[&#x27;att_y4&#x27;], b[&#x27;att_y10&#x27;]) == (32340, 20659)
+    assert round(b[&#x27;irr_if_value_grows&#x27;], 1) == 4.4 and round(b[&#x27;growth_needed_7pct&#x27;], 1) == 11.3
+    assert f[&#x27;att_breakeven_y4&#x27;] == 20750 and round(f[&#x27;fx_per_cent&#x27;], 2) == 2.99
+
+
+def test_finance_scenarios(rebuilt):
+    f = json.load(open(rebuilt / &#x27;finance_results.json&#x27;))
+    assert round(f[&#x27;Bear&#x27;][&#x27;oi_sum&#x27;]) == 107 and round(f[&#x27;Bull&#x27;][&#x27;oi_sum&#x27;]) == 1618
+    assert round(f[&#x27;Bear&#x27;][&#x27;outlay&#x27;]) == 4680 and round(f[&#x27;Bull&#x27;][&#x27;outlay&#x27;]) == 3871
+    assert (f[&#x27;rev_needed_small_mult&#x27;], f[&#x27;rev_needed_all_mult&#x27;]) == (502, 396)
+
+
+def test_market_model(rebuilt):
+    m = json.load(open(rebuilt / &#x27;market_results.json&#x27;))
+    assert m[&#x27;mtl_rank_among_mlb_metros&#x27;] == 14 and m[&#x27;mtl_vs_next_candidate&#x27;] == 1.55 and m[&#x27;mtl_vs_smallest_mlb&#x27;] == 2.92
+
+
+def test_rebuilt_database_matches_shipped(rebuilt):
+    new, old = sqlite3.connect(rebuilt / &#x27;montreal.sqlite&#x27;), sqlite3.connect(DB)
+    for t in [&#x27;expos_seasons&#x27;, &#x27;curves&#x27;, &#x27;new_parks&#x27;, &#x27;forbes_2026&#x27;, &#x27;cost_benchmark&#x27;]:
+        pd.testing.assert_frame_equal(pd.read_sql(f&#x27;select * from {t}&#x27;, new), pd.read_sql(f&#x27;select * from {t}&#x27;, old), check_dtype=False)
+</code></pre></details><details class="file"><summary><code>DATA_DICTIONARY.md</code><span>Every table and column in montreal.sqlite and every results file</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/DATA_DICTIONARY.md" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/DATA_DICTIONARY.md" download>Download</a></div><pre><code># Data dictionary: Montreal expansion study
+
+\`data/montreal.sqlite\` holds every table the report and the Excel model use. \`build_db.py\` writes it from the CSV files the other scripts produce. Money is in US dollars unless a column says otherwise.
+
+## expos_seasons (36 rows, 1969 to 2004)
+
+| Column | Meaning |
+|---|---|
+| \`year\`, \`team\` | Season and Lahman team code (MON) |
+| \`W\`, \`L\`, \`wpct\` | Wins, losses and winning percentage |
+| \`Ghome\`, \`attendance\` | Home dates and total home attendance (Lahman) |
+| \`apg\` | Attendance per home date |
+| \`nl_apg\` | National League attendance per home date that season |
+| \`rel_nl\` | \`apg\` divided by \`nl_apg\`. Era figures in the report weight each season by its home dates |
+| \`nl_rank\`, \`nl_teams\` | Rank in NL attendance (1 is highest) and the number of NL clubs |
+| \`park\` | Home park |
+
+## payroll_ranks (32 rows, 1985 to 2016)
+
+| Column | Meaning |
+|---|---|
+| \`year\`, \`team\` | Season and team code (MON, then WAS) |
+| \`payroll\` | Sum of Lahman salaries |
+| \`rank\`, \`teams\` | Payroll rank (1 is highest) and number of clubs |
+| \`rel\` | Payroll divided by the league average |
+
+## curves (60 rows)
+
+Seasons 1 to 10 for the six expansion clubs from 1977 to 1998. The model&#x27;s attendance path uses the four from 1993 and 1998.
+
+| Column | Meaning |
+|---|---|
+| \`club\`, \`season\`, \`year\` | Club and expansion year, season number, calendar year |
+| \`apg\` | Attendance per home date |
+| \`rel\` | \`apg\` divided by the MLB average per home date that year |
+| \`wpct\` | Winning percentage |
+
+## new_parks (219 rows)
+
+Attendance before and after each new ballpark that opened from 1991 to 2012, for 20 clubs.
+
+| Column | Meaning |
+|---|---|
+| \`team\`, \`open\` | Team code and the year the park opened |
+| \`k\` | Seasons from the opening, from -3 to 7 |
+| \`rel\` | Attendance relative to the MLB average that season |
+| \`idx\` | \`rel\` divided by the club&#x27;s average \`rel\` in the three seasons before the park opened |
+
+## markets (6 rows) and mlb_markets (27 rows)
+
+| Column | Meaning |
+|---|---|
+| \`market\`, \`pop\` | Metro area and population (Statistics Canada 2025 for Montreal, U.S. Census 2025 estimates for the rest) |
+| \`cagr\` | Annual population growth, percent |
+| \`big4\` | Teams from the NFL, NBA and NHL already in the market |
+| \`owner\`, \`funding\`, \`site\` | Passan&#x27;s readiness tests (ESPN, Sept. 8, 2026): 1 met, 0.5 partly met, 0 not met |
+| \`readiness\` | Sum of the three tests |
+| \`nearest_park\`, \`nearest_km\`, \`second_park\`, \`second_km\` | Two closest MLB parks and great-circle distance |
+| \`media_rank\` | U.S. TV market rank (blank for Montreal) |
+| \`clubs\`, \`per_club\` | In \`mlb_markets\`: MLB clubs in the metro and population per club |
+
+## forbes_2026 (30 rows)
+
+| Column | Meaning |
+|---|---|
+| \`team\`, \`value_bn\`, \`revenue_m\` | Forbes 2026 value (US$ billions) and 2025-season revenue (US$ millions) |
+| \`mult\` | Value divided by revenue |
+
+## cost_benchmark (10 rows)
+
+The ten least valuable clubs in the Forbes 2026 list.
+
+| Column | Meaning |
+|---|---|
+| \`team\`, \`revenue\`, \`operating_income\` | Forbes 2025-season revenue and operating income, US$ millions |
+| \`payroll_2025\` | Final 2025 luxury-tax payroll, US$ millions (AP, December 2025) |
+| \`nonplayer\` | Revenue minus operating income minus payroll. The median, $159.1 million, is the model&#x27;s non-player cost |
+
+## exhibitions (6 rows)
+
+| Column | Meaning |
+|---|---|
+| \`year\`, \`opponent\` | Blue Jays exhibition games at Olympic Stadium, 2014 to 2019 |
+| \`game1\`, \`game2\`, \`total\` | Attendance per game and for the series |
+| \`source\` | Where each figure comes from |
+
+## Results files
+
+| File | What it holds |
+|---|---|
+| \`expos_results.json\` | Era averages, payroll ranks and the post-1994 regression (\`post94_model\`: 358 NL team-seasons, a 41 percent gap with a 95 percent interval of 34 to 48 percent) |
+| \`market_results.json\` | Market ranks, the scorecard and the 100,000-weighting Monte Carlo |
+| \`benchmarks.json\` | Every reported benchmark behind the financial model, each with its source in \`benchmarks.py\` |
+| \`finance_results.json\` | The ten-season projection for each scenario, the currency test and the owner-return test |
+| \`Montreal_MLB_Expansion_Model.xlsx\` | The same model with live formulas. The Inputs sheet holds every benchmark with its source |
+</code></pre></details><h3>Data</h3><ul><li><code>get_data.py</code> downloads <code>updated-lahman-mysql.sql</code> from the <a href="https://github.com/WebucatorTraining/lahman-baseball-mysql" target="_blank" rel="noopener">Webucator Lahman repository</a> and saves it as <code>data/lahman.sql</code>.</li><li><a href="code/montreal-study/data/montreal.sqlite" download>montreal.sqlite</a> holds every derived table, so the SQL runs without the download.</li><li>Market, Forbes, ballpark and revenue benchmark figures are typed into the scripts with their sources.</li></ul><h3>Run it</h3><pre><code>cd code
+pip install -r requirements.txt
+python get_data.py
+cd montreal-study
 python load_lahman.py
 python expos_analysis.py
 python expansion_curves.py
@@ -1821,7 +2114,8 @@ python finance_model.py
 python build_db.py
 python sql_checks.py
 python charts.py
-python build_excel.py</code></pre><p class="note">I designed the study, chose the data, set the checks and verified every number against its source. I used AI coding tools to write the scripts.</p>`},
+python build_excel.py
+python -m pytest tests</code></pre><p class="note">I designed the study, chose the data, set the checks and verified every number against its source. I used AI coding tools to write the scripts.</p>`},
 {id:'code-floor',t:'Salary Floor Models: Python and SQL',s:'models.py · change_model.py',icon:'bars',
 d:`<p>These two scripts rebuild the numbers on the <a href="#floor-models">salary floor models card</a> from source files. Both were rerun for this site, and their output matches the figures on that card and in the paper.</p><h3>Files</h3><details class="file"><summary><code>models.py</code><span>Payroll and wins regressions, title-team retention with bootstrap intervals, and the floor financing model</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/salary-floor/models.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/salary-floor/models.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Independent reproduction of the three models behind
 &quot;What MLB Clubs Spend Off the Field: A High Salary Floor, No Salary Cap&quot;.
@@ -1964,9 +2258,131 @@ WHERE baseline_n IS NOT NULL
 GROUP BY league
 ORDER BY one_year_pct;&quot;&quot;&quot;
 print(pd.read_sql(q,con).to_string(index=False))
-</code></pre></details><h3>Data</h3><ul><li>Opening Day payrolls, wins and playoff teams come from the data folder of Mark Roepke’s public <a href="https://github.com/markroepke/payroll_per_win/tree/main/data" target="_blank" rel="noopener">payroll_per_win</a> repository. Save <code>payrolls_opening_day.csv</code>, <code>wins_by_season.csv</code> and <code>playoff_teams.csv</code> in <code>data/</code>.</li><li><a href="code/salary-floor/data/championship_cohorts.csv" download>championship_cohorts.csv</a> holds title-team roster counts for four leagues from 1995 to 2025.</li><li><a href="code/salary-floor/data/club_inputs_2026.csv" download>club_inputs_2026.csv</a> holds the 2026 CBT payroll estimates and 2025 revenue the calculator uses.</li></ul><h3>Run it</h3><pre><code>pip install pandas numpy statsmodels
+</code></pre></details><details class="file"><summary><code>tests/test_models.py</code><span>Tests that rerun both scripts and check the regression, payroll groups, retention and evidence database against the paper</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/salary-floor/tests/test_models.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/salary-floor/tests/test_models.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Tests for the salary floor models. Each expected number is the one published in the paper and on the site.
+
+Needs the three public input files from markroepke/payroll_per_win (python ../get_data.py downloads them).
+&quot;&quot;&quot;
+import json, shutil, subprocess, sys
+from pathlib import Path
+import pandas as pd
+import pytest
+
+HERE = Path(__file__).resolve().parents[1]
+NEED = [&#x27;payrolls_opening_day.csv&#x27;, &#x27;wins_by_season.csv&#x27;, &#x27;playoff_teams.csv&#x27;]
+
+
+def test_shipped_inputs():
+    c = pd.read_csv(HERE / &#x27;data&#x27; / &#x27;championship_cohorts.csv&#x27;)
+    assert len(c) == 123 and set(c.league) == {&#x27;MLB&#x27;, &#x27;NBA&#x27;, &#x27;NFL&#x27;, &#x27;NHL&#x27;}
+    assert (c.season.min(), c.season.max()) == (1995, 2025)
+    k = pd.read_csv(HERE / &#x27;data&#x27; / &#x27;club_inputs_2026.csv&#x27;)
+    assert len(k) == 30 and k.club.is_unique
+
+
+@pytest.fixture(scope=&#x27;module&#x27;)
+def out(tmp_path_factory):
+    if not all((HERE / &#x27;data&#x27; / f).exists() for f in NEED):
+        pytest.skip(&#x27;payroll inputs not downloaded (run python ../get_data.py)&#x27;)
+    tmp = tmp_path_factory.mktemp(&#x27;sf&#x27;) / &#x27;s&#x27;
+    shutil.copytree(HERE, tmp, ignore=shutil.ignore_patterns(&#x27;tests&#x27;, &#x27;__pycache__&#x27;, &#x27;output&#x27;))
+    for s in [&#x27;models&#x27;, &#x27;change_model&#x27;]:
+        r = subprocess.run([sys.executable, f&#x27;{s}.py&#x27;], cwd=tmp, capture_output=True, text=True)
+        assert r.returncode == 0, r.stderr[-2000:]
+    return tmp / &#x27;output&#x27;
+
+
+def test_payroll_and_wins_regression(out):
+    r = json.load(open(out / &#x27;repro.json&#x27;))
+    p = r[&#x27;regression&#x27;][&#x27;pooled&#x27;]
+    assert r[&#x27;regression_n_main&#x27;] == 570 and p[&#x27;n&#x27;] == 570            # 2006 to 2025 without 2020
+    assert (round(p[&#x27;beta&#x27;], 2), round(p[&#x27;lo&#x27;], 2), round(p[&#x27;hi&#x27;], 2)) == (10.09, 6.47, 13.71)
+    assert round(p[&#x27;dbl&#x27;], 2) == 7.00                                  # wins from doubling relative payroll
+    assert round(r[&#x27;regression&#x27;][&#x27;two_way_fe&#x27;][&#x27;beta&#x27;], 2) == 9.65
+    assert r[&#x27;regression&#x27;][&#x27;two_way_incl_2020&#x27;][&#x27;n&#x27;] == 600
+
+
+def test_payroll_groups(out):
+    g = json.load(open(out / &#x27;repro.json&#x27;))[&#x27;groups&#x27;]
+    assert (g[&#x27;top&#x27;][&#x27;wins&#x27;], g[&#x27;middle&#x27;][&#x27;wins&#x27;], g[&#x27;bottom&#x27;][&#x27;wins&#x27;]) == (85.6, 80.9, 76.5)
+
+
+def test_title_team_retention(out):
+    b = json.load(open(out / &#x27;repro.json&#x27;))[&#x27;baseline_roster_mean&#x27;]
+    assert b == {&#x27;MLB&#x27;: 45.2, &#x27;NBA&#x27;: 16.9, &#x27;NFL&#x27;: 61.4, &#x27;NHL&#x27;: 29.4}
+
+
+def test_points_file(out):
+    pts = pd.read_csv(out / &#x27;payroll_wins_points.csv&#x27;)
+    assert len(pts) == 570 and 2020 not in set(pts.season)
+
+
+def test_evidence_database_has_19_tables():
+    import sqlite3
+    con = sqlite3.connect(HERE / &#x27;data&#x27; / &#x27;mlb_evidence.sqlite&#x27;)
+    tables = [r[0] for r in con.execute(&quot;select name from sqlite_master where type=&#x27;table&#x27;&quot;)]
+    assert len(tables) == 19                                          # the figure on the homepage
+    assert con.execute(&#x27;select count(*) from championship_cohorts&#x27;).fetchone()[0] == 123
+</code></pre></details><details class="file"><summary><code>DATA_DICTIONARY.md</code><span>Every input column and all 19 tables in the evidence database</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/salary-floor/DATA_DICTIONARY.md" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/salary-floor/DATA_DICTIONARY.md" download>Download</a></div><pre><code># Data dictionary: salary floor models
+
+## Inputs downloaded by get_data.py
+
+From [markroepke/payroll_per_win](https://github.com/markroepke/payroll_per_win/tree/main/data).
+
+| File | Columns |
+|---|---|
+| \`payrolls_opening_day.csv\` | \`season\`, \`team\`, \`opening_day_payroll_usd\`, \`source\`, \`notes\`. One row per club-season, 26 seasons |
+| \`wins_by_season.csv\` | \`season\`, \`team\`, \`wins\`, \`losses\`, \`games\`, \`prorated_wins\`, \`runs_scored\`, \`runs_allowed\` |
+| \`playoff_teams.csv\` | \`season\`, \`team\` |
+
+The payroll and wins model uses 2006 to 2025 without 2020, which gives 570 team-seasons. Relative payroll is a club&#x27;s opening-day payroll divided by that season&#x27;s average. Wins are scaled to 162 games.
+
+## Inputs in the repository
+
+| File | Columns |
+|---|---|
+| \`data/championship_cohorts.csv\` | One row per title team in MLB, the NBA, the NFL and the NHL, 1995 to 2025 (123 rows). \`baseline_n\` is the title team&#x27;s roster count. Then, for \`h1\`, \`h2\`, \`h3\` and \`h5\` years later: \`_retained_n\` (still on the roster), \`_rate\` (share retained), \`_weighted_rate\` (share weighted by games) and \`_status\` |
+| \`data/club_inputs_2026.csv\` | \`club\`, \`payroll\` (2026 luxury-tax payroll estimate, US$ millions), \`revenue\` (2025 revenue, US$ millions) |
+
+## data/mlb_evidence.sqlite (19 tables)
+
+The paper&#x27;s evidence database, built from the sources cited in the paper and its supplement. The \`prior_\` tables come from my earlier contract research database.
+
+| Table | Rows | What it holds |
+|---|---|---|
+| \`championship_cohorts\` | 123 | The title-team roster file above |
+| \`retention_summary\` | 40 | Retention by league, window and horizon, with bootstrap intervals |
+| \`ownership_register\` | 30 | Each club&#x27;s operating entity and reported principal owners, with source IDs |
+| \`ownership_events\` | 10 | Disclosed ownership stakes and changes |
+| \`original_bibliography_audit\` | 242 | Every citation in the paper, with its review status |
+| \`source_checks\` | 13 | Checks of cited sources, with the verified URL and what was checked |
+| \`current_contract_terms_sample\` | 53 | Large current contracts, with the arithmetic check of reported AAV |
+| \`historical_payroll_summary\` | 14 | Payroll records by year, 2011 to 2024 |
+| \`new_sources\` | 24 | Additional sources, with title, URL and scope |
+| \`supplemental_source_page_register\` | 17 | Source lines extracted from supplement pages |
+| \`all_url_occurrences\` | 446 | Every URL printed in the paper, by page |
+| \`prior_recent_reported_contracts\` | 64 | Recently reported contracts |
+| \`prior_selected_annual_contract_schedules\` | 36 | Year-by-year salaries for selected contracts, 2027 to 2031 |
+| \`prior_deferred_contracts\` | 48 | Contracts with deferred money |
+| \`prior_salary_distribution\` | 2 | Salary bands by year |
+| \`prior_salary_2026_club_summary\` | 30 | 2026 salary bands by club |
+| \`prior_2027_estimated_club_payroll\` | 30 | 2027 payroll and luxury-tax payroll estimates by club |
+| \`prior_reconciliation_flags\` | 7 | Places where two sources disagreed and how each was settled |
+| \`prior_sources\` | 18 | Sources for the \`prior_\` tables |
+
+## Outputs (in output/)
+
+| File | What it holds |
+|---|---|
+| \`repro.json\` | Regression results (\`pooled\`: 10.09 wins per unit of log relative payroll, 95 percent interval 6.47 to 13.71, about 7.0 wins from doubling payroll), payroll groups, retention and the financing model |
+| \`payroll_wins_points.csv\` | The 570 team-seasons behind the scatter on the site |
+| \`retention_repro.csv\` | Title-team retention with 10,000 bootstrap resamples |
+</code></pre></details><h3>Data</h3><ul><li>Opening Day payrolls, wins and playoff teams come from the data folder of Mark Roepke’s public <a href="https://github.com/markroepke/payroll_per_win/tree/main/data" target="_blank" rel="noopener">payroll_per_win</a> repository. <code>get_data.py</code> downloads <code>payrolls_opening_day.csv</code>, <code>wins_by_season.csv</code> and <code>playoff_teams.csv</code> into <code>data/</code>.</li><li><a href="code/salary-floor/data/championship_cohorts.csv" download>championship_cohorts.csv</a> holds title-team roster counts for four leagues from 1995 to 2025.</li><li><a href="code/salary-floor/data/club_inputs_2026.csv" download>club_inputs_2026.csv</a> holds the 2026 CBT payroll estimates and 2025 revenue the calculator uses.</li><li><a href="code/salary-floor/data/mlb_evidence.sqlite" download>mlb_evidence.sqlite</a> is the paper’s evidence database, with 19 tables of sources, ownership records, contracts and the title-team file.</li></ul><h3>Run it</h3><pre><code>cd code
+pip install -r requirements.txt
+python get_data.py
+cd salary-floor
 python models.py        # regressions, retention and floor financing
-python change_model.py  # year-to-year model and SQL summary</code></pre><p class="note">I set the checks and verified every result against the paper, line by line. I used AI coding tools to write the scripts. Results are written to <code>output/</code>.</p>`},
+python change_model.py  # year-to-year model and SQL summary
+python -m pytest tests  # checks every published figure</code></pre><p class="note">I set the checks and verified every result against the paper, line by line. I used AI coding tools to write the scripts. Results are written to <code>output/</code>.</p>`},
 {id:'code-statcast',t:'Statcast Audit Pipeline: Python and SQL',s:'Four scripts, run in order',icon:'check',
 d:`<p>The pipeline behind the <a href="#scott-dq">Christian Scott audit</a>. It follows the routine a data operations group runs on incoming tracking data. The scripts run in order, and each one writes its results to <code>output/</code>. All four were rerun for this site and matched the audit card.</p><h3>Files</h3><details class="file"><summary><code>1_dq_checks.py</code><span>First pass. Validation checks, innings rebuilt from the game state and an ID match against the Chadwick register</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-audit/1_dq_checks.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-audit/1_dq_checks.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Statcast data-quality audit: Christian Scott, 2024 and 2026 regular season.
 
@@ -2398,16 +2814,1131 @@ for yr in (2024, 2026):
 print(pd.DataFrame(mon).to_string())
 print(&#x27;ex debut BB&#x27;, S[&#x27;bb_ex_debut&#x27;], &#x27;K&#x27;, S[&#x27;k_ex_debut&#x27;], &#x27;per start&#x27;, S[&#x27;per_start&#x27;])
 print(pd.DataFrame(S[&#x27;scenario&#x27;]).to_string())
-</code></pre></details><h3>Data</h3><ul><li>Pitch-level CSV from <a href="https://baseballsavant.mlb.com/statcast_search" target="_blank" rel="noopener">Baseball Savant Statcast Search</a> for Christian Scott in the 2024 and 2026 regular seasons. Save it as <code>data/savant_data.csv</code>.</li><li>Player ID register files (<code>people-*.csv</code>) from the <a href="https://github.com/chadwickbureau/register" target="_blank" rel="noopener">Chadwick Bureau register</a>, saved in <code>data/chadwick/</code>.</li><li>The raw data are not copied here. Both sources are free to download.</li></ul><h3>Run it</h3><pre><code>pip install pandas numpy
+</code></pre></details><details class="file"><summary><code>tests/test_audit_scripts.py</code><span>Tests that rerun all four scripts in a temporary copy and check the issue log, innings, retags and published figures</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-audit/tests/test_audit_scripts.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-audit/tests/test_audit_scripts.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Tests for the Christian Scott audit. Runs the four scripts in a temporary copy and checks the published figures.
+
+Needs his Savant export at data/savant_data.csv and the Chadwick register in data/chadwick/
+(python ../get_data.py downloads the register; see the README for the Savant export).
+Savant revises data from time to time. If it backfills the May 1, 2026 spin, these tests will say so.
+&quot;&quot;&quot;
+import json, shutil, subprocess, sys
+from pathlib import Path
+import pandas as pd
+import pytest
+
+HERE = Path(__file__).resolve().parents[1]
+pytestmark = pytest.mark.skipif(not (HERE / &#x27;data&#x27; / &#x27;savant_data.csv&#x27;).exists() or not (HERE / &#x27;data&#x27; / &#x27;chadwick&#x27;).exists(),
+                                reason=&#x27;Savant export or Chadwick register not downloaded&#x27;)
+
+
+@pytest.fixture(scope=&#x27;module&#x27;)
+def out(tmp_path_factory):
+    tmp = tmp_path_factory.mktemp(&#x27;sa&#x27;) / &#x27;s&#x27;
+    shutil.copytree(HERE, tmp, ignore=shutil.ignore_patterns(&#x27;tests&#x27;, &#x27;__pycache__&#x27;, &#x27;output&#x27;))
+    for s in [&#x27;1_dq_checks&#x27;, &#x27;2_reconcile&#x27;, &#x27;3_sql_checks&#x27;, &#x27;4_breakout&#x27;]:
+        r = subprocess.run([sys.executable, f&#x27;{s}.py&#x27;], cwd=tmp, capture_output=True, text=True)
+        assert r.returncode == 0, f&#x27;{s}.py failed:\\n{r.stderr[-2000:]}&#x27;
+    return tmp / &#x27;output&#x27;
+
+
+def test_issue_log(out):
+    log = pd.read_csv(out / &#x27;issue_log.csv&#x27;)
+    assert len(log) == 16 and list(log.id) == [f&#x27;DQ-{i:02d}&#x27; for i in range(1, 17)]
+    assert set(log.status) &lt;= {&#x27;Passed&#x27;, &#x27;Resolved&#x27;, &#x27;Routed&#x27;, &#x27;Reviewed&#x27;}
+
+
+def test_validation_findings(out):
+    r = json.load(open(out / &#x27;dq_results.json&#x27;))
+    assert r[&#x27;rows&#x27;] == 2753 and len(r[&#x27;untracked&#x27;]) == 2 and len(r[&#x27;empty_cols&#x27;]) == 8
+    assert [(g[&#x27;game_date&#x27;], g[&#x27;n&#x27;], g[&#x27;of&#x27;]) for g in r[&#x27;spin_gap&#x27;]][0] == (&#x27;2026-05-01&#x27;, 74, 74)
+    assert sorted(float(b[&#x27;release_spin_rate&#x27;]) for b in r[&#x27;bad_spin&#x27;]) == [66.0, 70.0, 351.0]
+    assert len(r[&#x27;tag_flags&#x27;]) == 3
+
+
+def test_innings_match_official(out):
+    rc = json.load(open(out / &#x27;dq_results.json&#x27;))[&#x27;recon&#x27;]
+    assert (rc[&#x27;2026&#x27;][&#x27;IP&#x27;], rc[&#x27;2026&#x27;][&#x27;GS&#x27;], rc[&#x27;2026&#x27;][&#x27;K&#x27;], rc[&#x27;2026&#x27;][&#x27;BB&#x27;]) == (&#x27;110.0&#x27;, 23, 134, 47)
+    assert (rc[&#x27;2024&#x27;][&#x27;IP&#x27;], rc[&#x27;2024&#x27;][&#x27;GS&#x27;], rc[&#x27;2024&#x27;][&#x27;K&#x27;]) == (&#x27;47.1&#x27;, 9, 39)
+    assert rc[&#x27;2026&#x27;][&#x27;naive_IP&#x27;] == &#x27;108.2&#x27;
+
+
+def test_reconciled_file_keeps_originals(out):
+    c = pd.read_csv(out / &#x27;scott_statcast_reconciled.csv&#x27;, low_memory=False)
+    changed = c[c.pitch_type.fillna(&#x27;&#x27;) != c.pitch_type_original.fillna(&#x27;&#x27;)]
+    assert len(c) == 2753 and len(changed) == 4                        # four retags, each with its original tag kept
+    assert c.dq_note.notna().sum() &gt;= 4
+
+
+def test_published_figures(out):
+    c = pd.read_csv(out / &#x27;scott_statcast_reconciled.csv&#x27;, low_memory=False)
+    b = c[(c.game_year == 2026) &amp; c.dq_bbe &amp; ~c.dq_bunt]
+    assert round(b.launch_speed.mean(), 1) == 86.8                     # DQ-17: Savant leaves bunts out of average exit velocity
+    k = json.load(open(out / &#x27;breakout.json&#x27;))[&#x27;2026&#x27;][&#x27;all&#x27;]
+    assert (k[&#x27;pa&#x27;], k[&#x27;k&#x27;], k[&#x27;bbe&#x27;]) == (474, 134, 284)
+</code></pre></details><details class="file"><summary><code>DATA_DICTIONARY.md</code><span>Every column the audit adds and every output file</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-audit/DATA_DICTIONARY.md" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-audit/DATA_DICTIONARY.md" download>Download</a></div><pre><code># Data dictionary: Christian Scott Statcast audit
+
+The input is a Baseball Savant pitch-level export in Savant&#x27;s own column names (see \`../statcast-league/DATA_DICTIONARY.md\` for the columns the checks read). Every output keeps all 2,753 rows. Nothing is deleted.
+
+## Columns added in the clean file (1_dq_checks.py)
+
+| Column | Meaning |
+|---|---|
+| \`hb\`, \`ivb\` | Arm-side horizontal break and induced vertical break, inches |
+| \`is_pitch\` | False for the two pitch clock rows with no tracking |
+| \`dq_pitch_metrics_ok\` | Safe to use in pitch averages |
+| \`dq_spin_missing\` | Tracked, but no spin |
+| \`dq_tag_review\` | Placeholder in the first pass. Script 2 records each tag decision in \`dq_note\` (see the weak spots in the code lessons) |
+
+## Columns added in the reconciled file (2_reconcile.py)
+
+| Column | Meaning |
+|---|---|
+| \`pitch_type_original\` | The tag exactly as Savant published it |
+| \`pitch_type\` | The tag after review. Four pitches changed |
+| \`dq_note\` | Why each pitch was retagged or kept, in plain English |
+| \`dq_spin_ok\` | Usable spin. False for the May 1, 2026 outage and the blanked May 30 readings |
+| \`dq_movement_low_confidence\` | True for the May 1, 2026 start at Angel Stadium |
+| \`dq_bbe\` | A ball in play with a batted-ball type |
+| \`dq_bunt\` | A bunt. Savant leaves bunts out of average exit velocity, which is check DQ-17 |
+
+## Outputs (in output/)
+
+| File | What it holds |
+|---|---|
+| \`issue_log.csv\` | DQ-01 to DQ-16 with what was found, what it affects, the action and a status. DQ-17 is checked in \`2_reconcile.py\` |
+| \`dq_results.json\` | Every number the audit card quotes |
+| \`scott_statcast_clean.csv\` | First-pass file with flags |
+| \`scott_statcast_reconciled.csv\` | Final file with retags, notes and flags |
+| \`scott_statcast.sqlite\` | The clean file loaded into SQLite by \`3_sql_checks.py\` |
+| \`movement_points.csv\` | Points for the movement chart |
+| \`breakout.json\` | The 2027 breakout case: 2026 totals, each pitch type, month by month and workload scenarios |
+</code></pre></details><h3>Data</h3><ul><li>Pitch-level CSV from <a href="https://baseballsavant.mlb.com/statcast_search" target="_blank" rel="noopener">Baseball Savant Statcast Search</a> for Christian Scott in the 2024 and 2026 regular seasons. Save it as <code>data/savant_data.csv</code>, or run <code>python get_data.py --savant</code>.</li><li>Player ID register files (<code>people-*.csv</code>) from the <a href="https://github.com/chadwickbureau/register" target="_blank" rel="noopener">Chadwick Bureau register</a>. <code>get_data.py</code> saves them in <code>data/chadwick/</code>.</li><li>The raw data are not copied here. Both sources are free to download.</li></ul><h3>Run it</h3><pre><code>cd code
+pip install -r requirements.txt
+python get_data.py --savant
+cd statcast-audit
 python 1_dq_checks.py
 python 2_reconcile.py
 python 3_sql_checks.py
-python 4_breakout.py</code></pre><p class="note">I designed the audit, chose the data, set the checks and verified every number against its source. I made the call on each flag. I used AI coding tools to write the scripts.</p>`}
+python 4_breakout.py
+python -m pytest tests</code></pre><p class="note">I designed the audit, chose the data, set the checks and verified every number against its source. I made the call on each flag. I used AI coding tools to write the scripts.</p>`},
+{id:'code-league',t:'League Audit Pipeline: Python',s:'A check library, a runner, a downloader and 27 tests',icon:'check',
+d:`<p>The code behind the <a href="#league-audit">league-wide audit</a>. It has a library of checks, a command-line runner, a downloader and a notebook. Each rule has its own tests. The suite passes on pandas 3.0.5 and 2.2.3.</p><h3>Files</h3><details class="file"><summary><code>config.py</code><span>Every threshold, with the reason for each number</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/config.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-league/config.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Every threshold the league-wide audit uses, in one place, with the reason for each.
+
+Change a number here and every check, report and test picks it up. The defaults reproduce the
+single-pitcher Christian Scott audit (code/statcast-audit) where the two overlap.
+&quot;&quot;&quot;
+
+# ---- Scope ----
+REGULAR_SEASON_ONLY = True          # keep game_type &#x27;R&#x27; when the column is present
+PITCH_KEY = [&#x27;game_pk&#x27;, &#x27;at_bat_number&#x27;, &#x27;pitch_number&#x27;]   # one row per pitch
+
+# ---- Value ranges for tracked pitches (league-wide) ----
+# Wider than the Scott audit&#x27;s speed floor of 60 mph, because position players pitch at 35 to 60 mph
+# and that is real. Spin below 500 rpm is checked separately so knuckleballs can be exempted.
+RANGES = {
+    &#x27;release_speed&#x27;: (30, 106),       # mph
+    &#x27;release_spin_rate&#x27;: (500, 3800),  # rpm
+    &#x27;release_extension&#x27;: (3.5, 8.5),  # ft
+    &#x27;hb&#x27;: (-30, 30),                  # arm-side horizontal break, in
+    &#x27;ivb&#x27;: (-30, 30),                 # induced vertical break, in
+    &#x27;plate_x&#x27;: (-5, 5),               # ft from the center of the plate
+    &#x27;plate_z&#x27;: (-3, 8),               # ft above the ground
+    &#x27;arm_angle&#x27;: (-90, 90),           # degrees
+}
+SPIN_FLOOR = 500                    # rpm. Below this is a capture error for anything but a knuckleball
+SPIN_FLOOR_EXEMPT = [&#x27;KN&#x27;]          # knuckleballs really do spin this little
+
+# ---- Spin outages ----
+SPIN_OUTAGE_SHARE = 1.0             # a pitcher-outing or game counts as an outage when this share of tracked pitches has no spin
+SPIN_OUTAGE_MIN_PITCHES = 10        # ignore outings shorter than this
+
+# ---- Field agreement ----
+FIELD_GAP_FT = 0.01                 # api_break_x_arm vs pfx_x, after the sign flip for the pitcher&#x27;s hand
+
+# ---- Pitch tags vs movement (nearest-centroid check) ----
+TAG_FEATURES = [&#x27;release_speed&#x27;, &#x27;hb&#x27;, &#x27;ivb&#x27;]
+TAG_EXCLUDE = [&#x27;PO&#x27;, &#x27;IN&#x27;, &#x27;UN&#x27;, &#x27;AB&#x27;]   # pitchouts, intentional balls, unknown, automatic balls
+TAG_MIN_CANDIDATE = 20              # a pitch type needs this many pitches in a season to be a &quot;looks like&quot; answer
+TAG_RATIO = 0.6                     # flag when another type&#x27;s center is at least 40% closer than the pitch&#x27;s own
+TAG_MIN_PITCHER_SEASON = 100        # skip pitcher-seasons too small for stable centers
+RARE_TAG_MAX = 4                    # a pitch type thrown 4 or fewer times in a season is a one-off tag
+
+# ---- Outing-level shifts on the primary fastball ----
+FASTBALLS = [&#x27;FF&#x27;, &#x27;SI&#x27;]            # the primary fastball is whichever of these the pitcher threw most
+SHIFT_MOVE_IN = 2.0                 # inches of horizontal or vertical break vs the season average
+SHIFT_VELO_MPH = 1.5                # mph vs the season average
+SHIFT_MIN_PITCHES = 5               # fastballs needed in an outing to judge it
+OTHER_TYPES_IN = 1.0                # inches an other pitch type must move, the same way as the fastball
+OTHER_TYPES_MIN_PITCHES = 3         # pitches of a type needed in the outing to count it
+OTHER_TYPES_SHARE = 0.75            # share of his other pitch types that must move with the fastball to blame the tracking.
+                                    # A calibration error moves every pitch. If only his arm-side pitches moved, it was the pitcher.
+PARK_SHIFT_MIN_PITCHERS = 3         # pitchers with enough fastballs in the same game to test a park-wide shift
+PARK_SHIFT_SHARE = 0.6              # share of them moving the same direction by PARK_SHIFT_IN
+PARK_SHIFT_IN = 1.0
+ALTITUDE_PARKS = {&#x27;COL&#x27;: &#x27;Coors Field&#x27;}   # thin air changes movement for everyone, so a shift there is real
+
+# ---- Innings from the game state ----
+OUTS_ON_EVENT = {&#x27;strikeout&#x27;: 1, &#x27;field_out&#x27;: 1, &#x27;force_out&#x27;: 1, &#x27;grounded_into_double_play&#x27;: 2, &#x27;double_play&#x27;: 2,
+                 &#x27;fielders_choice_out&#x27;: 1, &#x27;sac_fly&#x27;: 1, &#x27;sac_bunt&#x27;: 1, &#x27;strikeout_double_play&#x27;: 2, &#x27;triple_play&#x27;: 3,
+                 &#x27;sac_fly_double_play&#x27;: 2, &#x27;sac_bunt_double_play&#x27;: 2, &#x27;fielders_choice&#x27;: 0,
+                 &#x27;caught_stealing_2b&#x27;: 1, &#x27;caught_stealing_3b&#x27;: 1, &#x27;caught_stealing_home&#x27;: 1,
+                 &#x27;pickoff_1b&#x27;: 1, &#x27;pickoff_2b&#x27;: 1, &#x27;pickoff_3b&#x27;: 1,
+                 &#x27;pickoff_caught_stealing_2b&#x27;: 1, &#x27;pickoff_caught_stealing_3b&#x27;: 1, &#x27;pickoff_caught_stealing_home&#x27;: 1}
+STRIKEOUTS = [&#x27;strikeout&#x27;, &#x27;strikeout_double_play&#x27;]
+WALKS = [&#x27;walk&#x27;, &#x27;intent_walk&#x27;]
+</code></pre></details><details class="file"><summary><code>audit_lib.py</code><span>The 13 checks, the verdict rules, the innings rebuild and the reports</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/audit_lib.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-league/audit_lib.py" download>Download</a></div><pre><code>&quot;&quot;&quot;League-wide Statcast data-quality checks.
+
+Each check takes the pitch-level table in Baseball Savant&#x27;s column format and returns a dict with the
+issue-log fields plus the tables behind it. Checks add dq_ columns to the table. They never delete a
+pitch. A bad value is blanked and the original is kept in a *_raw column beside it.
+
+The logic follows the single-pitcher audit in code/statcast-audit, rewritten so it runs on every
+pitcher at once without row-by-row loops. tests/test_audit_lib.py covers each check, and
+tests/test_reproduces_scott.py confirms it gives the same answers as the hand-built audit.
+&quot;&quot;&quot;
+import glob
+import numpy as np
+import pandas as pd
+
+import config as C
+
+
+# ------------------------------------------------------------------ helpers
+def result(check, found, affects, action, rows=0, status=&#x27;Passed&#x27;, **tables):
+    return dict(check=check, found=found, affects=affects, action=action, rows=int(rows), status=status, tables=tables)
+
+
+def ip_text(outs):
+    &quot;&quot;&quot;330 outs -&gt; &#x27;110.0&#x27;. Baseball writes thirds of an inning as .1 and .2.&quot;&quot;&quot;
+    outs = int(outs)
+    return f&#x27;{outs // 3}.{outs % 3}&#x27;
+
+
+def outs_from_ip(ip):
+    &quot;&quot;&quot;&#x27;47.1&#x27; or 47.1 -&gt; 142 outs.&quot;&quot;&quot;
+    whole, _, frac = f&#x27;{float(ip):.1f}&#x27;.partition(&#x27;.&#x27;)
+    return int(whole) * 3 + int(frac)
+
+
+# ------------------------------------------------------------------ load and prepare
+def load(paths):
+    &quot;&quot;&quot;Read one or more Savant exports (csv, csv.gz or parquet) into one table.&quot;&quot;&quot;
+    files = sorted(set(sum([glob.glob(str(p)) for p in ([paths] if isinstance(paths, str) else paths)], [])))
+    if not files:
+        raise FileNotFoundError(f&#x27;No input files match {paths}&#x27;)
+    parts = [pd.read_parquet(f) if f.endswith(&#x27;.parquet&#x27;) else pd.read_csv(f, low_memory=False) for f in files]
+    return pd.concat(parts, ignore_index=True)
+
+
+def prepare(raw):
+    d = raw.copy()
+    d[&#x27;game_date&#x27;] = pd.to_datetime(d.game_date)
+    if C.REGULAR_SEASON_ONLY and &#x27;game_type&#x27; in d:
+        d = d[d.game_type == &#x27;R&#x27;].copy()
+    d = d.reset_index(drop=True)
+    if &#x27;api_break_x_arm&#x27; in d:
+        d[&#x27;hb&#x27;] = d.api_break_x_arm * 12                      # arm-side horizontal break, inches
+    else:                                                     # older exports: build it from pfx_x and the pitcher&#x27;s hand
+        d[&#x27;hb&#x27;] = np.where(d.p_throws == &#x27;R&#x27;, -d.pfx_x, d.pfx_x) * 12
+    d[&#x27;ivb&#x27;] = d.pfx_z * 12                                   # induced vertical break, inches
+    d[&#x27;is_pitch&#x27;] = d.release_speed.notna()
+    d[&#x27;venue&#x27;] = d.home_team                                  # Savant has no park column. Neutral-site games carry the home club&#x27;s code
+    return d
+
+
+# ------------------------------------------------------------------ validate
+def check_duplicates(d):
+    dup = d.duplicated(C.PITCH_KEY, keep=False)              # keep=False marks every copy, including the first
+    d[&#x27;dq_duplicate&#x27;] = dup
+    games = d[dup].groupby([&#x27;game_pk&#x27;, &#x27;game_date&#x27;, &#x27;venue&#x27;]).size().reset_index(name=&#x27;rows&#x27;)
+    n = int(dup.sum())
+    return result(&#x27;Duplicate pitches&#x27;, f&#x27;{n} rows share a game, plate appearance and pitch number, in {len(games)} games&#x27;,
+                  &#x27;Every pitch-level count&#x27;, &#x27;Flagged. Keep one copy per key before counting&#x27; if n else &#x27;None needed&#x27;,
+                  n, &#x27;Routed&#x27; if n else &#x27;Passed&#x27;, games=games)
+
+
+def check_missing_tracking(d):
+    miss = ~d.is_pitch
+    d[&#x27;dq_untracked&#x27;] = miss
+    why = d[miss].description.value_counts().rename_axis(&#x27;description&#x27;).reset_index(name=&#x27;rows&#x27;)
+    n = int(miss.sum())
+    return result(&#x27;Missing tracking&#x27;, f&#x27;{n} rows have no speed, spin or movement. Most are pitch clock calls with no pitch thrown&#x27;
+                  if n else &#x27;Every row has tracking&#x27;, &#x27;Pitch averages and pitch counts&#x27;,
+                  &#x27;Kept for ball-strike counts, left out of pitch metrics&#x27;, n, &#x27;Resolved&#x27; if n else &#x27;Passed&#x27;, by_description=why)
+
+
+def check_spin_coverage(d):
+    gap = d.is_pitch &amp; d.release_spin_rate.isna()
+    d[&#x27;dq_spin_missing&#x27;] = gap
+    t = d[d.is_pitch]
+    po = t.groupby([&#x27;pitcher&#x27;, &#x27;game_pk&#x27;, &#x27;game_date&#x27;, &#x27;venue&#x27;]).agg(tracked=(&#x27;is_pitch&#x27;, &#x27;size&#x27;),
+                                                                     no_spin=(&#x27;dq_spin_missing&#x27;, &#x27;sum&#x27;)).reset_index()
+    po[&#x27;share&#x27;] = po.no_spin / po.tracked
+    po[&#x27;outage&#x27;] = (po.share &gt;= C.SPIN_OUTAGE_SHARE) &amp; (po.tracked &gt;= C.SPIN_OUTAGE_MIN_PITCHES)
+    gm = t.groupby([&#x27;game_pk&#x27;, &#x27;game_date&#x27;, &#x27;venue&#x27;]).agg(tracked=(&#x27;is_pitch&#x27;, &#x27;size&#x27;), no_spin=(&#x27;dq_spin_missing&#x27;, &#x27;sum&#x27;)).reset_index()
+    gm[&#x27;share&#x27;] = gm.no_spin / gm.tracked
+    gm[&#x27;outage&#x27;] = (gm.share &gt;= C.SPIN_OUTAGE_SHARE) &amp; (gm.tracked &gt;= C.SPIN_OUTAGE_MIN_PITCHES)
+    vn = gm.groupby(&#x27;venue&#x27;).agg(games=(&#x27;game_pk&#x27;, &#x27;size&#x27;), outage_games=(&#x27;outage&#x27;, &#x27;sum&#x27;), tracked=(&#x27;tracked&#x27;, &#x27;sum&#x27;),
+                                 no_spin=(&#x27;no_spin&#x27;, &#x27;sum&#x27;)).reset_index()
+    vn[&#x27;no_spin_pct&#x27;] = (vn.no_spin / vn.tracked * 100).round(2)
+    d[&#x27;dq_spin_outage_outing&#x27;] = d.set_index([&#x27;pitcher&#x27;, &#x27;game_pk&#x27;]).index.isin(po[po.outage].set_index([&#x27;pitcher&#x27;, &#x27;game_pk&#x27;]).index)
+    n = int(gap.sum())
+    return result(&#x27;Spin coverage&#x27;, f&#x27;{n} tracked pitches have no spin. {int(po.outage.sum())} outings and {int(gm.outage.sum())} games lost spin on every pitch&#x27;,
+                  &#x27;Spin-based pitch metrics for those outings&#x27;, &#x27;Flagged. Spin averages use the remaining pitches. Outage games routed for a backfill check&#x27;,
+                  n, &#x27;Routed&#x27; if n else &#x27;Passed&#x27;, outings=po, games=gm, venues=vn.sort_values(&#x27;no_spin_pct&#x27;, ascending=False))
+
+
+def check_schema(d):
+    empty = [c for c in d.columns if d[c].isna().all()]
+    return result(&#x27;Schema drift&#x27;, f&#x27;{len(empty)} columns are empty in every row&#x27; + (f&#x27;: {&quot;, &quot;.join(empty)}&#x27; if empty else &#x27;&#x27;),
+                  &#x27;Anyone joining on these fields&#x27;, &#x27;Dropped from the clean file and documented&#x27; if empty else &#x27;None needed&#x27;,
+                  0, &#x27;Resolved&#x27; if empty else &#x27;Passed&#x27;, empty=pd.DataFrame({&#x27;column&#x27;: empty}))
+
+
+def check_implausible_spin(d):
+    low = d.is_pitch &amp; (d.release_spin_rate &lt; C.SPIN_FLOOR) &amp; ~d.pitch_type.isin(C.SPIN_FLOOR_EXEMPT)
+    d[&#x27;release_spin_rate_raw&#x27;] = d.release_spin_rate
+    d[&#x27;dq_spin_implausible&#x27;] = low
+    rows = d[low][[&#x27;game_date&#x27;, &#x27;game_pk&#x27;, &#x27;venue&#x27;, &#x27;pitcher&#x27;, &#x27;player_name&#x27;, &#x27;pitch_type&#x27;, &#x27;release_speed&#x27;, &#x27;release_spin_rate&#x27;]].copy()
+    d.loc[low, &#x27;release_spin_rate&#x27;] = np.nan                  # blank the bad reading, keep the original in release_spin_rate_raw
+    n = int(low.sum())
+    return result(&#x27;Implausible spin&#x27;, f&#x27;{n} pitches read under {C.SPIN_FLOOR} rpm on pitches other than knuckleballs&#x27;,
+                  &#x27;Spin averages and any model that uses spin&#x27;, &#x27;Set to blank, original kept in release_spin_rate_raw&#x27;,
+                  n, &#x27;Resolved&#x27; if n else &#x27;Passed&#x27;, pitches=rows)
+
+
+def check_ranges(d):
+    t = d[d.is_pitch]
+    cols = [c for c in C.RANGES if c in t]
+    oor = {c: int(((t[c] &lt; C.RANGES[c][0]) | (t[c] &gt; C.RANGES[c][1])).sum()) for c in cols}
+    mask = np.zeros(len(d), bool)
+    for c in cols:
+        lo, hi = C.RANGES[c]
+        mask |= (d.is_pitch &amp; ((d[c] &lt; lo) | (d[c] &gt; hi))).to_numpy()
+    d[&#x27;dq_out_of_range&#x27;] = mask
+    n = sum(oor.values())
+    missing = [c for c in C.RANGES if c not in t]
+    found = (&#x27;No value falls outside its expected range&#x27; if n == 0 else &#x27;; &#x27;.join(f&#x27;{c} {v}&#x27; for c, v in oor.items() if v))
+    if missing:
+        found += f&#x27;. Not in this export: {&quot;, &quot;.join(missing)}&#x27;
+    return result(&#x27;Value ranges&#x27;, found, &#x27;Models that read raw tracking values&#x27;, &#x27;Flagged for review&#x27; if n else &#x27;None needed&#x27;,
+                  n, &#x27;Routed&#x27; if n else &#x27;Passed&#x27;, counts=pd.DataFrame({&#x27;column&#x27;: list(oor), &#x27;out_of_range&#x27;: list(oor.values())}))
+
+
+def check_field_agreement(d):
+    if not {&#x27;api_break_x_arm&#x27;, &#x27;pfx_x&#x27;, &#x27;p_throws&#x27;} &lt;= set(d.columns):
+        return result(&#x27;Field agreement&#x27;, &#x27;api_break_x_arm is not in this export, so the check was skipped&#x27;, &#x27;Movement charts&#x27;, &#x27;None&#x27;, 0, &#x27;Passed&#x27;)
+    t = d[d.is_pitch &amp; d.api_break_x_arm.notna() &amp; d.pfx_x.notna()]
+    expected = np.where(t.p_throws == &#x27;R&#x27;, -t.pfx_x, t.pfx_x)
+    gap = (t.api_break_x_arm - expected).abs()
+    bad = gap &gt; C.FIELD_GAP_FT
+    d[&#x27;dq_field_gap&#x27;] = False
+    d.loc[t.index[bad.to_numpy()], &#x27;dq_field_gap&#x27;] = True
+    by_hand = t.assign(agree=~bad).groupby(&#x27;p_throws&#x27;).agg(pitches=(&#x27;agree&#x27;, &#x27;size&#x27;), agree=(&#x27;agree&#x27;, &#x27;mean&#x27;)).reset_index()
+    by_hand[&#x27;agree&#x27;] = (by_hand.agree * 100).round(2)
+    n = int(bad.sum())
+    return result(&#x27;Field agreement&#x27;, f&#x27;Arm-side break and pfx_x agree on {100 - n / max(len(t), 1) * 100:.2f}% of pitches once the sign is flipped for the pitcher\\&#x27;s hand (largest gap {gap.max():.3f} ft)&#x27;,
+                  &#x27;Movement charts that mix the two fields&#x27;, &#x27;Documented the sign rule&#x27; if n == 0 else &#x27;Flagged. Check the sign rule by hand&#x27;,
+                  n, &#x27;Passed&#x27; if n == 0 else &#x27;Routed&#x27;, by_hand=by_hand)
+
+
+def check_sequence(d):
+    s = d.sort_values(C.PITCH_KEY)
+    expected = s.groupby([&#x27;game_pk&#x27;, &#x27;at_bat_number&#x27;]).cumcount() + 1
+    broken = s.pitch_number != expected
+    pa_bad = s[broken].groupby([&#x27;game_pk&#x27;, &#x27;at_bat_number&#x27;]).size()
+    bad_cnt = int(((d.balls &gt; 3) | (d.strikes &gt; 2)).sum())
+    n_pa = d.groupby([&#x27;game_pk&#x27;, &#x27;at_bat_number&#x27;]).ngroups
+    d[&#x27;dq_sequence&#x27;] = d.set_index([&#x27;game_pk&#x27;, &#x27;at_bat_number&#x27;]).index.isin(pa_bad.index)
+    n = len(pa_bad) + bad_cnt
+    return result(&#x27;Pitch sequence&#x27;, f&#x27;{len(pa_bad)} of {n_pa} plate appearances skip a pitch number and {bad_cnt} rows show more than 3 balls or 2 strikes&#x27;,
+                  &#x27;Count-based splits&#x27;, &#x27;Flagged for review&#x27; if n else &#x27;None needed&#x27;, n, &#x27;Routed&#x27; if n else &#x27;Passed&#x27;,
+                  broken_pas=pa_bad.reset_index(name=&#x27;rows&#x27;))
+
+
+def check_pitch_tags(d):
+    &quot;&quot;&quot;Nearest-centroid check inside each pitcher-season.
+
+    For each pitcher and season, the center of each pitch type is the median speed, horizontal break and
+    vertical break. Each pitch is measured against every center after dividing by that pitcher-season&#x27;s
+    standard deviations. A pitch is flagged when another type&#x27;s center is at least 40 percent closer than
+    its own tag&#x27;s center.
+    &quot;&quot;&quot;
+    f = C.TAG_FEATURES
+    p = d[d.is_pitch &amp; d.pitch_type.notna() &amp; ~d.pitch_type.isin(C.TAG_EXCLUDE)].dropna(subset=f)
+    size = p.groupby([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).size()
+    ok = size[size &gt;= C.TAG_MIN_PITCHER_SEASON].index
+    p = p[p.set_index([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).index.isin(ok)]
+    ps = [&#x27;pitcher&#x27;, &#x27;game_year&#x27;]
+    cent = p.groupby(ps + [&#x27;pitch_type&#x27;])[f].median()
+    cnt = p.groupby(ps + [&#x27;pitch_type&#x27;]).size().rename(&#x27;n&#x27;)
+    sd = p.groupby(ps)[f].std().add_prefix(&#x27;sd_&#x27;)
+    cand = cent[cnt &gt;= C.TAG_MIN_CANDIDATE].reset_index().rename(columns={&#x27;pitch_type&#x27;: &#x27;cand&#x27;, **{c: &#x27;c_&#x27; + c for c in f}})
+    x = p[ps + [&#x27;pitch_type&#x27;] + f].reset_index().merge(sd.reset_index(), on=ps)
+    m = x.merge(cand, on=ps)
+    m[&#x27;dist&#x27;] = np.sqrt(sum(((m[&#x27;c_&#x27; + c] - m[c]) / m[&#x27;sd_&#x27; + c]) ** 2 for c in f))
+    m = m.sort_values([&#x27;index&#x27;, &#x27;cand&#x27;])                     # alphabetical order breaks ties the same way the hand audit did
+    near = m.loc[m.groupby(&#x27;index&#x27;).dist.idxmin(), [&#x27;index&#x27;, &#x27;cand&#x27;, &#x27;dist&#x27;]].set_index(&#x27;index&#x27;)
+    own = x.merge(cent.reset_index().rename(columns={c: &#x27;o_&#x27; + c for c in f}), on=ps + [&#x27;pitch_type&#x27;]).set_index(&#x27;index&#x27;)
+    own_dist = np.sqrt(sum(((own[&#x27;o_&#x27; + c] - own[c]) / own[&#x27;sd_&#x27; + c]) ** 2 for c in f))
+    j = near.join(own_dist.rename(&#x27;own&#x27;))
+    j[&#x27;tag&#x27;] = d.loc[j.index, &#x27;pitch_type&#x27;]
+    flag = (j.cand != j.tag) &amp; (j.dist &lt; j.own * C.TAG_RATIO)
+    d[&#x27;dq_tag_review&#x27;] = False
+    d[&#x27;dq_tag_looks_like&#x27;] = None
+    d.loc[j.index[flag], &#x27;dq_tag_review&#x27;] = True
+    d.loc[j.index[flag], &#x27;dq_tag_looks_like&#x27;] = j.cand[flag]
+    flags = d[d.dq_tag_review][[&#x27;game_date&#x27;, &#x27;game_pk&#x27;, &#x27;pitcher&#x27;, &#x27;player_name&#x27;, &#x27;game_year&#x27;, &#x27;pitch_type&#x27;, &#x27;dq_tag_looks_like&#x27;,
+                                &#x27;release_speed&#x27;, &#x27;hb&#x27;, &#x27;ivb&#x27;, &#x27;inning&#x27;]].copy()
+    all_cnt = d[d.is_pitch &amp; d.pitch_type.notna()].groupby(ps + [&#x27;pitch_type&#x27;]).size().rename(&#x27;n&#x27;).reset_index()
+    rare = all_cnt[all_cnt.n &lt;= C.RARE_TAG_MAX]
+    by_ps = flags.groupby(ps).size().rename(&#x27;tag_flags&#x27;)
+    n = int(flag.sum())
+    return result(&#x27;Pitch tags vs movement&#x27;, f&#x27;{n} pitches sit much closer to another of the same pitcher\\&#x27;s pitch types than to their own tag, &#x27;
+                  f&#x27;across {by_ps.size} pitcher-seasons. {len(rare)} pitch types were thrown {C.RARE_TAG_MAX} or fewer times in a season&#x27;,
+                  &#x27;Usage, whiff and run-value splits by pitch type&#x27;, &#x27;Routed for video review. Tags left as published until confirmed&#x27;,
+                  n, &#x27;Routed&#x27; if n else &#x27;Passed&#x27;, flags=flags, rare=rare, by_pitcher_season=by_ps.reset_index(),
+                  checked=pd.DataFrame({&#x27;pitcher_seasons_checked&#x27;: [len(ok)], &#x27;pitcher_seasons_skipped&#x27;: [int((size &lt; C.TAG_MIN_PITCHER_SEASON).sum())]}))
+
+
+def check_outing_shifts(d, spin):
+    &quot;&quot;&quot;Compare each outing&#x27;s primary fastball with the pitcher&#x27;s season average, then explain each flag.
+
+    Explanations are tried in order. The park-wide rule is new in the league version: when most pitchers
+    in the same game moved the same way, the tracking moved, not the pitchers.
+    &quot;&quot;&quot;
+    p = d[d.is_pitch &amp; d.pitch_type.notna()].copy()
+    fb_use = p[p.pitch_type.isin(C.FASTBALLS)].groupby([&#x27;pitcher&#x27;, &#x27;game_year&#x27;, &#x27;pitch_type&#x27;]).size().rename(&#x27;n&#x27;).reset_index()
+    prim = fb_use.sort_values(&#x27;n&#x27;, ascending=False).drop_duplicates([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).set_index([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).pitch_type
+    p[&#x27;primary&#x27;] = p.set_index([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).index.map(prim)
+    fb = p[p.pitch_type == p.primary]
+    season = fb.groupby([&#x27;pitcher&#x27;, &#x27;game_year&#x27;])[[&#x27;hb&#x27;, &#x27;ivb&#x27;, &#x27;release_speed&#x27;, &#x27;release_pos_z&#x27;, &#x27;arm_angle&#x27;]].mean()
+    keys = [&#x27;pitcher&#x27;, &#x27;player_name&#x27;, &#x27;game_year&#x27;, &#x27;game_pk&#x27;, &#x27;game_date&#x27;, &#x27;venue&#x27;]
+    gm = fb.groupby(keys).agg(fastball=(&#x27;pitch_type&#x27;, &#x27;first&#x27;), n=(&#x27;hb&#x27;, &#x27;size&#x27;), hb=(&#x27;hb&#x27;, &#x27;mean&#x27;), ivb=(&#x27;ivb&#x27;, &#x27;mean&#x27;),
+                              velo=(&#x27;release_speed&#x27;, &#x27;mean&#x27;), relz=(&#x27;release_pos_z&#x27;, &#x27;mean&#x27;), arm=(&#x27;arm_angle&#x27;, &#x27;mean&#x27;)).reset_index()
+    idx = pd.MultiIndex.from_frame(gm[[&#x27;pitcher&#x27;, &#x27;game_year&#x27;]])
+    for c, src in [(&#x27;hb&#x27;, &#x27;hb&#x27;), (&#x27;ivb&#x27;, &#x27;ivb&#x27;), (&#x27;velo&#x27;, &#x27;release_speed&#x27;), (&#x27;relz&#x27;, &#x27;release_pos_z&#x27;), (&#x27;arm&#x27;, &#x27;arm_angle&#x27;)]:
+        gm[&#x27;d_&#x27; + c] = gm[c].to_numpy() - season[src].reindex(idx).to_numpy()
+    # other pitch types in the same outing: mean horizontal-break deviation from each type&#x27;s season average
+    for ax in [&#x27;hb&#x27;, &#x27;ivb&#x27;]:
+        p[ax + &#x27;_dev&#x27;] = p[ax] - p.groupby([&#x27;pitcher&#x27;, &#x27;game_year&#x27;, &#x27;pitch_type&#x27;])[ax].transform(&#x27;mean&#x27;)
+    ot = p[p.pitch_type != p.primary].groupby([&#x27;pitcher&#x27;, &#x27;game_pk&#x27;, &#x27;pitch_type&#x27;]).agg(
+        n=(&#x27;hb&#x27;, &#x27;size&#x27;), hb_dev=(&#x27;hb_dev&#x27;, &#x27;mean&#x27;), ivb_dev=(&#x27;ivb_dev&#x27;, &#x27;mean&#x27;)).reset_index()
+    ot = ot[ot.n &gt;= C.OTHER_TYPES_MIN_PITCHES]
+    gkey = pd.MultiIndex.from_frame(gm[[&#x27;pitcher&#x27;, &#x27;game_pk&#x27;]])
+    gm[&#x27;other_types_hb&#x27;] = gkey.map(ot.groupby([&#x27;pitcher&#x27;, &#x27;game_pk&#x27;]).hb_dev.mean())
+    gm[&#x27;other_types_n&#x27;] = gkey.map(ot.groupby([&#x27;pitcher&#x27;, &#x27;game_pk&#x27;]).size()).fillna(0).astype(int)
+    # which axis moved most for the fastball, and what share of his other pitch types moved the same way on it
+    gm[&#x27;axis&#x27;] = np.where(gm.d_hb.abs() &gt;= gm.d_ivb.abs(), &#x27;hb&#x27;, &#x27;ivb&#x27;)
+    ot = ot.merge(gm[[&#x27;pitcher&#x27;, &#x27;game_pk&#x27;, &#x27;axis&#x27;, &#x27;d_hb&#x27;, &#x27;d_ivb&#x27;]], on=[&#x27;pitcher&#x27;, &#x27;game_pk&#x27;])
+    fb_move = np.where(ot.axis == &#x27;hb&#x27;, ot.d_hb, ot.d_ivb)
+    oth_move = np.where(ot.axis == &#x27;hb&#x27;, ot.hb_dev, ot.ivb_dev)
+    ot[&#x27;with_fastball&#x27;] = (np.sign(oth_move) == np.sign(fb_move)) &amp; (np.abs(oth_move) &gt;= C.OTHER_TYPES_IN)
+    gm[&#x27;other_types_moved_share&#x27;] = gkey.map(ot.groupby([&#x27;pitcher&#x27;, &#x27;game_pk&#x27;]).with_fastball.mean())
+    gm[&#x27;flag&#x27;] = ((gm.d_hb.abs() &gt;= C.SHIFT_MOVE_IN) | (gm.d_ivb.abs() &gt;= C.SHIFT_MOVE_IN) | (gm.d_velo.abs() &gt;= C.SHIFT_VELO_MPH)) &amp; (gm.n &gt;= C.SHIFT_MIN_PITCHES)
+    # park-wide shift: most pitchers in the game moved the same direction
+    q = gm[gm.n &gt;= C.SHIFT_MIN_PITCHES]
+    def park_wide(g):
+        if len(g) &lt; C.PARK_SHIFT_MIN_PITCHERS:
+            return False
+        up, dn = (g.d_hb &gt;= C.PARK_SHIFT_IN).mean(), (g.d_hb &lt;= -C.PARK_SHIFT_IN).mean()
+        up_v, dn_v = (g.d_ivb &gt;= C.PARK_SHIFT_IN).mean(), (g.d_ivb &lt;= -C.PARK_SHIFT_IN).mean()
+        return max(up, dn, up_v, dn_v) &gt;= C.PARK_SHIFT_SHARE
+    pw = q.groupby(&#x27;game_pk&#x27;)[[&#x27;d_hb&#x27;, &#x27;d_ivb&#x27;]].apply(park_wide)
+    gm[&#x27;park_wide_shift&#x27;] = gm.game_pk.map(pw).fillna(False).astype(bool)
+    out = spin[&#x27;tables&#x27;][&#x27;outings&#x27;]
+    outage = set(map(tuple, out[out.outage][[&#x27;pitcher&#x27;, &#x27;game_pk&#x27;]].to_numpy()))
+    def explain(r):
+        if not r.flag:
+            return &#x27;&#x27;
+        if r.venue in C.ALTITUDE_PARKS:
+            return f&#x27;Legitimate. {C.ALTITUDE_PARKS[r.venue]} changes movement for every pitcher&#x27;
+        if (r.pitcher, r.game_pk) in outage:
+            return &#x27;Likely capture issue. The park recorded no spin for any of his pitches that day&#x27;
+        if r.park_wide_shift:
+            return &#x27;Likely park calibration. Most pitchers in the same game moved the same way&#x27;
+        if r.other_types_n and r.other_types_moved_share &gt;= C.OTHER_TYPES_SHARE:
+            return &#x27;Likely tracking calibration. His other pitches shifted the same way&#x27;
+        if r.other_types_n and r.other_types_moved_share &gt; 0:
+            return &#x27;Needs video. Some of his pitches moved and others held, which points to the pitcher&#x27;
+        return &#x27;Needs video. Only his fastball moved&#x27;
+    gm[&#x27;note&#x27;] = gm.apply(explain, axis=1)
+    fg = gm[gm.flag]
+    breakdown = fg.note.str.split(&#x27;.&#x27;).str[0].value_counts().rename_axis(&#x27;verdict&#x27;).reset_index(name=&#x27;outings&#x27;)
+    pw_games = gm[gm.park_wide_shift].groupby([&#x27;game_pk&#x27;, &#x27;game_date&#x27;, &#x27;venue&#x27;]).size().reset_index(name=&#x27;pitchers&#x27;)
+    return result(&#x27;Outing-level shifts&#x27;, f&#x27;{len(fg)} of {len(gm)} outings moved at least {C.SHIFT_MOVE_IN:g} inches or {C.SHIFT_VELO_MPH:g} mph from the &#x27;
+                  f&#x27;pitcher\\&#x27;s season fastball average. {len(pw_games)} games show a park-wide shift&#x27;,
+                  &#x27;Game-level reports and in-season trend lines&#x27;, &#x27;Each flag carries a verdict. Only &quot;Needs video&quot; outings go to a person&#x27;,
+                  len(fg), &#x27;Reviewed&#x27; if len(fg) else &#x27;Passed&#x27;, outings=gm, verdicts=breakdown, park_wide_games=pw_games)
+
+
+# ------------------------------------------------------------------ reconcile
+def innings_from_game_state(d):
+    &quot;&quot;&quot;Outs each pitcher recorded, counted from the game state.
+
+    Counting outs from each plate appearance&#x27;s final event misses outs made on the bases during a plate
+    appearance, such as caught stealing and pickoffs. Here the outs for a plate appearance are the change in
+    outs before the pitcher&#x27;s next one. When the next one is in a new inning, the inning ended at 3 outs.
+    For his last plate appearance of the game, they are the outs made during it plus the outs on its result.
+    &quot;&quot;&quot;
+    s = d.sort_values([&#x27;game_pk&#x27;, &#x27;pitcher&#x27;, &#x27;at_bat_number&#x27;, &#x27;pitch_number&#x27;])
+    pa = s.groupby([&#x27;game_year&#x27;, &#x27;game_pk&#x27;, &#x27;pitcher&#x27;, &#x27;at_bat_number&#x27;]).agg(
+        inning=(&#x27;inning&#x27;, &#x27;first&#x27;), o0=(&#x27;outs_when_up&#x27;, &#x27;first&#x27;), oL=(&#x27;outs_when_up&#x27;, &#x27;last&#x27;), ev=(&#x27;events&#x27;, &#x27;last&#x27;)).reset_index()
+    g = pa.groupby([&#x27;game_pk&#x27;, &#x27;pitcher&#x27;])
+    nxt_inning, nxt_o0 = g.inning.shift(-1), g.o0.shift(-1)
+    ev_outs = pa.ev.map(C.OUTS_ON_EVENT).fillna(0)
+    pa[&#x27;outs&#x27;] = np.where(nxt_inning.isna(), (pa.oL - pa.o0) + ev_outs,
+                          np.where(nxt_inning == pa.inning, nxt_o0 - pa.o0, 3 - pa.o0))
+    pa[&#x27;outs_naive&#x27;] = ev_outs
+    # starters: the pitcher who threw his team&#x27;s first pitch of the game, in the first inning
+    side = &#x27;inning_topbot&#x27; if &#x27;inning_topbot&#x27; in s else None
+    o = s.sort_values([&#x27;game_pk&#x27;, &#x27;at_bat_number&#x27;, &#x27;pitch_number&#x27;])
+    if side:
+        first = o.groupby([&#x27;game_pk&#x27;, side]).first()
+        starters = first[first.inning == 1].reset_index()[[&#x27;game_pk&#x27;, &#x27;pitcher&#x27;]]
+    else:                                                     # single-team files without the half-inning column
+        mi = o.groupby([&#x27;game_pk&#x27;, &#x27;pitcher&#x27;]).inning.min()
+        starters = mi[mi == 1].reset_index()[[&#x27;game_pk&#x27;, &#x27;pitcher&#x27;]]
+    starters[&#x27;gs&#x27;] = 1
+    ev = s[s.events.notna()]
+    tot = pa.groupby([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).agg(games=(&#x27;game_pk&#x27;, &#x27;nunique&#x27;), outs=(&#x27;outs&#x27;, &#x27;sum&#x27;), outs_naive=(&#x27;outs_naive&#x27;, &#x27;sum&#x27;),
+                                                   pa=(&#x27;at_bat_number&#x27;, &#x27;size&#x27;)).reset_index()
+    gs = starters.merge(pa[[&#x27;game_pk&#x27;, &#x27;game_year&#x27;]].drop_duplicates(), on=&#x27;game_pk&#x27;).groupby([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).gs.sum()
+    k = ev[ev.events.isin(C.STRIKEOUTS)].groupby([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).size().rename(&#x27;k&#x27;)
+    bb = ev[ev.events.isin(C.WALKS)].groupby([&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).size().rename(&#x27;bb&#x27;)
+    tot = tot.join(gs, on=[&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).join(k, on=[&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).join(bb, on=[&#x27;pitcher&#x27;, &#x27;game_year&#x27;]).fillna({&#x27;k&#x27;: 0, &#x27;bb&#x27;: 0, &#x27;gs&#x27;: 0})
+    tot[[&#x27;outs&#x27;, &#x27;outs_naive&#x27;, &#x27;gs&#x27;, &#x27;k&#x27;, &#x27;bb&#x27;]] = tot[[&#x27;outs&#x27;, &#x27;outs_naive&#x27;, &#x27;gs&#x27;, &#x27;k&#x27;, &#x27;bb&#x27;]].astype(int)
+    tot[&#x27;ip&#x27;] = tot.outs.map(ip_text)
+    tot[&#x27;ip_naive&#x27;] = tot.outs_naive.map(ip_text)
+    tot[&#x27;outs_missed_by_events&#x27;] = tot.outs - tot.outs_naive
+    gap = tot[tot.outs_missed_by_events != 0]
+    return result(&#x27;Innings count logic&#x27;, f&#x27;Counting outs from plate appearance results alone misses {int(tot.outs_missed_by_events.sum())} outs across &#x27;
+                  f&#x27;{len(gap)} pitcher-seasons. The game-state count includes outs made on the bases&#x27;,
+                  &#x27;Innings, ERA and per-inning rates&#x27;, &#x27;Innings come from the game-state count&#x27;, int(len(gap)), &#x27;Resolved&#x27;,
+                  totals=tot, plate_appearances=pa)
+
+
+def reconcile_official(totals, official):
+    &quot;&quot;&quot;Compare game-state totals with an official line.
+
+    official: one row per pitcher-season with columns pitcher (MLBAM id), game_year, IP, GS, SO, BB.
+    &quot;&quot;&quot;
+    o = official.copy()
+    o[&#x27;outs_official&#x27;] = o.IP.map(outs_from_ip)
+    m = totals.merge(o, on=[&#x27;pitcher&#x27;, &#x27;game_year&#x27;], how=&#x27;left&#x27;)
+    m[&#x27;matched&#x27;] = (m.outs == m.outs_official) &amp; (m.gs == m.GS) &amp; (m.k == m.SO) &amp; (m.bb == m.BB)
+    has = m.outs_official.notna()
+    bad = m[has &amp; ~m.matched]
+    return result(&#x27;Totals vs official lines&#x27;, f&#x27;{int(m.matched.sum())} of {int(has.sum())} pitcher-seasons match the official innings, starts, &#x27;
+                  f&#x27;strikeouts and walks exactly&#x27;, &#x27;Season totals in any report built from this data&#x27;,
+                  &#x27;Mismatches routed for review&#x27; if len(bad) else &#x27;None needed&#x27;, len(bad), &#x27;Routed&#x27; if len(bad) else &#x27;Passed&#x27;,
+                  comparison=m, mismatches=bad)
+
+
+def check_ids(d, register):
+    &quot;&quot;&quot;Match every player ID with the Chadwick register and flag namesakes.
+
+    register: the Chadwick people table with key_mlbam, name_first, name_last, birth_year.
+    &quot;&quot;&quot;
+    reg = register[register.key_mlbam.notna()].copy()
+    reg[&#x27;key_mlbam&#x27;] = reg.key_mlbam.astype(float).astype(int)
+    known = set(reg.key_mlbam)
+    roles = {&#x27;pitcher&#x27;: d.pitcher.dropna().astype(int).unique(), &#x27;batter&#x27;: d.batter.dropna().astype(int).unique()}
+    fcols = [c for c in d.columns if c.startswith(&#x27;fielder_&#x27;)]
+    roles[&#x27;fielder&#x27;] = pd.unique(d[fcols].stack().dropna().astype(int)) if fcols else np.array([], int)
+    match = pd.DataFrame([dict(role=r, ids=len(v), matched=int(np.isin(v, list(known)).sum())) for r, v in roles.items()])
+    reg[&#x27;name&#x27;] = (reg.name_first.fillna(&#x27;&#x27;) + &#x27; &#x27; + reg.name_last.fillna(&#x27;&#x27;)).str.strip()
+    same = reg.groupby(&#x27;name&#x27;).key_mlbam.transform(&#x27;size&#x27;)
+    namesake = reg[(same &gt; 1)]
+    ps = pd.DataFrame({&#x27;pitcher&#x27;: roles[&#x27;pitcher&#x27;]}).merge(reg[[&#x27;key_mlbam&#x27;, &#x27;name&#x27;]], left_on=&#x27;pitcher&#x27;, right_on=&#x27;key_mlbam&#x27;, how=&#x27;left&#x27;)
+    ps[&#x27;register_entries_with_name&#x27;] = ps.name.map(reg.name.value_counts()).fillna(0).astype(int)
+    risk = ps[ps.register_entries_with_name &gt; 1].drop(columns=&#x27;key_mlbam&#x27;)
+    unmatched = int((match.ids - match.matched).sum())
+    return result(&#x27;Player IDs&#x27;, &#x27;; &#x27;.join(f&#x27;{r.matched} of {r.ids} {r.role}s&#x27; for r in match.itertuples()) + &#x27; match the Chadwick register. &#x27;
+                  f&#x27;{len(risk)} pitchers share their name with another register entry&#x27;, &#x27;Any join to other databases&#x27;,
+                  &#x27;Join on the MLBAM ID only. Never on names&#x27;, unmatched + len(risk), &#x27;Resolved&#x27; if len(risk) or unmatched else &#x27;Passed&#x27;,
+                  matches=match, namesake_pitchers=risk)
+
+
+# ------------------------------------------------------------------ run everything
+def run(raw, register=None, official=None):
+    d = prepare(raw)
+    res = {}
+    res[&#x27;dup&#x27;] = check_duplicates(d)
+    res[&#x27;untracked&#x27;] = check_missing_tracking(d)
+    res[&#x27;spin&#x27;] = check_spin_coverage(d)
+    res[&#x27;schema&#x27;] = check_schema(d)
+    res[&#x27;bad_spin&#x27;] = check_implausible_spin(d)
+    res[&#x27;ranges&#x27;] = check_ranges(d)
+    res[&#x27;fields&#x27;] = check_field_agreement(d)
+    res[&#x27;sequence&#x27;] = check_sequence(d)
+    res[&#x27;tags&#x27;] = check_pitch_tags(d)
+    res[&#x27;shifts&#x27;] = check_outing_shifts(d, res[&#x27;spin&#x27;])
+    res[&#x27;innings&#x27;] = innings_from_game_state(d)
+    if official is not None:
+        res[&#x27;official&#x27;] = reconcile_official(res[&#x27;innings&#x27;][&#x27;tables&#x27;][&#x27;totals&#x27;], official)
+    if register is not None:
+        res[&#x27;ids&#x27;] = check_ids(d, register)
+    return d, res
+
+
+def issue_log(res):
+    rows = [dict(id=f&#x27;LQ-{i:02d}&#x27;, **{k: v for k, v in r.items() if k != &#x27;tables&#x27;}) for i, r in enumerate(res.values(), 1)]
+    return pd.DataFrame(rows)
+
+
+def pitcher_report(d, res):
+    &quot;&quot;&quot;One row per pitcher-season with every check&#x27;s count, sorted by how much needs a person&#x27;s attention.&quot;&quot;&quot;
+    ps = [&#x27;pitcher&#x27;, &#x27;game_year&#x27;]
+    base = d.groupby(ps).agg(player_name=(&#x27;player_name&#x27;, &#x27;first&#x27;), rows=(&#x27;is_pitch&#x27;, &#x27;size&#x27;), tracked=(&#x27;is_pitch&#x27;, &#x27;sum&#x27;),
+                             untracked=(&#x27;dq_untracked&#x27;, &#x27;sum&#x27;), no_spin=(&#x27;dq_spin_missing&#x27;, &#x27;sum&#x27;),
+                             implausible_spin=(&#x27;dq_spin_implausible&#x27;, &#x27;sum&#x27;), out_of_range=(&#x27;dq_out_of_range&#x27;, &#x27;sum&#x27;),
+                             tag_flags=(&#x27;dq_tag_review&#x27;, &#x27;sum&#x27;)).reset_index()
+    base[&#x27;no_spin_pct&#x27;] = (base.no_spin / base.tracked.clip(lower=1) * 100).round(2)
+    base[&#x27;tag_flag_pct&#x27;] = (base.tag_flags / base.tracked.clip(lower=1) * 100).round(2)
+    o = res[&#x27;shifts&#x27;][&#x27;tables&#x27;][&#x27;outings&#x27;]
+    sh = o.groupby(ps).agg(outings=(&#x27;game_pk&#x27;, &#x27;size&#x27;), shift_outings=(&#x27;flag&#x27;, &#x27;sum&#x27;),
+                           needs_video=(&#x27;note&#x27;, lambda s: int(s.str.startswith(&#x27;Needs video&#x27;).sum()))).reset_index()
+    base = base.merge(sh, on=ps, how=&#x27;left&#x27;)
+    tot = res[&#x27;innings&#x27;][&#x27;tables&#x27;][&#x27;totals&#x27;][ps + [&#x27;gs&#x27;, &#x27;ip&#x27;, &#x27;ip_naive&#x27;, &#x27;outs_missed_by_events&#x27;, &#x27;k&#x27;, &#x27;bb&#x27;]]
+    base = base.merge(tot, on=ps, how=&#x27;left&#x27;)
+    if &#x27;ids&#x27; in res:
+        ns = res[&#x27;ids&#x27;][&#x27;tables&#x27;][&#x27;namesake_pitchers&#x27;][[&#x27;pitcher&#x27;]].assign(namesake_risk=True)
+        base = base.merge(ns, on=&#x27;pitcher&#x27;, how=&#x27;left&#x27;)
+        base[&#x27;namesake_risk&#x27;] = base.namesake_risk.fillna(False).astype(bool)
+    base[&#x27;attention&#x27;] = base.tag_flags + base.implausible_spin + base.needs_video.fillna(0) * 5
+    return base.sort_values([&#x27;attention&#x27;, &#x27;tracked&#x27;], ascending=[False, False]).reset_index(drop=True)
+
+
+def park_report(res):
+    v = res[&#x27;spin&#x27;][&#x27;tables&#x27;][&#x27;venues&#x27;].copy()
+    pw = res[&#x27;shifts&#x27;][&#x27;tables&#x27;][&#x27;park_wide_games&#x27;].groupby(&#x27;venue&#x27;).size().rename(&#x27;park_wide_shift_games&#x27;)
+    o = res[&#x27;shifts&#x27;][&#x27;tables&#x27;][&#x27;outings&#x27;]
+    fl = o[o.flag].groupby(&#x27;venue&#x27;).size().rename(&#x27;shift_outings&#x27;)
+    v = v.join(pw, on=&#x27;venue&#x27;).join(fl, on=&#x27;venue&#x27;).fillna({&#x27;park_wide_shift_games&#x27;: 0, &#x27;shift_outings&#x27;: 0})
+    v[[&#x27;park_wide_shift_games&#x27;, &#x27;shift_outings&#x27;]] = v[[&#x27;park_wide_shift_games&#x27;, &#x27;shift_outings&#x27;]].astype(int)
+    return v.sort_values([&#x27;outage_games&#x27;, &#x27;no_spin_pct&#x27;, &#x27;park_wide_shift_games&#x27;], ascending=False).reset_index(drop=True)
+</code></pre></details><details class="file"><summary><code>run_audit.py</code><span>Command-line runner that writes the issue log, reports and summary</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/run_audit.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-league/run_audit.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Run the league-wide Statcast audit.
+
+    python run_audit.py --input &quot;data/statcast_2026/*.csv.gz&quot; --register data/chadwick --out output/2026
+
+Writes the issue log, the pitcher, park and game reports, every flagged pitch and a summary JSON.
+Add --official official_2026.csv to compare totals with official lines (see the notebook for one way
+to build that file), and --write-clean to save the full flagged pitch table.
+&quot;&quot;&quot;
+import argparse, glob, json, time
+from pathlib import Path
+import pandas as pd
+
+import audit_lib as A
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument(&#x27;--input&#x27;, required=True, nargs=&#x27;+&#x27;, help=&#x27;Savant export files or glob patterns&#x27;)
+    ap.add_argument(&#x27;--register&#x27;, help=&#x27;folder holding the Chadwick people-*.csv files&#x27;)
+    ap.add_argument(&#x27;--official&#x27;, help=&#x27;CSV of official lines: pitcher, game_year, IP, GS, SO, BB&#x27;)
+    ap.add_argument(&#x27;--season&#x27;, type=int, help=&#x27;keep one season only&#x27;)
+    ap.add_argument(&#x27;--out&#x27;, default=&#x27;output&#x27;)
+    ap.add_argument(&#x27;--write-clean&#x27;, action=&#x27;store_true&#x27;)
+    a = ap.parse_args(argv)
+    t0 = time.time()
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    raw = A.load(a.input)
+    if a.season:
+        raw = raw[pd.to_datetime(raw.game_date).dt.year == a.season]
+    reg = None
+    if a.register:
+        files = sorted(glob.glob(str(Path(a.register) / &#x27;people-*.csv&#x27;)))
+        reg = pd.concat([pd.read_csv(f, dtype=str, low_memory=False, usecols=[&#x27;key_mlbam&#x27;, &#x27;name_first&#x27;, &#x27;name_last&#x27;, &#x27;birth_year&#x27;])
+                         for f in files], ignore_index=True)
+    off = pd.read_csv(a.official) if a.official else None
+    d, res = A.run(raw, register=reg, official=off)
+    log = A.issue_log(res)
+    log.to_csv(out / &#x27;issue_log.csv&#x27;, index=False)
+    pr = A.pitcher_report(d, res); pr.to_csv(out / &#x27;pitcher_report.csv&#x27;, index=False)
+    pk = A.park_report(res); pk.to_csv(out / &#x27;park_report.csv&#x27;, index=False)
+    res[&#x27;spin&#x27;][&#x27;tables&#x27;][&#x27;games&#x27;].to_csv(out / &#x27;game_spin_coverage.csv&#x27;, index=False)
+    res[&#x27;tags&#x27;][&#x27;tables&#x27;][&#x27;flags&#x27;].to_csv(out / &#x27;tag_flags.csv&#x27;, index=False)
+    res[&#x27;tags&#x27;][&#x27;tables&#x27;][&#x27;rare&#x27;].to_csv(out / &#x27;rare_tags.csv&#x27;, index=False)
+    res[&#x27;shifts&#x27;][&#x27;tables&#x27;][&#x27;outings&#x27;].to_csv(out / &#x27;outing_monitor.csv&#x27;, index=False)
+    res[&#x27;shifts&#x27;][&#x27;tables&#x27;][&#x27;park_wide_games&#x27;].to_csv(out / &#x27;park_wide_shift_games.csv&#x27;, index=False)
+    res[&#x27;innings&#x27;][&#x27;tables&#x27;][&#x27;totals&#x27;].to_csv(out / &#x27;innings_game_state.csv&#x27;, index=False)
+    res[&#x27;bad_spin&#x27;][&#x27;tables&#x27;][&#x27;pitches&#x27;].to_csv(out / &#x27;implausible_spin.csv&#x27;, index=False)
+    if &#x27;official&#x27; in res:
+        res[&#x27;official&#x27;][&#x27;tables&#x27;][&#x27;comparison&#x27;].to_csv(out / &#x27;official_comparison.csv&#x27;, index=False)
+    if &#x27;ids&#x27; in res:
+        res[&#x27;ids&#x27;][&#x27;tables&#x27;][&#x27;namesake_pitchers&#x27;].to_csv(out / &#x27;namesake_pitchers.csv&#x27;, index=False)
+    if a.write_clean:
+        d.to_csv(out / &#x27;statcast_clean.csv.gz&#x27;, index=False)
+    summary = dict(rows=len(d), tracked=int(d.is_pitch.sum()), pitchers=int(d.pitcher.nunique()), games=int(d.game_pk.nunique()),
+                   seasons=sorted(int(y) for y in d.game_year.unique()), seconds=round(time.time() - t0, 1),
+                   checks={r[&#x27;check&#x27;]: dict(rows=r[&#x27;rows&#x27;], status=r[&#x27;status&#x27;], found=r[&#x27;found&#x27;]) for r in res.values()})
+    json.dump(summary, open(out / &#x27;summary.json&#x27;, &#x27;w&#x27;), indent=1)
+    print(log[[&#x27;id&#x27;, &#x27;check&#x27;, &#x27;rows&#x27;, &#x27;status&#x27;]].to_string(index=False))
+    print(f&quot;\\n{summary[&#x27;rows&#x27;]:,} rows, {summary[&#x27;pitchers&#x27;]:,} pitchers, {summary[&#x27;games&#x27;]:,} games in {summary[&#x27;seconds&#x27;]}s. Outputs in {out}/&quot;)
+    return d, res
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details><details class="file"><summary><code>fetch_season.py</code><span>Downloads a regular season from Baseball Savant week by week, resuming if the connection drops</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/fetch_season.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-league/fetch_season.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Download one season of Statcast pitch data from Baseball Savant, a week at a time.
+
+Run this in Google Colab or on your own computer (it needs internet access to baseballsavant.mlb.com):
+
+    pip install -r requirements-fetch.txt
+    python fetch_season.py --season 2026
+
+Each week is saved as its own file in data/statcast_&lt;season&gt;/, so a dropped connection only costs one
+week. Run it again and finished weeks are skipped. Spring training and postseason rows are dropped later
+by the audit, which keeps regular-season games only.
+&quot;&quot;&quot;
+import argparse
+import datetime as dt
+from pathlib import Path
+
+
+def weeks(start, end, days):
+    a = start
+    while a &lt;= end:
+        b = min(a + dt.timedelta(days=days - 1), end)
+        yield a, b
+        a = b + dt.timedelta(days=1)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument(&#x27;--season&#x27;, type=int, required=True)
+    ap.add_argument(&#x27;--start&#x27;, help=&#x27;first date, YYYY-MM-DD (default March 15)&#x27;)
+    ap.add_argument(&#x27;--end&#x27;, help=&#x27;last date, YYYY-MM-DD (default October 5)&#x27;)
+    ap.add_argument(&#x27;--days&#x27;, type=int, default=7)
+    ap.add_argument(&#x27;--out&#x27;, help=&#x27;folder (default data/statcast_&lt;season&gt;)&#x27;)
+    a = ap.parse_args(argv)
+    from pybaseball import statcast, cache          # imported here so the audit itself never needs pybaseball
+    cache.enable()
+    start = dt.date.fromisoformat(a.start or f&#x27;{a.season}-03-15&#x27;)
+    end = dt.date.fromisoformat(a.end or f&#x27;{a.season}-10-05&#x27;)
+    out = Path(a.out or f&#x27;data/statcast_{a.season}&#x27;); out.mkdir(parents=True, exist_ok=True)
+    total = 0
+    for s, e in weeks(start, end, a.days):
+        f = out / f&#x27;{s}_{e}.csv.gz&#x27;
+        if f.exists():
+            print(&#x27;have&#x27;, f.name); continue
+        df = statcast(str(s), str(e), verbose=False, parallel=True)
+        if len(df):
+            df.to_csv(f, index=False)
+        total += len(df)
+        print(f&#x27;{s} to {e}: {len(df):,} rows&#x27;)
+    print(f&#x27;Done. {total:,} new rows in {out}/&#x27;)
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details><details class="file"><summary><code>tests/test_audit_lib.py</code><span>22 unit tests built on small tables where the right answer is known</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/tests/test_audit_lib.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-league/tests/test_audit_lib.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Each check on a small table where the right answer is known in advance.&quot;&quot;&quot;
+import numpy as np
+import pandas as pd
+import pytest
+
+import audit_lib as A
+import config as C
+from helpers import pitches, arsenal, season
+
+
+def prep(df):
+    return A.prepare(df)
+
+
+# ---------- helpers
+def test_ip_text_and_back():
+    assert A.ip_text(330) == &#x27;110.0&#x27; and A.ip_text(142) == &#x27;47.1&#x27; and A.ip_text(2) == &#x27;0.2&#x27;
+    assert A.outs_from_ip(&#x27;47.1&#x27;) == 142 and A.outs_from_ip(110.0) == 330
+
+
+def test_prepare_keeps_regular_season_and_builds_movement():
+    df = pitches(5)
+    df.loc[0, &#x27;game_type&#x27;] = &#x27;S&#x27;                       # a spring training row
+    d = prep(df)
+    assert len(d) == 4
+    assert np.allclose(d.hb, d.api_break_x_arm * 12) and np.allclose(d.ivb, d.pfx_z * 12)
+
+
+def test_prepare_builds_hb_from_pfx_x_when_arm_field_missing():
+    r, l = pitches(3, throws=&#x27;R&#x27;, hb=8), pitches(3, throws=&#x27;L&#x27;, hb=8, pitcher=2, game_pk=101)
+    d = prep(pd.concat([r, l]).drop(columns=&#x27;api_break_x_arm&#x27;))
+    assert (d.hb &gt; 0).all()                            # arm side is positive for both hands
+
+
+# ---------- validate
+def test_duplicates_flag_every_copy():
+    d = prep(pitches(10))
+    d = pd.concat([d, d.iloc[[3]]], ignore_index=True)
+    r = A.check_duplicates(d)
+    assert r[&#x27;rows&#x27;] == 2 and d.dq_duplicate.sum() == 2 and r[&#x27;status&#x27;] == &#x27;Routed&#x27;
+
+
+def test_untracked_rows_are_kept_and_flagged():
+    df = pitches(10)
+    df.loc[[2, 5], &#x27;release_speed&#x27;] = np.nan
+    df.loc[[2, 5], &#x27;description&#x27;] = &#x27;automatic_ball&#x27;
+    d = prep(df)
+    r = A.check_missing_tracking(d)
+    assert r[&#x27;rows&#x27;] == 2 and len(d) == 10 and d.dq_untracked.sum() == 2
+
+
+def test_full_game_spin_outage_is_found_and_tied_to_the_park():
+    ok = pitches(30, game_pk=1, home=&#x27;NYM&#x27;)
+    out = pitches(30, game_pk=2, home=&#x27;LAA&#x27;, pitcher=2, date=&#x27;2026-05-02&#x27;)
+    out[&#x27;release_spin_rate&#x27;] = np.nan
+    one = pitches(30, game_pk=3, home=&#x27;NYM&#x27;, pitcher=3, date=&#x27;2026-05-03&#x27;)
+    one.loc[0, &#x27;release_spin_rate&#x27;] = np.nan
+    d = prep(pd.concat([ok, out, one], ignore_index=True))
+    r = A.check_spin_coverage(d)
+    g = r[&#x27;tables&#x27;][&#x27;games&#x27;].set_index(&#x27;game_pk&#x27;)
+    assert bool(g.loc[2, &#x27;outage&#x27;]) and not bool(g.loc[3, &#x27;outage&#x27;])
+    v = r[&#x27;tables&#x27;][&#x27;venues&#x27;].set_index(&#x27;venue&#x27;)
+    assert v.loc[&#x27;LAA&#x27;, &#x27;outage_games&#x27;] == 1 and v.loc[&#x27;NYM&#x27;, &#x27;outage_games&#x27;] == 0
+    assert r[&#x27;rows&#x27;] == 31
+
+
+def test_implausible_spin_is_blanked_and_original_kept_but_knuckleballs_pass():
+    df = pitches(10)
+    df.loc[1, &#x27;release_spin_rate&#x27;] = 66
+    kn = pitches(5, pitcher=2, game_pk=101, pitch_type=&#x27;KN&#x27;, speed=76, spin=300)
+    d = prep(pd.concat([df, kn], ignore_index=True))
+    r = A.check_implausible_spin(d)
+    assert r[&#x27;rows&#x27;] == 1
+    row = d[d.dq_spin_implausible].iloc[0]
+    assert np.isnan(row.release_spin_rate) and row.release_spin_rate_raw == 66
+    assert d[d.pitch_type == &#x27;KN&#x27;].release_spin_rate.notna().all()
+
+
+def test_ranges_catch_impossible_speed():
+    df = pitches(10)
+    df.loc[4, &#x27;release_speed&#x27;] = 140
+    d = prep(df)
+    r = A.check_ranges(d)
+    assert r[&#x27;rows&#x27;] == 1 and d.dq_out_of_range.sum() == 1
+
+
+def test_field_agreement_uses_the_pitcher_hand():
+    r_hand, l_hand = pitches(10, throws=&#x27;R&#x27;), pitches(10, throws=&#x27;L&#x27;, pitcher=2, game_pk=101)
+    d = prep(pd.concat([r_hand, l_hand], ignore_index=True))
+    assert A.check_field_agreement(d)[&#x27;rows&#x27;] == 0
+    d.loc[0, &#x27;pfx_x&#x27;] = -d.loc[0, &#x27;pfx_x&#x27;]           # break the sign rule on one pitch
+    assert A.check_field_agreement(d)[&#x27;rows&#x27;] == 1
+
+
+def test_sequence_gap_is_found():
+    df = pitches(3)
+    pa = pd.concat([df.iloc[[0]]] * 3, ignore_index=True)
+    pa[&#x27;pitch_number&#x27;] = [1, 2, 4]                     # pitch 3 is missing
+    d = prep(pd.concat([pa, df.iloc[1:]], ignore_index=True))
+    r = A.check_sequence(d)
+    assert r[&#x27;rows&#x27;] == 1 and d.dq_sequence.sum() == 3
+
+
+def test_tag_check_flags_a_slider_tagged_as_a_fastball_and_nothing_else():
+    df = season(games=2)
+    i = df.index[df.pitch_type == &#x27;SL&#x27;][0]
+    df.loc[i, &#x27;pitch_type&#x27;] = &#x27;FF&#x27;                     # tracking says slider, tag says four-seam
+    d = prep(df)
+    r = A.check_pitch_tags(d)
+    assert r[&#x27;rows&#x27;] == 1
+    assert d.loc[i, &#x27;dq_tag_review&#x27;] and d.loc[i, &#x27;dq_tag_looks_like&#x27;] == &#x27;SL&#x27;
+
+
+def test_tag_check_skips_small_pitcher_seasons():
+    df = arsenal(n_ff=30, n_sl=20)                     # 50 pitches, under the 100-pitch minimum
+    df.loc[df.index[df.pitch_type == &#x27;SL&#x27;][0], &#x27;pitch_type&#x27;] = &#x27;FF&#x27;
+    d = prep(df)
+    r = A.check_pitch_tags(d)
+    assert r[&#x27;rows&#x27;] == 0 and r[&#x27;tables&#x27;][&#x27;checked&#x27;].pitcher_seasons_skipped[0] == 1
+
+
+def test_rare_tags_are_listed():
+    df = season(games=2)
+    df.loc[df.index[:2], &#x27;pitch_type&#x27;] = &#x27;FC&#x27;
+    d = prep(df)
+    rare = A.check_pitch_tags(d)[&#x27;tables&#x27;][&#x27;rare&#x27;]
+    assert ((rare.pitch_type == &#x27;FC&#x27;) &amp; (rare.n == 2)).any()
+
+
+# ---------- outing shifts
+def _shift_case(home_shift=&#x27;NYM&#x27;, move_others=False, park_wide=False):
+    &quot;&quot;&quot;One pitcher with a normal season and one outing where his fastball runs 3 inches more.&quot;&quot;&quot;
+    base = season(pitcher=1, games=6)
+    odd = arsenal(1, game_pk=999, home=home_shift, date=&#x27;2026-06-01&#x27;)
+    odd.loc[odd.pitch_type == &#x27;FF&#x27;, &#x27;api_break_x_arm&#x27;] += 3 / 12
+    if move_others:
+        odd.loc[odd.pitch_type == &#x27;SL&#x27;, &#x27;api_break_x_arm&#x27;] += 3 / 12
+    parts = [base, odd]
+    if park_wide:                                     # three more pitchers in the same game, all shifted the same way
+        for k in range(2, 5):
+            s = season(pitcher=k, games=6, first_game=200 + 10 * k)
+            o = arsenal(k, game_pk=999, home=home_shift, date=&#x27;2026-06-01&#x27;, start_ab=1000 * k)
+            o.loc[o.pitch_type == &#x27;FF&#x27;, &#x27;api_break_x_arm&#x27;] += 3 / 12
+            parts += [s, o]
+    d = prep(pd.concat(parts, ignore_index=True))
+    spin = A.check_spin_coverage(d)
+    r = A.check_outing_shifts(d, spin)
+    o = r[&#x27;tables&#x27;][&#x27;outings&#x27;]
+    return o[(o.pitcher == 1) &amp; (o.game_pk == 999)].iloc[0], r
+
+
+def test_shift_with_only_the_fastball_moving_needs_video():
+    row, _ = _shift_case()
+    assert row.flag and row.note.startswith(&#x27;Needs video&#x27;)
+
+
+def test_shift_at_coors_is_legitimate():
+    row, _ = _shift_case(home_shift=&#x27;COL&#x27;)
+    assert row.note.startswith(&#x27;Legitimate&#x27;)
+
+
+def test_shift_with_every_pitch_moving_is_calibration():
+    row, _ = _shift_case(move_others=True)
+    assert row.note.startswith(&#x27;Likely tracking calibration&#x27;)
+
+
+def test_park_wide_shift_is_caught_across_pitchers():
+    row, r = _shift_case(park_wide=True)
+    assert row.park_wide_shift and row.note.startswith(&#x27;Likely park calibration&#x27;)
+    assert 999 in set(r[&#x27;tables&#x27;][&#x27;park_wide_games&#x27;].game_pk)
+
+
+# ---------- innings
+def _game_with_caught_stealing():
+    &quot;&quot;&quot;Inning 1: strikeout, a runner caught stealing during the next PA then a single, a flyout to end it.
+    Inning 2: a walk, then the pitcher leaves. That&#x27;s 3 outs (1.0 IP), but the results alone show 2.&quot;&quot;&quot;
+    rows = [  # at_bat_number, pitch_number, inning, outs_when_up, events
+        (1, 1, 1, 0, &#x27;strikeout&#x27;),
+        (2, 1, 1, 1, None), (2, 2, 1, 2, &#x27;single&#x27;),      # the out on the bases happens between these two pitches
+        (3, 1, 1, 2, &#x27;field_out&#x27;),
+        (10, 1, 2, 0, &#x27;walk&#x27;)]
+    df = pitches(len(rows))
+    for i, (ab, pn, inn, o, ev) in enumerate(rows):
+        df.loc[i, [&#x27;at_bat_number&#x27;, &#x27;pitch_number&#x27;, &#x27;inning&#x27;, &#x27;outs_when_up&#x27;, &#x27;events&#x27;]] = [ab, pn, inn, o, ev]
+    return df
+
+
+def test_innings_count_outs_made_on_the_bases():
+    d = prep(_game_with_caught_stealing())
+    t = A.innings_from_game_state(d)[&#x27;tables&#x27;][&#x27;totals&#x27;].iloc[0]
+    assert t.outs == 3 and t.ip == &#x27;1.0&#x27; and t.ip_naive == &#x27;0.2&#x27; and t.outs_missed_by_events == 1
+    assert t.k == 1 and t.bb == 1 and t.gs == 1
+
+
+def test_reliever_entering_in_the_first_is_not_a_starter():
+    starter = pitches(3, pitcher=1, inning=1)
+    reliever = pitches(3, pitcher=2, inning=1, start_ab=4)
+    t = A.innings_from_game_state(prep(pd.concat([starter, reliever], ignore_index=True)))[&#x27;tables&#x27;][&#x27;totals&#x27;].set_index(&#x27;pitcher&#x27;)
+    assert t.loc[1, &#x27;gs&#x27;] == 1 and t.loc[2, &#x27;gs&#x27;] == 0
+
+
+def test_official_reconciliation_flags_a_mismatch():
+    d = prep(_game_with_caught_stealing())
+    tot = A.innings_from_game_state(d)[&#x27;tables&#x27;][&#x27;totals&#x27;]
+    good = pd.DataFrame(dict(pitcher=[1], game_year=[2026], IP=[&#x27;1.0&#x27;], GS=[1], SO=[1], BB=[1]))
+    bad = good.assign(IP=[&#x27;0.2&#x27;])
+    assert A.reconcile_official(tot, good)[&#x27;rows&#x27;] == 0
+    assert A.reconcile_official(tot, bad)[&#x27;rows&#x27;] == 1
+
+
+# ---------- IDs
+def test_ids_match_and_namesakes_are_flagged():
+    d = prep(pitches(3, pitcher=681035))
+    d[&#x27;batter&#x27;] = [1, 2, 3]
+    reg = pd.DataFrame(dict(key_mlbam=[&#x27;681035&#x27;, &#x27;1&#x27;, &#x27;2&#x27;, &#x27;3&#x27;, &#x27;999&#x27;], name_first=[&#x27;Christian&#x27;, &#x27;A&#x27;, &#x27;B&#x27;, &#x27;C&#x27;, &#x27;Christian&#x27;],
+                            name_last=[&#x27;Scott&#x27;, &#x27;X&#x27;, &#x27;Y&#x27;, &#x27;Z&#x27;, &#x27;Scott&#x27;], birth_year=[&#x27;1999&#x27;] * 5))
+    r = A.check_ids(d, reg)
+    m = r[&#x27;tables&#x27;][&#x27;matches&#x27;].set_index(&#x27;role&#x27;)
+    assert m.loc[&#x27;pitcher&#x27;, &#x27;matched&#x27;] == 1 and m.loc[&#x27;batter&#x27;, &#x27;matched&#x27;] == 3
+    assert list(r[&#x27;tables&#x27;][&#x27;namesake_pitchers&#x27;].pitcher) == [681035]
+
+
+# ---------- whole run
+def test_run_never_drops_a_pitch_and_reports_add_up():
+    df = season(games=3)
+    df.loc[0, &#x27;release_speed&#x27;] = np.nan
+    d, res = A.run(df)
+    assert len(d) == len(df)
+    pr = A.pitcher_report(d, res)
+    assert pr.rows.sum() == len(df) and pr.untracked.sum() == 1
+    log = A.issue_log(res)
+    assert list(log.id[:3]) == [&#x27;LQ-01&#x27;, &#x27;LQ-02&#x27;, &#x27;LQ-03&#x27;] and set(log.status) &lt;= {&#x27;Passed&#x27;, &#x27;Resolved&#x27;, &#x27;Routed&#x27;, &#x27;Reviewed&#x27;}
+</code></pre></details><details class="file"><summary><code>tests/test_reproduces_scott.py</code><span>Runs the pipeline on Scott’s real file and requires the answers from the hand-built audit</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/tests/test_reproduces_scott.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-league/tests/test_reproduces_scott.py" download>Download</a></div><pre><code>&quot;&quot;&quot;The league pipeline must give the same answers as the hand-built Christian Scott audit.
+
+Runs only when his Savant export is present (statcast-audit/data/savant_data.csv or SCOTT_SAVANT).
+&quot;&quot;&quot;
+import os
+from pathlib import Path
+import glob
+import pandas as pd
+import pytest
+
+import audit_lib as A
+
+ROOT = Path(__file__).resolve().parents[2]
+RAW = Path(os.environ.get(&#x27;SCOTT_SAVANT&#x27;, ROOT / &#x27;statcast-audit&#x27; / &#x27;data&#x27; / &#x27;savant_data.csv&#x27;))
+REG = Path(os.environ.get(&#x27;CHADWICK_DIR&#x27;, ROOT / &#x27;statcast-audit&#x27; / &#x27;data&#x27; / &#x27;chadwick&#x27;))
+pytestmark = pytest.mark.skipif(not RAW.exists(), reason=&#x27;Scott Savant export not downloaded&#x27;)
+
+
+@pytest.fixture(scope=&#x27;module&#x27;)
+def audit():
+    reg = None
+    files = sorted(glob.glob(str(REG / &#x27;people-*.csv&#x27;)))
+    if files:
+        reg = pd.concat([pd.read_csv(f, dtype=str, usecols=[&#x27;key_mlbam&#x27;, &#x27;name_first&#x27;, &#x27;name_last&#x27;, &#x27;birth_year&#x27;]) for f in files])
+    return A.run(A.load(str(RAW)), register=reg)
+
+
+def test_tracking_and_spin(audit):
+    d, res = audit
+    assert len(d) == 2753 and res[&#x27;untracked&#x27;][&#x27;rows&#x27;] == 2
+    assert res[&#x27;spin&#x27;][&#x27;rows&#x27;] == 75                                 # 74 on May 1, 2026 plus one on May 30
+    o = res[&#x27;spin&#x27;][&#x27;tables&#x27;][&#x27;outings&#x27;]
+    assert o[o.outage].game_date.dt.strftime(&#x27;%Y-%m-%d&#x27;).tolist() == [&#x27;2026-05-01&#x27;]
+    assert sorted(res[&#x27;bad_spin&#x27;][&#x27;tables&#x27;][&#x27;pitches&#x27;].release_spin_rate.astype(int)) == [66, 70, 351]
+    assert len(res[&#x27;schema&#x27;][&#x27;tables&#x27;][&#x27;empty&#x27;]) == 8
+
+
+def test_pitch_tags(audit):
+    d, res = audit
+    f = res[&#x27;tags&#x27;][&#x27;tables&#x27;][&#x27;flags&#x27;]
+    assert sorted(zip(f.pitch_type, f.dq_tag_looks_like)) == [(&#x27;FF&#x27;, &#x27;SI&#x27;), (&#x27;SI&#x27;, &#x27;FF&#x27;), (&#x27;ST&#x27;, &#x27;CU&#x27;)]
+    rare = res[&#x27;tags&#x27;][&#x27;tables&#x27;][&#x27;rare&#x27;]
+    assert sorted(zip(rare.game_year, rare.pitch_type, rare.n)) == [(2024, &#x27;FC&#x27;, 2), (2026, &#x27;SL&#x27;, 1)]
+
+
+def test_outing_verdicts_match_the_review(audit):
+    d, res = audit
+    o = res[&#x27;shifts&#x27;][&#x27;tables&#x27;][&#x27;outings&#x27;]
+    v = dict(zip(o[o.flag].game_date.dt.strftime(&#x27;%Y-%m-%d&#x27;), o[o.flag].note.str.split(&#x27;.&#x27;).str[0]))
+    assert v == {&#x27;2024-07-08&#x27;: &#x27;Needs video&#x27;, &#x27;2026-05-01&#x27;: &#x27;Likely capture issue&#x27;, &#x27;2026-05-07&#x27;: &#x27;Legitimate&#x27;}
+
+
+def test_innings_match_the_official_lines(audit):
+    d, res = audit
+    t = res[&#x27;innings&#x27;][&#x27;tables&#x27;][&#x27;totals&#x27;].set_index(&#x27;game_year&#x27;)
+    assert (t.loc[2026, &#x27;ip&#x27;], t.loc[2026, &#x27;gs&#x27;], t.loc[2026, &#x27;k&#x27;], t.loc[2026, &#x27;bb&#x27;]) == (&#x27;110.0&#x27;, 23, 134, 47)
+    assert (t.loc[2024, &#x27;ip&#x27;], t.loc[2024, &#x27;gs&#x27;], t.loc[2024, &#x27;k&#x27;]) == (&#x27;47.1&#x27;, 9, 39)
+    assert t.loc[2026, &#x27;ip_naive&#x27;] == &#x27;108.2&#x27;
+
+
+@pytest.mark.skipif(not REG.exists(), reason=&#x27;Chadwick register not downloaded&#x27;)
+def test_ids(audit):
+    d, res = audit
+    m = res[&#x27;ids&#x27;][&#x27;tables&#x27;][&#x27;matches&#x27;].set_index(&#x27;role&#x27;)
+    assert (m.matched == m.ids).all()
+    assert res[&#x27;ids&#x27;][&#x27;tables&#x27;][&#x27;namesake_pitchers&#x27;].register_entries_with_name.tolist() == [2]
+</code></pre></details><details class="file"><summary><code>DATA_DICTIONARY.md</code><span>Every input and output column</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/DATA_DICTIONARY.md" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/statcast-league/DATA_DICTIONARY.md" download>Download</a></div><pre><code># Data dictionary: league-wide Statcast audit
+
+Units follow Statcast unless noted. Speeds are in mph, spin in rpm, movement in inches and positions in feet. \`pitcher\` is the MLBAM ID. \`game_year\` is the season.
+
+## Input
+
+A Baseball Savant pitch-level export, one row per pitch, in Savant&#x27;s own column names. The audit reads these columns:
+
+| Column | Meaning |
+|---|---|
+| \`game_pk\`, \`at_bat_number\`, \`pitch_number\` | Game ID, plate appearance number within the game and pitch number within the plate appearance. Together they identify one pitch |
+| \`game_date\`, \`game_year\`, \`game_type\` | Date, season and game type (R is regular season) |
+| \`home_team\`, \`away_team\`, \`inning\`, \`inning_topbot\` | Teams and the half-inning |
+| \`pitcher\`, \`player_name\`, \`p_throws\`, \`batter\`, \`fielder_2\` to \`fielder_9\` | Player IDs, the pitcher&#x27;s name and throwing hand |
+| \`pitch_type\`, \`description\`, \`events\` | Pitch tag, pitch result and plate appearance result |
+| \`balls\`, \`strikes\`, \`outs_when_up\` | Count and outs before the pitch |
+| \`release_speed\`, \`release_spin_rate\`, \`release_extension\`, \`release_pos_z\`, \`arm_angle\` | Release measurements |
+| \`api_break_x_arm\`, \`pfx_x\`, \`pfx_z\` | Horizontal break toward the arm side, horizontal movement from the catcher&#x27;s view and vertical movement, all in feet |
+| \`plate_x\`, \`plate_z\` | Location at the plate |
+
+## Columns the audit adds to every pitch
+
+| Column | Meaning |
+|---|---|
+| \`hb\` | Arm-side horizontal break in inches (\`api_break_x_arm\` × 12, or \`pfx_x\` with the sign set by hand when that field is missing) |
+| \`ivb\` | Induced vertical break in inches (\`pfx_z\` × 12) |
+| \`is_pitch\` | True when the row has tracking. False rows are pitch clock calls and similar |
+| \`venue\` | Park, taken from the home team code |
+| \`dq_duplicate\` | Shares a game, plate appearance and pitch number with another row |
+| \`dq_untracked\` | No speed, spin or movement |
+| \`dq_spin_missing\` | Tracked, but no spin |
+| \`dq_spin_outage_outing\` | Part of an outing where every tracked pitch lost spin |
+| \`release_spin_rate_raw\` | Spin exactly as Savant published it |
+| \`dq_spin_implausible\` | Spin under 500 rpm on a pitch that isn&#x27;t a knuckleball. \`release_spin_rate\` is blank on these rows |
+| \`dq_out_of_range\` | A tracking value outside the limits in \`config.py\` |
+| \`dq_field_gap\` | The two horizontal break fields disagree after the sign flip |
+| \`dq_sequence\` | Belongs to a plate appearance that skips a pitch number |
+| \`dq_tag_review\` | Much closer to another of the pitcher&#x27;s pitch types than to its own tag |
+| \`dq_tag_looks_like\` | The pitch type it sits closest to, when \`dq_tag_review\` is True |
+
+## Output tables
+
+### pitcher_report.csv
+
+| Column | Meaning |
+|---|---|
+| \`pitcher\`, \`game_year\`, \`player_name\` | Pitcher-season |
+| \`rows\`, \`tracked\`, \`untracked\` | All rows, rows with tracking and rows without |
+| \`no_spin\`, \`no_spin_pct\` | Tracked pitches with no spin, as a count and a percent of tracked |
+| \`implausible_spin\`, \`out_of_range\` | Rows flagged by LQ-05 and LQ-06 |
+| \`tag_flags\`, \`tag_flag_pct\` | Pitches flagged by LQ-09, as a count and a percent of tracked |
+| \`outings\`, \`shift_outings\`, \`needs_video\` | Outings with a primary fastball, outings flagged by LQ-10 and flagged outings no rule could explain |
+| \`gs\`, \`ip\`, \`ip_naive\`, \`outs_missed_by_events\` | Starts and innings from the game state, innings from results alone, and the outs that results alone miss |
+| \`k\`, \`bb\` | Strikeouts and walks |
+| \`namesake_risk\` | Shares a name with another register entry |
+| \`attention\` | Sort key. Tag flags plus implausible spin plus 5 for each outing that needs video |
+
+### park_report.csv
+
+| Column | Meaning |
+|---|---|
+| \`venue\` | Home team code |
+| \`games\`, \`outage_games\` | Games played there and games where every tracked pitch lost spin |
+| \`tracked\`, \`no_spin\`, \`no_spin_pct\` | Tracked pitches and those with no spin |
+| \`park_wide_shift_games\` | Games where most pitchers&#x27; fastballs moved the same way |
+| \`shift_outings\` | Outings flagged by LQ-10 there |
+
+### outing_monitor.csv
+
+| Column | Meaning |
+|---|---|
+| \`pitcher\`, \`player_name\`, \`game_year\`, \`game_pk\`, \`game_date\`, \`venue\` | Outing |
+| \`fastball\`, \`n\` | Primary fastball (FF or SI, whichever he threw more that season) and how many he threw in the outing |
+| \`hb\`, \`ivb\`, \`velo\`, \`relz\`, \`arm\` | Outing averages for that fastball: horizontal break, vertical break, speed, release height and arm angle |
+| \`d_hb\`, \`d_ivb\`, \`d_velo\`, \`d_relz\`, \`d_arm\` | Outing average minus season average |
+| \`other_types_hb\`, \`other_types_n\` | Average horizontal-break change of his other pitch types in the outing, and how many types had 3 or more pitches |
+| \`axis\` | Whichever of \`hb\` and \`ivb\` moved more |
+| \`other_types_moved_share\` | Share of his other pitch types that moved at least 1 inch the same way as the fastball on that axis |
+| \`flag\` | Moved at least 2 inches or 1.5 mph, on 5 or more fastballs |
+| \`park_wide_shift\` | Most pitchers in the same game moved the same way |
+| \`note\` | The verdict, from the rules in the README |
+
+### Other tables
+
+| File | Columns |
+|---|---|
+| \`issue_log.csv\` | \`id\`, \`check\`, \`found\`, \`affects\`, \`action\`, \`rows\` (rows or items involved), \`status\` (Passed, Resolved, Routed, Reviewed) |
+| \`game_spin_coverage.csv\` | \`game_pk\`, \`game_date\`, \`venue\`, \`tracked\`, \`no_spin\`, \`share\` (no-spin share), \`outage\` |
+| \`park_wide_shift_games.csv\` | \`game_pk\`, \`game_date\`, \`venue\`, \`pitchers\` (outings in that game) |
+| \`tag_flags.csv\` | Pitch ID columns, \`pitch_type\` (published tag), \`dq_tag_looks_like\`, \`release_speed\`, \`hb\`, \`ivb\`, \`inning\` |
+| \`rare_tags.csv\` | \`pitcher\`, \`game_year\`, \`pitch_type\`, \`n\` |
+| \`implausible_spin.csv\` | Pitch ID columns, \`pitch_type\`, \`release_speed\`, \`release_spin_rate\` as published |
+| \`innings_game_state.csv\` | \`pitcher\`, \`game_year\`, \`games\`, \`outs\`, \`outs_naive\`, \`pa\`, \`gs\`, \`k\`, \`bb\`, \`ip\`, \`ip_naive\`, \`outs_missed_by_events\` |
+| \`official_comparison.csv\` | The innings table plus \`IP\`, \`GS\`, \`SO\`, \`BB\` from the official file, \`outs_official\` and \`matched\` |
+| \`namesake_pitchers.csv\` | \`pitcher\`, \`name\`, \`register_entries_with_name\` |
+| \`summary.json\` | Row, pitcher and game counts, run time and every check&#x27;s result |
+</code></pre></details><h3>Run it</h3><p>The easy way is the <a href="https://colab.research.google.com/github/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/statcast_league_audit.ipynb" target="_blank" rel="noopener">Colab notebook</a>. From a terminal:</p><pre><code>cd code
+pip install -r requirements.txt -r statcast-league/requirements-fetch.txt
+cd statcast-league
+python fetch_season.py --season 2026
+git clone --depth 1 https://github.com/chadwickbureau/register ../register
+python run_audit.py --input "data/statcast_2026/*.csv.gz" --register ../register/data --out output/2026
+python -m pytest tests</code></pre><p class="note">I designed the checks, set the thresholds and verified the results against my hand-built audit. I used AI coding tools to write the scripts.</p>`}
 ]}
 ];
 
-const META={"mtl-study": {"kind": "Expansion study", "meta": "20 pages · PDF · Excel model", "xlsx": "files/Montreal_MLB_Expansion_Model.xlsx", "code": "code-montreal", "blurb": "The case for MLB’s return to Montreal, from the Expos record, today’s market and a ten-season financial model.", "pdf": "files/Montreal_Expansion_Study.pdf", "img": "img/mtl-study.jpg"}, "salary-floor": {"kind": "Research paper", "meta": "166 pages · PDF", "exec": "files/High_Salary_Floor_Executive_Summary.pdf", "code": "code-floor", "blurb": "Twenty years of MLB team data and a case for a funded minimum payroll instead of a hard cap.", "pdf": "files/High_Salary_Floor_No_Salary_Cap_Full_Paper.pdf", "img": "img/salary-floor.jpg"}, "floor-models": {"kind": "Interactive model", "meta": "Python · SQL · live calculator", "code": "code-floor", "preview": "scatter", "art": "Salary floor models", "blurb": "A floor calculator plus the payroll and wins model and the title-team retention model behind the paper."}, "scott-dq": {"kind": "Data quality audit", "meta": "Python · SQL · Statcast", "code": "code-statcast", "preview": "movement", "art": "Christian Scott, 2024 and 2026", "blurb": "Seventeen checks on 2,753 Statcast pitches, matched to his official line, then a case for a 2027 breakout."}, "compliance-tool": {"kind": "Tool in progress", "meta": "Rules engine · AI assistant", "art": "Roster compliance", "blurb": "A CBA rules layer that tracks service time, option years, Rule 5 eligibility and CBT payroll."}, "nym-report": {"kind": "Club report · Mets", "meta": "10 pages · PDF", "blurb": "One of seven ranked Rule 5 prospects protected and $734 million committed in the week before the lockout.", "pdf": "files/Mets_Roster_and_Payroll_Report.pdf", "img": "img/nym-report.jpg"}, "nyy-report": {"kind": "Club report · Yankees", "meta": "10 pages · PDF", "blurb": "An unranked outfielder protected over ranked prospects and two relievers with no options left.", "pdf": "files/Yankees_Roster_and_Payroll_Report.pdf", "img": "img/nyy-report.jpg"}, "bos-report": {"kind": "Club report · Red Sox", "meta": "10 pages · PDF", "blurb": "No ranked prospects protected and a roster crunch from seven players coming back from the injured list.", "pdf": "files/Red_Sox_Roster_and_Payroll_Report.pdf", "img": "img/bos-report.jpg"}, "phi-report": {"kind": "Club report · Phillies", "meta": "10 pages · PDF", "blurb": "Only Bryan Rincon protected and three one-year deals that bridge 2027 without adding to 2028.", "pdf": "files/Phillies_Roster_and_Payroll_Report.pdf", "img": "img/phi-report.jpg"}, "tor-report": {"kind": "Club report · Blue Jays", "meta": "10 pages · PDF", "blurb": "A full 40-man roster at the deadline and three free agents signed with $26 million in bonuses.", "pdf": "files/Blue_Jays_Roster_and_Payroll_Report.pdf", "img": "img/tor-report.jpg"}, "imm-explainer": {"kind": "Explainer", "meta": "12 pages · PDF", "blurb": "How clubs get international players, coaches and staff authorized to work in the United States.", "pdf": "files/Athlete_Immigration_Explainer.pdf", "img": "img/imm-explainer.jpg"}, "arb-brief": {"kind": "Mock arbitration brief", "meta": "11 pages · PDF", "blurb": "The club side of Francisco Alvarez’s 2027 salary case, argued at $3.9 million.", "pdf": "files/Mock_Arbitration_Brief_Francisco_Alvarez.pdf", "img": "img/arb-brief.jpg"}, "cba-cheat": {"kind": "Cheat sheet", "meta": "1 page · PDF", "blurb": "The roster and payroll rules a front office uses every day, sourced on one page.", "pdf": "files/CBA_Roster_and_Payroll_Rules_Cheat_Sheet.pdf", "img": "img/cba-cheat.jpg"}, "ce-lw1": {"kind": "Lockout Watch #1", "meta": "9 pages · PDF", "blurb": "What owners proposed, why players object and what could happen once the agreement expired.", "pdf": "files/Clause_and_Effect_Lockout_Watch_1.pdf", "img": "img/ce-lw1.jpg"}, "ce-cba": {"kind": "The Rulebook", "meta": "10 pages · PDF", "blurb": "A beginner’s guide to the collective bargaining agreement and the competitive balance tax.", "pdf": "files/Clause_and_Effect_Rulebook_CBA_and_CBT.pdf", "img": "img/ce-cba.jpg"}, "ce-r5": {"kind": "The Rulebook", "meta": "6 pages · PDF", "blurb": "The 40-man roster, Rule 5 eligibility and the November 17 deadline to protect prospects.", "pdf": "files/Clause_and_Effect_Rulebook_Rule_5_Deadline.pdf", "img": "img/ce-r5.jpg"}, "ce-lw2": {"kind": "Lockout Watch #2", "meta": "6 pages · PDF", "blurb": "What Congress can and cannot do about a lockout, from hearings to the antitrust exemption.", "pdf": "files/Clause_and_Effect_Lockout_Watch_2.pdf", "img": "img/ce-lw2.jpg"}, "petitions": {"kind": "Legal work", "meta": "Vasilescu Law Firm", "art": "Petitions and evidence", "blurb": "Building the written record for athlete and extraordinary-ability petitions to USCIS."}, "rsn": {"kind": "Presentation · 2023", "meta": "Spring Symposium", "art": "Regional sports networks", "blurb": "Regional sports network instability, media rights and revenue sharing heading into the next CBA."}, "moot": {"kind": "Honor", "meta": "St. John's University", "art": "Moot Cup", "blurb": "Finalist arguing First Amendment and privacy issues around officials’ use of social media."}, "senate": {"kind": "Leadership", "meta": "2023 to 2024", "art": "Student Senate", "blurb": "Wrote and passed student senate legislation and organized voter drives, debates and forums."}, "fashion": {"kind": "Presentation · 2022", "meta": "Spring Symposium", "art": "Fashion law", "blurb": "Copyright and trademark protection in the fashion industry."}, "code-floor": {"kind": "Code", "meta": "2 scripts · 2 data files", "art": "models.py", "github": "code/salary-floor", "blurb": "The Python and SQL that rebuild every number on the salary floor models card from source files."}, "code-montreal": {"kind": "Code", "meta": "11 scripts · SQL · Excel builder", "art": "expos_analysis.py", "github": "code/montreal-study", "blurb": "The Python and SQL behind the Montreal study, from loading the Lahman database to building the Excel model."}, "code-statcast": {"kind": "Code", "meta": "4 scripts", "art": "1_dq_checks.py", "github": "code/statcast-audit", "blurb": "Four scripts that validate, reconcile, query and analyze a pitcher’s Statcast file."}};
-const SECTIONS=[["grid-research", ["mtl-study", "salary-floor", "floor-models", "scott-dq", "compliance-tool"]], ["grid-reports", ["nym-report", "nyy-report", "bos-report", "phi-report", "tor-report"]], ["grid-practice", ["imm-explainer", "arb-brief", "cba-cheat"]], ["grid-news", ["ce-lw1", "ce-cba", "ce-r5", "ce-lw2"]], ["grid-code", ["code-montreal", "code-floor", "code-statcast"]], ["grid-exp", ["petitions", "rsn", "moot", "senate", "fashion"]]];
+const META={"mtl-study": {"kind": "Expansion study", "meta": "20 pages · PDF · Excel model", "xlsx": "files/Montreal_MLB_Expansion_Model.xlsx", "code": "code-montreal", "blurb": "The case for MLB’s return to Montreal, from the Expos record, today’s market and a ten-season financial model.", "pdf": "files/Montreal_Expansion_Study.pdf", "img": "img/mtl-study.jpg"}, "salary-floor": {"kind": "Research paper", "meta": "166 pages · PDF", "exec": "files/High_Salary_Floor_Executive_Summary.pdf", "code": "code-floor", "blurb": "Twenty years of MLB team data and a case for a funded minimum payroll instead of a hard cap.", "pdf": "files/High_Salary_Floor_No_Salary_Cap_Full_Paper.pdf", "img": "img/salary-floor.jpg"}, "floor-models": {"kind": "Interactive model", "meta": "Python · SQL · live calculator", "code": "code-floor", "preview": "scatter", "art": "Salary floor models", "blurb": "A floor calculator plus the payroll and wins model and the title-team retention model behind the paper."}, "scott-dq": {"kind": "Data quality audit", "meta": "Python · SQL · Statcast", "code": "code-statcast", "preview": "movement", "art": "Christian Scott, 2024 and 2026", "blurb": "Seventeen checks on 2,753 Statcast pitches, matched to his official line, then a case for a 2027 breakout."}, "league-audit": {"kind": "Signature project", "meta": "Python · pytest · Google Colab", "code": "code-league", "colab": "https://colab.research.google.com/github/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/statcast_league_audit.ipynb", "github": "code/statcast-league", "art": "Every pitcher, every park", "blurb": "The Scott audit rebuilt to run on a full season, with 13 checks, a verdict on every flagged outing and 27 tests."}, "compliance-tool": {"kind": "Tool in progress", "meta": "Rules engine · AI assistant", "art": "Roster compliance", "blurb": "A CBA rules layer that tracks service time, option years, Rule 5 eligibility and CBT payroll."}, "nym-report": {"kind": "Club report · Mets", "meta": "10 pages · PDF", "blurb": "One of seven ranked Rule 5 prospects protected and $734 million committed in the week before the lockout.", "pdf": "files/Mets_Roster_and_Payroll_Report.pdf", "img": "img/nym-report.jpg"}, "nyy-report": {"kind": "Club report · Yankees", "meta": "10 pages · PDF", "blurb": "An unranked outfielder protected over ranked prospects and two relievers with no options left.", "pdf": "files/Yankees_Roster_and_Payroll_Report.pdf", "img": "img/nyy-report.jpg"}, "bos-report": {"kind": "Club report · Red Sox", "meta": "10 pages · PDF", "blurb": "No ranked prospects protected and a roster crunch from seven players coming back from the injured list.", "pdf": "files/Red_Sox_Roster_and_Payroll_Report.pdf", "img": "img/bos-report.jpg"}, "phi-report": {"kind": "Club report · Phillies", "meta": "10 pages · PDF", "blurb": "Only Bryan Rincon protected and three one-year deals that bridge 2027 without adding to 2028.", "pdf": "files/Phillies_Roster_and_Payroll_Report.pdf", "img": "img/phi-report.jpg"}, "tor-report": {"kind": "Club report · Blue Jays", "meta": "10 pages · PDF", "blurb": "A full 40-man roster at the deadline and three free agents signed with $26 million in bonuses.", "pdf": "files/Blue_Jays_Roster_and_Payroll_Report.pdf", "img": "img/tor-report.jpg"}, "imm-explainer": {"kind": "Explainer", "meta": "12 pages · PDF", "blurb": "How clubs get international players, coaches and staff authorized to work in the United States.", "pdf": "files/Athlete_Immigration_Explainer.pdf", "img": "img/imm-explainer.jpg"}, "arb-brief": {"kind": "Mock arbitration brief", "meta": "11 pages · PDF", "blurb": "The club side of Francisco Alvarez’s 2027 salary case, argued at $3.9 million.", "pdf": "files/Mock_Arbitration_Brief_Francisco_Alvarez.pdf", "img": "img/arb-brief.jpg"}, "cba-cheat": {"kind": "Cheat sheet", "meta": "1 page · PDF", "blurb": "The roster and payroll rules a front office uses every day, sourced on one page.", "pdf": "files/CBA_Roster_and_Payroll_Rules_Cheat_Sheet.pdf", "img": "img/cba-cheat.jpg"}, "ce-lw1": {"kind": "Lockout Watch #1", "meta": "9 pages · PDF", "blurb": "What owners proposed, why players object and what could happen once the agreement expired.", "pdf": "files/Clause_and_Effect_Lockout_Watch_1.pdf", "img": "img/ce-lw1.jpg"}, "ce-cba": {"kind": "The Rulebook", "meta": "10 pages · PDF", "blurb": "A beginner’s guide to the collective bargaining agreement and the competitive balance tax.", "pdf": "files/Clause_and_Effect_Rulebook_CBA_and_CBT.pdf", "img": "img/ce-cba.jpg"}, "ce-r5": {"kind": "The Rulebook", "meta": "6 pages · PDF", "blurb": "The 40-man roster, Rule 5 eligibility and the November 17 deadline to protect prospects.", "pdf": "files/Clause_and_Effect_Rulebook_Rule_5_Deadline.pdf", "img": "img/ce-r5.jpg"}, "ce-lw2": {"kind": "Lockout Watch #2", "meta": "6 pages · PDF", "blurb": "What Congress can and cannot do about a lockout, from hearings to the antitrust exemption.", "pdf": "files/Clause_and_Effect_Lockout_Watch_2.pdf", "img": "img/ce-lw2.jpg"}, "petitions": {"kind": "Legal work", "meta": "Vasilescu Law Firm", "art": "Petitions and evidence", "blurb": "Building the written record for athlete and extraordinary-ability petitions to USCIS."}, "rsn": {"kind": "Presentation · 2023", "meta": "Spring Symposium", "art": "Regional sports networks", "blurb": "Regional sports network instability, media rights and revenue sharing heading into the next CBA."}, "moot": {"kind": "Honor", "meta": "St. John's University", "art": "Moot Cup", "blurb": "Finalist arguing First Amendment and privacy issues around officials’ use of social media."}, "senate": {"kind": "Leadership", "meta": "2023 to 2024", "art": "Student Senate", "blurb": "Wrote and passed student senate legislation and organized voter drives, debates and forums."}, "fashion": {"kind": "Presentation · 2022", "meta": "Spring Symposium", "art": "Fashion law", "blurb": "Copyright and trademark protection in the fashion industry."}, "code-floor": {"kind": "Code", "meta": "2 scripts · 6 tests · SQLite", "art": "models.py", "github": "code/salary-floor", "blurb": "The Python and SQL that rebuild every number on the salary floor models card from source files."}, "code-montreal": {"kind": "Code", "meta": "11 scripts · SQL · 10 tests", "art": "expos_analysis.py", "github": "code/montreal-study", "blurb": "The Python and SQL behind the Montreal study, from loading the Lahman database to building the Excel model."}, "code-statcast": {"kind": "Code", "meta": "4 scripts · 5 tests", "art": "1_dq_checks.py", "github": "code/statcast-audit", "blurb": "Four scripts that validate, reconcile, query and analyze a pitcher’s Statcast file."}, "code-league": {"kind": "Code", "meta": "4 scripts · 27 tests · notebook", "colab": "https://colab.research.google.com/github/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/statcast_league_audit.ipynb", "art": "audit_lib.py", "github": "code/statcast-league", "blurb": "The check library, runner, downloader and Colab notebook behind the league-wide audit."}};
+const SECTIONS=[["grid-research", ["league-audit", "scott-dq", "mtl-study", "salary-floor", "floor-models", "compliance-tool"]], ["grid-reports", ["nym-report", "nyy-report", "bos-report", "phi-report", "tor-report"]], ["grid-practice", ["imm-explainer", "arb-brief", "cba-cheat"]], ["grid-news", ["ce-lw1", "ce-cba", "ce-r5", "ce-lw2"]], ["grid-code", ["code-league", "code-statcast", "code-montreal", "code-floor"]], ["grid-exp", ["petitions", "rsn", "moot", "senate", "fashion"]]];
 const all={};groups.forEach(g=>g.items.forEach(p=>all[p.id]=p));
 
 /* small previews drawn from the real data for the two interactive cards */
@@ -2429,12 +3960,35 @@ const card=id=>{const p=all[id],m=META[id]||{};if(!p)return'';
  return `<a class="card" href="#${id}">${media}<div class="cbody"><span class="kind">${m.kind}</span><span class="ct">${p.t}</span><span class="cb">${m.blurb}</span><div class="cmeta"><span>${m.meta}</span><span class="go">${m.pdf?'Details and PDF':'Open'} →</span></div></div></a>`};
 SECTIONS.forEach(([el,ids])=>{const n=document.getElementById(el);if(n)n.innerHTML=ids.map(card).join('')});
 
+/* featured projects */
+const thumbs=ids=>`<div class="media stack">${ids.map(i=>`<img src="${META[i].img}" alt="" loading="lazy" width="480" height="621">`).join('')}</div>`;
+const FEAT=[
+ {kind:'Rules and compliance',t:'Roster and transaction compliance',href:'#cba-cheat',
+  head:()=>`<div class="media art">${icons.gavel||''}<b>Service time, options, Rule 5 and the tax</b></div>`,
+  p:'The rules that decide what a club can do with a player, applied the way a front office applies them. I work through service time, option years and Rule 5 eligibility. I also cover the 40-man roster and the competitive balance tax, then test the rules on real roster decisions.',
+  li:['A one-page sheet of the roster and payroll rules a front office uses every day, each with its source','Rule 5, 40-man and option decisions worked through for five clubs','A rules engine for service time, options and tax payroll, now in progress'],
+  links:[['CBA cheat sheet','#cba-cheat',1],['Club reports','#reports'],['Compliance tool','#compliance-tool'],['Athlete visas','#imm-explainer']]},
+ {sig:1,kind:'Signature project · Data quality',t:'Statcast data quality audit',href:'#league-audit',
+  head:()=>`<div class="media art">${PREV.movement()}<span class="badge">Signature project</span><b>Every pitch, every park</b></div>`,
+  p:'I audited every pitch Christian Scott threw in 2024 and 2026. Then I rebuilt the checks as a tested pipeline that audits every pitcher in a season.',
+  li:['Found a start at Angel Stadium where the park recorded no spin on any of his 74 pitches','Retagged four pitches and matched his line of 110.0 innings, 134 strikeouts and 47 walks','The league version tells park-wide tracking shifts apart from real changes in a pitcher'],
+  links:[['League pipeline','#league-audit',1],['Scott audit','#scott-dq'],['Code and tests','#code-league']]},
+ {kind:'Club reports',t:'Club roster and payroll reports',href:'#reports',
+  head:()=>thumbs(['nym-report','phi-report','tor-report']),
+  p:'Ten-page reports on five clubs from December 2026. Each covers the club’s Rule 5 decisions, 40-man roster and option years, then prices the payroll under the old tax rules and the owners’ proposed cap.',
+  li:['Mets: one of seven ranked Rule 5 prospects protected','Phillies: only Bryan Rincon protected, with three one-year deals that bridge 2027','Blue Jays: a full 40-man roster at the deadline'],
+  links:[['Mets','#nym-report',1],['Yankees','#nyy-report'],['Red Sox','#bos-report'],['Phillies','#phi-report'],['Blue Jays','#tor-report']]}
+];
+const fe=document.getElementById('feat');
+if(fe)fe.innerHTML=FEAT.map(f=>`<article class="fcard${f.sig?' sig':''}"><a class="fhead" href="${f.href}" tabindex="-1" aria-hidden="true">${f.head()}</a><div class="fbody"><span class="kind">${f.kind}</span><h3><a href="${f.href}">${f.t}</a></h3><p>${f.p}</p><ul>${f.li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="flinks">${f.links.map(([l,h,m])=>`<a class="chip${m?' main':''}" href="${h}">${l}</a>`).join('')}</div></div></article>`).join('');
+
 const dlg=document.getElementById('dlg'),body=document.getElementById('dlgBody');
 const open=id=>{const p=all[id];if(!p)return;const m=META[id]||{};let a='';
  if(m.pdf)a+=`<a class="btn solid" href="${m.pdf}" target="_blank" rel="noopener">Read the PDF ↗</a><a class="btn line" href="${m.pdf}" download>Download</a>`;
  if(m.xlsx)a+=`<a class="btn line" href="${m.xlsx}" download>Excel model</a>`;
  if(m.exec)a+=`<a class="btn line" href="${m.exec}" target="_blank" rel="noopener">Executive summary ↗</a>`;
  if(m.code)a+=`<a class="btn line" href="#${m.code}">See the code</a>`;
+ if(m.colab)a+=`<a class="btn line" href="${m.colab}" target="_blank" rel="noopener">Open in Colab ↗</a>`;
  if(m.github)a+=`<a class="btn line" href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/tree/main/${m.github}" target="_blank" rel="noopener">Folder on GitHub ↗</a>`;
  body.innerHTML=`<header class="dhead"><button class="close" type="button" aria-label="Close">×</button><span class="kind">${m.kind||''}</span><h2 id="dlgTitle" tabindex="-1">${p.t}</h2><p class="s">${p.s}</p>${a?`<div class="dactions">${a}</div>`:''}</header><div class="dbody">${p.d}</div>`;
  if(p.init)p.init(body);
