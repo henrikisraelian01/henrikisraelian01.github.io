@@ -202,6 +202,10 @@ dialog[open]{animation:pop .22s ease-out}
 .figs b{display:block;font-size:26px;line-height:1.15;letter-spacing:-.02em}
 .figs span{font-size:14.5px;color:var(--mute)}
 .note{font-size:14px;color:var(--mute)}
+.dbody .rec{margin:18px 0;padding:14px 18px;border-left:4px solid var(--red);background:var(--surface-2);border-radius:0 12px 12px 0;font-size:16.5px}
+.dbody .rec b{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+.dbody table.kv td:first-child{color:var(--mute);width:52%}
+.dbody table.kv td:last-child{font-weight:600}
 .dbody img{display:block;width:100%;height:auto;margin-top:14px;border:1px solid var(--line);border-radius:8px;background:#fff}
 details.file{margin:10px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
 details.file summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 14px;cursor:pointer;list-style:none}
@@ -254,6 +258,7 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <li><a href="#featured">Featured</a></li>
 <li><a href="#research">Research</a></li>
 <li><a href="#reports">Reports</a></li>
+<li><a href="#memos">Memos</a></li>
 <li><a href="#writing">Writing</a></li>
 <li><a href="#process">How I work</a></li>
 <li><a href="#code">Code</a></li>
@@ -308,6 +313,10 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <div class="sec-head"><p class="kicker">Club reports</p><h2>Roster and payroll reports</h2><p>Ten-page reports from December 2026 on each club’s Rule 5 decisions, 40-man roster and options. Each one also prices the payroll under the old tax rules and the owners’ proposed cap.</p></div>
 <div class="grid" id="grid-reports"></div>
 </section>
+<section id="memos">
+<div class="sec-head"><p class="kicker">Decision memos</p><h2>Front-office decision memos</h2><p>Two-page memos from December 2026, one per club, each answering a single question with a recommendation. They use the <a href="#arb-db">arbitration database</a> and the <a href="#payroll-dash">payroll dashboard</a>, and every figure is cited.</p></div>
+<div class="grid" id="grid-memos"></div>
+</section>
 <section id="writing">
 <div class="sec-head"><p class="kicker">Writing</p><h2>Rules, briefs and the newsletter</h2><p>Practice pieces that draw on my legal work, plus the four posts from my Substack, Clause &amp; Effect.</p></div>
 <div class="sub">Practice pieces</div>
@@ -326,7 +335,7 @@ details.file pre{max-height:520px;margin:0;border:0;border-top:1px solid var(--l
 <li><strong>Check every number against its source</strong><span>Results have to match published figures before I trust them. When counting outs from plate appearances gave Scott 108.2 innings instead of his official 110.0, I traced the gap to outs made on the bases and fixed the count.</span></li>
 <li><strong>Test my assumptions with simulations</strong><span>When a result depends on choices I made, I run Monte Carlo simulations to see how much it moves. In the Montreal study I scored six markets under 100,000 random weightings. Montreal ranked first in 46 percent of them and in the top two in 68 percent.</span></li>
 <li><strong>Rerun from a clean copy</strong><span>Each project runs again from scratch in an empty folder with pinned package versions. That catches any step that depends on a file I forgot to include.</span></li>
-<li><strong>Lock the results with tests</strong><span>Automated tests pin every published number. There are 48 of them across the four code projects, and a change that moves a figure on this site makes one fail.</span></li>
+<li><strong>Lock the results with tests</strong><span>Automated tests pin every published number. There are 82 of them across the six code projects, and a change that moves a figure on this site makes one fail.</span></li>
 </ol>
 <div class="two ai">
 <div class="panel"><h3>What AI tools do</h3><ul>
@@ -756,6 +765,1385 @@ d:`<p>As Senior Student Senator and Chair of the Government Affairs Committee, I
 d:`<p>Independent research presented at the St. John's Spring Symposium on copyright and trademark protection in the fashion industry.</p>`}
 ]},
 {name:'Code',items:[
+{id:'code-arb',t:'Arbitration Database: Python and SQL',s:'Five scripts, a SQLite database and 17 tests',icon:'bars',
+d:`<p>The code behind the <a href="#arb-db">Arbitration Comparables Database</a>. It builds season lines from Retrosheet play-by-play, matches every case to a player, finds comparables under the CBA’s rules and backtests them. The database and season lines ship with the code, so the finder and tests run without a download.</p><h3>Files</h3><details class="file"><summary><code>build_season_stats.py</code><span>Season lines for every major leaguer from 2013 to 2026, with holds rebuilt from the game state</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/arbitration/build_season_stats.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/arbitration/build_season_stats.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Season lines for every major leaguer, built from Retrosheet play-by-play.
+
+Retrosheet published the 2026 event files on Dec. 13, 2026. The Chadwick Bureau
+mirrors every season at https://github.com/chadwickbureau/retrosheet (seasons/).
+One source for every year keeps the platform and career lines consistent, and
+it is the only free source with 2026 lines and with the game state needed for holds.
+
+Usage: python build_season_stats.py 2013 2026   (first and last season)
+
+Retrosheet does not record holds, so they are rebuilt here from the game state.
+A reliever earns a hold when he enters with a lead in a save situation (Rule 9.19(c)),
+records at least one out, never gives up the lead while he pitches and does
+not finish the game, earn the save or earn the win. Two stricter readings can
+be switched on for comparison. HOLDS_STRICT_RUNNERS=1 also takes the hold away
+when runners he left on base later score the tying run. HOLDS_INNING_RULE=1
+requires a full inning for the three-run-lead case. Both matched Fox Sports&#x27;
+2026 leaders less closely than the default, so the default is used.
+The totals are checked against published leaders in tests/.
+
+The information used here was obtained free of charge from and is copyrighted
+by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
+&quot;&quot;&quot;
+import glob
+import os
+import subprocess
+import sys
+
+import pandas as pd
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+RETRO = os.environ.get(&#x27;RETROSHEET&#x27;, os.path.join(HERE, &#x27;data&#x27;, &#x27;retrosheet&#x27;))
+CW = os.environ.get(&#x27;CHADWICK_BIN&#x27;, &#x27;&#x27;)          # folder holding cwdaily, cwevent, cwgame
+OUT = os.path.join(HERE, &#x27;data&#x27;)
+
+
+def cw(tool):
+    return os.path.join(CW, tool) if CW else tool
+
+
+def run(tool, args, season):
+    folder = os.path.join(RETRO, &#x27;seasons&#x27;, str(season))
+    files = sorted(glob.glob(os.path.join(folder, f&#x27;{season}*.EVA&#x27;)) + glob.glob(os.path.join(folder, f&#x27;{season}*.EVN&#x27;)))
+    if len(files) != 30:
+        sys.exit(f&#x27;expected 30 regular-season event files in {folder}, found {len(files)}&#x27;)
+    res = subprocess.run([cw(tool), &#x27;-y&#x27;, str(season), &#x27;-n&#x27;] + args + [os.path.basename(f) for f in files],
+                         cwd=folder, capture_output=True, text=True, check=True)
+    from io import StringIO
+    return pd.read_csv(StringIO(res.stdout), low_memory=False)
+
+
+def daily(season):
+    d = run(&#x27;cwdaily&#x27;, [], season)
+    d.columns = [c.strip().upper() for c in d.columns]
+    return d
+
+
+def games(season):
+    g = run(&#x27;cwgame&#x27;, [], season)
+    g.columns = [c.strip().upper() for c in g.columns]
+    return g
+
+
+STRICT_RUNNERS = os.environ.get(&#x27;HOLDS_STRICT_RUNNERS&#x27;) == &#x27;1&#x27;
+OFFICIAL_INNING_RULE = os.environ.get(&#x27;HOLDS_INNING_RULE&#x27;) == &#x27;1&#x27;
+
+
+def holds(games_df, season):
+    &quot;&quot;&quot;Rebuild holds from the play-by-play game state.&quot;&quot;&quot;
+    ev = run(&#x27;cwevent&#x27;, [&#x27;-f&#x27;, &#x27;0,2,3,4,14,26,27,28,40,58,59,60,61,75,76,77,79&#x27;, &#x27;-x&#x27;, &#x27;2,6,7,45&#x27;], season)
+    ev.columns = [&#x27;game&#x27;, &#x27;inning&#x27;, &#x27;bat_home&#x27;, &#x27;outs&#x27;, &#x27;pitcher&#x27;, &#x27;r1&#x27;, &#x27;r2&#x27;, &#x27;r3&#x27;, &#x27;outs_on_play&#x27;,
+                  &#x27;bdest&#x27;, &#x27;d1&#x27;, &#x27;d2&#x27;, &#x27;d3&#x27;, &#x27;rp1&#x27;, &#x27;rp2&#x27;, &#x27;rp3&#x27;, &#x27;end_game&#x27;,
+                  &#x27;fld_team&#x27;, &#x27;off_score&#x27;, &#x27;def_score&#x27;, &#x27;runs_on_play&#x27;]
+    ev[&#x27;runners&#x27;] = ev[[&#x27;r1&#x27;, &#x27;r2&#x27;, &#x27;r3&#x27;]].notna().sum(axis=1)
+    ev[&#x27;lead_before&#x27;] = ev[&#x27;def_score&#x27;] - ev[&#x27;off_score&#x27;]          # fielding team&#x27;s lead before the play
+    ev[&#x27;lead_after&#x27;] = ev[&#x27;lead_before&#x27;] - ev[&#x27;runs_on_play&#x27;]
+
+    g = games_df.set_index(&#x27;GAME_ID&#x27;)
+    win = g[&#x27;WIN_PIT_ID&#x27;].to_dict()
+    sv = g[&#x27;SAVE_PIT_ID&#x27;].to_dict()
+
+    out = []
+    for (game, team), grp in ev.groupby([&#x27;game&#x27;, &#x27;fld_team&#x27;], sort=False):
+        order = list(dict.fromkeys(grp[&#x27;pitcher&#x27;]))                  # pitchers in order of appearance
+        last = order[-1]
+        # pitchers charged with a run that cost the lead after they left
+        lost_on_their_runners = set()
+        for r in grp[grp[&#x27;lead_after&#x27;] &lt; 1].itertuples():
+            for dest, resp in ((r.d1, r.rp1), (r.d2, r.rp2), (r.d3, r.rp3)):
+                if dest &gt;= 4 and isinstance(resp, str) and resp != r.pitcher:
+                    lost_on_their_runners.add(resp)
+        for i, p in enumerate(order):
+            if i == 0:
+                continue                                            # starters cannot earn holds
+            stint = grp[grp[&#x27;pitcher&#x27;] == p]
+            first = stint.iloc[0]
+            lead = first[&#x27;lead_before&#x27;]
+            if lead &lt; 1:
+                continue
+            outs = stint[&#x27;outs_on_play&#x27;].sum()
+            if outs &lt; 1:
+                continue
+            # Rule 9.19(c): the tying run on base, at bat or on deck; a lead of three runs
+            # or fewer with at least one inning pitched; or three innings pitched
+            tying_run_near = lead &lt;= first[&#x27;runners&#x27;] + 2
+            inning_rule = outs &gt;= 3 if OFFICIAL_INNING_RULE else True
+            if not (tying_run_near or (lead &lt;= 3 and inning_rule) or outs &gt;= 9):
+                continue
+            if (stint[&#x27;lead_after&#x27;] &lt; 1).any():                     # lost the lead while pitching
+                continue
+            if STRICT_RUNNERS and p in lost_on_their_runners:       # runners he left scored to lose it
+                continue
+            if p == last or p == sv.get(game) or p == win.get(game):
+                continue
+            out.append((p, team, game))
+    h = pd.DataFrame(out, columns=[&#x27;player&#x27;, &#x27;team&#x27;, &#x27;game&#x27;])
+    return h.groupby([&#x27;player&#x27;, &#x27;team&#x27;]).size().rename(&#x27;P_HLD&#x27;).reset_index()
+
+
+BAT = [&#x27;B_G&#x27;, &#x27;B_PA&#x27;, &#x27;B_AB&#x27;, &#x27;B_R&#x27;, &#x27;B_H&#x27;, &#x27;B_2B&#x27;, &#x27;B_3B&#x27;, &#x27;B_HR&#x27;, &#x27;B_RBI&#x27;, &#x27;B_BB&#x27;, &#x27;B_IBB&#x27;, &#x27;B_SO&#x27;, &#x27;B_HP&#x27;,
+       &#x27;B_SH&#x27;, &#x27;B_SF&#x27;, &#x27;B_SB&#x27;, &#x27;B_CS&#x27;, &#x27;B_GDP&#x27;]
+PIT = [&#x27;P_G&#x27;, &#x27;P_GS&#x27;, &#x27;P_CG&#x27;, &#x27;P_SHO&#x27;, &#x27;P_GF&#x27;, &#x27;P_W&#x27;, &#x27;P_L&#x27;, &#x27;P_SV&#x27;, &#x27;P_OUT&#x27;, &#x27;P_TBF&#x27;, &#x27;P_R&#x27;, &#x27;P_ER&#x27;, &#x27;P_H&#x27;,
+       &#x27;P_HR&#x27;, &#x27;P_BB&#x27;, &#x27;P_IBB&#x27;, &#x27;P_SO&#x27;, &#x27;P_HP&#x27;, &#x27;P_WP&#x27;]
+FLD_G = [&#x27;F_P_G&#x27;, &#x27;F_C_G&#x27;, &#x27;F_1B_G&#x27;, &#x27;F_2B_G&#x27;, &#x27;F_3B_G&#x27;, &#x27;F_SS_G&#x27;, &#x27;F_LF_G&#x27;, &#x27;F_CF_G&#x27;, &#x27;F_RF_G&#x27;, &#x27;B_G_DH&#x27;]
+
+
+def season_lines(season):
+    d = daily(season)
+    g = games(season)
+    h = holds(g, season)
+    keep = [&#x27;PLAYER_ID&#x27;, &#x27;TEAM_ID&#x27;] + BAT + PIT + FLD_G
+    by_team = d[keep].groupby([&#x27;PLAYER_ID&#x27;, &#x27;TEAM_ID&#x27;], as_index=False).sum()
+    by_team = by_team.merge(h.rename(columns={&#x27;player&#x27;: &#x27;PLAYER_ID&#x27;, &#x27;team&#x27;: &#x27;TEAM_ID&#x27;}),
+                            on=[&#x27;PLAYER_ID&#x27;, &#x27;TEAM_ID&#x27;], how=&#x27;left&#x27;).fillna({&#x27;P_HLD&#x27;: 0})
+    by_team[&#x27;P_HLD&#x27;] = by_team[&#x27;P_HLD&#x27;].astype(int)
+    season_df = by_team.drop(columns=&#x27;TEAM_ID&#x27;).groupby(&#x27;PLAYER_ID&#x27;, as_index=False).sum()
+    teams = by_team.groupby(&#x27;PLAYER_ID&#x27;)[&#x27;TEAM_ID&#x27;].agg(lambda s: &#x27;/&#x27;.join(s)).rename(&#x27;TEAMS&#x27;)
+    season_df = season_df.merge(teams, on=&#x27;PLAYER_ID&#x27;)
+    season_df.insert(1, &#x27;SEASON&#x27;, season)
+    by_team.insert(2, &#x27;SEASON&#x27;, season)
+    return season_df, by_team
+
+
+def main():
+    first, last = (int(a) for a in sys.argv[1:3]) if len(sys.argv) &gt;= 3 else (2026, 2026)
+    os.makedirs(os.path.join(OUT, &#x27;seasons&#x27;), exist_ok=True)
+    for season in range(first, last + 1):
+        s_df, t_df = season_lines(season)
+        s_df.to_csv(os.path.join(OUT, &#x27;seasons&#x27;, f&#x27;stats_{season}.csv&#x27;), index=False)
+        t_df.to_csv(os.path.join(OUT, &#x27;seasons&#x27;, f&#x27;stats_{season}_by_team.csv&#x27;), index=False)
+        print(f&#x27;{season}: {len(s_df)} players, {int(s_df[&quot;B_PA&quot;].sum())} PA, &#x27;
+              f&#x27;{int(s_df[&quot;P_OUT&quot;].sum())} outs, {int(s_df[&quot;P_HLD&quot;].sum())} holds&#x27;)
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details><details class="file"><summary><code>build_arb_db.py</code><span>Reads the trackers, filings and projections, matches each name to a Retrosheet ID and writes arbitration.sqlite</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/arbitration/build_arb_db.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/arbitration/build_arb_db.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Build the salary arbitration database.
+
+Inputs
+- data/raw/tracker_YYYY.txt   every case in MLB Trade Rumors&#x27; arbitration tracker, 2023 to 2026
+- data/raw/filings.txt        every player who exchanged figures, with the figures and the result
+- data/raw/projections_2027.txt  the 2027 class with service time and MLBTR&#x27;s projection
+- data/seasons/stats_YYYY.csv  season lines built by build_season_stats.py from Retrosheet
+- Retrosheet roster files, to match each name in the trackers to a Retrosheet player ID
+
+Output: data/arbitration.sqlite and CSV copies in data/
+&quot;&quot;&quot;
+import glob
+import os
+import re
+import sqlite3
+import sys
+import unicodedata
+
+import numpy as np
+import pandas as pd
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, &#x27;data&#x27;)
+RAW = os.path.join(DATA, &#x27;raw&#x27;)
+RETRO = os.environ.get(&#x27;RETROSHEET&#x27;, os.path.join(DATA, &#x27;retrosheet&#x27;))
+
+TEAM = {&#x27;Angels&#x27;: &#x27;ANA&#x27;, &#x27;Astros&#x27;: &#x27;HOU&#x27;, &#x27;Athletics&#x27;: &#x27;ATH&#x27;, &#x27;Blue Jays&#x27;: &#x27;TOR&#x27;, &#x27;Braves&#x27;: &#x27;ATL&#x27;,
+        &#x27;Brewers&#x27;: &#x27;MIL&#x27;, &#x27;Cardinals&#x27;: &#x27;SLN&#x27;, &#x27;Cubs&#x27;: &#x27;CHN&#x27;, &#x27;Diamondbacks&#x27;: &#x27;ARI&#x27;, &#x27;Dodgers&#x27;: &#x27;LAN&#x27;,
+        &#x27;Giants&#x27;: &#x27;SFN&#x27;, &#x27;Guardians&#x27;: &#x27;CLE&#x27;, &#x27;Marlins&#x27;: &#x27;MIA&#x27;, &#x27;Mariners&#x27;: &#x27;SEA&#x27;, &#x27;Mets&#x27;: &#x27;NYN&#x27;,
+        &#x27;Nationals&#x27;: &#x27;WAS&#x27;, &#x27;Orioles&#x27;: &#x27;BAL&#x27;, &#x27;Padres&#x27;: &#x27;SDN&#x27;, &#x27;Phillies&#x27;: &#x27;PHI&#x27;, &#x27;Pirates&#x27;: &#x27;PIT&#x27;,
+        &#x27;Rangers&#x27;: &#x27;TEX&#x27;, &#x27;Rays&#x27;: &#x27;TBA&#x27;, &#x27;Red Sox&#x27;: &#x27;BOS&#x27;, &#x27;Reds&#x27;: &#x27;CIN&#x27;, &#x27;Rockies&#x27;: &#x27;COL&#x27;, &#x27;Royals&#x27;: &#x27;KCA&#x27;,
+        &#x27;Tigers&#x27;: &#x27;DET&#x27;, &#x27;Twins&#x27;: &#x27;MIN&#x27;, &#x27;White Sox&#x27;: &#x27;CHA&#x27;, &#x27;Yankees&#x27;: &#x27;NYA&#x27;}
+TRACKER_URL = {
+    2023: &#x27;https://mlbtraderumors.com/2023/01/2023-mlb-arbitration-tracker.html&#x27;,
+    2024: &#x27;https://www.mlbtraderumors.com/2024/01/2024-arbitration-tracker.html&#x27;,
+    2025: &#x27;https://www.mlbtraderumors.com/2025/01/2025-arbitration-tracker.html&#x27;,
+    2026: &#x27;https://www.mlbtraderumors.com/2026/01/2026-arbitration-tracker.html&#x27;,
+}
+FILING_URL = {
+    &#x27;brewcrewball&#x27;: &#x27;https://www.brewcrewball.com/milwaukee-brewers-news/76917/a-recap-of-post-arbitration-deadline-contracts&#x27;,
+    &#x27;spotrac&#x27;: &#x27;https://spotrac.com/news/_/id/2624/2025-mlb-arbitration-review-2624&#x27;,
+    &#x27;ap2025&#x27;: &#x27;https://www.foxsports.com/articles/mlb/nathaniel-lowe-loses-to-washington-nationals-in-final-salary-arbitration-case-of-the-year&#x27;,
+    &#x27;ap2024&#x27;: &#x27;https://www.tsn.ca/mlb/tanner-scott-beats-miami-marlins-in-last-salary-arbitration-case-as-players-finish-9-6-1.2077684&#x27;,
+    &#x27;ap_ohearn&#x27;: &#x27;https://www.cbsnews.com/baltimore/news/ryan-ohearn-and-baltimore-orioles-agree-to-3-5-million-deal-and-avoid-arbitration/&#x27;,
+    &#x27;ap_coulombe&#x27;: &#x27;https://africa.espn.com/mlb/story/_/id/39416431/orioles-lhp-danny-coulombe-agree-one-year-23m-deal&#x27;,
+    &#x27;ap_perez&#x27;: &#x27;https://africa.espn.com/mlb/story/_/id/39363650/left-hander-cionel-perez-orioles-avoid-arbitration&#x27;,
+    &#x27;mlb_mize&#x27;: &#x27;https://www.mlb.com/news/casey-mize-tigers-agree-to-1-year-deal-avoid-arbitration&#x27;,
+    &#x27;mlb_garcia&#x27;: &#x27;https://www.mlb.com/news/adolis-garcia-signs-two-year-deal-with-rangers&#x27;,
+    &#x27;mlb_edman&#x27;: &#x27;https://www.mlb.com/news/tommy-edman-cardinals-agree-to-2-year-deal&#x27;,
+    &#x27;mlb_india&#x27;: &#x27;https://www.mlb.com/news/jonathan-india-reds-avoid-arbitration-with-two-year-deal&#x27;,
+    &#x27;mlbtr2023&#x27;: &#x27;https://www.mlbtraderumors.com/2023/01/requested-salary-figures-for-33-players-who-didnt-reach-agreements-by-arbitration-filing-deadline.html&#x27;,
+}
+PROJ_URL = &#x27;https://www.yardbarker.com/mlb/articles/projected_arbitration_salaries_for_2027/s1_13237_44379750&#x27;
+
+
+def norm(name):
+    s = unicodedata.normalize(&#x27;NFKD&#x27;, str(name)).encode(&#x27;ascii&#x27;, &#x27;ignore&#x27;).decode()
+    s = s.lower().replace(&#x27;.&#x27;, &#x27;&#x27;).replace(&quot;&#x27;&quot;, &#x27;&#x27;).replace(&#x27;-&#x27;, &#x27; &#x27;)
+    s = re.sub(r&#x27;\\b(jr|sr|ii|iii|iv)\\b&#x27;, &#x27;&#x27;, s)
+    return re.sub(r&#x27;\\s+&#x27;, &#x27; &#x27;, s).strip()
+
+
+def money(text):
+    &quot;&quot;&quot;&#x27;$5.2MM&#x27; -&gt; 5.2, &#x27;$975K&#x27; -&gt; 0.975 (US$ millions). None if no figure.&quot;&quot;&quot;
+    m = re.match(r&#x27;\\$([\\d.]+)\\s*(MM|M|K)&#x27;, text.strip())
+    if not m:
+        return None
+    v = float(m.group(1))
+    return v / 1000 if m.group(2) == &#x27;K&#x27; else v
+
+
+def read_lines(path):
+    return [l.rstrip(&#x27;\\n&#x27;).split(&#x27;|&#x27;) for l in open(path, encoding=&#x27;utf-8&#x27;) if l.strip() and not l.startswith(&#x27;#&#x27;)]
+
+
+def rosters():
+    rows = []
+    for f in glob.glob(os.path.join(RETRO, &#x27;seasons&#x27;, &#x27;*&#x27;, &#x27;*.ROS&#x27;)):
+        season = int(re.search(r&#x27;(\\d{4})\\.ROS$&#x27;, f).group(1))
+        for line in open(f, encoding=&#x27;latin-1&#x27;):
+            p = line.strip().split(&#x27;,&#x27;)
+            if len(p) &gt;= 6:
+                rows.append((season, p[5], p[0], p[2], p[1]))
+    r = pd.DataFrame(rows, columns=[&#x27;season&#x27;, &#x27;team&#x27;, &#x27;retro_id&#x27;, &#x27;first&#x27;, &#x27;last&#x27;])
+    r[&#x27;key&#x27;] = (r[&#x27;first&#x27;] + &#x27; &#x27; + r[&#x27;last&#x27;]).map(norm)
+    r[&#x27;last_key&#x27;] = r[&#x27;last&#x27;].map(norm)
+    return r
+
+
+MANUAL_IDS = {  # names the rules below cannot separate, checked by hand against Retrosheet rosters
+    (&#x27;Luis Garcia&#x27;, &#x27;Nationals&#x27;): &#x27;garcl006&#x27;,       # Luis García Jr., not the Astros pitcher Luis Garcia
+    (&#x27;Luis Garcia Jr.&#x27;, &#x27;Nationals&#x27;): &#x27;garcl006&#x27;,
+    (&#x27;Luis García Jr.&#x27;, &#x27;Nationals&#x27;): &#x27;garcl006&#x27;,
+    (&#x27;Luis García Jr.&#x27;, &#x27;Yankees&#x27;): &#x27;garcl006&#x27;,
+}
+
+
+def match_ids(df, ros):
+    &quot;&quot;&quot;Attach a Retrosheet ID to each row using name, club and season.&quot;&quot;&quot;
+    ids, how = [], []
+    for r in df.itertuples():
+        if (r.player, r.team) in MANUAL_IDS:
+            ids.append(MANUAL_IDS[(r.player, r.team)]); how.append(&#x27;manual&#x27;)
+            continue
+        key = norm(r.player)
+        # players can miss whole seasons to injury or play abroad, so look back eight years
+        seasons = list(range(r.season - 8, r.season + 1))
+        cand = ros[(ros[&#x27;key&#x27;] == key) &amp; ros[&#x27;season&#x27;].isin(seasons)]
+        if cand[&#x27;retro_id&#x27;].nunique() &gt; 1:
+            c2 = cand[cand[&#x27;team&#x27;] == r.team_code]
+            cand = c2 if c2[&#x27;retro_id&#x27;].nunique() &gt;= 1 else cand
+        if cand[&#x27;retro_id&#x27;].nunique() == 1:
+            ids.append(cand[&#x27;retro_id&#x27;].iloc[0]); how.append(&#x27;name&#x27;)
+            continue
+        # fall back to last name plus club in the platform season
+        last = key.split(&#x27; &#x27;)[-1]
+        c3 = ros[(ros[&#x27;last_key&#x27;].str.split(&#x27; &#x27;).str[-1] == last) &amp; (ros[&#x27;team&#x27;] == r.team_code) &amp; ros[&#x27;season&#x27;].isin(seasons)]
+        first_initial = key[0]
+        c3 = c3[c3[&#x27;key&#x27;].str[0] == first_initial]
+        if c3[&#x27;retro_id&#x27;].nunique() == 1:
+            ids.append(c3[&#x27;retro_id&#x27;].iloc[0]); how.append(&#x27;last name and club&#x27;)
+        else:
+            ids.append(None); how.append(&#x27;unmatched&#x27;)
+    df[&#x27;retro_id&#x27;] = ids
+    df[&#x27;match&#x27;] = how
+    return df
+
+
+def load_cases():
+    rows = []
+    for season, url in TRACKER_URL.items():
+        for team, player, service, outcome in [l[:4] for l in read_lines(os.path.join(RAW, f&#x27;tracker_{season}.txt&#x27;))]:
+            rows.append(dict(season=season, team=team, player=player, service=float(service), raw=outcome, source=url))
+    c = pd.DataFrame(rows)
+    c[&#x27;team_code&#x27;] = c[&#x27;team&#x27;].map(TEAM)
+    c.loc[(c[&#x27;team&#x27;] == &#x27;Athletics&#x27;) &amp; (c[&#x27;season&#x27;] &lt;= 2025), &#x27;team_code&#x27;] = &#x27;OAK&#x27;   # Retrosheet code before 2025
+    c[&#x27;service_class&#x27;] = c[&#x27;service&#x27;].astype(int)
+    c[&#x27;salary&#x27;] = c[&#x27;raw&#x27;].map(money)
+    c[&#x27;kind&#x27;] = np.select([c[&#x27;raw&#x27;].str.startswith(&#x27;FILED&#x27;), c[&#x27;raw&#x27;].str.startswith(&#x27;EXTENSION&#x27;),
+                           c[&#x27;raw&#x27;].str.startswith(&#x27;MULTIYEAR&#x27;), c[&#x27;raw&#x27;].str.startswith(&#x27;SPLIT&#x27;),
+                           c[&#x27;raw&#x27;].str.startswith(&#x27;OPTION&#x27;), c[&#x27;raw&#x27;].str.startswith(&#x27;UNKNOWN&#x27;)],
+                          [&#x27;filed&#x27;, &#x27;extension&#x27;, &#x27;multiyear&#x27;, &#x27;split&#x27;, &#x27;option&#x27;, &#x27;unknown&#x27;], &#x27;settled&#x27;)
+    c.loc[c[&#x27;kind&#x27;].isin([&#x27;split&#x27;, &#x27;option&#x27;]), &#x27;salary&#x27;] = c.loc[c[&#x27;kind&#x27;].isin([&#x27;split&#x27;, &#x27;option&#x27;]), &#x27;raw&#x27;].map(
+        lambda t: money(t.split(&#x27; &#x27;, 1)[1]))
+    c[&#x27;terms&#x27;] = c[&#x27;raw&#x27;].where(~c[&#x27;raw&#x27;].str.match(r&#x27;^\\$[\\d.]+(MM|K)$&#x27;), &#x27;&#x27;)
+
+    f = pd.DataFrame([dict(season=int(a), player=b, player_figure=float(p) if p else None, club_figure=float(q) if q else None,
+                           resolution=res, final=float(fin) if fin else None, f_terms=t, f_source=FILING_URL[src])
+                      for a, b, p, q, res, fin, t, src in read_lines(os.path.join(RAW, &#x27;filings.txt&#x27;))])
+    c[&#x27;pkey&#x27;] = c[&#x27;player&#x27;].map(norm)
+    f[&#x27;pkey&#x27;] = f[&#x27;player&#x27;].map(norm)
+    c = c.merge(f.drop(columns=&#x27;player&#x27;), on=[&#x27;season&#x27;, &#x27;pkey&#x27;], how=&#x27;left&#x27;)
+    filed = c[&#x27;kind&#x27;] == &#x27;filed&#x27;
+    missing = c[filed &amp; c[&#x27;resolution&#x27;].isna()]
+    if len(missing):
+        sys.exit(f&#x27;filed cases without a resolution: {missing[[&quot;season&quot;, &quot;player&quot;]].values.tolist()}&#x27;)
+    c.loc[filed, &#x27;kind&#x27;] = c.loc[filed, &#x27;resolution&#x27;].replace({&#x27;player_won&#x27;: &#x27;hearing_player&#x27;, &#x27;club_won&#x27;: &#x27;hearing_club&#x27;,
+                                                                 &#x27;settled&#x27;: &#x27;settled_after_filing&#x27;})
+    c.loc[filed, &#x27;salary&#x27;] = c.loc[filed, &#x27;final&#x27;]
+    c.loc[filed, &#x27;terms&#x27;] = c.loc[filed, &#x27;f_terms&#x27;].fillna(&#x27;&#x27;)
+    c[&#x27;outcome_source&#x27;] = np.where(filed, c[&#x27;f_source&#x27;], c[&#x27;source&#x27;])
+    c = c.drop(columns=[&#x27;resolution&#x27;, &#x27;final&#x27;, &#x27;f_terms&#x27;, &#x27;f_source&#x27;, &#x27;pkey&#x27;, &#x27;raw&#x27;])
+    # a one-year salary that can be used as a comparable
+    c[&#x27;one_year&#x27;] = c[&#x27;kind&#x27;].isin([&#x27;settled&#x27;, &#x27;hearing_player&#x27;, &#x27;hearing_club&#x27;, &#x27;settled_after_filing&#x27;]) &amp; c[&#x27;salary&#x27;].notna()
+    return c
+
+
+def load_2027():
+    rows = []
+    for l in read_lines(os.path.join(RAW, &#x27;projections_2027.txt&#x27;)):
+        rows.append(dict(season=2027, team=l[0], player=l[1], service=float(l[2]), mlbtr_projection=float(l[3]),
+                         note=l[4] if len(l) &gt; 4 else &#x27;&#x27;, source=PROJ_URL))
+    e = pd.DataFrame(rows)
+    e[&#x27;team_code&#x27;] = e[&#x27;team&#x27;].map(TEAM)
+    e[&#x27;service_class&#x27;] = e[&#x27;service&#x27;].astype(int)
+    return e
+
+
+STAT = [&#x27;B_G&#x27;, &#x27;B_PA&#x27;, &#x27;B_AB&#x27;, &#x27;B_R&#x27;, &#x27;B_H&#x27;, &#x27;B_2B&#x27;, &#x27;B_3B&#x27;, &#x27;B_HR&#x27;, &#x27;B_RBI&#x27;, &#x27;B_BB&#x27;, &#x27;B_IBB&#x27;, &#x27;B_SO&#x27;, &#x27;B_HP&#x27;, &#x27;B_SH&#x27;,
+        &#x27;B_SF&#x27;, &#x27;B_SB&#x27;, &#x27;B_CS&#x27;, &#x27;P_G&#x27;, &#x27;P_GS&#x27;, &#x27;P_GF&#x27;, &#x27;P_W&#x27;, &#x27;P_L&#x27;, &#x27;P_SV&#x27;, &#x27;P_HLD&#x27;, &#x27;P_OUT&#x27;, &#x27;P_TBF&#x27;, &#x27;P_R&#x27;, &#x27;P_ER&#x27;,
+        &#x27;P_H&#x27;, &#x27;P_HR&#x27;, &#x27;P_BB&#x27;, &#x27;P_SO&#x27;, &#x27;P_HP&#x27;, &#x27;F_P_G&#x27;, &#x27;F_C_G&#x27;, &#x27;F_1B_G&#x27;, &#x27;F_2B_G&#x27;, &#x27;F_3B_G&#x27;, &#x27;F_SS_G&#x27;, &#x27;F_LF_G&#x27;,
+        &#x27;F_CF_G&#x27;, &#x27;F_RF_G&#x27;, &#x27;B_G_DH&#x27;]
+
+
+def all_seasons():
+    frames = [pd.read_csv(f) for f in sorted(glob.glob(os.path.join(DATA, &#x27;seasons&#x27;, &#x27;stats_????.csv&#x27;)))]
+    return pd.concat(frames, ignore_index=True)
+
+
+def lines_for(people, seasons_df):
+    &quot;&quot;&quot;Platform season (the year before the case) and career totals through that season.&quot;&quot;&quot;
+    s = seasons_df.rename(columns={&#x27;PLAYER_ID&#x27;: &#x27;retro_id&#x27;, &#x27;SEASON&#x27;: &#x27;year&#x27;})
+    plat = people[[&#x27;retro_id&#x27;, &#x27;season&#x27;]].drop_duplicates().assign(year=lambda d: d[&#x27;season&#x27;] - 1)
+    platform = plat.merge(s[[&#x27;retro_id&#x27;, &#x27;year&#x27;] + STAT], on=[&#x27;retro_id&#x27;, &#x27;year&#x27;], how=&#x27;left&#x27;).fillna(0)
+    car = people[[&#x27;retro_id&#x27;, &#x27;season&#x27;]].drop_duplicates().merge(s[[&#x27;retro_id&#x27;, &#x27;year&#x27;] + STAT], on=&#x27;retro_id&#x27;)
+    car = car[car[&#x27;year&#x27;] &lt;= car[&#x27;season&#x27;] - 1]
+    n = car.groupby([&#x27;retro_id&#x27;, &#x27;season&#x27;])[&#x27;year&#x27;].nunique().rename(&#x27;seasons&#x27;)
+    car = car.groupby([&#x27;retro_id&#x27;, &#x27;season&#x27;], as_index=False)[STAT].sum().merge(n.reset_index(), on=[&#x27;retro_id&#x27;, &#x27;season&#x27;])
+    return platform.drop(columns=&#x27;year&#x27;), car
+
+
+def role(platform, career):
+    &quot;&quot;&quot;Pitcher or hitter, and starter or reliever, from the platform season and career.&quot;&quot;&quot;
+    p = platform.set_index([&#x27;retro_id&#x27;, &#x27;season&#x27;])
+    c = career.set_index([&#x27;retro_id&#x27;, &#x27;season&#x27;]).reindex(p.index).fillna(0)
+    out = pd.DataFrame(index=p.index)
+    # a pitcher has more career batters faced than plate appearances (two-way players count as hitters)
+    pitched = c[&#x27;P_TBF&#x27;] &gt; c[&#x27;B_PA&#x27;]
+    # the platform season decides unless the pitcher barely pitched (injury), then the career does
+    gs_share = np.where(p[&#x27;P_G&#x27;] &gt;= 5, p[&#x27;P_GS&#x27;] / p[&#x27;P_G&#x27;].clip(lower=1), c[&#x27;P_GS&#x27;] / c[&#x27;P_G&#x27;].clip(lower=1))
+    out[&#x27;role&#x27;] = np.where(pitched, np.where(gs_share &gt;= 0.5, &#x27;SP&#x27;, &#x27;RP&#x27;), &#x27;H&#x27;)
+    fld = [&#x27;F_C_G&#x27;, &#x27;F_1B_G&#x27;, &#x27;F_2B_G&#x27;, &#x27;F_3B_G&#x27;, &#x27;F_SS_G&#x27;, &#x27;F_LF_G&#x27;, &#x27;F_CF_G&#x27;, &#x27;F_RF_G&#x27;, &#x27;B_G_DH&#x27;]
+    names = [&#x27;C&#x27;, &#x27;1B&#x27;, &#x27;2B&#x27;, &#x27;3B&#x27;, &#x27;SS&#x27;, &#x27;LF&#x27;, &#x27;CF&#x27;, &#x27;RF&#x27;, &#x27;DH&#x27;]
+    games = c[fld].values
+    out[&#x27;position&#x27;] = np.where(out[&#x27;role&#x27;] == &#x27;H&#x27;, [names[i] for i in games.argmax(axis=1)], out[&#x27;role&#x27;])
+    return out.reset_index()
+
+
+def main():
+    ros = rosters()
+    cases = match_ids(load_cases(), ros)
+    elig = match_ids(load_2027(), ros)
+    people = pd.concat([cases[[&#x27;retro_id&#x27;, &#x27;season&#x27;]], elig[[&#x27;retro_id&#x27;, &#x27;season&#x27;]]]).dropna()
+    seasons_df = all_seasons()
+    platform, career = lines_for(people, seasons_df)
+    roles = role(platform, career)
+
+    # prior arbitration salary: the same player&#x27;s one-year salary in the previous class
+    prior = cases[cases[&#x27;salary&#x27;].notna()][[&#x27;retro_id&#x27;, &#x27;season&#x27;, &#x27;salary&#x27;]].rename(columns={&#x27;salary&#x27;: &#x27;prior_arb_salary&#x27;})
+    prior[&#x27;season&#x27;] += 1
+    cases = cases.merge(prior, on=[&#x27;retro_id&#x27;, &#x27;season&#x27;], how=&#x27;left&#x27;)
+    elig = elig.merge(prior, on=[&#x27;retro_id&#x27;, &#x27;season&#x27;], how=&#x27;left&#x27;)
+    # 2026 salaries for the 2027 class come straight from the 2026 tracker
+    seen_before = cases[[&#x27;retro_id&#x27;, &#x27;season&#x27;]].assign(season=lambda d: d[&#x27;season&#x27;] + 1).drop_duplicates()
+    ft = ~cases.set_index([&#x27;retro_id&#x27;, &#x27;season&#x27;]).index.isin(seen_before.set_index([&#x27;retro_id&#x27;, &#x27;season&#x27;]).index)
+    cases[&#x27;first_time&#x27;] = pd.Series(ft, index=cases.index).astype(&#x27;object&#x27;)
+    cases.loc[cases[&#x27;season&#x27;] == 2023, &#x27;first_time&#x27;] = None            # no 2022 class in the data
+    elig[&#x27;first_time&#x27;] = ~elig.set_index([&#x27;retro_id&#x27;, &#x27;season&#x27;]).index.isin(seen_before.set_index([&#x27;retro_id&#x27;, &#x27;season&#x27;]).index)
+
+    proj26 = pd.DataFrame([dict(pkey=norm(l[1]), team=l[0], mlbtr_projection=float(l[3]))
+                           for l in read_lines(os.path.join(RAW, &#x27;projections_2026.txt&#x27;))])
+    cases[&#x27;pkey&#x27;] = cases[&#x27;player&#x27;].map(norm)
+    proj26 = proj26.drop_duplicates(&#x27;pkey&#x27;, keep=False)            # drop the rare name shared by two players
+    cases = cases.merge(proj26[[&#x27;pkey&#x27;, &#x27;mlbtr_projection&#x27;]].assign(season=2026), on=[&#x27;pkey&#x27;, &#x27;season&#x27;], how=&#x27;left&#x27;)
+    cases = cases.drop(columns=&#x27;pkey&#x27;)
+    cases = cases.merge(roles, on=[&#x27;retro_id&#x27;, &#x27;season&#x27;], how=&#x27;left&#x27;)
+    elig = elig.merge(roles, on=[&#x27;retro_id&#x27;, &#x27;season&#x27;], how=&#x27;left&#x27;)
+
+    unmatched = pd.concat([cases[cases[&#x27;retro_id&#x27;].isna()][[&#x27;season&#x27;, &#x27;player&#x27;, &#x27;team&#x27;]],
+                           elig[elig[&#x27;retro_id&#x27;].isna()][[&#x27;season&#x27;, &#x27;player&#x27;, &#x27;team&#x27;]]])
+    con = sqlite3.connect(os.path.join(DATA, &#x27;arbitration.sqlite&#x27;))
+    cases.to_sql(&#x27;cases&#x27;, con, if_exists=&#x27;replace&#x27;, index=False)
+    elig.to_sql(&#x27;eligible_2027&#x27;, con, if_exists=&#x27;replace&#x27;, index=False)
+    platform.to_sql(&#x27;platform_stats&#x27;, con, if_exists=&#x27;replace&#x27;, index=False)
+    career.to_sql(&#x27;career_stats&#x27;, con, if_exists=&#x27;replace&#x27;, index=False)
+    unmatched.to_sql(&#x27;unmatched_names&#x27;, con, if_exists=&#x27;replace&#x27;, index=False)
+    con.close()
+    cases.to_csv(os.path.join(DATA, &#x27;arbitration_cases.csv&#x27;), index=False)
+    elig.to_csv(os.path.join(DATA, &#x27;eligible_2027.csv&#x27;), index=False)
+    print(f&#x27;{len(cases)} cases 2023-2026 ({int(cases[&quot;one_year&quot;].sum())} one-year salaries), &#x27;
+          f&#x27;{len(elig)} eligible for 2027, {len(unmatched)} names unmatched&#x27;)
+    if len(unmatched):
+        print(unmatched.to_string(index=False))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details><details class="file"><summary><code>comps.py</code><span>The comparable-player finder</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/arbitration/comps.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/arbitration/comps.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Comparable-player finder for salary arbitration.
+
+The 2022-26 Basic Agreement (Article VI(E)(10)) tells panels to weigh the
+player&#x27;s platform season, the length and consistency of his career, his past
+pay and the salaries of comparable players. For players with fewer than five
+years of service, panels look at players no more than one service class
+above. Only publicly available statistics are admissible, and Statcast data
+is excluded. This finder follows those rules.
+
+1. Comparables come from the same role (hitter, starter or reliever) and the
+   same service class. A player&#x27;s class is his full years of service.
+2. Players with a prior arbitration salary are matched to other repeat cases and
+   valued as a raise over last year. First-time cases are matched to other
+   first-time cases and valued on salary.
+3. Similarity uses traditional platform and career statistics, scaled within
+   each role. The nearest comparables get the most weight.
+4. Older salaries are moved forward at a yearly growth rate. The rate and the
+   number of comparables were chosen on the 2025 class and tested on 2026.
+&quot;&quot;&quot;
+import os
+import sqlite3
+
+import numpy as np
+import pandas as pd
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DB = os.path.join(HERE, &#x27;data&#x27;, &#x27;arbitration.sqlite&#x27;)
+
+# settings chosen on the 2025 backtest (see backtest.py and README)
+K = 3
+GROWTH = 1.02
+
+FEATURES = {
+    &#x27;H&#x27;: {&#x27;p_PA&#x27;: 1.0, &#x27;p_HR&#x27;: 1.5, &#x27;p_RBI&#x27;: 1.0, &#x27;p_R&#x27;: 0.8, &#x27;p_SB&#x27;: 0.6, &#x27;p_AVG&#x27;: 0.8, &#x27;p_OBP&#x27;: 0.8,
+          &#x27;p_SLG&#x27;: 1.0, &#x27;c_PA&#x27;: 0.8, &#x27;c_HR&#x27;: 0.8, &#x27;c_RBI&#x27;: 0.6, &#x27;c_SB&#x27;: 0.3},
+    &#x27;SP&#x27;: {&#x27;p_IP&#x27;: 1.5, &#x27;p_GS&#x27;: 1.0, &#x27;p_W&#x27;: 1.0, &#x27;p_ERA&#x27;: 1.0, &#x27;p_SO&#x27;: 1.2, &#x27;p_WHIP&#x27;: 0.6,
+           &#x27;c_IP&#x27;: 0.8, &#x27;c_W&#x27;: 0.6, &#x27;c_SO&#x27;: 0.6},
+    &#x27;RP&#x27;: {&#x27;p_IP&#x27;: 0.8, &#x27;p_G&#x27;: 0.6, &#x27;p_SV&#x27;: 2.0, &#x27;p_HLD&#x27;: 1.2, &#x27;p_ERA&#x27;: 0.8, &#x27;p_SO&#x27;: 0.8,
+           &#x27;c_SV&#x27;: 1.5, &#x27;c_HLD&#x27;: 0.8, &#x27;c_IP&#x27;: 0.5},
+}
+POS_GROUP = {&#x27;C&#x27;: &#x27;C&#x27;, &#x27;1B&#x27;: &#x27;CI&#x27;, &#x27;3B&#x27;: &#x27;CI&#x27;, &#x27;DH&#x27;: &#x27;CI&#x27;, &#x27;2B&#x27;: &#x27;MI&#x27;, &#x27;SS&#x27;: &#x27;MI&#x27;, &#x27;LF&#x27;: &#x27;OF&#x27;, &#x27;CF&#x27;: &#x27;OF&#x27;, &#x27;RF&#x27;: &#x27;OF&#x27;}
+
+
+def add_lines(df, platform, career):
+    p = platform.add_prefix(&#x27;p_&#x27;).rename(columns={&#x27;p_retro_id&#x27;: &#x27;retro_id&#x27;, &#x27;p_season&#x27;: &#x27;season&#x27;})
+    c = career.add_prefix(&#x27;c_&#x27;).rename(columns={&#x27;c_retro_id&#x27;: &#x27;retro_id&#x27;, &#x27;c_season&#x27;: &#x27;season&#x27;})
+    d = df.merge(p, on=[&#x27;retro_id&#x27;, &#x27;season&#x27;], how=&#x27;left&#x27;).merge(c, on=[&#x27;retro_id&#x27;, &#x27;season&#x27;], how=&#x27;left&#x27;)
+    for pre in (&#x27;p_&#x27;, &#x27;c_&#x27;):
+        ab, h = d[pre + &#x27;B_AB&#x27;], d[pre + &#x27;B_H&#x27;]
+        tb = h + d[pre + &#x27;B_2B&#x27;] + 2 * d[pre + &#x27;B_3B&#x27;] + 3 * d[pre + &#x27;B_HR&#x27;]
+        obp_den = ab + d[pre + &#x27;B_BB&#x27;] + d[pre + &#x27;B_HP&#x27;] + d[pre + &#x27;B_SF&#x27;]
+        d[pre + &#x27;AVG&#x27;] = np.where(ab &gt; 0, h / ab.clip(lower=1), 0)
+        d[pre + &#x27;OBP&#x27;] = np.where(obp_den &gt; 0, (h + d[pre + &#x27;B_BB&#x27;] + d[pre + &#x27;B_HP&#x27;]) / obp_den.clip(lower=1), 0)
+        d[pre + &#x27;SLG&#x27;] = np.where(ab &gt; 0, tb / ab.clip(lower=1), 0)
+        ip = d[pre + &#x27;P_OUT&#x27;] / 3
+        d[pre + &#x27;IP&#x27;] = ip
+        # rates need innings behind them; under 10 innings they are set to a league-average 4.20 and 1.30
+        d[pre + &#x27;ERA&#x27;] = np.where(ip &gt;= 10, (9 * d[pre + &#x27;P_ER&#x27;] / ip.clip(lower=1)).clip(upper=12), 4.2)
+        d[pre + &#x27;WHIP&#x27;] = np.where(ip &gt;= 10, ((d[pre + &#x27;P_BB&#x27;] + d[pre + &#x27;P_H&#x27;]) / ip.clip(lower=1)).clip(upper=3), 1.3)
+        for a, b in [(&#x27;PA&#x27;, &#x27;B_PA&#x27;), (&#x27;HR&#x27;, &#x27;B_HR&#x27;), (&#x27;RBI&#x27;, &#x27;B_RBI&#x27;), (&#x27;R&#x27;, &#x27;B_R&#x27;), (&#x27;SB&#x27;, &#x27;B_SB&#x27;),
+                     (&#x27;GS&#x27;, &#x27;P_GS&#x27;), (&#x27;W&#x27;, &#x27;P_W&#x27;), (&#x27;SO&#x27;, &#x27;P_SO&#x27;), (&#x27;G&#x27;, &#x27;P_G&#x27;), (&#x27;SV&#x27;, &#x27;P_SV&#x27;), (&#x27;HLD&#x27;, &#x27;P_HLD&#x27;)]:
+            d[pre + a] = d[pre + b]
+    d[&#x27;pos_group&#x27;] = d[&#x27;position&#x27;].map(POS_GROUP).fillna(d[&#x27;role&#x27;])
+    return d
+
+
+def load():
+    con = sqlite3.connect(DB)
+    cases = pd.read_sql(&#x27;select * from cases&#x27;, con)
+    elig = pd.read_sql(&#x27;select * from eligible_2027&#x27;, con)
+    platform = pd.read_sql(&#x27;select * from platform_stats&#x27;, con)
+    career = pd.read_sql(&#x27;select * from career_stats&#x27;, con)
+    con.close()
+    cases[&#x27;first_time&#x27;] = cases[&#x27;first_time&#x27;].map(lambda v: None if v is None or (isinstance(v, float) and np.isnan(v)) else bool(int(v)))
+    elig[&#x27;first_time&#x27;] = elig[&#x27;first_time&#x27;].astype(bool)
+    return add_lines(cases, platform, career), add_lines(elig, platform, career)
+
+
+def comps_for(target, pool, k=K, growth=GROWTH):
+    &quot;&quot;&quot;The k closest comparables for one player, with each one&#x27;s weight and adjusted value.&quot;&quot;&quot;
+    repeat = pd.notna(target[&#x27;prior_arb_salary&#x27;])
+    cand = pool[(pool[&#x27;role&#x27;] == target[&#x27;role&#x27;]) &amp; (pool[&#x27;service_class&#x27;] == target[&#x27;service_class&#x27;])
+                &amp; pool[&#x27;one_year&#x27;].astype(bool) &amp; (pool[&#x27;season&#x27;] &lt; target[&#x27;season&#x27;])]
+    if repeat:
+        cand = cand[cand[&#x27;prior_arb_salary&#x27;].notna()]
+    else:
+        # first-time cases; 2023 cases count when the player was a Super Two (always a first trip)
+        cand = cand[(cand[&#x27;first_time&#x27;] == True) | ((cand[&#x27;season&#x27;] == 2023) &amp; (cand[&#x27;service_class&#x27;] == 2))]
+    if cand.empty:
+        return cand
+    feats = FEATURES[target[&#x27;role&#x27;]]
+    cols = list(feats)
+    x = cand[cols].astype(float)
+    t = pd.Series({c: float(target[c]) for c in cols})
+    mu, sd = x.mean(), x.std().replace(0, 1).fillna(1)
+    z = (x - mu) / sd
+    zt = (t - mu) / sd
+    w = np.array([feats[c] for c in cols])
+    dist = np.sqrt((((z - zt) ** 2) * w).sum(axis=1) / w.sum())
+    if target[&#x27;role&#x27;] == &#x27;H&#x27;:
+        dist = dist + 0.35 * (cand[&#x27;pos_group&#x27;] != target[&#x27;pos_group&#x27;])
+    out = cand.assign(distance=dist).nsmallest(k, &#x27;distance&#x27;).copy()
+    years = target[&#x27;season&#x27;] - out[&#x27;season&#x27;]
+    factor = growth ** years
+    if repeat:
+        out[&#x27;value&#x27;] = (out[&#x27;salary&#x27;] - out[&#x27;prior_arb_salary&#x27;]) * factor      # the raise, moved forward
+    else:
+        out[&#x27;value&#x27;] = out[&#x27;salary&#x27;] * factor
+    out[&#x27;weight&#x27;] = 1 / (out[&#x27;distance&#x27;] + 0.25)
+    out[&#x27;weight&#x27;] /= out[&#x27;weight&#x27;].sum()
+    return out
+
+
+def estimate(target, pool, k=K, growth=GROWTH):
+    c = comps_for(target, pool, k, growth)
+    if c.empty:
+        return np.nan, c
+    v = float((c[&#x27;value&#x27;] * c[&#x27;weight&#x27;]).sum())
+    if pd.notna(target[&#x27;prior_arb_salary&#x27;]):
+        v = float(target[&#x27;prior_arb_salary&#x27;]) + max(v, 0)                  # arbitration salaries rarely fall
+    return v, c
+
+
+def estimate_all(targets, pool, k=K, growth=GROWTH):
+    vals = [estimate(r, pool, k, growth)[0] for _, r in targets.iterrows()]
+    return targets.assign(comp_estimate=vals)
+</code></pre></details><details class="file"><summary><code>backtest.py</code><span>Chooses the settings on 2025 and tests them on 2026 against MLB Trade Rumors</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/arbitration/backtest.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/arbitration/backtest.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Backtest the comparable-player finder.
+
+Settings (number of comparables and yearly growth) are chosen on the 2025
+class, using only 2023 and 2024 cases as comparables. They are then frozen and
+tested on the 2026 class, using 2023 to 2025 cases. For 2026 the result is set
+beside MLB Trade Rumors&#x27; published projections for the same players.
+
+Only one-year salaries count: settlements, hearing awards and settlements
+after filing. Multi-year deals, extensions, split contracts and exercised
+options are left out because their one-year value is not comparable.
+&quot;&quot;&quot;
+import json
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+
+import comps
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, &#x27;output&#x27;)
+
+
+def score(df, col):
+    d = df[df[col].notna()]
+    ape = (d[col] - d[&#x27;salary&#x27;]).abs() / d[&#x27;salary&#x27;]
+    return dict(n=int(len(d)), median_abs_pct_error=round(float(ape.median() * 100), 1),
+                within_10pct=round(float((ape &lt;= 0.10).mean() * 100), 1),
+                within_25pct=round(float((ape &lt;= 0.25).mean() * 100), 1),
+                mean_abs_error_mm=round(float((d[col] - d[&#x27;salary&#x27;]).abs().mean()), 3))
+
+
+def targets(cases, season):
+    t = cases[(cases[&#x27;season&#x27;] == season) &amp; cases[&#x27;one_year&#x27;].astype(bool) &amp; cases[&#x27;role&#x27;].notna()]
+    return t[t[&#x27;salary&#x27;] &gt; 0]
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    cases, _ = comps.load()
+
+    # 1. choose settings on 2025
+    grid = []
+    t25 = targets(cases, 2025)
+    pool25 = cases[cases[&#x27;season&#x27;] &lt; 2025]
+    for k in (3, 4, 5, 6, 8, 10):
+        for g in (1.00, 1.02, 1.04, 1.06, 1.08):
+            est = comps.estimate_all(t25, pool25, k, g)
+            s = score(est, &#x27;comp_estimate&#x27;)
+            grid.append(dict(k=k, growth=g, **s))
+    grid = pd.DataFrame(grid).sort_values([&#x27;median_abs_pct_error&#x27;, &#x27;mean_abs_error_mm&#x27;])
+    best = grid.iloc[0]
+    grid.to_csv(os.path.join(OUT, &#x27;tuning_2025.csv&#x27;), index=False)
+    if (int(best[&#x27;k&#x27;]), float(best[&#x27;growth&#x27;])) != (comps.K, comps.GROWTH):
+        print(f&#x27;note: best 2025 settings are k={int(best.k)}, growth={best.growth}; comps.py uses &#x27;
+              f&#x27;k={comps.K}, growth={comps.GROWTH}&#x27;, file=sys.stderr)
+
+    # 2. test on 2026 with the frozen settings
+    t26 = targets(cases, 2026)
+    est26 = comps.estimate_all(t26, cases[cases[&#x27;season&#x27;] &lt; 2026])
+    both = est26[est26[&#x27;comp_estimate&#x27;].notna() &amp; est26[&#x27;mlbtr_projection&#x27;].notna()]
+    res = dict(settings=dict(k=comps.K, growth=comps.GROWTH),
+               tuning_best=dict(k=int(best[&#x27;k&#x27;]), growth=float(best[&#x27;growth&#x27;])),
+               test_2026_comps=score(both, &#x27;comp_estimate&#x27;),
+               test_2026_mlbtr=score(both, &#x27;mlbtr_projection&#x27;),
+               test_2026_average_of_both=score(both.assign(avg=(both[&#x27;comp_estimate&#x27;] + both[&#x27;mlbtr_projection&#x27;]) / 2), &#x27;avg&#x27;))
+    for role in (&#x27;H&#x27;, &#x27;SP&#x27;, &#x27;RP&#x27;):
+        r = both[both[&#x27;role&#x27;] == role]
+        res[f&#x27;test_2026_{role}&#x27;] = dict(comps=score(r, &#x27;comp_estimate&#x27;), mlbtr=score(r, &#x27;mlbtr_projection&#x27;))
+    est26[[&#x27;season&#x27;, &#x27;team&#x27;, &#x27;player&#x27;, &#x27;service&#x27;, &#x27;role&#x27;, &#x27;kind&#x27;, &#x27;salary&#x27;, &#x27;prior_arb_salary&#x27;, &#x27;comp_estimate&#x27;,
+           &#x27;mlbtr_projection&#x27;]].to_csv(os.path.join(OUT, &#x27;backtest_2026.csv&#x27;), index=False)
+    with open(os.path.join(OUT, &#x27;backtest.json&#x27;), &#x27;w&#x27;) as f:
+        json.dump(res, f, indent=2)
+    print(json.dumps(res, indent=2))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details><details class="file"><summary><code>estimate_2027.py</code><span>Estimates and comparables for every player in the 2027 class</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/arbitration/estimate_2027.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/arbitration/estimate_2027.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Comparable-player estimates for every player in the 2027 arbitration class.
+
+For each player the script finds his three closest comparables from the
+2023 to 2026 classes and writes a comp-based estimate next to MLB Trade
+Rumors&#x27; projection. The blend is the simple average of the two, which beat
+either one alone in the 2026 backtest. There are no 2027 results yet, since
+hearings are on hold during the lockout.
+&quot;&quot;&quot;
+import json
+import os
+
+import numpy as np
+import pandas as pd
+
+import comps
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, &#x27;output&#x27;)
+
+
+def line(r):
+    &quot;&quot;&quot;A short platform-season line in the stats panels actually use.&quot;&quot;&quot;
+    if r[&#x27;role&#x27;] == &#x27;H&#x27; and r[&#x27;p_PA&#x27;] == 0:
+        return &#x27;Did not play in the majors&#x27;
+    if r[&#x27;role&#x27;] == &#x27;H&#x27;:
+        return (f&quot;{int(r[&#x27;p_PA&#x27;])} PA, {r[&#x27;p_AVG&#x27;]:.3f}/{r[&#x27;p_OBP&#x27;]:.3f}/{r[&#x27;p_SLG&#x27;]:.3f}, &quot;
+                f&quot;{int(r[&#x27;p_HR&#x27;])} HR, {int(r[&#x27;p_RBI&#x27;])} RBI, {int(r[&#x27;p_SB&#x27;])} SB&quot;)
+    if r[&#x27;p_P_OUT&#x27;] == 0:
+        return &#x27;Did not pitch in the majors&#x27;
+    ip = r[&#x27;p_P_OUT&#x27;] / 3
+    ip_txt = f&quot;{int(ip)}.{int(round((ip - int(ip)) * 3))}&quot;
+    base = f&quot;{ip_txt} IP, {r[&#x27;p_ERA&#x27;]:.2f} ERA, {int(r[&#x27;p_SO&#x27;])} K&quot;
+    if r[&#x27;role&#x27;] == &#x27;SP&#x27;:
+        return f&quot;{int(r[&#x27;p_GS&#x27;])} GS, {int(r[&#x27;p_W&#x27;])}-{int(r[&#x27;p_P_L&#x27;])}, &quot; + base
+    return f&quot;{int(r[&#x27;p_G&#x27;])} G, {int(r[&#x27;p_SV&#x27;])} SV, {int(r[&#x27;p_HLD&#x27;])} HLD, &quot; + base
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    cases, elig = comps.load()
+    rows, records = [], []
+    for _, t in elig.iterrows():
+        est, c = comps.estimate(t, cases)
+        blend = np.nanmean([est, t[&#x27;mlbtr_projection&#x27;]]) if pd.notna(est) else t[&#x27;mlbtr_projection&#x27;]
+        comp_list = [dict(player=x[&#x27;player&#x27;], season=int(x[&#x27;season&#x27;]), team=x[&#x27;team&#x27;], service=x[&#x27;service&#x27;],
+                          salary=round(float(x[&#x27;salary&#x27;]), 3),
+                          prior=None if pd.isna(x[&#x27;prior_arb_salary&#x27;]) else round(float(x[&#x27;prior_arb_salary&#x27;]), 3),
+                          kind=x[&#x27;kind&#x27;], line=line(x), weight=round(float(x[&#x27;weight&#x27;]), 3))
+                     for _, x in c.iterrows()]
+        rows.append(dict(team=t[&#x27;team&#x27;], player=t[&#x27;player&#x27;], service=t[&#x27;service&#x27;], role=t[&#x27;role&#x27;],
+                         position=t[&#x27;position&#x27;], prior_arb_salary=t[&#x27;prior_arb_salary&#x27;],
+                         mlbtr_projection=t[&#x27;mlbtr_projection&#x27;],
+                         comp_estimate=None if pd.isna(est) else round(est, 2),
+                         blended=round(float(blend), 2), platform_2026=line(t),
+                         comps=&#x27;; &#x27;.join(f&quot;{x[&#x27;player&#x27;]} ({x[&#x27;season&#x27;]}, \${x[&#x27;salary&#x27;]:.2f}M)&quot; for x in comp_list),
+                         note=t[&#x27;note&#x27;]))
+        records.append({**rows[-1], &#x27;comp_detail&#x27;: comp_list})
+    df = pd.DataFrame(rows)
+    df.to_csv(os.path.join(OUT, &#x27;estimates_2027.csv&#x27;), index=False)
+    def clean(v):                                                     # NaN is not valid JSON, so write null
+        if isinstance(v, dict):
+            return {k: clean(x) for k, x in v.items()}
+        if isinstance(v, list):
+            return [clean(x) for x in v]
+        if isinstance(v, float) and np.isnan(v):
+            return None
+        return v
+    with open(os.path.join(OUT, &#x27;estimates_2027.json&#x27;), &#x27;w&#x27;) as f:
+        json.dump(clean(records), f, indent=1, allow_nan=False)
+    print(f&#x27;{len(df)} players, {df[&quot;comp_estimate&quot;].notna().sum()} with comparables; &#x27;
+          f&#x27;class total MLBTR \${df[&quot;mlbtr_projection&quot;].sum():.1f}M, comps \${df[&quot;comp_estimate&quot;].sum():.1f}M, &#x27;
+          f&#x27;blend \${df[&quot;blended&quot;].sum():.1f}M&#x27;)
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details><details class="file"><summary><code>tests/test_arbitration.py</code><span>17 tests on the database, the AP hearing records, the Lahman and Fox Sports checks, the backtest and the 2027 estimates</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/arbitration/tests/test_arbitration.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/arbitration/tests/test_arbitration.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Tests for the arbitration comparables database. Each expected number is the one published on the site.
+
+The shipped database, season lines and outputs are enough for every test except the two rebuilds,
+which need the Retrosheet files (python ../get_data.py --retrosheet) and, for the season lines,
+the Chadwick tools.
+&quot;&quot;&quot;
+import json, os, shutil, sqlite3, subprocess, sys
+from pathlib import Path
+import pandas as pd
+import pytest
+
+HERE = Path(__file__).resolve().parents[1]
+FIX = Path(__file__).resolve().parent / &#x27;fixtures&#x27;
+DB = HERE / &#x27;data&#x27; / &#x27;arbitration.sqlite&#x27;
+RETRO = Path(os.environ.get(&#x27;RETROSHEET&#x27;, HERE / &#x27;data&#x27; / &#x27;retrosheet&#x27;))
+
+
+def q(sql):
+    with sqlite3.connect(DB) as c:
+        return pd.read_sql(sql, c)
+
+
+# ---------- the database ----------
+
+def test_case_counts():
+    c = q(&#x27;select season, count(*) n, sum(one_year) one_year from cases group by season&#x27;)
+    assert c.set_index(&#x27;season&#x27;)[&#x27;n&#x27;].to_dict() == {2023: 240, 2024: 223, 2025: 202, 2026: 213}
+    assert c[&#x27;n&#x27;].sum() == 878 and c[&#x27;one_year&#x27;].sum() == 841
+    assert q(&#x27;select count(*) n from eligible_2027&#x27;)[&#x27;n&#x27;][0] == 296
+    assert q(&#x27;select count(*) n from unmatched_names&#x27;)[&#x27;n&#x27;][0] == 0
+
+
+def test_every_case_has_an_id_and_a_source():
+    c = q(&#x27;select * from cases&#x27;)
+    assert c[&#x27;retro_id&#x27;].notna().all()
+    assert c[&#x27;outcome_source&#x27;].str.startswith(&#x27;https://&#x27;).all()
+    assert not c.duplicated([&#x27;season&#x27;, &#x27;retro_id&#x27;]).any()
+
+
+def test_hearing_records_match_ap():
+    # AP year-end stories: clubs 13-6 in 2023, players 9-6 in 2024, teams 5-4 in 2025, players 8-4 in 2026
+    c = q(&quot;select season, kind, count(*) n from cases where kind like &#x27;hearing%&#x27; group by season, kind&quot;)
+    got = {(r.season, r.kind): r.n for r in c.itertuples()}
+    want = {2023: (6, 13), 2024: (9, 6), 2025: (4, 5), 2026: (8, 4)}
+    for y, (p, cl) in want.items():
+        assert (got[(y, &#x27;hearing_player&#x27;)], got[(y, &#x27;hearing_club&#x27;)]) == (p, cl), y
+
+
+def test_hearing_salary_is_the_winning_figure():
+    c = q(&quot;select * from cases where kind like &#x27;hearing%&#x27;&quot;)
+    won = c[&#x27;kind&#x27;].eq(&#x27;hearing_player&#x27;)
+    assert (c.loc[won, &#x27;salary&#x27;] == c.loc[won, &#x27;player_figure&#x27;]).all()
+    assert (c.loc[~won, &#x27;salary&#x27;] == c.loc[~won, &#x27;club_figure&#x27;]).all()
+
+
+def test_record_cases():
+    c = q(&#x27;select season, player, salary, kind from cases&#x27;)
+    get = lambda y, p: c[(c[&#x27;season&#x27;] == y) &amp; (c[&#x27;player&#x27;] == p)].iloc[0]
+    assert (get(2026, &#x27;Tarik Skubal&#x27;)[&#x27;salary&#x27;], get(2026, &#x27;Tarik Skubal&#x27;)[&#x27;kind&#x27;]) == (32.0, &#x27;hearing_player&#x27;)
+    assert get(2024, &#x27;Juan Soto&#x27;)[&#x27;salary&#x27;] == 31.0
+    assert (get(2024, &#x27;Vladimir Guerrero Jr.&#x27;)[&#x27;salary&#x27;], get(2024, &#x27;Vladimir Guerrero Jr.&#x27;)[&#x27;kind&#x27;]) == (19.9, &#x27;hearing_player&#x27;)
+
+
+def test_settled_after_filing_sits_between_the_figures():
+    c = q(&quot;select * from cases where kind = &#x27;settled_after_filing&#x27;&quot;)
+    assert ((c[&#x27;salary&#x27;] &gt;= c[&#x27;club_figure&#x27;]) &amp; (c[&#x27;salary&#x27;] &lt;= c[&#x27;player_figure&#x27;])).all()
+
+
+def test_roles_and_first_time_flags():
+    c = q(&#x27;select * from cases&#x27;)
+    later = c[c[&#x27;season&#x27;] &gt;= 2024]
+    assert set(later[&#x27;role&#x27;]) == {&#x27;H&#x27;, &#x27;SP&#x27;, &#x27;RP&#x27;}
+    assert later[&#x27;first_time&#x27;].notna().all()
+    # a repeat case lacks last year&#x27;s salary only when last year&#x27;s terms were never reported
+    gap = later[(later[&#x27;first_time&#x27;] == 0) &amp; later[&#x27;prior_arb_salary&#x27;].isna()]
+    prev = c.set_index([&#x27;retro_id&#x27;, &#x27;season&#x27;])
+    assert len(gap) == 4
+    for r in gap.itertuples():
+        assert prev.loc[(r.retro_id, r.season - 1), &#x27;kind&#x27;] == &#x27;unknown&#x27;
+
+
+# ---------- the season lines ----------
+
+def test_holds_match_fox_sports_leaders():
+    fox = pd.read_csv(FIX / &#x27;fox_holds_2026_top25.csv&#x27;)
+    s = pd.read_csv(HERE / &#x27;data&#x27; / &#x27;seasons&#x27; / &#x27;stats_2026.csv&#x27;)
+    m = fox.merge(s, left_on=&#x27;retro_id&#x27;, right_on=&#x27;PLAYER_ID&#x27;)
+    assert len(m) == 25
+    err = (m[&#x27;fox_holds&#x27;] - m[&#x27;P_HLD&#x27;]).abs()
+    assert (err == 0).sum() == 14 and err.sum() == 15 and err.max() == 2
+
+
+def test_season_lines_match_lahman_player_by_player():
+    lah = pd.read_csv(FIX / &#x27;lahman_2023_2025.csv&#x27;)
+    for y in (2023, 2024, 2025):
+        s = pd.read_csv(HERE / &#x27;data&#x27; / &#x27;seasons&#x27; / f&#x27;stats_{y}.csv&#x27;)
+        m = lah[lah[&#x27;season&#x27;] == y].merge(s, left_on=&#x27;retro_id&#x27;, right_on=&#x27;PLAYER_ID&#x27;, how=&#x27;left&#x27;)
+        assert m[&#x27;PLAYER_ID&#x27;].notna().all(), y
+        for a, b in [(&#x27;H&#x27;, &#x27;B_H&#x27;), (&#x27;HR&#x27;, &#x27;B_HR&#x27;), (&#x27;RBI&#x27;, &#x27;B_RBI&#x27;), (&#x27;SV&#x27;, &#x27;P_SV&#x27;), (&#x27;OUTS&#x27;, &#x27;P_OUT&#x27;)]:
+            assert (m[a] == m[b]).all(), (y, a)
+
+
+def test_every_season_is_present():
+    for y in range(2013, 2027):
+        s = pd.read_csv(HERE / &#x27;data&#x27; / &#x27;seasons&#x27; / f&#x27;stats_{y}.csv&#x27;)
+        assert len(s) &gt; 1000 and s[&#x27;PLAYER_ID&#x27;].is_unique, y
+    s = pd.read_csv(HERE / &#x27;data&#x27; / &#x27;seasons&#x27; / &#x27;stats_2026.csv&#x27;)
+    scott = s[s[&#x27;PLAYER_ID&#x27;] == &#x27;scotc001&#x27;].iloc[0]                    # matches the Statcast audit
+    assert (scott[&#x27;P_GS&#x27;], scott[&#x27;P_OUT&#x27;], scott[&#x27;P_SO&#x27;], scott[&#x27;P_BB&#x27;]) == (23, 330, 134, 47)
+
+
+# ---------- the comparable finder ----------
+
+@pytest.fixture(scope=&#x27;module&#x27;)
+def rerun(tmp_path_factory):
+    tmp = tmp_path_factory.mktemp(&#x27;arb&#x27;) / &#x27;a&#x27;
+    shutil.copytree(HERE, tmp, ignore=shutil.ignore_patterns(&#x27;tests&#x27;, &#x27;__pycache__&#x27;, &#x27;output&#x27;, &#x27;retrosheet&#x27;))
+    for s in [&#x27;backtest&#x27;, &#x27;estimate_2027&#x27;]:
+        r = subprocess.run([sys.executable, f&#x27;{s}.py&#x27;], cwd=tmp, capture_output=True, text=True)
+        assert r.returncode == 0, r.stderr[-2000:]
+    return tmp / &#x27;output&#x27;
+
+
+def test_settings_chosen_on_2025(rerun):
+    b = json.load(open(rerun / &#x27;backtest.json&#x27;))
+    assert b[&#x27;tuning_best&#x27;] == {&#x27;k&#x27;: 3, &#x27;growth&#x27;: 1.02} == b[&#x27;settings&#x27;]
+
+
+def test_backtest_on_2026(rerun):
+    b = json.load(open(rerun / &#x27;backtest.json&#x27;))
+    c, m, a = b[&#x27;test_2026_comps&#x27;], b[&#x27;test_2026_mlbtr&#x27;], b[&#x27;test_2026_average_of_both&#x27;]
+    assert c[&#x27;n&#x27;] == m[&#x27;n&#x27;] == a[&#x27;n&#x27;] == 204
+    assert (c[&#x27;median_abs_pct_error&#x27;], c[&#x27;within_10pct&#x27;]) == (10.5, 48.5)
+    assert (m[&#x27;median_abs_pct_error&#x27;], m[&#x27;within_10pct&#x27;]) == (8.5, 55.9)
+    assert (a[&#x27;median_abs_pct_error&#x27;], a[&#x27;within_10pct&#x27;], a[&#x27;within_25pct&#x27;]) == (7.9, 60.3, 89.2)
+    assert round(a[&#x27;mean_abs_error_mm&#x27;], 2) == 0.40 and round(c[&#x27;mean_abs_error_mm&#x27;], 2) == 0.55
+    rp = b[&#x27;test_2026_RP&#x27;]
+    assert (rp[&#x27;comps&#x27;][&#x27;median_abs_pct_error&#x27;], rp[&#x27;mlbtr&#x27;][&#x27;median_abs_pct_error&#x27;]) == (7.3, 9.6)
+
+
+def test_comparables_only_come_from_earlier_seasons():
+    import comps
+    cases, _ = comps.load()
+    t26 = cases[(cases[&#x27;season&#x27;] == 2026) &amp; cases[&#x27;one_year&#x27;].astype(bool)].head(25)
+    for _, t in t26.iterrows():
+        c = comps.comps_for(t, cases)                                   # the full pool, 2026 included
+        assert c.empty or c[&#x27;season&#x27;].max() &lt; 2026
+
+
+def test_2027_estimates(rerun):
+    e = pd.read_csv(rerun / &#x27;estimates_2027.csv&#x27;)
+    assert len(e) == 296 and e[&#x27;comp_estimate&#x27;].notna().all()
+    assert (round(e[&#x27;mlbtr_projection&#x27;].sum(), 1), round(e[&#x27;comp_estimate&#x27;].sum(), 1), round(e[&#x27;blended&#x27;].sum(), 1)) == (982.6, 972.2, 977.4)
+    v = e.set_index(&#x27;player&#x27;)
+    # the figures behind the decision memos
+    assert round(v.loc[&#x27;Luis García Jr.&#x27;, &#x27;blended&#x27;], 2) == 11.23
+    assert round(v.loc[&#x27;Jhoan Duran&#x27;, &#x27;blended&#x27;], 2) == 11.00
+    assert round(v.loc[&#x27;Bryson Stott&#x27;, &#x27;blended&#x27;], 2) == 8.94
+    assert round(v.loc[&#x27;Brandon Marsh&#x27;, &#x27;blended&#x27;], 2) == 7.83
+    assert round(v.loc[&#x27;Louis Varland&#x27;, &#x27;comp_estimate&#x27;], 2) == 2.80
+
+
+def test_comparables_follow_the_cba_rules(rerun):
+    est = json.load(open(rerun / &#x27;estimates_2027.json&#x27;))
+    cases = q(&#x27;select season, player, team, role, service_class, first_time from cases&#x27;)
+    key = cases.set_index([&#x27;season&#x27;, &#x27;player&#x27;, &#x27;team&#x27;])
+    short = [p[&#x27;player&#x27;] for p in est if len(p[&#x27;comp_detail&#x27;]) &lt; 3]
+    assert short == [&#x27;Peter Lambert&#x27;]             # a first-time starter with five years has only two matches
+    for p in est:
+        assert 1 &lt;= len(p[&#x27;comp_detail&#x27;]) &lt;= 3
+        assert abs(sum(c[&#x27;weight&#x27;] for c in p[&#x27;comp_detail&#x27;]) - 1) &lt; 0.002     # weights are rounded to 3 places
+        for c in p[&#x27;comp_detail&#x27;]:
+            row = key.loc[(c[&#x27;season&#x27;], c[&#x27;player&#x27;], c[&#x27;team&#x27;])]
+            assert c[&#x27;season&#x27;] &lt; 2027
+            assert row[&#x27;role&#x27;] == p[&#x27;role&#x27;]                                 # same role
+            assert row[&#x27;service_class&#x27;] == int(p[&#x27;service&#x27;])                 # same service class
+            assert (c[&#x27;prior&#x27;] is None) == (p[&#x27;prior_arb_salary&#x27;] is None)   # raises match raises
+
+
+# ---------- full rebuilds, when the raw files are present ----------
+
+def test_rebuild_database_from_raw_files(tmp_path):
+    if not (RETRO / &#x27;seasons&#x27;).exists():
+        pytest.skip(&#x27;Retrosheet files not downloaded (run python ../get_data.py --retrosheet)&#x27;)
+    tmp = tmp_path / &#x27;a&#x27;
+    shutil.copytree(HERE, tmp, ignore=shutil.ignore_patterns(&#x27;tests&#x27;, &#x27;__pycache__&#x27;, &#x27;output&#x27;, &#x27;retrosheet&#x27;, &#x27;arbitration.sqlite&#x27;))
+    r = subprocess.run([sys.executable, &#x27;build_arb_db.py&#x27;], cwd=tmp, capture_output=True, text=True,
+                       env={**os.environ, &#x27;RETROSHEET&#x27;: str(RETRO)})
+    assert r.returncode == 0, r.stderr[-2000:]
+    with sqlite3.connect(tmp / &#x27;data&#x27; / &#x27;arbitration.sqlite&#x27;) as new, sqlite3.connect(DB) as old:
+        for t in [&#x27;cases&#x27;, &#x27;eligible_2027&#x27;, &#x27;platform_stats&#x27;, &#x27;career_stats&#x27;]:
+            a, b = pd.read_sql(f&#x27;select * from {t}&#x27;, new), pd.read_sql(f&#x27;select * from {t}&#x27;, old)
+            pd.testing.assert_frame_equal(a, b, check_dtype=False)
+
+
+def test_rebuild_season_lines_from_play_by_play(tmp_path):
+    cw = os.environ.get(&#x27;CHADWICK_BIN&#x27;)
+    if not (RETRO / &#x27;seasons&#x27;).exists() or not cw:
+        pytest.skip(&#x27;needs the Retrosheet files and the Chadwick tools (set RETROSHEET and CHADWICK_BIN)&#x27;)
+    tmp = tmp_path / &#x27;a&#x27;
+    shutil.copytree(HERE, tmp, ignore=shutil.ignore_patterns(&#x27;tests&#x27;, &#x27;__pycache__&#x27;, &#x27;output&#x27;, &#x27;retrosheet&#x27;))
+    r = subprocess.run([sys.executable, &#x27;build_season_stats.py&#x27;, &#x27;2026&#x27;, &#x27;2026&#x27;], cwd=tmp, capture_output=True, text=True,
+                       env={**os.environ, &#x27;RETROSHEET&#x27;: str(RETRO), &#x27;CHADWICK_BIN&#x27;: cw})
+    assert r.returncode == 0, r.stderr[-2000:]
+    a = pd.read_csv(tmp / &#x27;data&#x27; / &#x27;seasons&#x27; / &#x27;stats_2026.csv&#x27;)
+    b = pd.read_csv(HERE / &#x27;data&#x27; / &#x27;seasons&#x27; / &#x27;stats_2026.csv&#x27;)
+    pd.testing.assert_frame_equal(a, b)
+</code></pre></details><details class="file"><summary><code>DATA_DICTIONARY.md</code><span>Every table, column and file</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/arbitration/DATA_DICTIONARY.md" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/arbitration/DATA_DICTIONARY.md" download>Download</a></div><pre><code># Data dictionary: arbitration comparables database
+
+Money is in US$ millions unless a column says otherwise. Service time is written the way MLB writes it, so 4.155 means four years and 155 days (172 days make a year).
+
+## data/raw/ (typed from the sources, one row per line, fields split by \`|\`)
+
+| File | Fields | Source |
+|---|---|---|
+| \`tracker_YYYY.txt\` (2023 to 2026) | club, player, service, outcome | MLB Trade Rumors&#x27; arbitration tracker for that winter. The outcome is a salary (\`$5.2MM\`, \`$900K\`), \`FILED\` for players who exchanged figures, or a tag: \`EXTENSION\`, \`MULTIYEAR\`, \`SPLIT\` (with MLB and minor league salaries), \`OPTION\` (club option exercised) or \`UNKNOWN\` (terms never reported) |
+| \`filings.txt\` | season, player, player_figure, club_figure, resolution, final_salary, terms, source code | Every player who exchanged figures. The resolution is \`player_won\`, \`club_won\`, \`settled\` or \`multiyear\`. The source code maps to a URL in \`build_arb_db.py\` (\`FILING_URL\`) |
+| \`projections_2027.txt\` | club, player, service, MLBTR projection, note | MLB Trade Rumors, &quot;Projected Arbitration Salaries For 2027,&quot; Oct. 2, 2026 |
+| \`projections_2026.txt\` | club, player, service, MLBTR projection | MLB Trade Rumors, &quot;Projected Arbitration Salaries For 2026,&quot; Oct. 6, 2025. Used only to score the backtest |
+
+Each file&#x27;s first lines name its source and the date it was read.
+
+## data/seasons/
+
+\`stats_YYYY.csv\` holds one row per player per season from 2013 to 2026, built by \`build_season_stats.py\` from Retrosheet. \`stats_YYYY_by_team.csv\` splits the same lines by club and adds \`TEAM_ID\`.
+
+| Column | Meaning |
+|---|---|
+| \`PLAYER_ID\` | Retrosheet player ID |
+| \`SEASON\` | Season |
+| \`B_G\`, \`B_PA\`, \`B_AB\`, \`B_R\`, \`B_H\`, \`B_2B\`, \`B_3B\`, \`B_HR\`, \`B_RBI\`, \`B_BB\`, \`B_IBB\`, \`B_SO\`, \`B_HP\`, \`B_SH\`, \`B_SF\`, \`B_SB\`, \`B_CS\`, \`B_GDP\` | Batting: games, plate appearances, at-bats, runs, hits, doubles, triples, home runs, RBIs, walks, intentional walks, strikeouts, hit by pitch, sacrifice bunts, sacrifice flies, steals, caught stealing, double plays grounded into |
+| \`P_G\`, \`P_GS\`, \`P_CG\`, \`P_SHO\`, \`P_GF\`, \`P_W\`, \`P_L\`, \`P_SV\` | Pitching: games, starts, complete games, shutouts, games finished, wins, losses, saves |
+| \`P_OUT\` | Outs recorded. Innings pitched are \`P_OUT / 3\` |
+| \`P_TBF\`, \`P_R\`, \`P_ER\`, \`P_H\`, \`P_HR\`, \`P_BB\`, \`P_IBB\`, \`P_SO\`, \`P_HP\`, \`P_WP\` | Batters faced, runs, earned runs, hits, home runs, walks, intentional walks, strikeouts, hit batters, wild pitches |
+| \`F_P_G\` to \`F_RF_G\`, \`B_G_DH\` | Games at each position, and games as designated hitter |
+| \`P_HLD\` | Holds, rebuilt from the game state (Retrosheet does not record them). See \`build_season_stats.py\` for the rule |
+| \`TEAMS\` | Clubs he played for that season, in order, joined by \`/\` |
+
+## data/arbitration.sqlite
+
+CSV copies of the two main tables are in \`data/arbitration_cases.csv\` and \`data/eligible_2027.csv\`.
+
+### cases (878 rows, one per player per arbitration winter, 2023 to 2026)
+
+| Column | Meaning |
+|---|---|
+| \`season\` | The salary year the case decided |
+| \`team\`, \`team_code\` | Club name and its Retrosheet code |
+| \`player\` | Name as MLB Trade Rumors wrote it |
+| \`service\`, \`service_class\` | Service time on filing day, and its full years |
+| \`source\` | The tracker the row came from |
+| \`salary\` | The salary for that season. For a hearing it is the winning figure. For a multi-year deal it is the first year&#x27;s salary |
+| \`kind\` | \`settled\` (before the filing deadline), \`settled_after_filing\`, \`hearing_player\`, \`hearing_club\`, \`multiyear\`, \`extension\`, \`split\`, \`option\` or \`unknown\` |
+| \`terms\` | Contract terms beyond the salary, such as options or the length of a multi-year deal |
+| \`player_figure\`, \`club_figure\` | Exchanged figures, for players who filed |
+| \`outcome_source\` | Link to the article that reports the outcome |
+| \`one_year\` | 1 if the row is a plain one-year salary that can serve as a comparable |
+| \`retro_id\`, \`match\` | Retrosheet ID and how it was found (\`name\`, or \`manual\` for the three Luis García Jr. rows) |
+| \`prior_arb_salary\` | His salary in the previous winter&#x27;s case, when that case is in the data and its terms were reported |
+| \`first_time\` | 1 for his first case in the data, 0 for a repeat. Empty for 2023, the first year collected |
+| \`mlbtr_projection\` | MLBTR&#x27;s projection, for 2026 cases only |
+| \`role\` | \`H\` hitter, \`SP\` starter or \`RP\` reliever. A pitcher has more career batters faced than plate appearances, so two-way players count as hitters. Starters started at least half their platform-season games (career games if he pitched fewer than five times) |
+| \`position\` | For hitters, the position he played most in his career. For pitchers, the role |
+
+### eligible_2027 (296 rows)
+
+The same columns as \`cases\` where they apply, plus \`note\` from the MLBTR projection post. \`first_time\` is 0 when he has a 2023 to 2026 case in the data.
+
+### platform_stats and career_stats (1,174 rows each)
+
+One row per player and case season, for every player in \`cases\` or \`eligible_2027\`. \`platform_stats\` holds the season before the case. \`career_stats\` sums every season from 2013 through the platform season and adds \`seasons\`, the number of seasons he appeared in. Columns are the same as in \`data/seasons/\`.
+
+### unmatched_names
+
+Names the matcher could not tie to a Retrosheet ID. It is empty.
+
+## output/
+
+| File | What it holds |
+|---|---|
+| \`tuning_2025.csv\` | Every pair of settings tried on the 2025 class, sorted best first |
+| \`backtest.json\` | 2026 test results for the comparables, MLBTR and their average, overall and by role |
+| \`backtest_2026.csv\` | Each 2026 one-year case with its actual salary, comparable estimate and MLBTR projection |
+| \`estimates_2027.csv\` | Each 2027 player with his MLBTR projection, comparable estimate, blend and his platform line |
+| \`estimates_2027.json\` | The same, plus each comparable&#x27;s season, salary, prior salary, platform line and weight |
+
+The error measures are the median absolute percent error, the share of cases within 10% and 25% of the actual salary, and the mean absolute error in US$ millions.
+
+## tests/fixtures/
+
+| File | What it holds |
+|---|---|
+| \`fox_holds_2026_top25.csv\` | Fox Sports&#x27; 2026 holds leaders with each player&#x27;s Retrosheet ID |
+| \`lahman_2023_2025.csv\` | Hits, home runs, RBIs, saves and outs for every player from the Lahman Baseball Database (CC BY-SA 3.0), summed across clubs |
+</code></pre></details><details class="file"><summary><code>SOURCES.md</code><span>Every source, with the facts taken from it</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/arbitration/SOURCES.md" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/arbitration/SOURCES.md" download>Download</a></div><pre><code># Sources
+
+Every fact in the database and on the tool page comes from one of these sources. Pages were read between Dec. 21 and Dec. 27, 2026.
+
+## Rules
+
+- 2022-2026 Basic Agreement, Article VI(E), pp. 17-22. https://mlbplayers.com/_files/ugd/4d23dc_d6dfc2344d2042de973e37de62484da5.pdf. Eligibility, the Super Two rule (top 22% of players with two to three years and at least 86 days the prior season), the criteria in VI(E)(10), what is not admissible, and VI(E)(12), which bars any mention of the competitive balance tax.
+- MLB.com, &quot;FAQ on CBA negotiations between MLB and MLBPA,&quot; Dec. 2, 2026. https://www.mlb.com/news/why-is-there-a-lockout-in-mlb-2026-27. Arbitration hearings are on hold during the lockout. MLB&#x27;s proposal adds a 5% bonus, funded centrally, for players who settle.
+- MLB.com, &quot;Without agreement on new CBA, MLB commences lockout,&quot; Dec. 2, 2026. https://www.mlb.com/news/mlb-lockout-begins-december-2-2026
+- MLB.com, &quot;Reserve system proposal&quot; fact sheet. https://www.mlb.com/level-the-playing-field/fact-sheets/reserve-system-proposal. MLB proposed no change to arbitration eligibility or criteria.
+
+## Cases
+
+- MLB Trade Rumors arbitration trackers, each read as of filing day.
+  - 2023 (Jan. 13, 2023): https://mlbtraderumors.com/2023/01/2023-mlb-arbitration-tracker.html
+  - 2024 (Jan. 11, 2024): https://www.mlbtraderumors.com/2024/01/2024-arbitration-tracker.html
+  - 2025 (Jan. 9, 2025): https://www.mlbtraderumors.com/2025/01/2025-arbitration-tracker.html
+  - 2026 (Jan. 8, 2026): https://www.mlbtraderumors.com/2026/01/2026-arbitration-tracker.html
+
+## Filing figures and outcomes
+
+- 2023. MLB Trade Rumors, &quot;Requested Salary Figures For 33 Players Who Didn&#x27;t Reach Agreements By Arbitration Filing Deadline.&quot; https://www.mlbtraderumors.com/2023/01/requested-salary-figures-for-33-players-who-didnt-reach-agreements-by-arbitration-filing-deadline.html
+- 2024 figures. MLB Trade Rumors, &quot;Requested Salary Figures For 22 Players Who Didn&#x27;t Reach Agreements By Arbitration Filing Deadline.&quot; https://www.mlbtraderumors.com/2024/01/requested-salary-figures-for-22-players-who-didnt-reach-agreements-by-arbitration-filing-deadline.html
+- 2024 hearings. Associated Press, &quot;Scott beats Marlins in last salary arbitration case as players finish 9-6,&quot; via TSN. https://www.tsn.ca/mlb/tanner-scott-beats-miami-marlins-in-last-salary-arbitration-case-as-players-finish-9-6-1.2077684. The same story gives the 2023 record of 19 hearings, 13 won by clubs.
+- 2024 deals after filing.
+  - Ryan O&#x27;Hearn, $3.5 million with a 2025 club option. AP via CBS News. https://www.cbsnews.com/baltimore/news/ryan-ohearn-and-baltimore-orioles-agree-to-3-5-million-deal-and-avoid-arbitration/
+  - Danny Coulombe, $2.3 million. AP via ESPN. https://africa.espn.com/mlb/story/_/id/39416431/orioles-lhp-danny-coulombe-agree-one-year-23m-deal
+  - Cionel Pérez, $1.2 million. AP via ESPN. https://africa.espn.com/mlb/story/_/id/39363650/left-hander-cionel-perez-orioles-avoid-arbitration
+  - Casey Mize, $830,000 with a $3.1 million 2025 club option and a $10,000 buyout. MLB.com. https://www.mlb.com/news/casey-mize-tigers-agree-to-1-year-deal-avoid-arbitration
+  - Adolis García, two years and $14 million, $4.75 million in 2024. MLB.com. https://www.mlb.com/news/adolis-garcia-signs-two-year-deal-with-rangers
+  - Tommy Edman, two years and $16.5 million, $7 million in 2024. MLB.com. https://www.mlb.com/news/tommy-edman-cardinals-agree-to-2-year-deal
+  - Jonathan India, two years and $8.8 million, $3.8 million in 2024. MLB.com. https://www.mlb.com/news/jonathan-india-reds-avoid-arbitration-with-two-year-deal
+- 2025. Spotrac, &quot;2025 MLB Arbitration Review.&quot; https://spotrac.com/news/_/id/2624/2025-mlb-arbitration-review-2624. Final record from the Associated Press, &quot;Nathaniel Lowe loses to Washington Nationals in final salary arbitration case of the year&quot; (teams 5-4), via Fox Sports. https://www.foxsports.com/articles/mlb/nathaniel-lowe-loses-to-washington-nationals-in-final-salary-arbitration-case-of-the-year
+- 2026. Brew Crew Ball, &quot;A recap of 2026 post-arbitration deadline contracts.&quot; https://www.brewcrewball.com/milwaukee-brewers-news/76917/a-recap-of-post-arbitration-deadline-contracts. Final record from the Associated Press, &quot;Marlins win arbitration hearing vs. pitcher Calvin Faucher, players finish 8-4 against teams,&quot; via Fox Sports. https://www.foxsports.com/articles/mlb/marlins-win-arbitration-hearing-vs-pitcher-calvin-faucher-players-finish-84-against-teams. Exchange count (18 players) from MLB.com, &quot;3 takeaways from arbitration deadline,&quot; Jan. 9, 2026. https://www.mlb.com/news/2026-arbitration-deadline
+
+## Projections
+
+- Darragh McDonald, &quot;Projected Arbitration Salaries For 2027,&quot; MLB Trade Rumors, Oct. 2, 2026, using Matt Swartz&#x27;s model. Syndicated copy: https://www.yardbarker.com/mlb/articles/projected_arbitration_salaries_for_2027/s1_13237_44379750
+- Steve Adams, &quot;Projected Arbitration Salaries For 2026,&quot; MLB Trade Rumors, Oct. 6, 2025. https://www.mlbtraderumors.com/2025/10/projected-arbitration-salaries-for-2026.html
+
+## Statistics
+
+- Retrosheet event and roster files, 2013 to 2026, from the Chadwick Bureau mirror (2026 files released Dec. 13, 2026). https://github.com/chadwickbureau/retrosheet. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
+- Chadwick tools (\`cwdaily\`, \`cwevent\`, \`cwgame\`), built from source. https://github.com/chadwickbureau/chadwick
+- Lahman Baseball Database, version 2025, through the \`Lahman\` R package 14.0. https://github.com/cdalzell/Lahman. Used only to check the season lines.
+- Fox Sports, 2026 MLB holds leaders. https://www.foxsports.com/mlb/stats?category=pitchingii&amp;sort=holds&amp;season=2026&amp;seasonType=reg&amp;sortOrder=desc. Used only to check the rebuilt holds.
+- Chadwick Bureau register, to attach Retrosheet IDs to the Fox Sports names. https://github.com/chadwickbureau/register
+</code></pre></details><h3>Data</h3><ul><li><a href="code/arbitration/data/arbitration.sqlite" download>arbitration.sqlite</a> holds the cases, the 2027 class and every platform and career line.</li><li><code>data/raw/</code> holds the typed trackers, filings and projections, each with its source on the first line.</li><li><code>data/seasons/</code> holds a season line for every player from 2013 to 2026. <code>python get_data.py --retrosheet</code> downloads the Retrosheet files to rebuild them.</li></ul><h3>Run it</h3><pre><code>cd code
+pip install -r requirements.txt
+cd arbitration
+python backtest.py
+python estimate_2027.py
+python -m pytest tests</code></pre><p class="note">I designed the comparable rules and the backtest and checked the results against the sources. I map out the logic in Python and SQL, and AI coding tools write most of the code.</p>`},
+{id:'code-payroll',t:'Payroll and CBT Model: Python',s:'A tax calculator, a model and 17 tests',icon:'bars',
+d:`<p>The code behind the <a href="#payroll-dash">Payroll and CBT Dashboard</a>. A tax calculator built from the 2022-26 agreement and a model that applies it to every club under three scenarios.</p><h3>Files</h3><details class="file"><summary><code>cbt.py</code><span>Thresholds, rates, surcharge tiers and repeat-payor status</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/payroll/cbt.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/payroll/cbt.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Competitive Balance Tax under the 2022-26 Basic Agreement (Article XXIII).
+
+Sources
+- Thresholds 2022-26: MLB.com glossary, &quot;Competitive Balance Tax&quot;
+  https://www.mlb.com/glossary/transactions/competitive-balance-tax
+- Rates and surcharges: Baseball America, &quot;Guide To The New CBA&quot; (March 2022)
+  https://www.baseballamerica.com/?p=46433
+- Check value: AP via CBS Sports, Dec. 19, 2025. Dodgers 2025 CBT payroll
+  $417,341,608 and tax $169,375,768.
+&quot;&quot;&quot;
+
+THRESHOLDS = {2022: 230e6, 2023: 233e6, 2024: 237e6, 2025: 241e6, 2026: 244e6}
+
+# Each tier starts this many dollars over the base threshold.
+TIER_STARTS = [0, 20e6, 40e6, 60e6]
+
+# Marginal rate in each tier, by payor status.
+# Status 1 is a first-time payor, 2 is the second straight year and 3 is three or more.
+RATES = {
+    1: [0.20, 0.32, 0.625, 0.80],
+    2: [0.30, 0.42, 0.75, 0.90],
+    3: [0.50, 0.62, 0.95, 1.10],
+}
+
+
+def tax(payroll, threshold, status):
+    &quot;&quot;&quot;Tax owed on a CBT payroll. status is 1, 2 or 3 (three or more straight years).&quot;&quot;&quot;
+    over = payroll - threshold
+    if over &lt;= 0:
+        return 0.0
+    rates = RATES[min(max(int(status), 1), 3)]
+    owed = 0.0
+    for i, start in enumerate(TIER_STARTS):
+        end = TIER_STARTS[i + 1] if i + 1 &lt; len(TIER_STARTS) else float(&#x27;inf&#x27;)
+        if over &gt; start:
+            owed += (min(over, end) - start) * rates[i]
+    return owed
+
+
+def next_status(prev_status, paid_this_year):
+    &quot;&quot;&quot;Payor status for the following season. Dropping under the base threshold resets it.&quot;&quot;&quot;
+    if not paid_this_year:
+        return 1
+    return min(prev_status + 1, 3)
+
+
+def tiers(threshold):
+    &quot;&quot;&quot;The four tier lines for a season, for charts.&quot;&quot;&quot;
+    return [threshold + s for s in TIER_STARTS]
+</code></pre></details><details class="file"><summary><code>model.py</code><span>The 30-club table and the five-club detail under each scenario</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/payroll/model.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/payroll/model.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Multi-year payroll and Competitive Balance Tax model for all 30 clubs.
+
+Inputs (data/raw/)
+- fangraphs_breakdown_2027.txt  FanGraphs RosterResource projections for all 30 clubs:
+  2027 payroll, 2027 CBT payroll and guaranteed commitments for 2028-2030.
+- fangraphs_clubs.txt            contract detail and CBT payroll by year, 2027-2031,
+  for the Mets, Yankees, Phillies, Blue Jays and Red Sox.
+- cbt_2026_payors.txt            which clubs paid the tax in 2024-2026, which sets
+  each club&#x27;s rate in 2027 under the expired rules.
+
+There is no CBA for 2027 yet, so the thresholds are scenarios, not facts:
+- freeze: the 2026 lines ($244M base, then +20, +40, +60) stay in place.
+- trend: the base line keeps rising $3.5M a year, its average from 2022 to 2026.
+- mlb_proposal: the tax applies in 2027 at 2026 levels, then MLB&#x27;s proposed
+  $258.2M cap and $180.2M floor start in 2028. MLB has not said how either
+  would grow, so both are held flat.
+&quot;&quot;&quot;
+import json
+import os
+
+import cbt
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+RAW = os.path.join(HERE, &#x27;data&#x27;, &#x27;raw&#x27;)
+OUT = os.path.join(HERE, &#x27;output&#x27;)
+YEARS = [2027, 2028, 2029, 2030, 2031]
+CAP, FLOOR = 258.2, 180.2
+
+NAMES = {&#x27;LAD&#x27;: &#x27;Dodgers&#x27;, &#x27;NYM&#x27;: &#x27;Mets&#x27;, &#x27;NYY&#x27;: &#x27;Yankees&#x27;, &#x27;PHI&#x27;: &#x27;Phillies&#x27;, &#x27;TOR&#x27;: &#x27;Blue Jays&#x27;,
+         &#x27;SDP&#x27;: &#x27;Padres&#x27;, &#x27;ATL&#x27;: &#x27;Braves&#x27;, &#x27;HOU&#x27;: &#x27;Astros&#x27;, &#x27;BOS&#x27;: &#x27;Red Sox&#x27;, &#x27;SFG&#x27;: &#x27;Giants&#x27;, &#x27;DET&#x27;: &#x27;Tigers&#x27;,
+         &#x27;TEX&#x27;: &#x27;Rangers&#x27;, &#x27;CHC&#x27;: &#x27;Cubs&#x27;, &#x27;ARI&#x27;: &#x27;Diamondbacks&#x27;, &#x27;MIN&#x27;: &#x27;Twins&#x27;, &#x27;BAL&#x27;: &#x27;Orioles&#x27;,
+         &#x27;SEA&#x27;: &#x27;Mariners&#x27;, &#x27;MIL&#x27;: &#x27;Brewers&#x27;, &#x27;COL&#x27;: &#x27;Rockies&#x27;, &#x27;KCR&#x27;: &#x27;Royals&#x27;, &#x27;CLE&#x27;: &#x27;Guardians&#x27;,
+         &#x27;CHW&#x27;: &#x27;White Sox&#x27;, &#x27;TBR&#x27;: &#x27;Rays&#x27;, &#x27;LAA&#x27;: &#x27;Angels&#x27;, &#x27;CIN&#x27;: &#x27;Reds&#x27;, &#x27;PIT&#x27;: &#x27;Pirates&#x27;,
+         &#x27;ATH&#x27;: &#x27;Athletics&#x27;, &#x27;MIA&#x27;: &#x27;Marlins&#x27;, &#x27;STL&#x27;: &#x27;Cardinals&#x27;, &#x27;WSN&#x27;: &#x27;Nationals&#x27;}
+
+
+def rows(name):
+    return [l.rstrip(&#x27;\\n&#x27;).split(&#x27;|&#x27;) for l in open(os.path.join(RAW, name), encoding=&#x27;utf-8&#x27;)
+            if l.strip() and not l.startswith(&#x27;#&#x27;)]
+
+
+def base_line(scenario, year):
+    if scenario == &#x27;trend&#x27;:
+        return 244.0 + 3.5 * (year - 2026)
+    return 244.0
+
+
+def marginal_rate(payroll, threshold, status):
+    over = payroll - threshold
+    if over &lt;= 0:
+        return 0.0
+    tier = min(int(over // 20), 3)
+    return cbt.RATES[status][tier]
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    status = {r[0]: int(r[4]) for r in rows(&#x27;cbt_2026_payors.txt&#x27;)}
+    paid_2026 = {r[0] for r in rows(&#x27;cbt_2026_payors.txt&#x27;) if r[3] == &#x27;1&#x27;}
+
+    clubs = []
+    for t, pay, tax_pay, g, a, p, c28, c29, c30 in rows(&#x27;fangraphs_breakdown_2027.txt&#x27;):
+        st = status.get(t, 1)
+        row = dict(code=t, club=NAMES[t], payroll_2027=float(pay), cbt_2027=float(tax_pay),
+                   guaranteed_pct=float(g), arb_pct=float(a), prearb_pct=float(p),
+                   commit_2028=float(c28), commit_2029=float(c29), commit_2030=float(c30),
+                   paid_2026=t in paid_2026, status_2027=st)
+        for sc in (&#x27;freeze&#x27;, &#x27;trend&#x27;):
+            line = base_line(sc, 2027)
+            row[f&#x27;tax_2027_{sc}&#x27;] = round(cbt.tax(row[&#x27;cbt_2027&#x27;] * 1e6, line * 1e6, st) / 1e6, 1)
+            row[f&#x27;room_2027_{sc}&#x27;] = round(line - row[&#x27;cbt_2027&#x27;], 1)
+            row[f&#x27;cost_per_dollar_2027_{sc}&#x27;] = round(1 + marginal_rate(row[&#x27;cbt_2027&#x27;], line, st), 3)
+        row[&#x27;cap_room_2028_committed&#x27;] = round(CAP - row[&#x27;commit_2028&#x27;], 1)
+        row[&#x27;floor_gap_2028_committed&#x27;] = round(max(FLOOR - row[&#x27;commit_2028&#x27;], 0), 1)
+        clubs.append(row)
+
+    # five clubs with contract detail
+    detail = {}
+    for r in rows(&#x27;fangraphs_clubs.txt&#x27;):
+        kind, code = r[0], r[1]
+        d = detail.setdefault(code, dict(contracts=[], payroll={}, cbt={}))
+        if kind == &#x27;G&#x27;:
+            d[&#x27;contracts&#x27;].append(dict(player=r[2], aav=float(r[3]), years={str(y): v for y, v in zip(YEARS, r[4:9])}))
+        elif kind == &#x27;T&#x27;:
+            d[r[2]] = {str(y): float(v) for y, v in zip(YEARS, r[3:8])}
+    for code, d in detail.items():
+        st = status.get(code, 1)
+        path = {}
+        for sc in (&#x27;freeze&#x27;, &#x27;trend&#x27;, &#x27;mlb_proposal&#x27;):
+            s, out = st, []
+            for y in YEARS:
+                pay = d[&#x27;cbt&#x27;][str(y)]
+                if sc == &#x27;mlb_proposal&#x27; and y &gt;= 2028:
+                    out.append(dict(year=y, line=CAP, over=round(pay - CAP, 1), tax=None,
+                                    note=&#x27;hard cap: payroll above it is not allowed&#x27;))
+                    continue
+                line = base_line(sc, y)
+                tx = cbt.tax(pay * 1e6, line * 1e6, s) / 1e6
+                out.append(dict(year=y, line=line, over=round(pay - line, 1), tax=round(tx, 1), status=s))
+                s = cbt.next_status(s, tx &gt; 0)
+            path[sc] = out
+        d[&#x27;scenarios&#x27;] = path
+        d[&#x27;status_2027&#x27;] = st
+
+    totals = dict(tax_2027_freeze=round(sum(c[&#x27;tax_2027_freeze&#x27;] for c in clubs), 1),
+                  payors_2027_freeze=sum(c[&#x27;tax_2027_freeze&#x27;] &gt; 0 for c in clubs),
+                  tax_2027_trend=round(sum(c[&#x27;tax_2027_trend&#x27;] for c in clubs), 1),
+                  payors_2027_trend=sum(c[&#x27;tax_2027_trend&#x27;] &gt; 0 for c in clubs),
+                  over_cap_2028_committed=[c[&#x27;club&#x27;] for c in clubs if c[&#x27;commit_2028&#x27;] &gt; CAP],
+                  under_floor_2028_committed=sum(c[&#x27;commit_2028&#x27;] &lt; FLOOR for c in clubs))
+    res = dict(clubs=clubs, detail=detail, totals=totals, cap=CAP, floor=FLOOR,
+               lines_2026=cbt.tiers(cbt.THRESHOLDS[2026]))
+    with open(os.path.join(OUT, &#x27;payroll_model.json&#x27;), &#x27;w&#x27;) as f:
+        json.dump(res, f, indent=1)
+    import csv
+    with open(os.path.join(OUT, &#x27;clubs_2027.csv&#x27;), &#x27;w&#x27;, newline=&#x27;&#x27;) as f:
+        w = csv.DictWriter(f, fieldnames=list(clubs[0]))
+        w.writeheader()
+        w.writerows(clubs)
+    print(json.dumps(totals))
+    for c in clubs[:10]:
+        print(c[&#x27;club&#x27;], c[&#x27;cbt_2027&#x27;], c[&#x27;status_2027&#x27;], c[&#x27;tax_2027_freeze&#x27;], c[&#x27;cost_per_dollar_2027_freeze&#x27;])
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details><details class="file"><summary><code>tests/test_cbt.py</code><span>The Dodgers’ 2025 bill to the dollar and the basic tax rules</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/payroll/tests/test_cbt.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/payroll/tests/test_cbt.py" download>Download</a></div><pre><code>import cbt
+
+
+def test_dodgers_2025_bill_matches_ap():
+    # AP via CBS Sports, Dec. 19, 2025: payroll $417,341,608, tax $169,375,768
+    assert int(cbt.tax(417_341_608, cbt.THRESHOLDS[2025], 3)) == 169_375_768
+
+
+def test_under_threshold_owes_nothing():
+    assert cbt.tax(240e6, 241e6, 3) == 0
+
+
+def test_first_time_payor_first_tier():
+    assert cbt.tax(251e6, 241e6, 1) == 2e6
+
+
+def test_tier_lines_2026():
+    assert cbt.tiers(cbt.THRESHOLDS[2026]) == [244e6, 264e6, 284e6, 304e6]
+
+
+def test_status_resets_after_a_year_under():
+    assert cbt.next_status(3, False) == 1
+    assert cbt.next_status(1, True) == 2
+    assert cbt.next_status(3, True) == 3
+</code></pre></details><details class="file"><summary><code>tests/test_model.py</code><span>Every figure on the dashboard and in the decision memos</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/payroll/tests/test_model.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/payroll/tests/test_model.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Tests for the payroll and tax model. Each expected number is the one published on the site and in the memos.&quot;&quot;&quot;
+import json, shutil, subprocess, sys
+from pathlib import Path
+import pytest
+
+import cbt
+
+HERE = Path(__file__).resolve().parents[1]
+
+
+def test_three_time_payor_in_every_tier():
+    # $70M over: 20 x 50% + 20 x 62% + 20 x 95% + 10 x 110% = $52.4M
+    assert round(cbt.tax(314e6, 244e6, 3) / 1e6, 1) == 52.4
+
+
+def test_rates_match_the_agreement():
+    assert cbt.RATES == {1: [0.20, 0.32, 0.625, 0.80], 2: [0.30, 0.42, 0.75, 0.90], 3: [0.50, 0.62, 0.95, 1.10]}
+    assert [cbt.THRESHOLDS[y] for y in range(2022, 2027)] == [230e6, 233e6, 237e6, 241e6, 244e6]
+
+
+@pytest.fixture(scope=&#x27;module&#x27;)
+def model(tmp_path_factory):
+    tmp = tmp_path_factory.mktemp(&#x27;pay&#x27;) / &#x27;p&#x27;
+    shutil.copytree(HERE, tmp, ignore=shutil.ignore_patterns(&#x27;tests&#x27;, &#x27;__pycache__&#x27;, &#x27;output&#x27;))
+    r = subprocess.run([sys.executable, &#x27;model.py&#x27;], cwd=tmp, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr[-2000:]
+    return json.load(open(tmp / &#x27;output&#x27; / &#x27;payroll_model.json&#x27;))
+
+
+def test_all_thirty_clubs(model):
+    c = model[&#x27;clubs&#x27;]
+    assert len(c) == 30 and len({x[&#x27;code&#x27;] for x in c}) == 30
+    for x in c:
+        assert abs(x[&#x27;guaranteed_pct&#x27;] + x[&#x27;arb_pct&#x27;] + x[&#x27;prearb_pct&#x27;] - 100) &lt; 0.5, x[&#x27;club&#x27;]
+        assert x[&#x27;commit_2028&#x27;] &gt;= x[&#x27;commit_2029&#x27;] - 60                       # commitments taper, with slack for back-loading
+
+
+def test_league_totals(model):
+    t = model[&#x27;totals&#x27;]
+    assert (t[&#x27;tax_2027_freeze&#x27;], t[&#x27;payors_2027_freeze&#x27;]) == (501.8, 8)
+    assert (t[&#x27;tax_2027_trend&#x27;], t[&#x27;payors_2027_trend&#x27;]) == (477.1, 8)
+    assert t[&#x27;over_cap_2028_committed&#x27;] == [&#x27;Dodgers&#x27;] and t[&#x27;under_floor_2028_committed&#x27;] == 25
+
+
+def test_2027_status_follows_payor_history(model):
+    s = {x[&#x27;code&#x27;]: x[&#x27;status_2027&#x27;] for x in model[&#x27;clubs&#x27;]}
+    assert {k for k, v in s.items() if v == 3} == {&#x27;LAD&#x27;, &#x27;NYM&#x27;, &#x27;NYY&#x27;, &#x27;PHI&#x27;, &#x27;TOR&#x27;, &#x27;SDP&#x27;, &#x27;BOS&#x27;}
+    assert {k for k, v in s.items() if v == 2} == {&#x27;CHC&#x27;, &#x27;ATL&#x27;}
+
+
+def test_dodgers_and_braves(model):
+    c = {x[&#x27;code&#x27;]: x for x in model[&#x27;clubs&#x27;]}
+    assert (c[&#x27;LAD&#x27;][&#x27;cbt_2027&#x27;], c[&#x27;LAD&#x27;][&#x27;tax_2027_freeze&#x27;], c[&#x27;LAD&#x27;][&#x27;cap_room_2028_committed&#x27;]) == (406.0, 153.6, -14.8)
+    assert c[&#x27;ATL&#x27;][&#x27;tax_2027_freeze&#x27;] == 3.0
+
+
+@pytest.mark.parametrize(&#x27;code,cbt27,tax,cost,cbt28,room28&#x27;, [
+    (&#x27;NYM&#x27;, 384.1, 129.5, 2.10, 248.5, 9.7),
+    (&#x27;NYY&#x27;, 336.4, 77.0, 2.10, 217.4, 40.8),
+    (&#x27;PHI&#x27;, 322.1, 61.3, 2.10, 188.1, 70.1),
+    (&#x27;TOR&#x27;, 290.1, 28.2, 1.95, 225.3, 32.9),
+    (&#x27;BOS&#x27;, 260.6, 8.3, 1.50, 133.2, 125.0),
+])
+def test_five_club_figures_in_the_memos(model, code, cbt27, tax, cost, cbt28, room28):
+    d = model[&#x27;detail&#x27;][code]
+    f = d[&#x27;scenarios&#x27;][&#x27;freeze&#x27;][0]
+    assert round(d[&#x27;cbt&#x27;][&#x27;2027&#x27;], 1) == cbt27 and f[&#x27;tax&#x27;] == tax
+    assert round(1 + cbt.RATES[d[&#x27;status_2027&#x27;]][min(int(f[&#x27;over&#x27;] // 20), 3)], 2) == cost
+    assert round(d[&#x27;cbt&#x27;][&#x27;2028&#x27;], 1) == cbt28
+    assert round(model[&#x27;cap&#x27;] - d[&#x27;cbt&#x27;][&#x27;2028&#x27;], 1) == room28
+
+
+def test_mlb_proposal_scenario(model):
+    p = model[&#x27;detail&#x27;][&#x27;NYM&#x27;][&#x27;scenarios&#x27;][&#x27;mlb_proposal&#x27;]
+    assert p[0][&#x27;line&#x27;] == 244.0 and p[0][&#x27;tax&#x27;] == 129.5                    # 2027 keeps the old tax
+    assert all(x[&#x27;line&#x27;] == 258.2 and x[&#x27;tax&#x27;] is None for x in p[1:])         # a cap from 2028
+</code></pre></details><details class="file"><summary><code>DATA_DICTIONARY.md</code><span>Every input field and output column</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/payroll/DATA_DICTIONARY.md" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/payroll/DATA_DICTIONARY.md" download>Download</a></div><pre><code># Data dictionary: payroll and CBT model
+
+Money is in US$ millions. Each raw file&#x27;s first lines name its source, the page address and the date FanGraphs last updated the page.
+
+## data/raw/ (fields split by \`|\`)
+
+| File | Fields | What it holds |
+|---|---|---|
+| \`fangraphs_breakdown_2027.txt\` | club code, 2027 payroll, 2027 tax payroll, guaranteed %, arbitration %, pre-arbitration %, 2028 committed, 2029 committed, 2030 committed | FanGraphs RosterResource 2027 Payroll Breakdown for all 30 clubs, updated Dec. 27, 2026. Committed salary is guaranteed cash |
+| \`fangraphs_clubs.txt\` | section, club, player, AAV, 2027, 2028, 2029, 2030, 2031 | Contract detail from the team payroll pages of the Mets, Yankees, Phillies, Blue Jays and Red Sox. Section \`G\` is a guaranteed contract. Section \`T\` holds the club&#x27;s totals, with \`payroll\` (cash) and \`cbt\` (tax payroll) rows. In a year column, \`FA\` means he is a free agent, \`opt:X\` an option worth X and a blank no salary |
+| \`cbt_2026_payors.txt\` | club, paid 2024, paid 2025, paid 2026, status if over in 2027 | Which clubs paid the tax in each year. Status 1 is a first-time payor, 2 a second straight year and 3 three or more |
+
+## cbt.py
+
+| Name | Meaning |
+|---|---|
+| \`THRESHOLDS\` | Base tax lines from 2022 to 2026, in dollars |
+| \`TIER_STARTS\` | Where each surcharge tier starts above the base: 0, $20M, $40M and $60M |
+| \`RATES\` | Rate in each tier for status 1, 2 and 3 |
+| \`tax(payroll, threshold, status)\` | The bill, in dollars |
+| \`tiers(threshold)\` | The four tier lines for a base threshold |
+| \`next_status(status, paid)\` | Next year&#x27;s status. A year under the line resets a club to first-time rates |
+
+## output/clubs_2027.csv (30 rows) and the \`clubs\` list in payroll_model.json
+
+| Column | Meaning |
+|---|---|
+| \`code\`, \`club\` | FanGraphs club code and name |
+| \`payroll_2027\`, \`cbt_2027\` | Projected 2027 cash payroll and tax payroll |
+| \`guaranteed_pct\`, \`arb_pct\`, \`prearb_pct\` | Share of 2027 payroll from guaranteed contracts, arbitration estimates and pre-arbitration players |
+| \`commit_2028\`, \`commit_2029\`, \`commit_2030\` | Guaranteed cash already committed |
+| \`paid_2026\`, \`status_2027\` | Whether the club paid in 2026, and its rate status if it pays in 2027 |
+| \`tax_2027_freeze\`, \`tax_2027_trend\` | 2027 tax under each scenario |
+| \`room_2027_freeze\`, \`room_2027_trend\` | Base line minus tax payroll. Negative means over |
+| \`cost_per_dollar_2027_freeze\`, \`cost_per_dollar_2027_trend\` | One plus the marginal rate. What a club pays per dollar of salary it adds |
+| \`cap_room_2028_committed\` | $258.2M minus 2028 committed cash. Negative means already over |
+| \`floor_gap_2028_committed\` | How far 2028 committed cash sits below $180.2M, or 0 |
+
+## output/payroll_model.json
+
+| Key | What it holds |
+|---|---|
+| \`clubs\` | The 30 rows above |
+| \`detail\` | For each of the five clubs, its \`contracts\`, its \`payroll\` and \`cbt\` totals by year, its \`status_2027\` and its \`scenarios\` |
+| \`detail.*.scenarios\` | For \`freeze\`, \`trend\` and \`mlb_proposal\`, one entry per year from 2027 to 2031 with the \`line\`, the amount \`over\` it, the \`tax\` and the \`status\`. Under \`mlb_proposal\` the 2028 and later lines are the cap, and \`tax\` is empty because a cap is a limit, not a tax |
+| \`totals\` | League tax and payor counts for 2027, the clubs over the 2028 cap on committed cash, and the number below the floor |
+| \`cap\`, \`floor\`, \`lines_2026\` | $258.2M, $180.2M and the 2026 tier lines |
+</code></pre></details><h3>Data</h3><ul><li><code>data/raw/</code> holds the FanGraphs RosterResource projections for all 30 clubs, contract detail for five clubs and the tax payor history. Each file names its source and the date FanGraphs updated it.</li></ul><h3>Run it</h3><pre><code>cd code
+pip install -r requirements.txt
+cd payroll
+python model.py
+python -m pytest tests</code></pre><p class="note">I set the scenarios and the tax rules and checked the results against the sources. I map out the logic in Python and SQL, and AI coding tools write most of the code.</p>`},
 {id:'code-montreal',t:'Montreal Study: Python and SQL',s:'Eleven scripts, a SQL file and the Excel builder',icon:'bars',
 d:`<p>The full pipeline behind <a href="#mtl-study">Sacré Bleu! Where Are the Expos?</a> It starts with the Lahman Baseball Database and ends with the Excel model. Every script was rerun from scratch for this site and reproduced the numbers in the report.</p><h3>Files</h3><details class="file"><summary><code>load_lahman.py</code><span>Loads the teams, salaries, homegames and parks tables from the Lahman MySQL dump into SQLite</span></summary><div class="fbar"><a href="https://github.com/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/montreal-study/load_lahman.py" target="_blank" rel="noopener">View on GitHub ↗</a><a href="code/montreal-study/load_lahman.py" download>Download</a></div><pre><code>&quot;&quot;&quot;Load selected Lahman tables from the Webucator MySQL dump into SQLite.&quot;&quot;&quot;
 import re, sqlite3, sys
@@ -3936,15 +5324,42 @@ python fetch_season.py --season 2026
 git clone --depth 1 https://github.com/chadwickbureau/register ../register
 python run_audit.py --input "data/statcast_2026/*.csv.gz" --register ../register/data --out output/2026
 python -m pytest tests</code></pre><p class="note">I designed the checks, set the thresholds and verified the results against my hand-built audit. I used AI coding tools to write the scripts.</p>`}
+]},
+{name:'Front-office tools',items:[
+{id:'arb-db',t:'Arbitration Comparables Database',s:'Research tool · every case from 2023 to 2026 and the 2027 class',icon:'bars',tag:'New',
+d:`<p>Every MLB salary arbitration case from 2023 to 2026 and the full 2027 class in one database. Each player is matched to his Retrosheet ID and carries his platform season and career line. A comparable-player finder then builds each 2027 player’s list of comparables the way a panel would, and sets its estimate beside MLB Trade Rumors’ projection.</p><div class="figs"><div><b>878</b><span>cases from 2023 to 2026, each linked to its source</span></div><div><b>296</b><span>players in the 2027 class, each with up to three comparables</span></div><div><b>60.3%</b><span>of 2026 salaries within 10% using the blend, against 55.9% for MLBTR alone</span></div><div><b>Exact</b><span>match to Lahman for every player’s hits, homers, RBIs, saves and outs, 2023 to 2025</span></div></div><h3>Why I built it</h3><p>Arbitration panels set salaries by comparing players. The Basic Agreement lists what they may weigh, what they may not and which players count as comparable. A club’s case starts with the right list. I wanted a tool that builds that list by the same rules and shows every comparable behind each estimate, so the reasoning can be argued and checked.</p><h3>How it chooses comparables</h3><ul><li>Article VI(E)(10) tells panels to weigh the platform season, the length and consistency of the career, past pay and comparable salaries. Players under five years of service are compared with players no more than one service class above.</li><li>Only public statistics are admissible, and Statcast data is excluded. The finder uses traditional numbers only, including saves and holds for relievers.</li><li>Comparables come from the same role and the same service class. Repeat cases are matched to repeat cases and valued as a raise over last year’s salary. First-time cases are valued on salary.</li><li>Older salaries move forward 2% a year. The growth rate and the number of comparables were chosen on the 2025 class using only 2023 and 2024 cases, then frozen.</li></ul><h3>How well it works</h3><p>I froze the settings and predicted every 2026 one-year salary from the 2023 to 2025 cases. The table compares the result with MLB Trade Rumors’ published projections for the same players.</p><div class="fv"><div class="tblwrap"><table class="dq-wrap"><thead><tr><th>Method, 204 salaries</th><th>Median error</th><th>Within 10%</th><th>Within 25%</th></tr></thead><tbody><tr><td>Comparable players</td><td>10.5%</td><td>48.5%</td><td>78.4%</td></tr><tr><td>MLB Trade Rumors model</td><td>8.5%</td><td>55.9%</td><td>88.7%</td></tr><tr><td><b>Average of the two</b></td><td><b>7.9%</b></td><td><b>60.3%</b></td><td><b>89.2%</b></td></tr></tbody></table></div></div><p>The finder trails MLBTR’s model for hitters and starters. For relievers it does better, with a median error of 7.3% against 9.6%. The two miss in different directions often enough that their average beats either one, so the tool reports all three.</p><h3>How the data was checked</h3><ul><li>Hearing records match the Associated Press year-end counts. Clubs went 13-6 in 2023, players 9-6 in 2024, teams 5-4 in 2025 and players 8-4 in 2026.</li><li>Season lines come from Retrosheet play-by-play. For 2023 to 2025 they match the Lahman database player by player.</li><li>No free dataset records holds, so I rebuilt them from the game state. Against Fox Sports’ 2026 top 25, 14 match exactly and none is off by more than two.</li><li>Two 2024 cases first went in without verified terms. MLB.com reports showed that Tommy Edman and Jonathan India both signed two-year deals, so each now carries its real terms and stays out of the one-year pool.</li><li>Two players named Luis García were arbitration-eligible in 2024. Name matching alone could not separate them, so their IDs were set by hand and checked against Retrosheet rosters.</li></ul><h3>Known limits</h3><ul><li>When a player has no close comparable, such as a Super Two closer, the finder still returns its nearest cases. Those estimates need a person to read the list. The Blue Jays memo is an example.</li><li>37 cases are kept but not used as comparables. They are multi-year deals, split contracts, exercised options and cases whose terms were never reported.</li><li>2027 hearings are on hold during the lockout. The estimates assume the current rules carry over, which MLB’s proposal would do.</li></ul><p class="note">Full scripts, sources and a data dictionary are in <a href="#code-arb">Arbitration Database: Python and SQL</a>. I designed the comparable rules and the backtest and checked the results against the sources. I map out the logic in Python and SQL, and AI coding tools write most of the code.</p>`},
+{id:'payroll-dash',t:'Payroll and CBT Dashboard',s:'Research tool · all 30 clubs, 2027 to 2031',icon:'bars',tag:'New',
+d:`<p>Tax payroll and committed salary for all 30 clubs from 2027 to 2030, with contract detail through 2031 for the Mets, Yankees, Phillies, Blue Jays and Red Sox. The Competitive Balance Tax is worked out under the rules that expired Dec. 1, 2026. MLB’s proposed cap and floor are set against 2028.</p><div class="figs"><div><b>$501.8M</b><span>2027 tax for 8 clubs if the 2026 lines hold</span></div><div><b>$477.1M</b><span>if the base line keeps rising $3.5 million a year</span></div><div><b>25</b><span>clubs below the proposed $180.2M floor on 2028 commitments</span></div><div><b>To the dollar</b><span>the calculator’s match to the Dodgers’ 2025 bill of $169,375,768</span></div></div><h3>Why I built it</h3><p>Every roster decision this winter has a tax price under the old rules and a different one under the owners’ proposal. A three-time payor above the top tier pays $2.10 for each dollar it adds in 2027. Under a $258.2 million cap, a dollar committed to 2028 is room the club cannot buy back. The dashboard puts both prices on one page so a decision can be tested against each set of rules.</p><h3>What it shows</h3><ul><li>All 30 clubs’ 2027 tax payrolls against the base line and the three surcharge tiers. Two scenarios set the 2027 line because no agreement covers 2027 yet.</li><li>Each club’s rate tier from its payor history. A club that drops under the line for a year resets to first-time rates.</li><li>The cost of each added dollar, which is one plus the club’s marginal rate.</li><li>For five clubs, year-by-year tax payroll from 2027 to 2031 under three scenarios, with every guaranteed contract.</li></ul><h3>What it found</h3><ul><li>The Dodgers are the only club whose 2028 guaranteed salary already tops the proposed cap, by $14.8 million.</li><li>The Mets have about $9.7 million of 2028 tax payroll room under the proposed cap. Juan Soto, Tarik Skubal and Francisco Lindor alone carry about $133 million of AAV that year.</li><li>The Red Sox project $16.6 million over the line if it stays at its 2026 level. Getting under would save about $13 million across two years, but only if the tax survives.</li></ul><h3>Known limits</h3><ul><li>Commitments for 2028 to 2030 count guaranteed contracts only, so every club’s real payroll in those years will be higher.</li><li>These are December projections. The tax is charged on the final tax payroll at season’s end.</li><li>MLB has not said how the cap or the floor would grow after 2028, so both are held flat.</li></ul><p class="note">Full scripts and a data dictionary are in <a href="#code-payroll">Payroll and CBT Model: Python</a>. I set the scenarios and the tax rules and checked the results against the sources. I map out the logic in Python and SQL, and AI coding tools write most of the code.</p>`}
+]},
+{name:'Front-office decision memos',items:[
+{id:'memo-nym',t:`Keep 2028 clean while the rules are open`,s:'New York Mets · decision memo · 2 pages',icon:'doc',tag:'New',
+d:`<p class="s2"><b>Question.</b> How to add players after the lockout with a possible 2028 cap.</p><div class="rec"><b>Recommendation</b>Make every addition after the lockout a one-year deal until the 2028 rules are known. Under the old rules a one-year deal costs about $2.10 per dollar in 2027 and nothing after that. Under MLB’s plan, any multi-year money added now comes out of less than $10 million of 2028 room.</div><h3>The numbers</h3><div class="fv"><div class="tblwrap"><table class="dq-wrap kv"><tbody><tr><td>2027 CBT payroll projection</td><td>$384.1M</td></tr><tr><td>Amount over the $304M top line</td><td>$80.1M</td></tr><tr><td>Status if over in 2027</td><td>Paid every year since 2022, highest rates</td></tr><tr><td>2027 tax if nothing changes</td><td>About $129.5M</td></tr><tr><td>Real cost of each added 2027 dollar</td><td>$2.10</td></tr><tr><td>2028 CBT payroll estimate</td><td>$248.5M</td></tr><tr><td>MLB’s proposed 2028 cap</td><td>$258.2M</td></tr><tr><td>Room under that cap</td><td>About $9.7M</td></tr></tbody></table></div></div><h3>Why</h3><p>The Mets project at $384.1 million in tax payroll for 2027, which is $80.1 million above the top threshold. Every added dollar is taxed at 110 percent, so a $10 million player costs $21 million. Under the rules that just expired, the 2027 bill would be about $129.5 million.</p><p>The risk sits in 2028. FanGraphs estimates the 2028 tax payroll at $248.5 million before the rest of the roster is filled. Juan Soto, Tarik Skubal and Francisco Lindor alone account for about $133 million of that year’s AAV. MLB’s proposal would set a hard cap of $258.2 million that season, leaving about $9.7 million for everyone else.</p><p>A cap changes what a multi-year deal costs. Under the tax, 2028 money only costs more if the club stays over the line. Under a cap, each 2028 dollar is room the club cannot get back by paying more. MLB has said the cap would be phased in but has not said how a club already near it would be treated.</p><p>One-year deals keep both paths open. They cost the full $2.10 in 2027, but they leave 2028 untouched whatever the CBA says.</p><h3>What would change this call</h3><ul><li>A CBA without a cap. Then 2028 money only costs tax, and a multi-year deal for the right player makes sense again.</li><li>A transition rule for clubs near the cap. The details of MLB’s phase-in would decide how much 2028 room the Mets really have.</li><li>Arbitration is not the issue here. FanGraphs carries $15.7 million for the seven arbitration cases still on the roster, so it does not change this picture.</li></ul><h3>Next steps</h3><ol><li>Build the post-lockout list around one-year deals and contracts with club options.</li><li>Model 2028 under both systems before any extension talks. Francisco Alvarez is under club control through 2029, so his case is the first one to check.</li><li>Settle the arbitration class near the estimates, starting with Alvarez at about $4.0 million.</li></ol><p>Built with the <a href="#arb-db">Arbitration Comparables Database</a> and the <a href="#payroll-dash">Payroll and CBT Dashboard</a>. Every figure is cited in the PDF, which has the full source list.</p><p class="note">Independent analysis using public data. Not prepared for or reviewed by the club.</p>`},
+{id:'memo-nyy',t:`Settle Luis García Jr. and wait on an extension`,s:'New York Yankees · decision memo · 2 pages',icon:'doc',tag:'New',
+d:`<p class="s2"><b>Question.</b> 2027 salary for Luis García Jr., final year of arbitration.</p><div class="rec"><b>Recommendation</b>Settle at about $11.2 million for 2027. Hold extension talks until the 2028 rules are known, because an extension’s AAV would count against a possible cap.</div><h3>The numbers</h3><div class="fv"><div class="tblwrap"><table class="dq-wrap kv"><tbody><tr><td>Service time</td><td>5.142, final arbitration year</td></tr><tr><td>2026 salary</td><td>$6.875M</td></tr><tr><td>2026 season</td><td>543 PA, .277/.309/.521, 30 HR, 92 RBI</td></tr><tr><td>Raises for similar final-year hitters, 2024-26</td><td>$4.25M to $4.4M</td></tr><tr><td>MLB Trade Rumors projection</td><td>$11.0M</td></tr><tr><td>Comparable-player estimate</td><td>$11.45M</td></tr><tr><td>Real cost of each 2027 dollar with the tax</td><td>$2.10</td></tr><tr><td>2028 room under MLB’s proposed cap</td><td>About $40.8M</td></tr></tbody></table></div></div><h3>Why</h3><p>García is a 30-homer second baseman in his last year before free agency. The best guide is what similar players got in their final trip. Seven final-year hitters with 25 or more homers got raises between $4.25 million and $4.4 million from 2024 to 2026. That count leaves out the three stars of that span, Soto, Alonso and Guerrero.</p><p>In 2024 the group was Christian Walker, Anthony Santander and Gleyber Torres. Josh Naylor followed in 2025. In 2026 it was Randy Arozarena, Taylor Ward and Jazz Chisholm Jr. Adding $4.3 million to García’s $6.875 million gives about $11.2 million, between MLB Trade Rumors’ $11.0 million and the comparable-player estimate of $11.45 million.</p><p>A hearing carries more risk than it looks. For players with five or more years of service, the CBA’s limit on comparisons to one service class up does not apply. Tarik Skubal used that opening to win $32 million in 2026 against the Tigers’ $19 million.</p><p>With the Yankees projected at $336.4 million in tax payroll, each 2027 dollar costs about $2.10. That doubles the real cost of the gap between filing figures, so a clean settlement is worth more than a small win.</p><p>An extension should wait. FanGraphs projects the 2028 tax payroll at $217.4 million, about $40.8 million below MLB’s proposed cap. A long deal for García would use much of that room before the rules are set.</p><h3>What would change this call</h3><ul><li>A CBA without a cap. Then an extension could be priced on the usual terms.</li><li>A strong market for second basemen after the lockout. If free agents at his position sign for far more, the hearing risk grows and settling early matters more.</li></ul><h3>Next steps</h3><ol><li>Offer about $11.2 million once talks with players are allowed again.</li><li>Revisit an extension after the CBA, using the 2028 cap room in the payroll dashboard.</li></ol><p>Built with the <a href="#arb-db">Arbitration Comparables Database</a> and the <a href="#payroll-dash">Payroll and CBT Dashboard</a>. Every figure is cited in the PDF, which has the full source list.</p><p class="note">Independent analysis using public data. Not prepared for or reviewed by the club.</p>`},
+{id:'memo-bos',t:`Should Boston get under the tax line in 2027?`,s:'Boston Red Sox · decision memo · 2 pages',icon:'doc',tag:'New',
+d:`<p class="s2"><b>Question.</b> Whether to cut 2027 tax payroll below $244 million.</p><div class="rec"><b>Recommendation</b>Do not give up wins to reset the tax in 2027. Price a cut of about $17 million now so it is ready, and make it only if the new CBA keeps a tax with today’s rates. If a cap replaces the tax in 2028, pay the 2027 bill and keep the roster.</div><h3>The numbers</h3><div class="fv"><div class="tblwrap"><table class="dq-wrap kv"><tbody><tr><td>2027 CBT payroll projection</td><td>$260.6M</td></tr><tr><td>2026 base threshold, held flat for 2027</td><td>$244.0M</td></tr><tr><td>Amount over the line</td><td>$16.6M</td></tr><tr><td>Status if over in 2027</td><td>Third straight year, 50% on the first $20M</td></tr><tr><td>2027 tax if nothing changes</td><td>About $8.3M</td></tr><tr><td>Real cost of each added 2027 dollar</td><td>$1.50</td></tr><tr><td>2028 CBT payroll estimate</td><td>$133.2M</td></tr><tr><td>Room under MLB’s proposed 2028 cap of $258.2M</td><td>About $125M</td></tr></tbody></table></div></div><h3>Why</h3><p>Boston paid the tax in 2025 and 2026. A third straight year puts the club on the highest rate schedule, which is 50 percent on the first $20 million over the line. FanGraphs projects the 2027 tax payroll at $260.6 million, so the bill would be about $8.3 million.</p><p>The reset is where the real money sits under the old rules. A club that drops below the line starts over at 20 percent the next time it goes over. If Boston went over by the same $16.6 million in 2028, the bill would be about $3.3 million instead of $8.3 million. Getting under in 2027 would save roughly $13 million across the two years.</p><p>That math only holds if the tax survives. MLB’s proposal keeps the tax for 2027 and replaces it with a $258.2 million hard cap in 2028. Under a cap, a reset earns nothing. Boston’s 2028 tax payroll estimate is $133.2 million, so the club would have room under the proposed cap either way.</p><p>The lockout freezes the decision anyway. Trades and free-agent signings are not allowed until a new agreement is reached, so any cut has to wait for the CBA.</p><h3>What would change this call</h3><ul><li>A new CBA that keeps the tax at the same rates. Then the reset is worth about $13 million, and a $17 million cut is worth making if it costs less than a win.</li><li>A higher 2027 line. If the base threshold kept rising $3.5 million a year, its 2022-26 pace, it would be $247.5 million. Boston would be $13.1 million over, and the bill would fall to about $6.6 million.</li><li>Arbitration. FanGraphs carries $36.0 million for Boston’s 14 arbitration cases. Every dollar settled above that costs $1.50 once the tax is counted.</li></ul><h3>Next steps</h3><ol><li>Line up a $17 million cut built from final-year contracts that would cost little on the field, ready for the day the lockout ends.</li><li>Hold off on any move that adds 2028 money until the cap question is settled.</li><li>Settle the arbitration class near the estimates in the comparables database.</li></ol><p>Built with the <a href="#arb-db">Arbitration Comparables Database</a> and the <a href="#payroll-dash">Payroll and CBT Dashboard</a>. Every figure is cited in the PDF, which has the full source list.</p><p class="note">Independent analysis using public data. Not prepared for or reviewed by the club.</p>`},
+{id:'memo-phi',t:`Settle Jhoan Duran near $11 million`,s:'Philadelphia Phillies · decision memo · 2 pages',icon:'doc',tag:'New',
+d:`<p class="s2"><b>Question.</b> 2027 salary for Jhoan Duran, final year of arbitration.</p><div class="rec"><b>Recommendation</b>Settle at about $11.0 million for 2027. Do not take this case to a hearing.</div><h3>The numbers</h3><div class="fv"><div class="tblwrap"><table class="dq-wrap kv"><tbody><tr><td>Service time</td><td>5.000, final arbitration year</td></tr><tr><td>2026 salary</td><td>$7.5M</td></tr><tr><td>2026 season</td><td>61 G, 33 SV, 1.82 ERA, 84 K in 59.1 IP</td></tr><tr><td>Raises for final-year closers, 2024-26</td><td>$2.7M to $4.4M</td></tr><tr><td>MLB Trade Rumors projection</td><td>$10.9M</td></tr><tr><td>Comparable-player estimate</td><td>$11.1M</td></tr><tr><td>Real cost of each 2027 dollar with the tax</td><td>$2.10</td></tr><tr><td>2028 room under MLB’s proposed cap</td><td>About $70.1M</td></tr></tbody></table></div></div><h3>Why</h3><p>Duran had one of the best seasons of any closer in this class. Four final-year relievers with 20 or more saves reached one-year deals from 2024 to 2026. Their raises ran from $2.7 million for Clay Holmes to $4.4 million for Ryan Helsley.</p><p>Helsley and David Bednar frame the case. Helsley had 49 saves and a 2.04 ERA and got $4.4 million more. Bednar had 27 saves and a 2.30 ERA and got $3.1 million more. Duran sits between them, so a raise of about $3.5 million puts him at $11.0 million.</p><p>The estimates agree. MLB Trade Rumors projects $10.9 million and the comparable-player finder lands at $11.1 million.</p><p>A hearing would be a poor bet. With five years of service, Duran’s side can point to free-agent closer contracts, which run well above arbitration salaries. Skubal’s $32 million award in 2026 showed how far that argument can go.</p><p>At the 110 percent tax rate, each 2027 dollar costs the Phillies about $2.10, so the gap between filing figures doubles in real cost. Settling also keeps the relationship clean before Duran reaches free agency after 2027.</p><h3>What would change this call</h3><ul><li>An extension. If the club wants to keep Duran past 2027, the 2028 rules come first. FanGraphs projects the 2028 tax payroll at $188.1 million, about $70.1 million under MLB’s proposed cap.</li><li>The other final-year cases. Bryson Stott and Brandon Marsh are in the same spot. The finder and MLB Trade Rumors differ by under $1 million on both, so settling inside those ranges is the same call.</li></ul><h3>Next steps</h3><ol><li>Offer about $11.0 million once talks with players are allowed again.</li><li>Settle Stott near $9.0 million and Marsh near $7.8 million, the averages of the two estimates.</li></ol><p>Built with the <a href="#arb-db">Arbitration Comparables Database</a> and the <a href="#payroll-dash">Payroll and CBT Dashboard</a>. Every figure is cited in the PDF, which has the full source list.</p><p class="note">Independent analysis using public data. Not prepared for or reviewed by the club.</p>`},
+{id:'memo-tor',t:`Price Louis Varland off Mason Miller, not the model`,s:'Toronto Blue Jays · decision memo · 2 pages',icon:'doc',tag:'New',
+d:`<p class="s2"><b>Question.</b> Louis Varland’s first arbitration salary.</p><div class="rec"><b>Recommendation</b>Settle at about $4.0 million. Varland’s season is stronger than the one real comparable in four years of cases, and that comparable settled at $4.0 million.</div><h3>The numbers</h3><div class="fv"><div class="tblwrap"><table class="dq-wrap kv"><tbody><tr><td>Service time</td><td>2.163, Super Two, first of four arbitration years</td></tr><tr><td>2026 season</td><td>71 G, 35 SV, 1.27 ERA, 97 K in 78.0 IP</td></tr><tr><td>Mason Miller, Padres, 2026 case</td><td>2025 season 22 SV, 2.63 ERA, 104 K. Settled at $4.0M</td></tr><tr><td>Calvin Faucher, Marlins, 2026 case</td><td>2025 season 15 SV, 3.28 ERA. Lost hearing at $1.8M</td></tr><tr><td>MLB Trade Rumors projection</td><td>$3.8M</td></tr><tr><td>Comparable-player finder</td><td>$2.8M</td></tr><tr><td>Real cost of each 2027 dollar with the tax</td><td>$1.95</td></tr></tbody></table></div></div><h3>Why</h3><p>Super Two closers are rare. In the 2023 to 2026 cases, only two first-time Super Two relievers came in with 15 or more saves. Mason Miller settled with the Padres at $4.0 million after 22 saves. Calvin Faucher lost his hearing with the Marlins at $1.8 million after 15.</p><p>Varland beats Miller on saves, innings and ERA. A panel will treat Miller’s $4.0 million as the starting point for this case, not the ceiling.</p><p>This is a case where the comparable-player finder should not be used alone. It estimates $2.8 million because it needs three comparables and only one real match exists. It found Miller and then filled in with Faucher and Jason Adam. I trust the one true comparable more than the average.</p><p>The first salary sets the base for three more years. Arbitration raises build on last year’s pay, so a low first number keeps paying off through 2030. That is why clubs push hard on first-year cases. Filing low against a 35-save season still risks a hearing the club would likely lose.</p><p>With Toronto projected at $290.1 million in tax payroll, each 2027 dollar costs about $1.95. The difference between $3.8 million and $4.0 million is about $0.4 million in real cost.</p><h3>What would change this call</h3><ul><li>A multi-year offer. A deal covering all four arbitration years would trade some 2027 savings for cost certainty. It should wait for the 2028 rules, because its AAV would count against any cap.</li><li>A weaker look at the full season. If the club’s own review finds Varland’s 1.27 ERA ran well ahead of his underlying numbers, there is room to file closer to $3.5 million. Panels only see public statistics, though, and his public line is excellent.</li></ul><h3>Next steps</h3><ol><li>Offer about $4.0 million once talks with players are allowed again.</li><li>Use the same comparable check for Spencer Arrighetti, Nathan Lukes and Davis Schneider, the club’s other Super Two cases.</li></ol><p>Built with the <a href="#arb-db">Arbitration Comparables Database</a> and the <a href="#payroll-dash">Payroll and CBT Dashboard</a>. Every figure is cited in the PDF, which has the full source list.</p><p class="note">Independent analysis using public data. Not prepared for or reviewed by the club.</p>`}
 ]}
 ];
 
-const META={"mtl-study": {"kind": "Expansion study", "meta": "20 pages · PDF · Excel model", "xlsx": "files/Montreal_MLB_Expansion_Model.xlsx", "code": "code-montreal", "blurb": "The case for MLB’s return to Montreal, from the Expos record, today’s market and a ten-season financial model.", "pdf": "files/Montreal_Expansion_Study.pdf", "img": "img/mtl-study.jpg"}, "salary-floor": {"kind": "Research paper", "meta": "166 pages · PDF", "exec": "files/High_Salary_Floor_Executive_Summary.pdf", "code": "code-floor", "blurb": "Twenty years of MLB team data and a case for a funded minimum payroll instead of a hard cap.", "pdf": "files/High_Salary_Floor_No_Salary_Cap_Full_Paper.pdf", "img": "img/salary-floor.jpg"}, "floor-models": {"kind": "Interactive model", "meta": "Python · SQL · live calculator", "code": "code-floor", "preview": "scatter", "art": "Salary floor models", "blurb": "A floor calculator plus the payroll and wins model and the title-team retention model behind the paper."}, "scott-dq": {"kind": "Data quality audit", "meta": "Python · SQL · Statcast", "code": "code-statcast", "preview": "movement", "art": "Christian Scott, 2024 and 2026", "blurb": "Seventeen checks on 2,753 Statcast pitches, matched to his official line, then a case for a 2027 breakout."}, "league-audit": {"kind": "Signature project", "meta": "Python · pytest · Google Colab", "code": "code-league", "colab": "https://colab.research.google.com/github/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/statcast_league_audit.ipynb", "github": "code/statcast-league", "art": "Every pitcher, every park", "blurb": "The Scott audit rebuilt to run on a full season, with 13 checks, a verdict on every flagged outing and 27 tests."}, "compliance-tool": {"kind": "Tool in progress", "meta": "Rules engine · AI assistant", "art": "Roster compliance", "blurb": "A CBA rules layer that tracks service time, option years, Rule 5 eligibility and CBT payroll."}, "nym-report": {"kind": "Club report · Mets", "meta": "10 pages · PDF", "blurb": "One of seven ranked Rule 5 prospects protected and $734 million committed in the week before the lockout.", "pdf": "files/Mets_Roster_and_Payroll_Report.pdf", "img": "img/nym-report.jpg"}, "nyy-report": {"kind": "Club report · Yankees", "meta": "10 pages · PDF", "blurb": "An unranked outfielder protected over ranked prospects and two relievers with no options left.", "pdf": "files/Yankees_Roster_and_Payroll_Report.pdf", "img": "img/nyy-report.jpg"}, "bos-report": {"kind": "Club report · Red Sox", "meta": "10 pages · PDF", "blurb": "No ranked prospects protected and a roster crunch from seven players coming back from the injured list.", "pdf": "files/Red_Sox_Roster_and_Payroll_Report.pdf", "img": "img/bos-report.jpg"}, "phi-report": {"kind": "Club report · Phillies", "meta": "10 pages · PDF", "blurb": "Only Bryan Rincon protected and three one-year deals that bridge 2027 without adding to 2028.", "pdf": "files/Phillies_Roster_and_Payroll_Report.pdf", "img": "img/phi-report.jpg"}, "tor-report": {"kind": "Club report · Blue Jays", "meta": "10 pages · PDF", "blurb": "A full 40-man roster at the deadline and three free agents signed with $26 million in bonuses.", "pdf": "files/Blue_Jays_Roster_and_Payroll_Report.pdf", "img": "img/tor-report.jpg"}, "imm-explainer": {"kind": "Explainer", "meta": "12 pages · PDF", "blurb": "How clubs get international players, coaches and staff authorized to work in the United States.", "pdf": "files/Athlete_Immigration_Explainer.pdf", "img": "img/imm-explainer.jpg"}, "arb-brief": {"kind": "Mock arbitration brief", "meta": "11 pages · PDF", "blurb": "The club side of Francisco Alvarez’s 2027 salary case, argued at $3.9 million.", "pdf": "files/Mock_Arbitration_Brief_Francisco_Alvarez.pdf", "img": "img/arb-brief.jpg"}, "cba-cheat": {"kind": "Cheat sheet", "meta": "1 page · PDF", "blurb": "The roster and payroll rules a front office uses every day, sourced on one page.", "pdf": "files/CBA_Roster_and_Payroll_Rules_Cheat_Sheet.pdf", "img": "img/cba-cheat.jpg"}, "ce-lw1": {"kind": "Lockout Watch #1", "meta": "9 pages · PDF", "blurb": "What owners proposed, why players object and what could happen once the agreement expired.", "pdf": "files/Clause_and_Effect_Lockout_Watch_1.pdf", "img": "img/ce-lw1.jpg"}, "ce-cba": {"kind": "The Rulebook", "meta": "10 pages · PDF", "blurb": "A beginner’s guide to the collective bargaining agreement and the competitive balance tax.", "pdf": "files/Clause_and_Effect_Rulebook_CBA_and_CBT.pdf", "img": "img/ce-cba.jpg"}, "ce-r5": {"kind": "The Rulebook", "meta": "6 pages · PDF", "blurb": "The 40-man roster, Rule 5 eligibility and the November 17 deadline to protect prospects.", "pdf": "files/Clause_and_Effect_Rulebook_Rule_5_Deadline.pdf", "img": "img/ce-r5.jpg"}, "ce-lw2": {"kind": "Lockout Watch #2", "meta": "6 pages · PDF", "blurb": "What Congress can and cannot do about a lockout, from hearings to the antitrust exemption.", "pdf": "files/Clause_and_Effect_Lockout_Watch_2.pdf", "img": "img/ce-lw2.jpg"}, "petitions": {"kind": "Legal work", "meta": "Vasilescu Law Firm", "art": "Petitions and evidence", "blurb": "Building the written record for athlete and extraordinary-ability petitions to USCIS."}, "rsn": {"kind": "Presentation · 2023", "meta": "Spring Symposium", "art": "Regional sports networks", "blurb": "Regional sports network instability, media rights and revenue sharing heading into the next CBA."}, "moot": {"kind": "Honor", "meta": "St. John's University", "art": "Moot Cup", "blurb": "Finalist arguing First Amendment and privacy issues around officials’ use of social media."}, "senate": {"kind": "Leadership", "meta": "2023 to 2024", "art": "Student Senate", "blurb": "Wrote and passed student senate legislation and organized voter drives, debates and forums."}, "fashion": {"kind": "Presentation · 2022", "meta": "Spring Symposium", "art": "Fashion law", "blurb": "Copyright and trademark protection in the fashion industry."}, "code-floor": {"kind": "Code", "meta": "2 scripts · 6 tests · SQLite", "art": "models.py", "github": "code/salary-floor", "blurb": "The Python and SQL that rebuild every number on the salary floor models card from source files."}, "code-montreal": {"kind": "Code", "meta": "11 scripts · SQL · 10 tests", "art": "expos_analysis.py", "github": "code/montreal-study", "blurb": "The Python and SQL behind the Montreal study, from loading the Lahman database to building the Excel model."}, "code-statcast": {"kind": "Code", "meta": "4 scripts · 5 tests", "art": "1_dq_checks.py", "github": "code/statcast-audit", "blurb": "Four scripts that validate, reconcile, query and analyze a pitcher’s Statcast file."}, "code-league": {"kind": "Code", "meta": "4 scripts · 27 tests · notebook", "colab": "https://colab.research.google.com/github/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/statcast_league_audit.ipynb", "art": "audit_lib.py", "github": "code/statcast-league", "blurb": "The check library, runner, downloader and Colab notebook behind the league-wide audit."}};
-const SECTIONS=[["grid-research", ["league-audit", "scott-dq", "mtl-study", "salary-floor", "floor-models", "compliance-tool"]], ["grid-reports", ["nym-report", "nyy-report", "bos-report", "phi-report", "tor-report"]], ["grid-practice", ["imm-explainer", "arb-brief", "cba-cheat"]], ["grid-news", ["ce-lw1", "ce-cba", "ce-r5", "ce-lw2"]], ["grid-code", ["code-league", "code-statcast", "code-montreal", "code-floor"]], ["grid-exp", ["petitions", "rsn", "moot", "senate", "fashion"]]];
+const META={"mtl-study": {"kind": "Expansion study", "meta": "20 pages · PDF · Excel model", "xlsx": "files/Montreal_MLB_Expansion_Model.xlsx", "code": "code-montreal", "blurb": "The case for MLB’s return to Montreal, from the Expos record, today’s market and a ten-season financial model.", "pdf": "files/Montreal_Expansion_Study.pdf", "img": "img/mtl-study.jpg"}, "salary-floor": {"kind": "Research paper", "meta": "166 pages · PDF", "exec": "files/High_Salary_Floor_Executive_Summary.pdf", "code": "code-floor", "blurb": "Twenty years of MLB team data and a case for a funded minimum payroll instead of a hard cap.", "pdf": "files/High_Salary_Floor_No_Salary_Cap_Full_Paper.pdf", "img": "img/salary-floor.jpg"}, "floor-models": {"kind": "Interactive model", "meta": "Python · SQL · live calculator", "code": "code-floor", "preview": "scatter", "art": "Salary floor models", "blurb": "A floor calculator plus the payroll and wins model and the title-team retention model behind the paper."}, "scott-dq": {"kind": "Data quality audit", "meta": "Python · SQL · Statcast", "code": "code-statcast", "preview": "movement", "art": "Christian Scott, 2024 and 2026", "blurb": "Seventeen checks on 2,753 Statcast pitches, matched to his official line, then a case for a 2027 breakout."}, "league-audit": {"kind": "Signature project", "meta": "Python · pytest · Google Colab", "code": "code-league", "colab": "https://colab.research.google.com/github/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/statcast_league_audit.ipynb", "github": "code/statcast-league", "art": "Every pitcher, every park", "blurb": "The Scott audit rebuilt to run on a full season, with 13 checks, a verdict on every flagged outing and 27 tests."}, "arb-db": {"kind": "Research tool", "meta": "SQLite · Python · 878 cases", "code": "code-arb", "tool": "tools/arbitration.html", "github": "code/arbitration", "preview": "arb", "art": "Every case, 2023 to 2026", "blurb": "Every arbitration case since 2023 and the 2027 class, with comparables chosen by the CBA’s rules and a tested backtest."}, "payroll-dash": {"kind": "Research tool", "meta": "Python · all 30 clubs · 3 scenarios", "code": "code-payroll", "tool": "tools/payroll.html", "github": "code/payroll", "preview": "pay", "art": "Payroll and tax, 2027 to 2031", "blurb": "Every club’s 2027 tax bill under the old rules and its 2028 room under the owners’ proposed cap."}, "memo-nym": {"kind": "Decision memo · Mets", "meta": "2 pages · PDF", "pdf": "files/Mets_Decision_Memo_2028_Cap_Room.pdf", "img": "img/memo-nym.jpg", "blurb": "Make every addition a one-year deal until the 2028 rules are known, with about $9.7 million of room under a cap."}, "memo-nyy": {"kind": "Decision memo · Yankees", "meta": "2 pages · PDF", "pdf": "files/Yankees_Decision_Memo_Luis_Garcia_Jr.pdf", "img": "img/memo-nyy.jpg", "blurb": "Settle Luis García Jr. at about $11.2 million, off seven final-year hitters, and wait on an extension."}, "memo-bos": {"kind": "Decision memo · Red Sox", "meta": "2 pages · PDF", "pdf": "files/Red_Sox_Decision_Memo_CBT_Reset.pdf", "img": "img/memo-bos.jpg", "blurb": "Price a $17 million cut to reset the tax, but make it only if the new agreement keeps the tax."}, "memo-phi": {"kind": "Decision memo · Phillies", "meta": "2 pages · PDF", "pdf": "files/Phillies_Decision_Memo_Jhoan_Duran.pdf", "img": "img/memo-phi.jpg", "blurb": "Settle Jhoan Duran near $11 million and keep a final-year closer’s case away from a hearing."}, "memo-tor": {"kind": "Decision memo · Blue Jays", "meta": "2 pages · PDF", "pdf": "files/Blue_Jays_Decision_Memo_Louis_Varland.pdf", "img": "img/memo-tor.jpg", "blurb": "Price Louis Varland off Mason Miller’s $4.0 million, the one real comparable, not the model’s $2.8 million."}, "compliance-tool": {"kind": "Tool in progress", "meta": "Rules engine · AI assistant", "art": "Roster compliance", "blurb": "A CBA rules layer that tracks service time, option years, Rule 5 eligibility and CBT payroll."}, "nym-report": {"kind": "Club report · Mets", "meta": "10 pages · PDF", "blurb": "One of seven ranked Rule 5 prospects protected and $734 million committed in the week before the lockout.", "pdf": "files/Mets_Roster_and_Payroll_Report.pdf", "img": "img/nym-report.jpg"}, "nyy-report": {"kind": "Club report · Yankees", "meta": "10 pages · PDF", "blurb": "An unranked outfielder protected over ranked prospects and two relievers with no options left.", "pdf": "files/Yankees_Roster_and_Payroll_Report.pdf", "img": "img/nyy-report.jpg"}, "bos-report": {"kind": "Club report · Red Sox", "meta": "10 pages · PDF", "blurb": "No ranked prospects protected and a roster crunch from seven players coming back from the injured list.", "pdf": "files/Red_Sox_Roster_and_Payroll_Report.pdf", "img": "img/bos-report.jpg"}, "phi-report": {"kind": "Club report · Phillies", "meta": "10 pages · PDF", "blurb": "Only Bryan Rincon protected and three one-year deals that bridge 2027 without adding to 2028.", "pdf": "files/Phillies_Roster_and_Payroll_Report.pdf", "img": "img/phi-report.jpg"}, "tor-report": {"kind": "Club report · Blue Jays", "meta": "10 pages · PDF", "blurb": "A full 40-man roster at the deadline and three free agents signed with $26 million in bonuses.", "pdf": "files/Blue_Jays_Roster_and_Payroll_Report.pdf", "img": "img/tor-report.jpg"}, "imm-explainer": {"kind": "Explainer", "meta": "12 pages · PDF", "blurb": "How clubs get international players, coaches and staff authorized to work in the United States.", "pdf": "files/Athlete_Immigration_Explainer.pdf", "img": "img/imm-explainer.jpg"}, "arb-brief": {"kind": "Mock arbitration brief", "meta": "11 pages · PDF", "blurb": "The club side of Francisco Alvarez’s 2027 salary case, argued at $3.9 million.", "pdf": "files/Mock_Arbitration_Brief_Francisco_Alvarez.pdf", "img": "img/arb-brief.jpg"}, "cba-cheat": {"kind": "Cheat sheet", "meta": "1 page · PDF", "blurb": "The roster and payroll rules a front office uses every day, sourced on one page.", "pdf": "files/CBA_Roster_and_Payroll_Rules_Cheat_Sheet.pdf", "img": "img/cba-cheat.jpg"}, "ce-lw1": {"kind": "Lockout Watch #1", "meta": "9 pages · PDF", "blurb": "What owners proposed, why players object and what could happen once the agreement expired.", "pdf": "files/Clause_and_Effect_Lockout_Watch_1.pdf", "img": "img/ce-lw1.jpg"}, "ce-cba": {"kind": "The Rulebook", "meta": "10 pages · PDF", "blurb": "A beginner’s guide to the collective bargaining agreement and the competitive balance tax.", "pdf": "files/Clause_and_Effect_Rulebook_CBA_and_CBT.pdf", "img": "img/ce-cba.jpg"}, "ce-r5": {"kind": "The Rulebook", "meta": "6 pages · PDF", "blurb": "The 40-man roster, Rule 5 eligibility and the November 17 deadline to protect prospects.", "pdf": "files/Clause_and_Effect_Rulebook_Rule_5_Deadline.pdf", "img": "img/ce-r5.jpg"}, "ce-lw2": {"kind": "Lockout Watch #2", "meta": "6 pages · PDF", "blurb": "What Congress can and cannot do about a lockout, from hearings to the antitrust exemption.", "pdf": "files/Clause_and_Effect_Lockout_Watch_2.pdf", "img": "img/ce-lw2.jpg"}, "petitions": {"kind": "Legal work", "meta": "Vasilescu Law Firm", "art": "Petitions and evidence", "blurb": "Building the written record for athlete and extraordinary-ability petitions to USCIS."}, "rsn": {"kind": "Presentation · 2023", "meta": "Spring Symposium", "art": "Regional sports networks", "blurb": "Regional sports network instability, media rights and revenue sharing heading into the next CBA."}, "moot": {"kind": "Honor", "meta": "St. John's University", "art": "Moot Cup", "blurb": "Finalist arguing First Amendment and privacy issues around officials’ use of social media."}, "senate": {"kind": "Leadership", "meta": "2023 to 2024", "art": "Student Senate", "blurb": "Wrote and passed student senate legislation and organized voter drives, debates and forums."}, "fashion": {"kind": "Presentation · 2022", "meta": "Spring Symposium", "art": "Fashion law", "blurb": "Copyright and trademark protection in the fashion industry."}, "code-floor": {"kind": "Code", "meta": "2 scripts · 6 tests · SQLite", "art": "models.py", "github": "code/salary-floor", "blurb": "The Python and SQL that rebuild every number on the salary floor models card from source files."}, "code-montreal": {"kind": "Code", "meta": "11 scripts · SQL · 10 tests", "art": "expos_analysis.py", "github": "code/montreal-study", "blurb": "The Python and SQL behind the Montreal study, from loading the Lahman database to building the Excel model."}, "code-statcast": {"kind": "Code", "meta": "4 scripts · 5 tests", "art": "1_dq_checks.py", "github": "code/statcast-audit", "blurb": "Four scripts that validate, reconcile, query and analyze a pitcher’s Statcast file."}, "code-arb": {"kind": "Code", "meta": "5 scripts · SQLite · 17 tests", "art": "comps.py", "github": "code/arbitration", "blurb": "Retrosheet season lines, the case database, the comparable finder and its backtest."}, "code-payroll": {"kind": "Code", "meta": "2 scripts · 17 tests", "art": "cbt.py", "github": "code/payroll", "blurb": "The tax calculator and the 30-club payroll model behind the dashboard."}, "code-league": {"kind": "Code", "meta": "4 scripts · 27 tests · notebook", "colab": "https://colab.research.google.com/github/henrikisraelian01/henrikisraelian01.github.io/blob/main/code/statcast-league/statcast_league_audit.ipynb", "art": "audit_lib.py", "github": "code/statcast-league", "blurb": "The check library, runner, downloader and Colab notebook behind the league-wide audit."}};
+const SECTIONS=[["grid-research", ["league-audit", "arb-db", "payroll-dash", "scott-dq", "mtl-study", "salary-floor", "floor-models", "compliance-tool"]], ["grid-reports", ["nym-report", "nyy-report", "bos-report", "phi-report", "tor-report"]], ["grid-memos", ["memo-nym", "memo-nyy", "memo-bos", "memo-phi", "memo-tor"]], ["grid-practice", ["imm-explainer", "arb-brief", "cba-cheat"]], ["grid-news", ["ce-lw1", "ce-cba", "ce-r5", "ce-lw2"]], ["grid-code", ["code-league", "code-arb", "code-payroll", "code-statcast", "code-montreal", "code-floor"]], ["grid-exp", ["petitions", "rsn", "moot", "senate", "fashion"]]];
 const all={};groups.forEach(g=>g.items.forEach(p=>all[p.id]=p));
 
 /* small previews drawn from the real data for the two interactive cards */
+const PV={"pay":[406.0,384.0,336.0,322.0,304.0,290.0,261.0,254.0,225.0,225.0,221.0,220.0,206.0,202.0,199.0,197.0,178.0,160.0,160.0,158.0,150.0,147.0,136.0,134.0,131.0,130.0,127.0,125.0,112.0,99.0],"line":244,"arb":[[2.325,2.233],[5.2,5.328],[2.625,2.45],[2.9,3.087],[2.625,2.664],[4.15,3.994],[2.325,2.247],[5.85,5.853],[1.6,2.161],[9.35,9.333],[6.8,6.619],[3.55,3.475],[9.475,7.666],[5.71,4.633],[4.5,4.36],[0.975,1.65],[1.4,1.426],[0.91,1.175],[1.1,2.043],[5.25,5.478],[0.835,1.349],[10.75,10.038],[4.4,3.93],[4.6,3.952],[1.238,1.005],[6.1,6.117],[0.9,1.457],[2.2,1.905],[0.9,1.512],[0.9,1.055],[0.825,1.352],[2.7,2.291],[7.65,8.191],[9.4,10.096],[4.7,4.587],[1.095,1.156],[0.95,0.943],[4.15,4.016],[4.26,4.31],[5.25,5.446],[5.8,5.105],[4.0,3.938],[2.655,3.093],[3.3,3.114],[2.26,2.545],[6.775,6.809],[4.45,4.18],[1.8,1.861],[3.1,3.314],[3.95,3.846],[2.725,2.94],[2.25,2.464],[1.962,2.278],[1.525,2.015],[2.55,2.311],[3.0,3.401],[2.8,3.06],[1.625,1.851],[1.3,1.55],[1.6,1.755],[1.82,2.155],[7.725,7.814],[2.0,2.048],[1.375,1.225],[1.0,1.052],[2.81,2.487],[1.53,1.967],[1.35,1.481],[0.8,0.819],[0.98,1.55],[1.8,1.759],[15.65,16.253],[10.927,10.824],[2.125,1.919],[6.55,6.215],[1.55,1.518],[2.05,1.851],[2.438,2.114],[2.275,2.308],[3.8,3.518],[8.1,7.778],[2.5,2.867],[1.05,1.196],[2.4,2.051],[1.3,1.323],[1.35,1.35],[5.6,5.35],[4.2,4.518],[2.8,2.883],[0.87,1.482],[12.175,13.017],[6.787,8.236],[2.975,3.101],[6.2,5.934],[2.445,2.567],[5.75,6.126],[7.25,6.993],[2.25,1.731],[3.55,3.237],[3.5,3.528],[1.6,1.447],[8.5,5.034],[3.9,3.743],[6.675,6.958],[4.5,3.47],[2.75,3.326],[0.9,1.339],[4.0,2.453],[2.1,1.641],[11.0,10.838],[4.4,3.963],[10.2,10.157],[5.2,4.802],[7.5,7.571],[5.9,5.608],[1.2,1.239],[0.86,0.969],[3.5,3.737],[2.53,2.402],[1.225,1.177],[0.825,1.035],[3.3,3.485],[1.25,1.652],[1.25,1.707],[3.225,2.653],[3.2,3.53],[1.375,1.388],[2.9,2.633],[3.6,4.111],[1.05,1.107],[3.565,3.885],[2.4,2.252],[1.52,1.498],[2.535,2.469],[2.6,2.869],[1.275,1.427],[3.025,3.585],[0.925,0.967],[0.945,1.006],[1.525,1.321],[4.1,4.032],[1.55,1.528],[7.7,7.732],[2.75,3.239],[1.6,1.778],[1.375,1.267],[1.61,1.422],[12.75,12.449],[5.525,5.296],[6.8,6.241],[0.875,1.132],[4.725,4.267],[1.25,1.551],[1.75,1.364],[3.8,4.191],[1.8,2.05],[4.0,4.235],[1.725,2.027],[2.3,2.322],[1.55,1.669],[4.0,4.716],[2.45,2.775],[1.525,1.776],[3.1,2.874],[0.925,1.066],[6.15,6.569],[3.715,3.785],[8.0,4.922],[2.7,2.842],[1.9,1.791],[3.6,3.916],[1.025,1.17],[1.57,1.821],[0.81,0.968],[32.0,16.93],[6.15,5.937],[3.05,2.992],[3.95,3.495],[4.2,3.406],[3.225,3.2],[5.0,6.02],[4.075,4.772],[3.275,3.058],[1.157,1.251],[1.575,1.528],[6.7,6.247],[1.225,1.898],[5.2,4.574],[6.1,6.792],[4.475,4.899],[2.85,3.148],[1.35,1.359],[1.1,1.234],[0.9,0.94],[10.2,9.808],[9.0,9.239],[4.5,4.856],[6.1,6.672],[2.163,1.979],[0.975,1.031],[1.2,1.088],[1.45,1.216],[3.475,3.691],[2.0,2.078]]};
 const PREV={
+ pay(){const W=320,H=200,n=PV.pay.length,bw=(W-28)/n,max=PV.pay[0]*1.06,Y=v=>H-12-(v/max)*(H-30);
+  let s=`<svg class="pv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">`;
+  s+=PV.pay.map((v,i)=>`<rect x="${(14+i*bw+1).toFixed(1)}" y="${Y(v).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${(H-12-Y(v)).toFixed(1)}" rx="1.5" fill="${v>PV.line?'#ff8a95':'#fff'}" fill-opacity="${v>PV.line?.85:.32}"/>`).join('');
+  return s+`<line x1="10" x2="${W-10}" y1="${Y(PV.line)}" y2="${Y(PV.line)}" stroke="#fff" stroke-opacity=".7" stroke-dasharray="5 5" stroke-width="1.5"/></svg>`},
+ arb(){const W=320,H=200,lo=Math.log(.7),hi=Math.log(34),X=v=>16+(Math.log(v)-lo)/(hi-lo)*(W-32),Y=v=>H-14-(Math.log(v)-lo)/(hi-lo)*(H-28);
+  let s=`<svg class="pv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">`;
+  s+=`<line x1="${X(.75)}" y1="${Y(.75)}" x2="${X(32)}" y2="${Y(32)}" stroke="#ff8a95" stroke-width="2.5"/>`;
+  return s+PV.arb.map(([a,b])=>`<circle cx="${X(a).toFixed(1)}" cy="${Y(b).toFixed(1)}" r="2.2" fill="#fff" fill-opacity=".45"/>`).join('')+'</svg>'},
  scatter(){const W=320,H=200,lo=Math.log(.15),hi=Math.log(3),X=v=>14+(Math.log(v)-lo)/(hi-lo)*(W-28),Y=v=>12+(118-v)/80*(H-24);
   let s=`<svg class="pv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">`;
   s+=FV.pts.map(([,,r,w])=>`<circle cx="${X(r).toFixed(1)}" cy="${Y(w).toFixed(1)}" r="1.8" fill="#fff" fill-opacity=".38"/>`).join('');
@@ -3986,6 +5401,7 @@ if(fe)fe.innerHTML=FEAT.map(f=>`<article class="fcard${f.sig?' sig':''}"><a clas
 
 const dlg=document.getElementById('dlg'),body=document.getElementById('dlgBody');
 const open=id=>{const p=all[id];if(!p)return;const m=META[id]||{};let a='';
+ if(m.tool)a+=`<a class="btn solid" href="${m.tool}" target="_blank" rel="noopener">Open the ${id==='arb-db'?'database':'dashboard'} ↗</a>`;
  if(m.pdf)a+=`<a class="btn solid" href="${m.pdf}" target="_blank" rel="noopener">Read the PDF ↗</a><a class="btn line" href="${m.pdf}" download>Download</a>`;
  if(m.xlsx)a+=`<a class="btn line" href="${m.xlsx}" download>Excel model</a>`;
  if(m.exec)a+=`<a class="btn line" href="${m.exec}" target="_blank" rel="noopener">Executive summary ↗</a>`;

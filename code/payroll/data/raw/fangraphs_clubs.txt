@@ -1,0 +1,84 @@
+# source: FanGraphs RosterResource team payroll pages, read Dec. 21-27, 2026 (updated dates per club below). US$ millions.
+# section|club|player|aav|2027|2028|2029|2030|2031   (FA = free agent, opt:X = club/player/mutual option, blank = no salary)
+# NYM https://www.fangraphs.com/roster-resource/payroll/mets (updated 12/27/2026 4:16 AM ET)
+G|NYM|Juan Soto|51.0|57.5|61.9|61.9|46.0|46.0
+G|NYM|Tarik Skubal|50.0|50.0|50.0|50.0|50.0|50.0
+G|NYM|Bo Bichette|42.0|42.0|opt:42.0|||
+G|NYM|Francisco Lindor|31.9|34.1|34.1|34.1|34.1|34.1
+G|NYM|Marcus Semien|24.0|26.0|20.0|FA||
+G|NYM|Sean Manaea|22.0|25.0|FA|||
+G|NYM|Jorge Polanco|20.0|23.0|FA|||
+G|NYM|Carson Benge|15.7|2.3|6.3|12.3|16.3|20.3
+G|NYM|Devin Williams|15.0|17.0|17.0|FA||
+G|NYM|Kodai Senga|15.0|14.0|opt:15.0|||
+G|NYM|Alex Vesia|13.0|13.0|13.0|13.0|FA|
+G|NYM|A.J. Ewing|11.3|2.25|4.25|7.25|10.25|13.25
+G|NYM|Paul Goldschmidt|8.0|8.0|FA|||
+G|NYM|Luis Torrens|5.75|5.75|5.75|FA||
+G|NYM|Darwinzon Hernández|4.0|4.17|3.92|3.92|FA|
+G|NYM|Riley Thompson|3.5|3.75|3.25|FA||
+T|NYM|payroll|362.1|225.7|182.7|156.9|163.7
+T|NYM|cbt|384.1|248.5|200.7|184.2|184.5
+# NYY https://www.fangraphs.com/roster-resource/payroll/yankees (updated 12/26/2026 4:17 AM ET)
+G|NYY|Cody Bellinger|44.75|42.5|25.8|25.8|25.9|FA
+G|NYY|Aaron Judge|40.0|40.0|40.0|40.0|40.0|40.0
+G|NYY|Gerrit Cole|36.0|36.0|36.0|FA||
+G|NYY|Max Fried|27.25|31.5|31.5|31.5|31.5|31.5
+G|NYY|Carlos Rodón|27.0|27.8|27.8|FA||
+G|NYY|Giancarlo Stanton|25.0|25.0|opt:25.0|||
+G|NYY|David Bednar|23.15|23.15|FA|||
+G|NYY|Ryan McMahon|15.4|16.0|FA|||
+G|NYY|Luis Arraez|15.0|15.0|15.0|15.0|FA|
+G|NYY|Jonathan Loáisiga|9.5|9.25|9.25|opt:9.5||
+G|NYY|Paul Blackburn|7.0|7.0|7.0|FA||
+G|NYY|Brent Suter|4.0|3.75|opt:3.5|||
+G|NYY|Tim Hill|2.25|2.25|opt:2.5|||
+T|NYY|payroll|316.6|202.6|112.8|97.4|71.5
+T|NYY|cbt|336.4|217.4|138.4|123.9|91.9
+# PHI https://www.fangraphs.com/roster-resource/payroll/phillies (updated 12/24/2026 3:52 PM ET)
+G|PHI|Zack Wheeler|42.0|42.0|FA|||
+G|PHI|Kyle Schwarber|30.0|33.0|33.0|33.0|33.0|FA
+G|PHI|Trea Turner|27.3|27.3|27.3|27.3|27.3|27.3
+G|PHI|Jesús Luzardo|27.0|27.0|27.0|27.0|27.0|27.0
+G|PHI|Bryce Harper|25.4|27.5|27.5|23.5|23.5|23.5
+G|PHI|Aaron Nola|24.6|24.6|24.6|24.6|24.6|FA
+G|PHI|Cristopher Sánchez|15.7|7.0|10.0|15.0|16.0|28.0
+G|PHI|J.T. Realmuto|15.0|15.0|15.0|FA||
+G|PHI|Daulton Varsho|12.0|12.0|FA|||
+G|PHI|Gleyber Torres|12.0|12.0|FA|||
+G|PHI|Brad Keller|11.0|13.0|FA|||
+G|PHI|Ramón Laureano|10.0|10.0|FA|||
+G|PHI|Tim Mayza|2.75|2.75|FA|||
+T|PHI|payroll|297.9|164.4|150.4|151.4|105.8
+T|PHI|cbt|322.1|188.1|173.6|174.1|120.0
+# TOR https://www.fangraphs.com/roster-resource/payroll/blue-jays?season=2027 (updated 12/26/2026 4:17 AM ET)
+G|TOR|Vladimir Guerrero Jr.|35.7|40.2|39.2|38.2|37.7|37.7
+G|TOR|Dylan Cease|27.0|33.3|32.3|31.3|30.3|29.3
+G|TOR|Adrián Morejón|22.6|10.0|24.0|29.0|27.0|25.0
+G|TOR|Andrés Giménez|19.4|23.6|23.6|23.6|23.0|
+G|TOR|José Berríos|18.7|24.7|24.7|FA||
+G|TOR|Jazz Chisholm Jr.|17.3|18.5|16.0|||
+G|TOR|Kaima Taira|16.0|12.7|17.7|17.7|16.0|16.0
+G|TOR|Kazuma Okamoto|15.0|17.3|17.3|17.3|FA|
+G|TOR|Anthony Santander|14.3|21.0|14.8|12.8|15.0|
+G|TOR|Tyler Rogers|12.3|13.7|13.7|12.0||
+G|TOR|Alejandro Kirk|11.6|12.3|12.3|12.3|12.3|FA
+G|TOR|Cody Ponce|10.0|12.0|12.0|FA||
+T|TOR|payroll|290.0|232.4|182.5|130.8|108.0
+T|TOR|cbt|290.1|225.3|184.8|137.1|126.0
+# BOS https://www.fangraphs.com/roster-resource/payroll/red-sox?mm-view=app (updated 12/21/2026 4:16 AM ET)
+G|BOS|Garrett Crochet|28.3|28.7|28.7|28.7|28.7|30.7
+G|BOS|Ranger Suárez|26.0|15.6|30.6|30.6|35.6|opt:35.0
+G|BOS|Trevor Story|23.3|25.0|opt:25.0|||
+G|BOS|Willson Contreras|21.3|17.0|opt:20.0|||
+G|BOS|Masataka Yoshida|18.0|18.6|FA|||
+G|BOS|Roman Anthony|16.3|4.6|8.6|15.6|19.6|23.6
+G|BOS|Jake Bauers|14.5|16.0|16.0|15.0|11.0|FA
+G|BOS|Aroldis Chapman|13.0|13.0|FA|||
+G|BOS|Brayan Bello|9.2|8.7|16.2|19.2|21.0|
+G|BOS|Garrett Whitlock|8.3|8.3|opt:10.5|||
+G|BOS|Kristian Campbell|7.5|3.3|4.3|6.3|9.3|13.3
+G|BOS|Ceddanne Rafaela|6.3|3.8|5.8|7.8|10.8|13.3
+G|BOS|Aaron Civale|4.0|3.3|opt:8.0|||
+T|BOS|payroll|218.7|125.3|125.1|117.9|92.8
+T|BOS|cbt|260.6|133.2|133.7|125.0|85.0

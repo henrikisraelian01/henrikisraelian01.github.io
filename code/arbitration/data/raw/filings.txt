@@ -1,0 +1,95 @@
+# season|player|player_figure|club_figure|resolution|final_salary|terms|source
+# 2026: Brew Crew Ball, "A recap of 2026 post-arbitration deadline contracts" https://www.brewcrewball.com/milwaukee-brewers-news/76917/a-recap-of-post-arbitration-deadline-contracts ; MLB.com https://www.mlb.com/news/2026-arbitration-deadline ; final record from AP (players 8-4) https://www.foxsports.com/articles/mlb/marlins-win-arbitration-hearing-vs-pitcher-calvin-faucher-players-finish-84-against-teams
+2026|William Contreras|9.9|8.55|settled|9.4|$14.5MM 2027 club option|brewcrewball
+2026|Reid Detmers|2.925|2.625|club_won|2.625||brewcrewball
+2026|Yainer Diaz|4.5|3.0|player_won|4.5||brewcrewball
+2026|Isaac Paredes|9.95|8.75|settled|9.35|$13.35MM 2027 club option|brewcrewball
+2026|Eric Lauer|5.75|4.4|club_won|4.4||brewcrewball
+2026|Dylan Lee|2.2|2.0|player_won|2.2||brewcrewball
+2026|Bryce Miller|2.625|2.25|settled|2.4375|$6.075MM 2027 club option|brewcrewball
+2026|Calvin Faucher|2.05|1.8|club_won|1.8||brewcrewball
+2026|Cade Cavalli|0.9|0.825|settled|0.87|$4MM 2027 club option|brewcrewball
+2026|Kyle Bradish|3.55|2.875|player_won|3.55||brewcrewball
+2026|Keegan Akin|3.375|2.975|club_won|2.975||brewcrewball
+2026|Edwin Uceta|1.525|1.2|player_won|1.525||brewcrewball
+2026|Graham Ashcraft|1.75|1.25|player_won|1.75||brewcrewball
+2026|Tyler Stephenson|6.8|6.55|player_won|6.8||brewcrewball
+2026|Vinnie Pasquantino|4.5|4.0|multiyear|4.2|2 years, $11.1MM|brewcrewball
+2026|Kris Bubic|6.15|5.15|player_won|6.15||brewcrewball
+2026|Tarik Skubal|32.0|19.0|player_won|32.0||brewcrewball
+2026|Joe Ryan|6.35|5.85|settled|6.1|$13MM 2027 club option|brewcrewball
+# 2025: Spotrac, "2025 MLB Arbitration Review" https://spotrac.com/news/_/id/2624/2025-mlb-arbitration-review-2624 ; hearing results from AP (teams 5-4) https://www.foxsports.com/articles/mlb/nathaniel-lowe-loses-to-washington-nationals-in-final-salary-arbitration-case-of-the-year
+2025|Kyle Tucker|17.5|15.0|settled|16.5||spotrac
+2025|Nathaniel Lowe|11.1|10.3|club_won|10.3||ap2025
+2025|Michael King|8.8|7.325|settled|7.75|$15MM 2026 mutual option ($3.75MM buyout)|spotrac
+2025|William Contreras|6.5|5.6|settled|6.1|$12MM 2026 club option|spotrac
+2025|Luis Rengifo|5.95|5.8|player_won|5.95||spotrac
+2025|Jarren Duran|4.0|3.5|settled|3.85|$8MM 2026 club option|spotrac
+2025|Jorge Mateo|4.0|3.1|settled|3.55|$5.5MM 2026 club option|spotrac
+2025|Brendan Donovan|3.3|2.85|club_won|2.85||ap2025
+2025|Lars Nootbaar|2.95|2.45|player_won|2.95||spotrac
+2025|Alex Vesia|2.35|2.05|settled|2.3|$3.55MM 2026 club option|spotrac
+2025|Andre Pallante|2.1|1.925|player_won|2.1||spotrac
+2025|Mark Leiter Jr.|2.5|2.05|club_won|2.05||spotrac
+2025|Mickey Moniak|2.0|1.5|player_won|2.0||spotrac
+2025|Dennis Santana|2.1|1.4|club_won|1.4||spotrac
+2025|Taylor Walls|1.575|1.3|settled|1.35|$2.45MM 2026 club option|spotrac
+2025|Jose Quijada|1.14|0.975|settled|1.075|$3.75MM 2026 club option|spotrac
+2025|Johan Oviedo|1.15|0.85|club_won|0.85||spotrac
+# 2024: filing figures from MLBTR https://www.mlbtraderumors.com/2024/01/requested-salary-figures-for-22-players-who-didnt-reach-agreements-by-arbitration-filing-deadline.html ; hearing results from AP (players 9-6) https://www.tsn.ca/mlb/tanner-scott-beats-miami-marlins-in-last-salary-arbitration-case-as-players-finish-9-6-1.2077684 ; post-filing deals from the AP and MLB.com stories listed in SOURCES.md
+2024|Taylor Ward|4.8|4.3|player_won|4.8||ap2024
+2024|Jose Suarez|1.35|0.925|club_won|0.925||ap2024
+2024|Mauricio Dubon|3.5|3.0|player_won|3.5||ap2024
+2024|Vladimir Guerrero Jr.|19.9|18.05|player_won|19.9||ap2024
+2024|Tommy Edman|6.95|6.5|multiyear|7.0|2 years, $16.5MM ($7MM in 2024)|mlb_edman
+2024|J.D. Davis|6.9|6.55|player_won|6.9||ap2024
+2024|Luis Arraez|12.0|10.6|club_won|10.6||ap2024
+2024|Tanner Scott|5.7|5.15|player_won|5.7||ap2024
+2024|Jazz Chisholm Jr.|2.9|2.625|club_won|2.625||ap2024
+2024|Phil Bickford|0.9|0.815|player_won|0.9||ap2024
+2024|Austin Hays|6.3|5.85|player_won|6.3||ap2024
+2024|Ryan O'Hearn|3.8|3.2|settled|3.5|2025 club option|ap_ohearn
+2024|Danny Coulombe|2.4|2.2|settled|2.3||ap_coulombe
+2024|Cionel Perez|1.4|1.1|settled|1.2||ap_perez
+2024|Jacob Webb|1.0|0.925|player_won|1.0||ap2024
+2024|Alec Bohm|4.0|3.4|player_won|4.0||ap2024
+2024|Adolis Garcia|6.9|5.0|multiyear|4.75|2 years, $14MM ($4.75MM in 2024)|mlb_garcia
+2024|Harold Ramirez|4.3|3.8|club_won|3.8||ap2024
+2024|Jason Adam|3.25|2.7|club_won|2.7||ap2024
+2024|Jonathan India|4.0|3.2|multiyear|3.8|2 years, $8.8MM ($3.8MM in 2024)|mlb_india
+2024|Casey Mize|0.84|0.815|settled|0.83|$3.1MM 2025 club option ($10K buyout)|mlb_mize
+2024|Nick Gordon|1.25|0.9|club_won|0.9||ap2024
+# 2023: MLBTR filing figures and outcomes https://www.mlbtraderumors.com/2023/01/requested-salary-figures-for-33-players-who-didnt-reach-agreements-by-arbitration-filing-deadline.html
+2023|Hunter Renfroe|11.9|11.25|player_won|11.9||mlbtr2023
+2023|Gio Urshela|10.0|8.4|club_won|8.4||mlbtr2023
+2023|Luis Rengifo|2.3|2.0|player_won|2.3||mlbtr2023
+2023|Kyle Tucker|7.5|5.0|club_won|5.0||mlbtr2023
+2023|Cristian Javier|3.5|3.0|extension||5 years, $64MM|mlbtr2023
+2023|Bo Bichette|7.5|5.0|multiyear||3 years, $33.6MM|mlbtr2023
+2023|Max Fried|15.0|13.5|club_won|13.5||mlbtr2023
+2023|Corbin Burnes|10.75|10.01|club_won|10.01||mlbtr2023
+2023|Ryan Helsley|3.0|2.15|club_won|2.15||mlbtr2023
+2023|Genesis Cabrera|1.15|0.95|club_won|0.95||mlbtr2023
+2023|Josh Rojas|2.9|2.575|club_won|2.575||mlbtr2023
+2023|Tony Gonsolin|3.4|3.0|multiyear||2 years, $6.65MM|mlbtr2023
+2023|Jon Berti|2.3|1.9|settled|2.125|2024 club option|mlbtr2023
+2023|Jesus Luzardo|2.45|2.1|player_won|2.45||mlbtr2023
+2023|Teoscar Hernandez|16.0|14.0|club_won|14.0||mlbtr2023
+2023|Diego Castillo|3.225|2.95|club_won|2.95||mlbtr2023
+2023|Dylan Moore|2.25|1.9|multiyear||3 years, $8.875MM|mlbtr2023
+2023|Jeff McNeil|7.75|6.25|extension||4 years, $50MM|mlbtr2023
+2023|Victor Robles|2.6|2.3|settled|2.325|2024 club option|mlbtr2023
+2023|Austin Voth|2.0|1.7|settled|1.85|2024 club option|mlbtr2023
+2023|Jose Alvarado|3.7|3.2|settled|3.45||mlbtr2023
+2023|Seranthony Dominguez|2.9|2.1|extension||2 years, $7.25MM|mlbtr2023
+2023|Ji-Man Choi|5.4|4.65|club_won|4.65||mlbtr2023
+2023|Yandy Diaz|6.3|5.5|extension||3 years, $24MM|mlbtr2023
+2023|Jeffrey Springs|3.55|2.7|extension||4 years, $31MM|mlbtr2023
+2023|Harold Ramirez|2.2|1.9|player_won|2.2||mlbtr2023
+2023|Colin Poche|1.3|1.175|club_won|1.175||mlbtr2023
+2023|Pete Fairbanks|1.9|1.5|extension||3 years, $12MM|mlbtr2023
+2023|Ryan Thompson|1.2|1.0|club_won|1.0||mlbtr2023
+2023|Jason Adam|1.775|1.55|player_won|1.775||mlbtr2023
+2023|Brady Singer|3.325|2.95|club_won|2.95||mlbtr2023
+2023|Luis Arraez|6.1|5.0|player_won|6.1||mlbtr2023
+2023|Gleyber Torres|10.2|9.7|settled|9.95||mlbtr2023

@@ -1,0 +1,2081 @@
+{
+ "clubs": [
+  {
+   "code": "LAD",
+   "club": "Dodgers",
+   "payroll_2027": 469.0,
+   "cbt_2027": 406.0,
+   "guaranteed_pct": 94.1,
+   "arb_pct": 3.7,
+   "prearb_pct": 2.2,
+   "commit_2028": 273.0,
+   "commit_2029": 200.0,
+   "commit_2030": 154.0,
+   "paid_2026": true,
+   "status_2027": 3,
+   "tax_2027_freeze": 153.6,
+   "room_2027_freeze": -162.0,
+   "cost_per_dollar_2027_freeze": 2.1,
+   "tax_2027_trend": 149.8,
+   "room_2027_trend": -158.5,
+   "cost_per_dollar_2027_trend": 2.1,
+   "cap_room_2028_committed": -14.8,
+   "floor_gap_2028_committed": 0
+  },
+  {
+   "code": "NYM",
+   "club": "Mets",
+   "payroll_2027": 362.0,
+   "cbt_2027": 384.0,
+   "guaranteed_pct": 93.3,
+   "arb_pct": 4.5,
+   "prearb_pct": 2.3,
+   "commit_2028": 226.0,
+   "commit_2029": 183.0,
+   "commit_2030": 157.0,
+   "paid_2026": true,
+   "status_2027": 3,
+   "tax_2027_freeze": 129.4,
+   "room_2027_freeze": -140.0,
+   "cost_per_dollar_2027_freeze": 2.1,
+   "tax_2027_trend": 125.5,
+   "room_2027_trend": -136.5,
+   "cost_per_dollar_2027_trend": 2.1,
+   "cap_room_2028_committed": 32.2,
+   "floor_gap_2028_committed": 0
+  },
+  {
+   "code": "NYY",
+   "club": "Yankees",
+   "payroll_2027": 317.0,
+   "cbt_2027": 336.0,
+   "guaranteed_pct": 87.4,
+   "arb_pct": 9.1,
+   "prearb_pct": 3.5,
+   "commit_2028": 203.0,
+   "commit_2029": 113.0,
+   "commit_2030": 97.0,
+   "paid_2026": true,
+   "status_2027": 3,
+   "tax_2027_freeze": 76.6,
+   "room_2027_freeze": -92.0,
+   "cost_per_dollar_2027_freeze": 2.1,
+   "tax_2027_trend": 72.8,
+   "room_2027_trend": -88.5,
+   "cost_per_dollar_2027_trend": 2.1,
+   "cap_room_2028_committed": 55.2,
+   "floor_gap_2028_committed": 0
+  },
+  {
+   "code": "PHI",
+   "club": "Phillies",
+   "payroll_2027": 298.0,
+   "cbt_2027": 322.0,
+   "guaranteed_pct": 85.0,
+   "arb_pct": 11.5,
+   "prearb_pct": 3.5,
+   "commit_2028": 164.0,
+   "commit_2029": 150.0,
+   "commit_2030": 151.0,
+   "paid_2026": true,
+   "status_2027": 3,
+   "tax_2027_freeze": 61.2,
+   "room_2027_freeze": -78.0,
+   "cost_per_dollar_2027_freeze": 2.1,
+   "tax_2027_trend": 57.4,
+   "room_2027_trend": -74.5,
+   "cost_per_dollar_2027_trend": 2.1,
+   "cap_room_2028_committed": 94.2,
+   "floor_gap_2028_committed": 16.2
+  },
+  {
+   "code": "TOR",
+   "club": "Blue Jays",
+   "payroll_2027": 290.0,
+   "cbt_2027": 290.0,
+   "guaranteed_pct": 86.3,
+   "arb_pct": 9.4,
+   "prearb_pct": 4.3,
+   "commit_2028": 232.0,
+   "commit_2029": 182.0,
+   "commit_2030": 131.0,
+   "paid_2026": true,
+   "status_2027": 3,
+   "tax_2027_freeze": 28.1,
+   "room_2027_freeze": -46.0,
+   "cost_per_dollar_2027_freeze": 1.95,
+   "tax_2027_trend": 24.8,
+   "room_2027_trend": -42.5,
+   "cost_per_dollar_2027_trend": 1.95,
+   "cap_room_2028_committed": 26.2,
+   "floor_gap_2028_committed": 0
+  },
+  {
+   "code": "SDP",
+   "club": "Padres",
+   "payroll_2027": 261.0,
+   "cbt_2027": 304.0,
+   "guaranteed_pct": 90.4,
+   "arb_pct": 7.4,
+   "prearb_pct": 2.3,
+   "commit_2028": 228.0,
+   "commit_2029": 208.0,
+   "commit_2030": 204.0,
+   "paid_2026": true,
+   "status_2027": 3,
+   "tax_2027_freeze": 41.4,
+   "room_2027_freeze": -60.0,
+   "cost_per_dollar_2027_freeze": 2.1,
+   "tax_2027_trend": 38.1,
+   "room_2027_trend": -56.5,
+   "cost_per_dollar_2027_trend": 1.95,
+   "cap_room_2028_committed": 30.2,
+   "floor_gap_2028_committed": 0
+  },
+  {
+   "code": "ATL",
+   "club": "Braves",
+   "payroll_2027": 254.0,
+   "cbt_2027": 254.0,
+   "guaranteed_pct": 91.2,
+   "arb_pct": 4.0,
+   "prearb_pct": 4.7,
+   "commit_2028": 152.0,
+   "commit_2029": 82.0,
+   "commit_2030": 34.0,
+   "paid_2026": true,
+   "status_2027": 2,
+   "tax_2027_freeze": 3.0,
+   "room_2027_freeze": -10.0,
+   "cost_per_dollar_2027_freeze": 1.3,
+   "tax_2027_trend": 1.9,
+   "room_2027_trend": -6.5,
+   "cost_per_dollar_2027_trend": 1.3,
+   "cap_room_2028_committed": 106.2,
+   "floor_gap_2028_committed": 28.2
+  },
+  {
+   "code": "HOU",
+   "club": "Astros",
+   "payroll_2027": 224.0,
+   "cbt_2027": 221.0,
+   "guaranteed_pct": 78.0,
+   "arb_pct": 15.8,
+   "prearb_pct": 6.1,
+   "commit_2028": 79.0,
+   "commit_2029": 13.0,
+   "commit_2030": 0.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 23.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 26.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 179.2,
+   "floor_gap_2028_committed": 101.2
+  },
+  {
+   "code": "BOS",
+   "club": "Red Sox",
+   "payroll_2027": 219.0,
+   "cbt_2027": 261.0,
+   "guaranteed_pct": 80.2,
+   "arb_pct": 17.4,
+   "prearb_pct": 2.3,
+   "commit_2028": 125.0,
+   "commit_2029": 125.0,
+   "commit_2030": 118.0,
+   "paid_2026": true,
+   "status_2027": 3,
+   "tax_2027_freeze": 8.5,
+   "room_2027_freeze": -17.0,
+   "cost_per_dollar_2027_freeze": 1.5,
+   "tax_2027_trend": 6.8,
+   "room_2027_trend": -13.5,
+   "cost_per_dollar_2027_trend": 1.5,
+   "cap_room_2028_committed": 133.2,
+   "floor_gap_2028_committed": 55.2
+  },
+  {
+   "code": "SFG",
+   "club": "Giants",
+   "payroll_2027": 196.0,
+   "cbt_2027": 197.0,
+   "guaranteed_pct": 85.2,
+   "arb_pct": 5.9,
+   "prearb_pct": 8.9,
+   "commit_2028": 137.0,
+   "commit_2029": 109.0,
+   "commit_2030": 87.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 47.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 50.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 121.2,
+   "floor_gap_2028_committed": 43.2
+  },
+  {
+   "code": "DET",
+   "club": "Tigers",
+   "payroll_2027": 191.0,
+   "cbt_2027": 225.0,
+   "guaranteed_pct": 74.3,
+   "arb_pct": 20.6,
+   "prearb_pct": 5.1,
+   "commit_2028": 18.0,
+   "commit_2029": 33.0,
+   "commit_2030": 33.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 19.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 22.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 240.2,
+   "floor_gap_2028_committed": 162.2
+  },
+  {
+   "code": "TEX",
+   "club": "Rangers",
+   "payroll_2027": 188.0,
+   "cbt_2027": 220.0,
+   "guaranteed_pct": 72.8,
+   "arb_pct": 20.3,
+   "prearb_pct": 6.9,
+   "commit_2028": 71.0,
+   "commit_2029": 68.0,
+   "commit_2030": 56.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 24.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 27.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 187.2,
+   "floor_gap_2028_committed": 109.2
+  },
+  {
+   "code": "CHC",
+   "club": "Cubs",
+   "payroll_2027": 187.0,
+   "cbt_2027": 225.0,
+   "guaranteed_pct": 78.3,
+   "arb_pct": 15.9,
+   "prearb_pct": 5.8,
+   "commit_2028": 142.0,
+   "commit_2029": 141.0,
+   "commit_2030": 125.0,
+   "paid_2026": true,
+   "status_2027": 2,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 19.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 22.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 116.2,
+   "floor_gap_2028_committed": 38.2
+  },
+  {
+   "code": "ARI",
+   "club": "Diamondbacks",
+   "payroll_2027": 169.0,
+   "cbt_2027": 199.0,
+   "guaranteed_pct": 79.9,
+   "arb_pct": 11.2,
+   "prearb_pct": 8.9,
+   "commit_2028": 104.0,
+   "commit_2029": 117.0,
+   "commit_2030": 104.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 45.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 48.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 154.2,
+   "floor_gap_2028_committed": 76.2
+  },
+  {
+   "code": "MIN",
+   "club": "Twins",
+   "payroll_2027": 165.0,
+   "cbt_2027": 206.0,
+   "guaranteed_pct": 76.5,
+   "arb_pct": 13.9,
+   "prearb_pct": 9.7,
+   "commit_2028": 54.0,
+   "commit_2029": 16.0,
+   "commit_2030": 25.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 38.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 41.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 204.2,
+   "floor_gap_2028_committed": 126.2
+  },
+  {
+   "code": "BAL",
+   "club": "Orioles",
+   "payroll_2027": 162.0,
+   "cbt_2027": 202.0,
+   "guaranteed_pct": 76.9,
+   "arb_pct": 12.6,
+   "prearb_pct": 10.5,
+   "commit_2028": 89.0,
+   "commit_2029": 102.0,
+   "commit_2030": 114.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 42.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 45.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 169.2,
+   "floor_gap_2028_committed": 91.2
+  },
+  {
+   "code": "SEA",
+   "club": "Mariners",
+   "payroll_2027": 146.0,
+   "cbt_2027": 178.0,
+   "guaranteed_pct": 55.4,
+   "arb_pct": 36.3,
+   "prearb_pct": 8.3,
+   "commit_2028": 86.0,
+   "commit_2029": 92.0,
+   "commit_2030": 82.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 66.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 69.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 172.2,
+   "floor_gap_2028_committed": 94.2
+  },
+  {
+   "code": "MIL",
+   "club": "Brewers",
+   "payroll_2027": 139.0,
+   "cbt_2027": 160.0,
+   "guaranteed_pct": 61.4,
+   "arb_pct": 31.0,
+   "prearb_pct": 7.6,
+   "commit_2028": 44.0,
+   "commit_2029": 30.0,
+   "commit_2030": 27.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 84.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 87.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 214.2,
+   "floor_gap_2028_committed": 136.2
+  },
+  {
+   "code": "COL",
+   "club": "Rockies",
+   "payroll_2027": 136.0,
+   "cbt_2027": 158.0,
+   "guaranteed_pct": 74.4,
+   "arb_pct": 12.7,
+   "prearb_pct": 12.9,
+   "commit_2028": 75.0,
+   "commit_2029": 32.0,
+   "commit_2030": 16.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 86.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 89.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 183.2,
+   "floor_gap_2028_committed": 105.2
+  },
+  {
+   "code": "KCR",
+   "club": "Royals",
+   "payroll_2027": 135.0,
+   "cbt_2027": 160.0,
+   "guaranteed_pct": 78.1,
+   "arb_pct": 12.2,
+   "prearb_pct": 9.7,
+   "commit_2028": 45.0,
+   "commit_2029": 36.0,
+   "commit_2030": 36.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 84.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 87.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 213.2,
+   "floor_gap_2028_committed": 135.2
+  },
+  {
+   "code": "CLE",
+   "club": "Guardians",
+   "payroll_2027": 134.0,
+   "cbt_2027": 150.0,
+   "guaranteed_pct": 51.9,
+   "arb_pct": 36.8,
+   "prearb_pct": 11.3,
+   "commit_2028": 52.0,
+   "commit_2029": 63.0,
+   "commit_2030": 26.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 94.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 97.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 206.2,
+   "floor_gap_2028_committed": 128.2
+  },
+  {
+   "code": "CHW",
+   "club": "White Sox",
+   "payroll_2027": 125.0,
+   "cbt_2027": 147.0,
+   "guaranteed_pct": 76.7,
+   "arb_pct": 8.9,
+   "prearb_pct": 14.4,
+   "commit_2028": 50.0,
+   "commit_2029": 18.0,
+   "commit_2030": 0.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 97.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 100.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 208.2,
+   "floor_gap_2028_committed": 130.2
+  },
+  {
+   "code": "TBR",
+   "club": "Rays",
+   "payroll_2027": 116.0,
+   "cbt_2027": 136.0,
+   "guaranteed_pct": 52.6,
+   "arb_pct": 36.7,
+   "prearb_pct": 10.8,
+   "commit_2028": 17.0,
+   "commit_2029": 25.0,
+   "commit_2030": 0.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 108.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 111.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 241.2,
+   "floor_gap_2028_committed": 163.2
+  },
+  {
+   "code": "LAA",
+   "club": "Angels",
+   "payroll_2027": 110.0,
+   "cbt_2027": 131.0,
+   "guaranteed_pct": 53.1,
+   "arb_pct": 31.6,
+   "prearb_pct": 15.3,
+   "commit_2028": 37.0,
+   "commit_2029": 37.0,
+   "commit_2030": 37.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 113.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 116.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 221.2,
+   "floor_gap_2028_committed": 143.2
+  },
+  {
+   "code": "CIN",
+   "club": "Reds",
+   "payroll_2027": 107.0,
+   "cbt_2027": 134.0,
+   "guaranteed_pct": 48.7,
+   "arb_pct": 41.2,
+   "prearb_pct": 10.1,
+   "commit_2028": 44.0,
+   "commit_2029": 23.0,
+   "commit_2030": 21.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 110.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 113.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 214.2,
+   "floor_gap_2028_committed": 136.2
+  },
+  {
+   "code": "PIT",
+   "club": "Pirates",
+   "payroll_2027": 103.0,
+   "cbt_2027": 130.0,
+   "guaranteed_pct": 59.0,
+   "arb_pct": 28.6,
+   "prearb_pct": 12.4,
+   "commit_2028": 41.0,
+   "commit_2029": 23.0,
+   "commit_2030": 29.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 114.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 117.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 217.2,
+   "floor_gap_2028_committed": 139.2
+  },
+  {
+   "code": "ATH",
+   "club": "Athletics",
+   "payroll_2027": 91.0,
+   "cbt_2027": 127.0,
+   "guaranteed_pct": 61.6,
+   "arb_pct": 17.0,
+   "prearb_pct": 21.4,
+   "commit_2028": 40.0,
+   "commit_2029": 51.0,
+   "commit_2030": 43.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 117.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 120.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 218.2,
+   "floor_gap_2028_committed": 140.2
+  },
+  {
+   "code": "MIA",
+   "club": "Marlins",
+   "payroll_2027": 83.0,
+   "cbt_2027": 112.0,
+   "guaranteed_pct": 46.3,
+   "arb_pct": 34.7,
+   "prearb_pct": 18.9,
+   "commit_2028": 5.0,
+   "commit_2029": 8.0,
+   "commit_2030": 11.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 132.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 135.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 253.2,
+   "floor_gap_2028_committed": 175.2
+  },
+  {
+   "code": "STL",
+   "club": "Cardinals",
+   "payroll_2027": 78.0,
+   "cbt_2027": 125.0,
+   "guaranteed_pct": 25.8,
+   "arb_pct": 45.5,
+   "prearb_pct": 28.7,
+   "commit_2028": 16.0,
+   "commit_2029": 26.0,
+   "commit_2030": 31.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 119.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 122.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 242.2,
+   "floor_gap_2028_committed": 164.2
+  },
+  {
+   "code": "WSN",
+   "club": "Nationals",
+   "payroll_2027": 69.0,
+   "cbt_2027": 99.0,
+   "guaranteed_pct": 46.5,
+   "arb_pct": 22.8,
+   "prearb_pct": 30.6,
+   "commit_2028": 22.0,
+   "commit_2029": 27.0,
+   "commit_2030": 38.0,
+   "paid_2026": false,
+   "status_2027": 1,
+   "tax_2027_freeze": 0.0,
+   "room_2027_freeze": 145.0,
+   "cost_per_dollar_2027_freeze": 1.0,
+   "tax_2027_trend": 0.0,
+   "room_2027_trend": 148.5,
+   "cost_per_dollar_2027_trend": 1.0,
+   "cap_room_2028_committed": 236.2,
+   "floor_gap_2028_committed": 158.2
+  }
+ ],
+ "detail": {
+  "NYM": {
+   "contracts": [
+    {
+     "player": "Juan Soto",
+     "aav": 51.0,
+     "years": {
+      "2027": "57.5",
+      "2028": "61.9",
+      "2029": "61.9",
+      "2030": "46.0",
+      "2031": "46.0"
+     }
+    },
+    {
+     "player": "Tarik Skubal",
+     "aav": 50.0,
+     "years": {
+      "2027": "50.0",
+      "2028": "50.0",
+      "2029": "50.0",
+      "2030": "50.0",
+      "2031": "50.0"
+     }
+    },
+    {
+     "player": "Bo Bichette",
+     "aav": 42.0,
+     "years": {
+      "2027": "42.0",
+      "2028": "opt:42.0",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Francisco Lindor",
+     "aav": 31.9,
+     "years": {
+      "2027": "34.1",
+      "2028": "34.1",
+      "2029": "34.1",
+      "2030": "34.1",
+      "2031": "34.1"
+     }
+    },
+    {
+     "player": "Marcus Semien",
+     "aav": 24.0,
+     "years": {
+      "2027": "26.0",
+      "2028": "20.0",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Sean Manaea",
+     "aav": 22.0,
+     "years": {
+      "2027": "25.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Jorge Polanco",
+     "aav": 20.0,
+     "years": {
+      "2027": "23.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Carson Benge",
+     "aav": 15.7,
+     "years": {
+      "2027": "2.3",
+      "2028": "6.3",
+      "2029": "12.3",
+      "2030": "16.3",
+      "2031": "20.3"
+     }
+    },
+    {
+     "player": "Devin Williams",
+     "aav": 15.0,
+     "years": {
+      "2027": "17.0",
+      "2028": "17.0",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Kodai Senga",
+     "aav": 15.0,
+     "years": {
+      "2027": "14.0",
+      "2028": "opt:15.0",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Alex Vesia",
+     "aav": 13.0,
+     "years": {
+      "2027": "13.0",
+      "2028": "13.0",
+      "2029": "13.0",
+      "2030": "FA",
+      "2031": ""
+     }
+    },
+    {
+     "player": "A.J. Ewing",
+     "aav": 11.3,
+     "years": {
+      "2027": "2.25",
+      "2028": "4.25",
+      "2029": "7.25",
+      "2030": "10.25",
+      "2031": "13.25"
+     }
+    },
+    {
+     "player": "Paul Goldschmidt",
+     "aav": 8.0,
+     "years": {
+      "2027": "8.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Luis Torrens",
+     "aav": 5.75,
+     "years": {
+      "2027": "5.75",
+      "2028": "5.75",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Darwinzon Hern\u00e1ndez",
+     "aav": 4.0,
+     "years": {
+      "2027": "4.17",
+      "2028": "3.92",
+      "2029": "3.92",
+      "2030": "FA",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Riley Thompson",
+     "aav": 3.5,
+     "years": {
+      "2027": "3.75",
+      "2028": "3.25",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    }
+   ],
+   "payroll": {
+    "2027": 362.1,
+    "2028": 225.7,
+    "2029": 182.7,
+    "2030": 156.9,
+    "2031": 163.7
+   },
+   "cbt": {
+    "2027": 384.1,
+    "2028": 248.5,
+    "2029": 200.7,
+    "2030": 184.2,
+    "2031": 184.5
+   },
+   "scenarios": {
+    "freeze": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 140.1,
+      "tax": 129.5,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 244.0,
+      "over": 4.5,
+      "tax": 2.2,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 244.0,
+      "over": -43.3,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2030,
+      "line": 244.0,
+      "over": -59.8,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 244.0,
+      "over": -59.5,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "trend": [
+     {
+      "year": 2027,
+      "line": 247.5,
+      "over": 136.6,
+      "tax": 125.7,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 251.0,
+      "over": -2.5,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 254.5,
+      "over": -53.8,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 258.0,
+      "over": -73.8,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 261.5,
+      "over": -77.0,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "mlb_proposal": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 140.1,
+      "tax": 129.5,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 258.2,
+      "over": -9.7,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2029,
+      "line": 258.2,
+      "over": -57.5,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2030,
+      "line": 258.2,
+      "over": -74.0,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2031,
+      "line": 258.2,
+      "over": -73.7,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     }
+    ]
+   },
+   "status_2027": 3
+  },
+  "NYY": {
+   "contracts": [
+    {
+     "player": "Cody Bellinger",
+     "aav": 44.75,
+     "years": {
+      "2027": "42.5",
+      "2028": "25.8",
+      "2029": "25.8",
+      "2030": "25.9",
+      "2031": "FA"
+     }
+    },
+    {
+     "player": "Aaron Judge",
+     "aav": 40.0,
+     "years": {
+      "2027": "40.0",
+      "2028": "40.0",
+      "2029": "40.0",
+      "2030": "40.0",
+      "2031": "40.0"
+     }
+    },
+    {
+     "player": "Gerrit Cole",
+     "aav": 36.0,
+     "years": {
+      "2027": "36.0",
+      "2028": "36.0",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Max Fried",
+     "aav": 27.25,
+     "years": {
+      "2027": "31.5",
+      "2028": "31.5",
+      "2029": "31.5",
+      "2030": "31.5",
+      "2031": "31.5"
+     }
+    },
+    {
+     "player": "Carlos Rod\u00f3n",
+     "aav": 27.0,
+     "years": {
+      "2027": "27.8",
+      "2028": "27.8",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Giancarlo Stanton",
+     "aav": 25.0,
+     "years": {
+      "2027": "25.0",
+      "2028": "opt:25.0",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "David Bednar",
+     "aav": 23.15,
+     "years": {
+      "2027": "23.15",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Ryan McMahon",
+     "aav": 15.4,
+     "years": {
+      "2027": "16.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Luis Arraez",
+     "aav": 15.0,
+     "years": {
+      "2027": "15.0",
+      "2028": "15.0",
+      "2029": "15.0",
+      "2030": "FA",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Jonathan Lo\u00e1isiga",
+     "aav": 9.5,
+     "years": {
+      "2027": "9.25",
+      "2028": "9.25",
+      "2029": "opt:9.5",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Paul Blackburn",
+     "aav": 7.0,
+     "years": {
+      "2027": "7.0",
+      "2028": "7.0",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Brent Suter",
+     "aav": 4.0,
+     "years": {
+      "2027": "3.75",
+      "2028": "opt:3.5",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Tim Hill",
+     "aav": 2.25,
+     "years": {
+      "2027": "2.25",
+      "2028": "opt:2.5",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    }
+   ],
+   "payroll": {
+    "2027": 316.6,
+    "2028": 202.6,
+    "2029": 112.8,
+    "2030": 97.4,
+    "2031": 71.5
+   },
+   "cbt": {
+    "2027": 336.4,
+    "2028": 217.4,
+    "2029": 138.4,
+    "2030": 123.9,
+    "2031": 91.9
+   },
+   "scenarios": {
+    "freeze": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 92.4,
+      "tax": 77.0,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 244.0,
+      "over": -26.6,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 244.0,
+      "over": -105.6,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 244.0,
+      "over": -120.1,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 244.0,
+      "over": -152.1,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "trend": [
+     {
+      "year": 2027,
+      "line": 247.5,
+      "over": 88.9,
+      "tax": 73.2,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 251.0,
+      "over": -33.6,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 254.5,
+      "over": -116.1,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 258.0,
+      "over": -134.1,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 261.5,
+      "over": -169.6,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "mlb_proposal": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 92.4,
+      "tax": 77.0,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 258.2,
+      "over": -40.8,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2029,
+      "line": 258.2,
+      "over": -119.8,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2030,
+      "line": 258.2,
+      "over": -134.3,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2031,
+      "line": 258.2,
+      "over": -166.3,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     }
+    ]
+   },
+   "status_2027": 3
+  },
+  "PHI": {
+   "contracts": [
+    {
+     "player": "Zack Wheeler",
+     "aav": 42.0,
+     "years": {
+      "2027": "42.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Kyle Schwarber",
+     "aav": 30.0,
+     "years": {
+      "2027": "33.0",
+      "2028": "33.0",
+      "2029": "33.0",
+      "2030": "33.0",
+      "2031": "FA"
+     }
+    },
+    {
+     "player": "Trea Turner",
+     "aav": 27.3,
+     "years": {
+      "2027": "27.3",
+      "2028": "27.3",
+      "2029": "27.3",
+      "2030": "27.3",
+      "2031": "27.3"
+     }
+    },
+    {
+     "player": "Jes\u00fas Luzardo",
+     "aav": 27.0,
+     "years": {
+      "2027": "27.0",
+      "2028": "27.0",
+      "2029": "27.0",
+      "2030": "27.0",
+      "2031": "27.0"
+     }
+    },
+    {
+     "player": "Bryce Harper",
+     "aav": 25.4,
+     "years": {
+      "2027": "27.5",
+      "2028": "27.5",
+      "2029": "23.5",
+      "2030": "23.5",
+      "2031": "23.5"
+     }
+    },
+    {
+     "player": "Aaron Nola",
+     "aav": 24.6,
+     "years": {
+      "2027": "24.6",
+      "2028": "24.6",
+      "2029": "24.6",
+      "2030": "24.6",
+      "2031": "FA"
+     }
+    },
+    {
+     "player": "Cristopher S\u00e1nchez",
+     "aav": 15.7,
+     "years": {
+      "2027": "7.0",
+      "2028": "10.0",
+      "2029": "15.0",
+      "2030": "16.0",
+      "2031": "28.0"
+     }
+    },
+    {
+     "player": "J.T. Realmuto",
+     "aav": 15.0,
+     "years": {
+      "2027": "15.0",
+      "2028": "15.0",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Daulton Varsho",
+     "aav": 12.0,
+     "years": {
+      "2027": "12.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Gleyber Torres",
+     "aav": 12.0,
+     "years": {
+      "2027": "12.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Brad Keller",
+     "aav": 11.0,
+     "years": {
+      "2027": "13.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Ram\u00f3n Laureano",
+     "aav": 10.0,
+     "years": {
+      "2027": "10.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Tim Mayza",
+     "aav": 2.75,
+     "years": {
+      "2027": "2.75",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    }
+   ],
+   "payroll": {
+    "2027": 297.9,
+    "2028": 164.4,
+    "2029": 150.4,
+    "2030": 151.4,
+    "2031": 105.8
+   },
+   "cbt": {
+    "2027": 322.1,
+    "2028": 188.1,
+    "2029": 173.6,
+    "2030": 174.1,
+    "2031": 120.0
+   },
+   "scenarios": {
+    "freeze": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 78.1,
+      "tax": 61.3,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 244.0,
+      "over": -55.9,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 244.0,
+      "over": -70.4,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 244.0,
+      "over": -69.9,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 244.0,
+      "over": -124.0,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "trend": [
+     {
+      "year": 2027,
+      "line": 247.5,
+      "over": 74.6,
+      "tax": 57.5,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 251.0,
+      "over": -62.9,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 254.5,
+      "over": -80.9,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 258.0,
+      "over": -83.9,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 261.5,
+      "over": -141.5,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "mlb_proposal": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 78.1,
+      "tax": 61.3,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 258.2,
+      "over": -70.1,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2029,
+      "line": 258.2,
+      "over": -84.6,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2030,
+      "line": 258.2,
+      "over": -84.1,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2031,
+      "line": 258.2,
+      "over": -138.2,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     }
+    ]
+   },
+   "status_2027": 3
+  },
+  "TOR": {
+   "contracts": [
+    {
+     "player": "Vladimir Guerrero Jr.",
+     "aav": 35.7,
+     "years": {
+      "2027": "40.2",
+      "2028": "39.2",
+      "2029": "38.2",
+      "2030": "37.7",
+      "2031": "37.7"
+     }
+    },
+    {
+     "player": "Dylan Cease",
+     "aav": 27.0,
+     "years": {
+      "2027": "33.3",
+      "2028": "32.3",
+      "2029": "31.3",
+      "2030": "30.3",
+      "2031": "29.3"
+     }
+    },
+    {
+     "player": "Adri\u00e1n Morej\u00f3n",
+     "aav": 22.6,
+     "years": {
+      "2027": "10.0",
+      "2028": "24.0",
+      "2029": "29.0",
+      "2030": "27.0",
+      "2031": "25.0"
+     }
+    },
+    {
+     "player": "Andr\u00e9s Gim\u00e9nez",
+     "aav": 19.4,
+     "years": {
+      "2027": "23.6",
+      "2028": "23.6",
+      "2029": "23.6",
+      "2030": "23.0",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Jos\u00e9 Berr\u00edos",
+     "aav": 18.7,
+     "years": {
+      "2027": "24.7",
+      "2028": "24.7",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Jazz Chisholm Jr.",
+     "aav": 17.3,
+     "years": {
+      "2027": "18.5",
+      "2028": "16.0",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Kaima Taira",
+     "aav": 16.0,
+     "years": {
+      "2027": "12.7",
+      "2028": "17.7",
+      "2029": "17.7",
+      "2030": "16.0",
+      "2031": "16.0"
+     }
+    },
+    {
+     "player": "Kazuma Okamoto",
+     "aav": 15.0,
+     "years": {
+      "2027": "17.3",
+      "2028": "17.3",
+      "2029": "17.3",
+      "2030": "FA",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Anthony Santander",
+     "aav": 14.3,
+     "years": {
+      "2027": "21.0",
+      "2028": "14.8",
+      "2029": "12.8",
+      "2030": "15.0",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Tyler Rogers",
+     "aav": 12.3,
+     "years": {
+      "2027": "13.7",
+      "2028": "13.7",
+      "2029": "12.0",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Alejandro Kirk",
+     "aav": 11.6,
+     "years": {
+      "2027": "12.3",
+      "2028": "12.3",
+      "2029": "12.3",
+      "2030": "12.3",
+      "2031": "FA"
+     }
+    },
+    {
+     "player": "Cody Ponce",
+     "aav": 10.0,
+     "years": {
+      "2027": "12.0",
+      "2028": "12.0",
+      "2029": "FA",
+      "2030": "",
+      "2031": ""
+     }
+    }
+   ],
+   "payroll": {
+    "2027": 290.0,
+    "2028": 232.4,
+    "2029": 182.5,
+    "2030": 130.8,
+    "2031": 108.0
+   },
+   "cbt": {
+    "2027": 290.1,
+    "2028": 225.3,
+    "2029": 184.8,
+    "2030": 137.1,
+    "2031": 126.0
+   },
+   "scenarios": {
+    "freeze": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 46.1,
+      "tax": 28.2,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 244.0,
+      "over": -18.7,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 244.0,
+      "over": -59.2,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 244.0,
+      "over": -106.9,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 244.0,
+      "over": -118.0,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "trend": [
+     {
+      "year": 2027,
+      "line": 247.5,
+      "over": 42.6,
+      "tax": 24.9,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 251.0,
+      "over": -25.7,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 254.5,
+      "over": -69.7,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 258.0,
+      "over": -120.9,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 261.5,
+      "over": -135.5,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "mlb_proposal": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 46.1,
+      "tax": 28.2,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 258.2,
+      "over": -32.9,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2029,
+      "line": 258.2,
+      "over": -73.4,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2030,
+      "line": 258.2,
+      "over": -121.1,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2031,
+      "line": 258.2,
+      "over": -132.2,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     }
+    ]
+   },
+   "status_2027": 3
+  },
+  "BOS": {
+   "contracts": [
+    {
+     "player": "Garrett Crochet",
+     "aav": 28.3,
+     "years": {
+      "2027": "28.7",
+      "2028": "28.7",
+      "2029": "28.7",
+      "2030": "28.7",
+      "2031": "30.7"
+     }
+    },
+    {
+     "player": "Ranger Su\u00e1rez",
+     "aav": 26.0,
+     "years": {
+      "2027": "15.6",
+      "2028": "30.6",
+      "2029": "30.6",
+      "2030": "35.6",
+      "2031": "opt:35.0"
+     }
+    },
+    {
+     "player": "Trevor Story",
+     "aav": 23.3,
+     "years": {
+      "2027": "25.0",
+      "2028": "opt:25.0",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Willson Contreras",
+     "aav": 21.3,
+     "years": {
+      "2027": "17.0",
+      "2028": "opt:20.0",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Masataka Yoshida",
+     "aav": 18.0,
+     "years": {
+      "2027": "18.6",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Roman Anthony",
+     "aav": 16.3,
+     "years": {
+      "2027": "4.6",
+      "2028": "8.6",
+      "2029": "15.6",
+      "2030": "19.6",
+      "2031": "23.6"
+     }
+    },
+    {
+     "player": "Jake Bauers",
+     "aav": 14.5,
+     "years": {
+      "2027": "16.0",
+      "2028": "16.0",
+      "2029": "15.0",
+      "2030": "11.0",
+      "2031": "FA"
+     }
+    },
+    {
+     "player": "Aroldis Chapman",
+     "aav": 13.0,
+     "years": {
+      "2027": "13.0",
+      "2028": "FA",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Brayan Bello",
+     "aav": 9.2,
+     "years": {
+      "2027": "8.7",
+      "2028": "16.2",
+      "2029": "19.2",
+      "2030": "21.0",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Garrett Whitlock",
+     "aav": 8.3,
+     "years": {
+      "2027": "8.3",
+      "2028": "opt:10.5",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    },
+    {
+     "player": "Kristian Campbell",
+     "aav": 7.5,
+     "years": {
+      "2027": "3.3",
+      "2028": "4.3",
+      "2029": "6.3",
+      "2030": "9.3",
+      "2031": "13.3"
+     }
+    },
+    {
+     "player": "Ceddanne Rafaela",
+     "aav": 6.3,
+     "years": {
+      "2027": "3.8",
+      "2028": "5.8",
+      "2029": "7.8",
+      "2030": "10.8",
+      "2031": "13.3"
+     }
+    },
+    {
+     "player": "Aaron Civale",
+     "aav": 4.0,
+     "years": {
+      "2027": "3.3",
+      "2028": "opt:8.0",
+      "2029": "",
+      "2030": "",
+      "2031": ""
+     }
+    }
+   ],
+   "payroll": {
+    "2027": 218.7,
+    "2028": 125.3,
+    "2029": 125.1,
+    "2030": 117.9,
+    "2031": 92.8
+   },
+   "cbt": {
+    "2027": 260.6,
+    "2028": 133.2,
+    "2029": 133.7,
+    "2030": 125.0,
+    "2031": 85.0
+   },
+   "scenarios": {
+    "freeze": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 16.6,
+      "tax": 8.3,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 244.0,
+      "over": -110.8,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 244.0,
+      "over": -110.3,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 244.0,
+      "over": -119.0,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 244.0,
+      "over": -159.0,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "trend": [
+     {
+      "year": 2027,
+      "line": 247.5,
+      "over": 13.1,
+      "tax": 6.6,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 251.0,
+      "over": -117.8,
+      "tax": 0.0,
+      "status": 3
+     },
+     {
+      "year": 2029,
+      "line": 254.5,
+      "over": -120.8,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2030,
+      "line": 258.0,
+      "over": -133.0,
+      "tax": 0.0,
+      "status": 1
+     },
+     {
+      "year": 2031,
+      "line": 261.5,
+      "over": -176.5,
+      "tax": 0.0,
+      "status": 1
+     }
+    ],
+    "mlb_proposal": [
+     {
+      "year": 2027,
+      "line": 244.0,
+      "over": 16.6,
+      "tax": 8.3,
+      "status": 3
+     },
+     {
+      "year": 2028,
+      "line": 258.2,
+      "over": -125.0,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2029,
+      "line": 258.2,
+      "over": -124.5,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2030,
+      "line": 258.2,
+      "over": -133.2,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     },
+     {
+      "year": 2031,
+      "line": 258.2,
+      "over": -173.2,
+      "tax": null,
+      "note": "hard cap: payroll above it is not allowed"
+     }
+    ]
+   },
+   "status_2027": 3
+  }
+ },
+ "totals": {
+  "tax_2027_freeze": 501.8,
+  "payors_2027_freeze": 8,
+  "tax_2027_trend": 477.1,
+  "payors_2027_trend": 8,
+  "over_cap_2028_committed": [
+   "Dodgers"
+  ],
+  "under_floor_2028_committed": 25
+ },
+ "cap": 258.2,
+ "floor": 180.2,
+ "lines_2026": [
+  244000000.0,
+  264000000.0,
+  284000000.0,
+  304000000.0
+ ]
+}

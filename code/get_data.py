@@ -1,12 +1,13 @@
 """Download every public input the projects need, so anyone can rebuild the results from scratch.
 
-    python get_data.py            # Lahman dump, payroll inputs and the Chadwick register
-    python get_data.py --savant   # also pull Christian Scott's pitches from Baseball Savant (needs pybaseball)
+    python get_data.py               # Lahman dump, payroll inputs and the Chadwick register
+    python get_data.py --savant      # also pull Christian Scott's pitches from Baseball Savant (needs pybaseball)
+    python get_data.py --retrosheet  # also pull the 2013-2026 Retrosheet files the arbitration database is built from (needs git)
 
 Everything comes from public GitHub repositories except the Savant export. Files that are already
 present are skipped.
 """
-import argparse, urllib.request
+import argparse, subprocess, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -40,11 +41,25 @@ def savant():
     print(f'saved {len(d):,} pitches. The published audit used 2,753, and Savant revises data from time to time')
 
 
+def retrosheet():
+    """Event and roster files for 2013-2026 from the Chadwick Bureau's Retrosheet mirror (about 400 MB)."""
+    out = HERE / 'arbitration/data/retrosheet'
+    if (out / 'seasons' / '2026').exists():
+        print('have', out.relative_to(HERE)); return
+    print('get ', out.relative_to(HERE))
+    subprocess.run(['git', 'clone', '--depth', '1', '--filter=blob:none', '--sparse',
+                    'https://github.com/chadwickbureau/retrosheet', str(out)], check=True)
+    subprocess.run(['git', '-C', str(out), 'sparse-checkout', 'set', *[f'seasons/{y}' for y in range(2013, 2027)]], check=True)
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--savant', action='store_true')
+    ap.add_argument('--retrosheet', action='store_true')
     a = ap.parse_args()
     for p, u in FILES.items():
         fetch(p, u)
     if a.savant:
         savant()
+    if a.retrosheet:
+        retrosheet()

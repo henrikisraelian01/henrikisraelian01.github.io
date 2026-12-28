@@ -1,6 +1,6 @@
 # Henrik Israelian · Baseball Operations Portfolio
 
-My baseball operations portfolio. The featured projects are roster and transaction compliance, a Statcast data quality audit that now runs league-wide, and five club roster and payroll reports. It also has a Montreal expansion study, a 166-page paper on a salary floor and writing on the CBA.
+My baseball operations portfolio. The featured projects are roster and transaction compliance, a Statcast data quality audit that now runs league-wide, and five club roster and payroll reports. It also has an arbitration comparables database, a payroll and CBT dashboard for all 30 clubs, five front-office decision memos, a Montreal expansion study, a 166-page paper on a salary floor and writing on the CBA.
 
 **Tests** [![tests](https://github.com/henrikisraelian01/henrikisraelian01.github.io/actions/workflows/tests.yml/badge.svg)](https://github.com/henrikisraelian01/henrikisraelian01.github.io/actions/workflows/tests.yml) · every published number is pinned by a test. See [code/REPRODUCE.md](code/REPRODUCE.md).
 
@@ -10,10 +10,11 @@ My baseball operations portfolio. The featured projects are roster and transacti
 
 | Path | What it holds |
 |---|---|
-| `index.html` | The whole site. All styling and scripts are inside this one file. |
-| `files/` | My résumé and the full PDFs of the Montreal expansion study and its Excel model. Also the 166-page salary floor paper, its executive summary and the five club reports. The rest are the athlete immigration explainer, the mock arbitration brief, the CBA cheat sheet and four Clause & Effect articles. |
+| `index.html` | The main site. All styling and scripts are inside this one file. |
+| `tools/` | Two interactive pages, the Arbitration Comparables Database and the Payroll and CBT Dashboard. Each is one self-contained file. |
+| `files/` | My résumé and the full PDFs of the Montreal expansion study and its Excel model. Also the 166-page salary floor paper, its executive summary, the five club reports and the five decision memos. The rest are the athlete immigration explainer, the mock arbitration brief, the CBA cheat sheet and four Clause & Effect articles. |
 | `img/` | My photo and cover previews for the PDF cards. |
-| `code/` | The Python and SQL behind the league-wide Statcast audit, the Christian Scott audit, the Montreal study and the salary floor models. Each project has tests and a data dictionary. See `code/README.md` and `code/REPRODUCE.md`. |
+| `code/` | The Python and SQL behind the league-wide Statcast audit, the arbitration database, the payroll model, the Christian Scott audit, the Montreal study and the salary floor models. Each project has tests and a data dictionary. See `code/README.md` and `code/REPRODUCE.md`. |
 | `.github/workflows/tests.yml` | Runs every test on GitHub each time the code changes. |
 
 ## Publishing on GitHub Pages

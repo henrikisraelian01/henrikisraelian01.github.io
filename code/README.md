@@ -1,14 +1,41 @@
 # Code
 
-Python and SQL behind four projects on the site. Every project has tests that pin its published figures, a data dictionary and run steps.
+Python and SQL behind six projects on the site. Every project has tests that pin its published figures, a data dictionary and run steps.
 
 ```
 pip install -r requirements.txt     # exact versions the results were produced with
 python get_data.py                  # every public input, from public GitHub repositories
-python -m pytest                    # 48 tests. See REPRODUCE.md for what to expect
+python -m pytest                    # 82 tests. See REPRODUCE.md for what to expect
 ```
 
 [REPRODUCE.md](REPRODUCE.md) walks through a full rebuild, project by project.
+
+## arbitration/
+
+The Arbitration Comparables Database. Every salary arbitration case from 2023 to 2026 and the full 2027 class, with platform and career statistics built from Retrosheet. A comparable-player finder follows the rules in Article VI(E) of the Basic Agreement and is backtested on the 2026 class.
+
+| Script | What it does |
+|---|---|
+| `build_season_stats.py` | Season lines for every major leaguer from 2013 to 2026 from Retrosheet play-by-play, with holds rebuilt from the game state |
+| `build_arb_db.py` | Reads the trackers, filings and projections, matches every name to a Retrosheet ID and writes `arbitration.sqlite` |
+| `comps.py` | The comparable-player finder |
+| `backtest.py` | Chooses the settings on 2025 and tests them on 2026 against MLB Trade Rumors' projections |
+| `estimate_2027.py` | Comparable estimates and the comparables behind them for all 296 players in the 2027 class |
+| `tests/` | Checks the database, the AP hearing records, the season lines against Lahman and Fox Sports, the backtest and the 2027 estimates |
+
+**Data.** The folder ships the database, the season lines and every typed source file in `data/raw/`, so the finder and tests run without a download. `python get_data.py --retrosheet` fetches the 2013 to 2026 Retrosheet files from the [Chadwick Bureau mirror](https://github.com/chadwickbureau/retrosheet) for a full rebuild. See its [README](arbitration/README.md), [data dictionary](arbitration/DATA_DICTIONARY.md) and [sources](arbitration/SOURCES.md).
+
+## payroll/
+
+The Payroll and CBT Dashboard. Tax payroll and commitments for all 30 clubs from 2027 to 2030, contract detail through 2031 for five clubs, and the tax under three rule scenarios.
+
+| Script | What it does |
+|---|---|
+| `cbt.py` | The tax calculator, with the thresholds, rates and repeat-payor rules of the 2022-26 agreement |
+| `model.py` | The 30-club table and the five-club detail under each scenario |
+| `tests/` | Reproduces the Dodgers' 2025 bill to the dollar and every figure on the dashboard and in the decision memos |
+
+**Data.** Three typed files from FanGraphs RosterResource and the tax payor reports, each with its source and date. See its [README](payroll/README.md) and [data dictionary](payroll/DATA_DICTIONARY.md).
 
 ## statcast-league/
 

@@ -1,0 +1,297 @@
+# source: MLB Trade Rumors, "Projected Arbitration Salaries For 2027," Darragh McDonald, Oct. 2, 2026 (Matt Swartz model), syndicated at https://www.yardbarker.com/mlb/articles/projected_arbitration_salaries_for_2027/s1_13237_44379750
+Diamondbacks|Lars Nootbaar|5.076|6.3
+Diamondbacks|Pavin Smith|4.144|2.5
+Diamondbacks|Gabriel Moreno|4.061|6.1
+Diamondbacks|Ryne Nelson|4.020|3.4
+Athletics|Shea Langeliers|4.051|8.7
+Athletics|Luis Medina|3.146|1.4
+Athletics|Zack Gelof|3.050|2.9
+Athletics|Hogan Harris|2.146|2.3
+Braves|Dylan Lee|4.150|4.2
+Braves|James Karinchak|4.130|1.1
+Braves|Joey Wentz|3.166|0.9
+Braves|Michael Grove|3.122|1.0
+Braves|Luke Williams|3.070|0.9
+Braves|Bryce Elder|3.069|4.0
+Orioles|Leody Taveras|5.031|3.7
+Orioles|Félix Bautista|5.000|2.4
+Orioles|Codi Heuer|4.059|1.1
+Orioles|Gunnar Henderson|4.036|14.1
+Orioles|Albert Suárez|3.159|1.1
+Orioles|Jordan Westburg|3.098|1.5
+Orioles|Colton Cowser|3.043|2.2
+Red Sox|Tanner Houck|5.100|4.1
+Red Sox|Johan Oviedo|5.079|1.8
+Red Sox|Adley Rutschman|5.000|9.1
+Red Sox|Jarren Duran|4.155|11.1
+Red Sox|Eli White|4.140|1.4
+Red Sox|Kutter Crawford|4.136|2.8
+Red Sox|Connor Wong|4.079|2.0
+Red Sox|Romy González|4.044|1.8
+Red Sox|Triston Casas|4.032|1.7
+Red Sox|Andruw Monasterio|3.099|1.6
+Red Sox|Zack Kelly|3.080|0.8
+Red Sox|Greg Weissert|3.079|1.2
+Red Sox|Wilyer Abreu|3.041|4.6
+Red Sox|Erik Miller|3.000|1.5
+Red Sox|Justin Slaten|3.000|1.2
+Red Sox|Jahmai Jones|2.148|0.9
+Red Sox|Tyron Guerrero|2.133|1.1
+Cubs|Justin Steele|5.143|6.8
+Cubs|Edward Cabrera|4.147|4.8
+Cubs|Braxton Garrett|4.006|1.6
+Cubs|Javier Assad|3.167|2.3|Cubs hold $3.3MM club option
+Cubs|Tyler Austin|3.151|1.3
+Cubs|Miguel Amaya|3.130|1.7
+Cubs|Gabriel Arias|3.124|1.3
+Cubs|Ryan Rolison|3.109|1.1
+Cubs|Ethan Roberts|3.080|0.8
+Cubs|Michael Busch|3.045|5.4
+Cubs|Ben Brown|2.169|1.3
+Cubs|Daniel Palencia|2.154|1.2
+White Sox|Joey Bart|5.020|2.9
+White Sox|Huascar Brazobán|3.170|1.6
+White Sox|Brenton Doyle|3.161|3.6
+White Sox|Miguel Vargas|3.101|5.4
+White Sox|Chris Murphy|3.055|0.9
+White Sox|Jordan Leasure|2.161|1.0
+Reds|Tejay Antone|5.145|1.5
+Reds|Nick Lodolo|5.000|5.7
+Reds|Graham Ashcraft|4.130|2.2
+Reds|Tony Santillan|4.099|2.5
+Reds|Spencer Steer|4.035|5.7
+Reds|JJ Bleday|4.013|4.8
+Reds|Matt McLain|3.140|4.0
+Reds|Brandon Williamson|3.139|1.3
+Reds|Andrew Abbott|3.119|4.5
+Reds|Elly De La Cruz|3.118|7.9
+Reds|Oswaldo Cabrera|3.069|1.1
+Reds|Dane Myers|3.037|1.5
+Guardians|Jo Adell|5.085|9.6
+Guardians|Steven Kwan|5.000|11.3
+Guardians|Colin Holderman|4.108|2.3
+Guardians|David Fry|3.154|1.9
+Guardians|Matt Festa|3.153|1.5
+Guardians|Patrick Bailey|3.136|2.3
+Guardians|Gavin Williams|3.103|4.8
+Guardians|Blake Perkins|3.075|0.9
+Guardians|Hunter Gaddis|3.073|2.2
+Guardians|Tim Herrin|3.058|1.3
+Guardians|Brayan Rocchio|3.001|3.1
+Guardians|Cade Smith|3.000|5.5
+Guardians|Slade Cecconi|2.155|2.0
+Rockies|Jimmy Herget|5.069|2.4
+Rockies|Jake McCarthy|4.074|4.6
+Rockies|Ryan Feltner|4.071|3.8
+Rockies|Brennan Bernardino|3.153|1.6
+Rockies|Hunter Goodman|3.010|6.2
+Rockies|Jordan Beck|2.133|1.2
+Tigers|Will Vest|5.100|4.4
+Tigers|Zach McKinstry|5.099|5.0
+Tigers|Matt Vierling|5.026|3.7
+Tigers|Riley Greene|4.110|9.3
+Tigers|Spencer Torkelson|4.076|7.7
+Tigers|Kerry Carpenter|4.057|4.1
+Tigers|Tyler Holton|4.047|2.4
+Tigers|Beau Brieske|4.007|1.5
+Tigers|Reese Olson|3.123|1.5
+Tigers|Wenceel Pérez|3.000|1.4
+Tigers|Parker Meadows|2.169|1.0
+Astros|Isaac Paredes|5.160|15.0|Astros hold $13.35MM club option
+Astros|Peter Lambert|5.069|4.6
+Astros|Jeremy Peña|5.000|13.1
+Astros|Jake Meyers|4.161|3.6
+Astros|Hunter Brown|4.035|6.8
+Astros|Yainer Diaz|4.035|6.3
+Astros|Hayden Wesneski|3.170|1.8
+Astros|Nick Allen|3.164|1.8
+Astros|Bennett Sousa|3.156|1.3
+Astros|Taylor Trammell|3.143|1.5
+Astros|Ronel Blanco|3.100|1.4
+Royals|Kyle Isbel|5.043|3.5
+Royals|Nate Pearson|5.042|2.0
+Royals|Nick Mears|5.022|2.2
+Royals|Alex Lange|4.145|1.7
+Royals|Daniel Lynch IV|4.136|1.8
+Royals|Michael Massey|4.068|3.2
+Royals|Anthony Gose|4.019|1.1
+Royals|James McArthur|3.150|0.8
+Royals|Randy Dobnak|3.148|2.3
+Royals|Lucas Erceg|3.125|2.3
+Royals|Alec Marsh|3.078|1.1
+Angels|Reid Detmers|4.159|7.5
+Angels|Jose Siri|4.150|2.3
+Angels|Josh Lowe|4.075|3.6
+Angels|Tyler Heineman|4.066|1.5
+Angels|Tayler Saucedo|4.043|1.5
+Angels|Zach Neto|3.170|9.8
+Angels|Grayson Rodriguez|3.129|2.1
+Angels|Ben Joyce|3.075|1.1
+Angels|Nolan Schanuel|3.045|3.0
+Angels|Oswald Peraza|3.014|1.4
+Angels|Sam Bachman|2.149|1.1
+Dodgers|Brock Stewart|5.093|1.8
+Dodgers|Jake Cousins|4.091|1.0
+Dodgers|Alex Call|3.161|1.9
+Dodgers|Emmet Sheehan|3.063|2.1
+Dodgers|Gavin Stone|3.034|1.2
+Dodgers|Andy Pages|2.155|4.9
+Marlins|Anthony Bender|5.153|3.4
+Marlins|Andrew Nardi|4.053|1.1
+Marlins|Max Meyer|3.166|2.7
+Marlins|Calvin Faucher|3.156|2.9
+Marlins|Eury Pérez|3.113|3.2
+Marlins|Otto Lopez|3.109|5.4
+Marlins|Tyler Zuber|3.104|0.9
+Marlins|Esteury Ruiz|3.064|1.3
+Marlins|Xavier Edwards|3.034|3.5
+Marlins|Victor Vodnik|3.024|1.4
+Marlins|Kyle Stowers|3.012|3.2
+Brewers|Andrew Vaughn|5.142|8.5
+Brewers|William Contreras|5.112|14.6|Brewers hold $14.5MM club option
+Brewers|Bryse Wilson|5.049|1.1
+Brewers|Trevor Megill|5.002|8.0
+Brewers|Ángel Zerpa|4.082|1.3
+Brewers|Garrett Mitchell|4.040|2.7
+Brewers|Brice Turang|3.165|9.5
+Brewers|Akil Baddoo|3.082|1.3
+Brewers|DL Hall|3.074|1.0
+Brewers|Sal Frelick|3.072|2.4
+Brewers|Joey Ortiz|3.030|2.4
+Brewers|Bo Naylor|3.014|1.5
+Brewers|David Hamilton|3.011|1.6
+Brewers|Grant Anderson|3.007|1.0
+Brewers|Jared Koenig|2.158|0.9
+Brewers|Quinn Priester|2.134|1.3
+Twins|Anthony Banda|5.135|2.3
+Twins|Dean Kremer|5.107|6.5
+Twins|Bailey Ober|5.093|6.9
+Twins|Joe Ryan|5.033|9.6|$13MM 2027 mutual option, $100K buyout
+Twins|Trevor Larnach|5.014|6.3
+Twins|Royce Lewis|4.139|5.1
+Twins|Cole Sands|4.017|1.3
+Twins|Tommy Nance|3.165|1.2
+Twins|Kody Clemens|3.134|3.6
+Twins|Taj Bradley|3.097|4.5
+Mets|Cionel Pérez|5.139|1.2
+Mets|Tylor Megill|5.031|2.5
+Mets|Christopher Morel|4.080|2.1
+Mets|Francisco Alvarez|3.164|4.1
+Mets|Reed Garrett|3.143|1.3
+Mets|Austin Warren|3.137|1.2
+Mets|Mark Vientos|3.102|2.4
+Mets|Brett Baty|3.088|2.5
+Mets|Cristian Pache|3.086|0.8
+Mets|Dedniel Núñez|3.074|0.9
+Yankees|Clarke Schmidt|5.148|4.5
+Yankees|Luis García Jr.|5.142|11.0
+Yankees|Ryan Weathers|4.066|3.1
+Yankees|Fernando Cruz|4.035|2.3
+Yankees|José Caballero|3.170|3.7
+Yankees|Anthony Volpe|3.142|4.0
+Yankees|Luis Gil|3.119|2.3
+Yankees|Heliot Ramos|3.103|3.2
+Yankees|Austin Wells|3.031|2.6
+Phillies|Garrett Stubbs|5.139|1.0
+Phillies|Brandon Marsh|5.078|8.3
+Phillies|Jhoan Duran|5.000|10.9
+Phillies|Bryson Stott|5.000|9.2
+Phillies|Tanner Banks|4.092|1.4
+Phillies|Derek Hill|4.040|1.5
+Phillies|Rafael Marchán|4.006|1.0
+Phillies|Bryan De La Cruz|3.148|1.2
+Phillies|Orion Kerkering|3.010|1.5
+Pirates|Yohan Ramírez|4.135|1.5
+Pirates|Oneil Cruz|4.110|6.3
+Pirates|Carmen Mlodzinski|3.081|1.6
+Pirates|Jared Triolo|3.071|1.8
+Pirates|Endy Rodríguez|3.044|1.2
+Pirates|Henry Davis|3.039|1.4
+Pirates|Nick Gonzales|3.018|3.1
+Pirates|Jared Jones|3.000|2.1
+Pirates|Paul Skenes|3.000|7.2
+Pirates|Spencer Horwitz|2.152|2.5
+Padres|Gavin Sheets|5.076|6.5
+Padres|Luis Campusano|4.003|1.7
+Padres|Mason Miller|3.166|8.1
+Padres|Freddy Fermin|3.165|2.6
+Padres|Bryan Hoeing|3.133|0.8
+Padres|JP Sears|3.108|2.8
+Padres|Jeremiah Estrada|3.069|1.3
+Padres|Jhony Brito|2.138|0.8
+Giants|Sam Hentges|5.157|2.0
+Giants|Andrew Knizner|5.139|1.0
+Giants|Camilo Doval|5.071|6.6
+Giants|Jason Foley|4.150|2.3
+Giants|Rowan Wick|4.114|0.8
+Giants|Ryan Walker|3.050|1.6
+Giants|Casey Schmitt|3.035|2.5
+Giants|José Buttó|2.168|0.8
+Giants|Randy Rodríguez|2.148|0.8
+Mariners|Logan Gilbert|5.144|15.4
+Mariners|Brendan Donovan|5.000|6.1
+Mariners|Gabe Speier|5.000|3.3
+Mariners|George Kirby|4.151|9.8
+Mariners|Patrick Wisdom|4.135|1.1
+Mariners|Matt Brash|4.121|1.8
+Mariners|Luke Raley|4.106|3.1
+Mariners|Bryce Miller|3.153|3.9|Mariners hold $6.075MM option, $15K buyout
+Mariners|Bryan Woo|3.121|5.2
+Mariners|Eduard Bazardo|3.118|1.5
+Mariners|Jose A. Ferrer|3.094|1.6
+Mariners|Michael Rucker|3.069|0.8
+Mariners|Dominic Canzone|3.014|3.0
+Mariners|Cooper Criswell|2.143|0.9
+Mariners|Carlos Vargas|2.140|0.8
+Cardinals|Andre Pallante|4.145|7.5
+Cardinals|Nolan Gorman|4.055|3.4
+Cardinals|Alec Burleson|4.029|8.3
+Cardinals|Matthew Liberatore|3.144|3.6
+Cardinals|Masyn Winn|3.045|3.3
+Cardinals|Jordan Walker|3.044|5.1
+Cardinals|Iván Herrera|3.034|5.5
+Cardinals|Pedro Pagés|2.166|1.3
+Cardinals|Kyle Leahy|2.140|2.8
+Rays|Shane McClanahan|5.158|6.6
+Rays|Nick Madrigal|5.137|1.1
+Rays|Tyler Wells|5.132|4.0
+Rays|Cole Sulser|5.096|1.9
+Rays|Taylor Walls|5.092|3.5|Rays hold $3.1MM club option
+Rays|Griffin Jax|5.091|5.7
+Rays|Garrett Cleavinger|5.060|3.7
+Rays|Nick Fortes|4.149|3.4
+Rays|Bryan Baker|4.049|4.1
+Rays|Ryan Pepiot|4.005|3.1
+Rays|Kevin Kelly|3.156|2.6
+Rays|Richie Palacios|3.156|2.0
+Rays|Edwin Uceta|3.150|1.5
+Rays|Manuel Rodríguez|3.139|0.9
+Rays|Jonny DeLuca|3.085|1.7
+Rays|Jesse Scholtens|3.032|0.9
+Rays|Jonathan Aranda|3.030|4.1
+Rangers|MacKenzie Gore|5.000|8.7
+Rangers|Jake Burger|4.127|6.9
+Rangers|Ezequiel Durán|4.053|4.0
+Rangers|Josh Jung|4.027|5.2
+Rangers|Logan O'Hoppe|3.171|3.1
+Rangers|Cody Bradford|3.086|1.3
+Rangers|Robert Garcia|3.086|1.1
+Rangers|Wyatt Langford|3.000|3.3
+Rangers|Evan Carter|2.170|1.7
+Rangers|Jacob Latz|2.170|3.0
+Blue Jays|Ernie Clement|4.168|7.6
+Blue Jays|José Soriano|4.121|5.6
+Blue Jays|Josh Smith|4.116|3.7
+Blue Jays|Bowden Francis|3.098|1.3
+Blue Jays|Spencer Arrighetti|2.166|1.9
+Blue Jays|Louis Varland|2.163|3.8
+Blue Jays|Nathan Lukes|2.145|2.1
+Blue Jays|Davis Schneider|2.142|1.3
+Nationals|Josiah Gray|5.075|1.6
+Nationals|CJ Abrams|4.130|10.2
+Nationals|Richard Lovelady|4.052|1.7
+Nationals|Jake Bird|3.169|1.3
+Nationals|Jake Irvin|3.152|3.4
+Nationals|Ken Waldichuk|3.150|1.0
+Nationals|Jacob Young|3.037|2.3
+Nationals|Mitchell Parker|2.167|1.1

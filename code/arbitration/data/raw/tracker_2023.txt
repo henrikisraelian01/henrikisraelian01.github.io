@@ -1,0 +1,241 @@
+# source: https://mlbtraderumors.com/2023/01/2023-mlb-arbitration-tracker.html (filing day, Jan 13, 2023)
+Angels|Hunter Renfroe|5.165|FILED
+Angels|Shohei Ohtani|5.000|$30MM
+Angels|Gio Urshela|5.127|FILED
+Angels|Griffin Canning|3.075|$850K
+Angels|Luis Rengifo|3.043|FILED
+Angels|Jaime Barria|3.035|$1.05MM
+Angels|Jared Walsh|3.010|$2.65MM
+Angels|Taylor Ward|2.164|$2.75MM
+Angels|Patrick Sandoval|2.149|$2.75MM
+Astros|Phil Maton|5.047|$2.55MM
+Astros|Ryne Stanek|5.038|$3.6MM
+Astros|Framber Valdez|3.163|$6.8MM
+Astros|Kyle Tucker|3.079|FILED
+Astros|Jose Urquidy|3.049|$3.025MM
+Astros|Cristian Javier|3.000|FILED
+Astros|Blake Taylor|3.000|$830K
+Astros|Mauricio Dubon|2.162|$1.4MM
+Athletics|Tony Kemp|5.098|$3.725MM
+Athletics|Ramon Laureano|3.165|$3.55MM
+Athletics|Paul Blackburn|3.018|$1.9MM
+Blue Jays|Adam Cimber|4.156|$3.15MM
+Blue Jays|Trevor Richards|4.084|$1.5MM
+Blue Jays|Danny Jansen|4.050|$3.5MM
+Blue Jays|Vladimir Guerrero Jr.|3.157|$14.5MM
+Blue Jays|Tim Mayza|3.156|$2.1MM
+Blue Jays|Cavan Biggio|3.129|$2.8MM
+Blue Jays|Erik Swanson|3.096|$1.25MM
+Blue Jays|Trent Thornton|3.073|$1MM
+Blue Jays|Bo Bichette|3.063|FILED
+Blue Jays|Jordan Romano|3.051|$4.5375MM
+Blue Jays|Santiago Espinal|2.149|$2.1MM
+Blue Jays|Daulton Varsho|2.128|$3.05MM
+Braves|Joe Jimenez|5.061|$2.765MM
+Braves|A.J. Minter|4.154|$4.2875MM
+Braves|Max Fried|4.148|FILED
+Braves|Mike Soroka|4.122|$2.8MM
+Braves|Tyler Matzek|4.019|MULTIYEAR 2 years, $3.1MM
+Braves|Lucas Luetge|4.015|$1.55MM
+Braves|Dennis Santana|3.095|$1MM
+Braves|Sean Murphy|3.029|EXTENSION 6 years, $73MM
+Brewers|Victor Caratini|5.051|$2.8MM
+Brewers|Brandon Woodruff|4.161|$10.8MM
+Brewers|Matt Bush|4.132|$1.85MM
+Brewers|Willy Adames|4.105|$8.7MM
+Brewers|Corbin Burnes|4.049|FILED
+Brewers|Eric Lauer|4.033|$5.075MM
+Brewers|Adrian Houser|4.010|$3.6MM
+Brewers|Rowdy Tellez|4.004|$4.95MM
+Brewers|Luis Urias|3.120|$4.7MM
+Brewers|Hoby Milner|3.068|$1.025MM
+Brewers|Devin Williams|3.056|$3.35MM
+Brewers|Mike Brosseau|3.031|$1.4MM
+Brewers|Keston Hiura|3.009|$2.2MM
+Brewers|Abraham Toro|2.149|$1.25MM
+Cardinals|Jordan Montgomery|5.153|$10MM
+Cardinals|Chris Stratton|5.100|$2.8MM
+Cardinals|Jack Flaherty|5.006|$5.4MM
+Cardinals|Jordan Hicks|5.000|$1.8375MM
+Cardinals|Dakota Hudson|4.062|$2.65MM
+Cardinals|Tyler O'Neill|4.059|$4.95MM
+Cardinals|Tommy Edman|3.114|$4.2MM
+Cardinals|Ryan Helsley|3.105|FILED
+Cardinals|Andrew Knizner|3.021|$1.1MM
+Cardinals|Genesis Cabrera|3.011|FILED
+Cubs|Ian Happ|5.036|$10.85MM
+Cubs|Rowan Wick|3.114|$1.55MM
+Cubs|Nico Hoerner|3.014|$2.525MM
+Cubs|Codi Heuer|3.000|$785K
+Cubs|Nick Madrigal|2.164|$1.225MM
+Cubs|Adrian Sampson|2.117|$1.9MM
+Diamondbacks|Carson Kelly|4.161|$4.275MM
+Diamondbacks|Christian Walker|4.124|$6.5MM
+Diamondbacks|Zac Gallen|3.100|$5.6MM
+Diamondbacks|Cole Sulser|3.028|$825K
+Diamondbacks|Josh Rojas|2.152|FILED
+Diamondbacks|Kyle Lewis|2.146|$1.61MM
+Dodgers|Julio Urias|5.117|$14.25MM
+Dodgers|Walker Buehler|4.168|$8.025MM
+Dodgers|Caleb Ferguson|4.088|$1.1MM
+Dodgers|Yency Almonte|3.143|$1.5MM
+Dodgers|Will Smith|3.090|$5.25MM
+Dodgers|Dustin May|3.059|$1.675MM
+Dodgers|Trayce Thompson|3.010|$1.45MM
+Dodgers|Brusdar Graterol|2.167|$1.225MM
+Dodgers|Tony Gonsolin|2.152|FILED
+Dodgers|Evan Phillips|2.136|$1.3MM
+Giants|Scott Alexander|5.080|$1.15MM
+Giants|John Brebbia|5.078|$2.3MM
+Giants|Jakob Junis|5.002|$2.8MM
+Giants|Austin Slater|4.147|$3.2MM
+Giants|J.D. Davis|4.137|$4.21MM
+Giants|Mike Yastrzemski|3.128|$6.1MM
+Giants|Logan Webb|3.044|$4.6MM
+Giants|LaMonte Wade Jr.|3.035|$1.375MM
+Giants|Tyler Rogers|3.034|$1.675MM
+Giants|Thairo Estrada|2.169|$2.25MM
+Guardians|Amed Rosario|5.062|$7.8MM
+Guardians|Shane Bieber|4.097|$10.01MM
+Guardians|Cal Quantrill|3.132|$5.55MM
+Guardians|Josh Naylor|3.127|$3.35MM
+Guardians|Zach Plesac|3.086|$2.95MM
+Guardians|Aaron Civale|3.058|$2.6MM
+Guardians|James Karinchak|2.169|$1.5MM
+Marlins|Joey Wendle|5.088|$6MM
+Marlins|Garrett Cooper|5.053|$4.2MM
+Marlins|Dylan Floro|5.053|$3.9MM
+Marlins|Jacob Stallings|4.149|$3.35MM
+Marlins|Pablo Lopez|4.093|$5.45MM
+Marlins|Tanner Scott|4.059|$2.825MM
+Marlins|Jon Berti|3.168|FILED
+Marlins|JT Chargois|3.101|UNKNOWN
+Marlins|Jesus Luzardo|2.165|FILED
+Mariners|Teoscar Hernandez|5.097|FILED
+Mariners|Tom Murphy|5.092|$1.625MM
+Mariners|Diego Castillo|4.118|FILED
+Mariners|Paul Sewald|4.072|$4.1MM
+Mariners|Dylan Moore|4.000|FILED
+Mariners|Ty France|3.089|$4.1MM
+Mets|Tomas Nido|4.089|UNKNOWN
+Mets|Jeff McNeil|4.069|FILED
+Mets|Joey Lucchesi|4.067|$1.15MM
+Mets|Elieser Hernandez|4.051|UNKNOWN
+Mets|Drew Smith|4.034|$1.3MM
+Mets|Pete Alonso|4.000|$14.5MM
+Mets|Luis Guillorme|3.167|UNKNOWN
+Mets|Jeff Brigham|3.010|UNKNOWN
+Nationals|Carl Edwards Jr.|5.169|$2.25MM
+Nationals|Victor Robles|4.033|FILED
+Nationals|Tanner Rainey|3.127|$1.5MM
+Nationals|Hunter Harvey|3.047|UNKNOWN
+Nationals|Victor Arano|3.022|$925K
+Nationals|Lane Thomas|3.014|$2.2MM
+Nationals|Ildemaro Vargas|3.007|$975K
+Nationals|Kyle Finnegan|3.000|$2.325MM
+Orioles|Anthony Santander|4.162|$7.4MM
+Orioles|Austin Voth|3.127|FILED
+Orioles|Cedric Mullins|3.078|$4.1MM
+Orioles|Austin Hays|3.057|$3.2MM
+Orioles|Dillon Tate|3.048|$1.5MM
+Orioles|Jorge Mateo|3.000|$2MM
+Padres|Josh Hader|5.115|$14.1MM
+Padres|Juan Soto|4.134|$23MM
+Padres|Tim Hill|4.112|$1.85MM
+Padres|Jose Castillo|3.125|$730K
+Padres|Austin Nola|3.106|$2.35MM
+Padres|Trent Grisham|3.060|$3.175MM
+Padres|Adrian Morejon|3.013|$800K
+Padres|Jake Cronenworth|3.000|$4.225MM
+Phillies|Jose Alvarado|5.082|FILED
+Phillies|Rhys Hoskins|5.053|$12MM
+Phillies|Seranthony Dominguez|4.131|FILED
+Phillies|Jake Cave|3.137|$950K
+Phillies|Ranger Suarez|3.112|$2.95MM
+Phillies|Gregory Soto|3.102|$3.925MM
+Phillies|Sam Coonrod|3.078|$775K
+Phillies|Edmundo Sosa|2.140|$950K
+Pirates|Ji-Man Choi|5.076|FILED
+Pirates|Robert Stephenson|5.049|$1.75MM
+Pirates|Miguel Andujar|4.002|$1.525MM
+Pirates|Duane Underwood Jr.|3.044|$1.025MM
+Pirates|Mitch Keller|3.026|$2.4375MM
+Pirates|JT Brubaker|3.000|$2.275MM
+Rangers|Mitch Garver|5.045|$3.9MM
+Rangers|Brett Martin|3.151|$1.275MM
+Rangers|Taylor Hearn|3.125|$1.4625MM
+Rangers|Jonathan Hernandez|3.041|$995K
+Rangers|Nathaniel Lowe|2.145|$4.05MM
+Rays|Yonny Chirinos|4.125|$1.275MM
+Rays|Yandy Diaz|4.122|FILED
+Rays|Shawn Armstrong|4.113|$1.2MM
+Rays|Jalen Beeks|4.070|$1.375MM
+Rays|Andrew Kittredge|4.070|$2.075MM
+Rays|Francisco Mejia|4.062|$2.155MM
+Rays|Jeffrey Springs|4.055|FILED
+Rays|Harold Ramirez|3.124|FILED
+Rays|Colin Poche|3.109|FILED
+Rays|Pete Fairbanks|3.057|FILED
+Rays|Christian Bethancourt|3.038|$1.35MM
+Rays|Ryan Thompson|3.000|FILED
+Rays|Jason Adam|2.132|FILED
+Rays|Randy Arozarena|2.129|$4.15MM
+Red Sox|Ryan Brasier|5.109|$2MM
+Red Sox|Rafael Devers|5.070|$17.5MM
+Red Sox|Nick Pivetta|4.166|$5.35MM
+Red Sox|Alex Verdugo|4.078|$6.3MM
+Red Sox|Rob Refsnyder|4.048|$1.2MM
+Red Sox|Christian Arroyo|4.036|$2MM
+Red Sox|Josh Taylor|3.121|$1.025MM
+Red Sox|Reese McGuire|3.027|$1.225MM
+Reds|Buck Farmer|5.140|$1.75MM
+Reds|Luis Cessa|5.131|$2.65MM
+Reds|Kevin Newman|4.046|$2.662MM
+Reds|Lucas Sims|4.014|$1.2675MM
+Reds|Nick Senzel|3.150|$1.95MM
+Reds|Justin Dunn|3.016|$900K
+Reds|Tejay Antone|3.000|$770K
+Rockies|Brent Suter|5.161|$3MM
+Rockies|Dinelson Lamet|5.070|$5MM
+Rockies|Tyler Kinley|4.014|MULTIYEAR 3 years, $6.25MM
+Rockies|Austin Gomber|3.111|$1.65MM
+Rockies|Brendan Rodgers|3.075|$2.7MM
+Royals|Amir Garrett|5.099|$2.65MM
+Royals|Adalberto Mondesi|5.088|$3.045MM
+Royals|Brad Keller|5.000|$5.775MM
+Royals|Scott Barlow|4.030|$5.3MM
+Royals|Nicky Lopez|3.139|$3.7MM
+Royals|Taylor Clarke|3.120|$1.15MM
+Royals|Josh Staumont|3.072|$1.025MM
+Royals|Brady Singer|2.156|FILED
+Royals|Kris Bubic|2.135|$2.2MM
+Tigers|Jose Cisnero|5.020|$2.2875MM
+Tigers|Austin Meadows|4.074|$4.3MM
+Tigers|Tyler Alexander|3.058|$1.875MM
+Tigers|Rony Garcia|2.138|UNKNOWN
+Twins|Emilio Pagan|5.091|$3.5MM
+Twins|Tyler Mahle|5.018|$7.5MM
+Twins|Caleb Thielbar|4.131|$2.4MM
+Twins|Kyle Farmer|4.129|$5.585MM
+Twins|Jorge Lopez|4.102|$3.525MM
+Twins|Chris Paddack|4.000|$2.4MM
+Twins|Luis Arraez|3.121|FILED
+Twins|Jorge Alcala|3.014|$790K
+Twins|Kyle Garlick|2.163|$750K
+White Sox|Lucas Giolito|5.080|$10.4MM
+White Sox|Reynaldo Lopez|5.004|UNKNOWN
+White Sox|Dylan Cease|3.089|$5.7MM
+White Sox|Jose Ruiz|3.048|$925K
+White Sox|Michael Kopech|3.041|$2.05MM
+Yankees|Wandy Peralta|5.168|$3.35MM
+Yankees|Frankie Montas|5.015|$7.5MM
+Yankees|Isiah Kiner-Falefa|5.000|$6MM
+Yankees|Lou Trivino|4.163|$4.1MM
+Yankees|Gleyber Torres|4.162|FILED
+Yankees|Clay Holmes|4.031|$3.3MM
+Yankees|Jonathan Loaisiga|4.022|$2.26MM
+Yankees|Domingo German|4.017|$2.6MM
+Yankees|Kyle Higashioka|4.005|$1.4625MM
+Yankees|Nestor Cortes|3.094|$3.2MM
+Yankees|Jose Trevino|3.063|$2.36MM
+Yankees|Michael King|3.004|$1.3MM
