@@ -54,7 +54,12 @@ def prepare(raw):
         d['hb'] = np.where(d.p_throws == 'R', -d.pfx_x, d.pfx_x) * 12
     d['ivb'] = d.pfx_z * 12                                   # induced vertical break, inches
     d['is_pitch'] = d.release_speed.notna()
-    d['venue'] = d.home_team                                  # Savant has no park column. Neutral-site games carry the home club's code
+    # Savant has no park column. When the schedule's park name was added (snapshot.py), use it, so neutral-site
+    # games such as the Mexico City and Field of Dreams games count for the park they were played in.
+    d['venue'] = d.venue_name.fillna(d.home_team) if 'venue_name' in d else d.home_team
+    for c in ['release_pos_z', 'arm_angle']:                  # not in every export. Reported as blank when missing
+        if c not in d:
+            d[c] = np.nan
     return d
 
 
@@ -263,8 +268,8 @@ def check_outing_shifts(d, spin):
     def explain(r):
         if not r.flag:
             return ''
-        if r.venue in C.ALTITUDE_PARKS:
-            return f'Legitimate. {C.ALTITUDE_PARKS[r.venue]} changes movement for every pitcher'
+        if r.venue in C.ALTITUDE_PARKS or r.venue in C.ALTITUDE_PARKS.values():
+            return f'Legitimate. {C.ALTITUDE_PARKS.get(r.venue, r.venue)} changes movement for every pitcher'
         if (r.pitcher, r.game_pk) in outage:
             return 'Likely capture issue. The park recorded no spin for any of his pitches that day'
         if r.park_wide_shift:
@@ -290,17 +295,43 @@ def innings_from_game_state(d):
 
     Counting outs from each plate appearance's final event misses outs made on the bases during a plate
     appearance, such as caught stealing and pickoffs. Here the outs for a plate appearance are the change in
-    outs before the pitcher's next one. When the next one is in a new inning, the inning ended at 3 outs.
-    For his last plate appearance of the game, they are the outs made during it plus the outs on its result.
+    outs before the next one.
+
+    In a file that holds whole games (both halves of each inning, every pitcher), the next plate appearance is
+    the next one in the game, whoever pitched it. When it falls in a new half-inning, the half ended at 3 outs.
+    The game's last plate appearance ended at 3 outs in a top half, and in a bottom half unless the home team
+    won on it. In a file that holds one pitcher's outings, the next plate appearance is his own next one, and
+    for his last one of a game the outs are those made during it plus the outs on its result.
     """
-    s = d.sort_values(['game_pk', 'pitcher', 'at_bat_number', 'pitch_number'])
-    pa = s.groupby(['game_year', 'game_pk', 'pitcher', 'at_bat_number']).agg(
-        inning=('inning', 'first'), o0=('outs_when_up', 'first'), oL=('outs_when_up', 'last'), ev=('events', 'last')).reset_index()
+    s = d.sort_values(['game_pk', 'at_bat_number', 'pitch_number'])
+    agg = dict(inning=('inning', 'first'), o0=('outs_when_up', 'first'), oL=('outs_when_up', 'last'), ev=('events', 'last'),
+               p0=('pitch_number', 'first'))
+    side = 'inning_topbot' if 'inning_topbot' in s else None
+    if side:
+        agg['half'] = (side, 'first')
+    for c in ['home_score', 'away_score']:
+        if c in s:
+            agg[c] = (c, 'last')
+    pa = s.groupby(['game_year', 'game_pk', 'pitcher', 'at_bat_number']).agg(**agg).reset_index()
+    pa = pa.sort_values(['game_pk', 'at_bat_number', 'p0']).reset_index(drop=True)
+    ev_outs = pa.ev.map(C.OUTS_ON_EVENT).fillna(0)
+    # the pitcher's own next plate appearance (single-pitcher files)
     g = pa.groupby(['game_pk', 'pitcher'])
     nxt_inning, nxt_o0 = g.inning.shift(-1), g.o0.shift(-1)
-    ev_outs = pa.ev.map(C.OUTS_ON_EVENT).fillna(0)
-    pa['outs'] = np.where(nxt_inning.isna(), (pa.oL - pa.o0) + ev_outs,
-                          np.where(nxt_inning == pa.inning, nxt_o0 - pa.o0, 3 - pa.o0))
+    own = np.where(nxt_inning.isna(), (pa.oL - pa.o0) + ev_outs, np.where(nxt_inning == pa.inning, nxt_o0 - pa.o0, 3 - pa.o0))
+    pa['outs'] = own
+    if side:
+        whole = pa.groupby('game_pk').half.transform('nunique') == 2           # both halves present: a whole-game file
+        gg = pa.groupby('game_pk')
+        n_inn, n_half, n_o0 = gg.inning.shift(-1), gg.half.shift(-1), gg.o0.shift(-1)
+        same_half = (n_inn == pa.inning) & (n_half == pa.half)
+        if {'home_score', 'away_score'} <= set(pa.columns):
+            behind = pa.home_score < pa.away_score                             # before the last play
+            bottom_last = np.where(pa.ev == 'truncated_pa', np.where(behind, 3 - pa.o0, 0), (pa.oL - pa.o0) + ev_outs)
+        else:
+            bottom_last = (pa.oL - pa.o0) + ev_outs
+        game_level = np.select([same_half, n_inn.notna(), pa.half == 'Top'], [n_o0 - pa.o0, 3 - pa.o0, 3 - pa.o0], bottom_last)
+        pa['outs'] = np.where(whole, game_level, own)
     pa['outs_naive'] = ev_outs
     # starters: the pitcher who threw his team's first pitch of the game, in the first inning
     side = 'inning_topbot' if 'inning_topbot' in s else None

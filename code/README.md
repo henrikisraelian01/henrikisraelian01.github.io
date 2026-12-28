@@ -1,14 +1,27 @@
 # Code
 
-Python and SQL behind six projects on the site. Every project has tests that pin its published figures, a data dictionary and run steps.
+Python and SQL behind seven projects on the site. Every project has tests that pin its published figures, a data dictionary and run steps.
 
 ```
 pip install -r requirements.txt     # exact versions the results were produced with
 python get_data.py                  # every public input, from public GitHub repositories
-python -m pytest                    # 82 tests. See REPRODUCE.md for what to expect
+python -m pytest                    # 107 tests. See REPRODUCE.md for what to expect
 ```
 
 [REPRODUCE.md](REPRODUCE.md) walks through a full rebuild, project by project.
+
+## bullpen-targets/
+
+The reliever model behind the Mets acquisition memo and the Reliever Targets page. It tests seven ways to predict a reliever's next season on 2024 to 2026 Statcast and Retrosheet data, then ranks every 2027 arbitration-eligible reliever as a trade target and prices each one with the Mets' tax rate.
+
+| Script | What it does |
+|---|---|
+| `features.py` | Pitcher-season rates from a Statcast file, joined to Retrosheet's runs and innings |
+| `reliever_model.py` | Chooses a predictor on 2024 to 2025, tests seven on 2025 to 2026 and refits the chosen one |
+| `targets.py` | Projects 2027, joins the arbitration class and its salary estimates, and prices each reliever for the Mets |
+| `tests/` | Pins the samples, the out-of-sample results and every figure in the memo |
+
+**Data.** Three seasons of pitcher features ship in `data/`, so the model and tests run without a download. `python get_data.py --snapshot` fetches the Statcast copies to rebuild them. See its [README](bullpen-targets/README.md) and [data dictionary](bullpen-targets/DATA_DICTIONARY.md).
 
 ## arbitration/
 
@@ -39,7 +52,7 @@ The Payroll and CBT Dashboard. Tax payroll and commitments for all 30 clubs from
 
 ## statcast-league/
 
-The Christian Scott audit rebuilt to run on every pitcher in a season. It flags spin outages by park, pitch tags the movement doesn't support and outing-level shifts, and it gives each shift a verdict. It also separates park-wide tracking shifts from real changes in a pitcher. The full season runs in Google Colab with `statcast_league_audit.ipynb`. On Scott's file it gives the same answers as the hand-built audit. See its [README](statcast-league/README.md) and [data dictionary](statcast-league/DATA_DICTIONARY.md).
+The Christian Scott audit rebuilt to run on every pitcher in a season. It flags spin outages by park, pitch tags the movement doesn't support and outing-level shifts, and it gives each shift a verdict. It also separates park-wide tracking shifts from real changes in a pitcher. It has run on all 714,114 pitches of the 2026 regular season (`run_full_season.py`), and `retro_xcheck.py` lines up every plate appearance with Retrosheet to confirm or explain each finding. Savant's full export runs in Google Colab with `statcast_league_audit.ipynb`. On Scott's file it gives the same answers as the hand-built audit. See its [README](statcast-league/README.md) and [data dictionary](statcast-league/DATA_DICTIONARY.md).
 
 ## montreal-study/
 

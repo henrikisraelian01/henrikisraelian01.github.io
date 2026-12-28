@@ -1,0 +1,2430 @@
+game_pk,game_date,venue,tracked,no_spin,share,outage
+822678,2026-09-26,Nationals Park,308,0,0.0,False
+822679,2026-09-27,Nationals Park,316,0,0.0,False
+822680,2026-09-16,Nationals Park,304,0,0.0,False
+822681,2026-09-25,Nationals Park,318,0,0.0,False
+822682,2026-09-13,Nationals Park,301,0,0.0,False
+822683,2026-09-15,Nationals Park,260,0,0.0,False
+822684,2026-09-11,Nationals Park,295,0,0.0,False
+822685,2026-09-12,Nationals Park,306,0,0.0,False
+822686,2026-09-02,Nationals Park,279,0,0.0,False
+822687,2026-09-01,Nationals Park,322,0,0.0,False
+822688,2026-08-30,Nationals Park,291,0,0.0,False
+822689,2026-08-31,Nationals Park,276,0,0.0,False
+822690,2026-08-29,Nationals Park,307,0,0.0,False
+822691,2026-08-28,Nationals Park,281,0,0.0,False
+822692,2026-08-26,Nationals Park,303,0,0.0,False
+822693,2026-08-25,Nationals Park,298,0,0.0,False
+822694,2026-08-27,Nationals Park,326,0,0.0,False
+822695,2026-08-24,Nationals Park,320,0,0.0,False
+822696,2026-08-13,Nationals Park,244,0,0.0,False
+822697,2026-08-11,Nationals Park,342,0,0.0,False
+822698,2026-08-12,Nationals Park,352,0,0.0,False
+822699,2026-08-07,Nationals Park,271,0,0.0,False
+822700,2026-08-09,Nationals Park,288,0,0.0,False
+822701,2026-08-08,Nationals Park,270,0,0.0,False
+822702,2026-07-29,Nationals Park,309,0,0.0,False
+822703,2026-07-28,Nationals Park,326,0,0.0,False
+822704,2026-07-25,Nationals Park,269,0,0.0,False
+822705,2026-07-27,Nationals Park,280,0,0.0,False
+822706,2026-07-26,Nationals Park,299,0,0.0,False
+822707,2026-07-24,Nationals Park,280,0,0.0,False
+822708,2026-07-12,Nationals Park,281,0,0.0,False
+822709,2026-07-10,Nationals Park,313,0,0.0,False
+822710,2026-07-08,Nationals Park,317,0,0.0,False
+822711,2026-07-11,Nationals Park,298,0,0.0,False
+822712,2026-07-06,Nationals Park,303,0,0.0,False
+822713,2026-07-07,Nationals Park,327,0,0.0,False
+822714,2026-07-03,Nationals Park,317,0,0.0,False
+822715,2026-07-05,Nationals Park,350,0,0.0,False
+822716,2026-07-04,Nationals Park,309,0,0.0,False
+822717,2026-06-25,Nationals Park,306,0,0.0,False
+822718,2026-06-23,Nationals Park,317,0,0.0,False
+822719,2026-06-24,Nationals Park,319,0,0.0,False
+822720,2026-06-22,Nationals Park,257,0,0.0,False
+822721,2026-06-17,Nationals Park,311,0,0.0,False
+822722,2026-06-14,Nationals Park,232,0,0.0,False
+822723,2026-06-16,Nationals Park,306,0,0.0,False
+822724,2026-06-15,Nationals Park,271,0,0.0,False
+822725,2026-06-13,Nationals Park,276,0,0.0,False
+822726,2026-06-12,Nationals Park,267,0,0.0,False
+822727,2026-06-03,Nationals Park,335,0,0.0,False
+822728,2026-06-02,Nationals Park,292,0,0.0,False
+822729,2026-05-31,Nationals Park,262,0,0.0,False
+822730,2026-06-01,Nationals Park,289,0,0.0,False
+822731,2026-05-30,Nationals Park,294,0,0.0,False
+822732,2026-05-29,Nationals Park,351,0,0.0,False
+822733,2026-05-21,Nationals Park,262,1,0.003816793893129771,False
+822734,2026-05-18,Nationals Park,419,0,0.0,False
+822735,2026-05-20,Nationals Park,250,0,0.0,False
+822736,2026-05-19,Nationals Park,275,0,0.0,False
+822737,2026-05-16,Nationals Park,308,0,0.0,False
+822738,2026-05-17,Nationals Park,326,0,0.0,False
+822739,2026-05-15,Nationals Park,272,0,0.0,False
+822740,2026-05-06,Nationals Park,270,0,0.0,False
+822741,2026-05-07,Nationals Park,306,0,0.0,False
+822742,2026-05-03,Nationals Park,225,0,0.0,False
+822743,2026-05-05,Nationals Park,312,0,0.0,False
+822744,2026-05-01,Nationals Park,327,0,0.0,False
+822745,2026-04-23,Nationals Park,271,0,0.0,False
+822746,2026-05-02,Nationals Park,306,0,0.0,False
+822747,2026-04-21,Nationals Park,354,0,0.0,False
+822748,2026-04-22,Nationals Park,297,0,0.0,False
+822749,2026-04-20,Nationals Park,271,0,0.0,False
+822750,2026-04-19,Nationals Park,260,0,0.0,False
+822751,2026-04-18,Nationals Park,371,0,0.0,False
+822752,2026-04-17,Nationals Park,308,0,0.0,False
+822753,2026-04-08,Nationals Park,315,0,0.0,False
+822754,2026-04-07,Nationals Park,363,1,0.0027548209366391185,False
+822755,2026-04-06,Nationals Park,321,0,0.0,False
+822756,2026-04-05,Nationals Park,333,0,0.0,False
+822757,2026-04-04,Nationals Park,333,0,0.0,False
+822758,2026-04-03,Nationals Park,321,0,0.0,False
+822759,2026-09-26,Rogers Centre,271,0,0.0,False
+822760,2026-09-25,Rogers Centre,295,0,0.0,False
+822761,2026-09-27,Rogers Centre,277,0,0.0,False
+822762,2026-09-15,Rogers Centre,337,0,0.0,False
+822763,2026-09-16,Rogers Centre,274,0,0.0,False
+822764,2026-09-13,Rogers Centre,315,0,0.0,False
+822765,2026-09-14,Rogers Centre,327,0,0.0,False
+822766,2026-08-30,Rogers Centre,269,0,0.0,False
+822767,2026-09-11,Rogers Centre,322,0,0.0,False
+822768,2026-09-12,Rogers Centre,301,0,0.0,False
+822769,2026-08-28,Rogers Centre,274,0,0.0,False
+822770,2026-08-29,Rogers Centre,282,0,0.0,False
+822771,2026-08-27,Rogers Centre,309,0,0.0,False
+822772,2026-08-26,Rogers Centre,250,0,0.0,False
+822773,2026-08-25,Rogers Centre,323,0,0.0,False
+822774,2026-08-16,Rogers Centre,289,0,0.0,False
+822775,2026-08-15,Rogers Centre,272,0,0.0,False
+822776,2026-08-13,Rogers Centre,283,0,0.0,False
+822777,2026-08-14,Rogers Centre,235,0,0.0,False
+822778,2026-08-11,Rogers Centre,286,0,0.0,False
+822779,2026-08-12,Rogers Centre,283,0,0.0,False
+822780,2026-08-10,Rogers Centre,266,0,0.0,False
+822781,2026-08-01,Rogers Centre,299,0,0.0,False
+822782,2026-07-31,Rogers Centre,282,0,0.0,False
+822783,2026-08-02,Rogers Centre,280,0,0.0,False
+822784,2026-07-22,Rogers Centre,278,0,0.0,False
+822785,2026-07-23,Rogers Centre,237,0,0.0,False
+822786,2026-07-19,Rogers Centre,256,0,0.0,False
+822787,2026-07-21,Rogers Centre,344,0,0.0,False
+822788,2026-07-20,Rogers Centre,267,0,0.0,False
+822789,2026-07-17,Rogers Centre,333,0,0.0,False
+822790,2026-07-18,Rogers Centre,222,0,0.0,False
+822791,2026-07-01,Rogers Centre,284,0,0.0,False
+822792,2026-06-29,Rogers Centre,257,0,0.0,False
+822793,2026-06-30,Rogers Centre,275,0,0.0,False
+822794,2026-06-27,Rogers Centre,336,0,0.0,False
+822795,2026-06-28,Rogers Centre,294,0,0.0,False
+822796,2026-06-26,Rogers Centre,314,0,0.0,False
+822797,2026-06-25,Rogers Centre,283,0,0.0,False
+822798,2026-06-24,Rogers Centre,291,0,0.0,False
+822799,2026-06-23,Rogers Centre,387,0,0.0,False
+822800,2026-06-22,Rogers Centre,316,0,0.0,False
+822801,2026-06-14,Rogers Centre,333,0,0.0,False
+822802,2026-06-13,Rogers Centre,278,0,0.0,False
+822803,2026-06-12,Rogers Centre,298,0,0.0,False
+822804,2026-06-10,Rogers Centre,347,0,0.0,False
+822805,2026-06-09,Rogers Centre,270,0,0.0,False
+822806,2026-06-08,Rogers Centre,293,15,0.051194539249146756,False
+822807,2026-06-07,Rogers Centre,283,0,0.0,False
+822808,2026-06-06,Rogers Centre,277,0,0.0,False
+822809,2026-05-27,Rogers Centre,285,0,0.0,False
+822810,2026-06-05,Rogers Centre,302,0,0.0,False
+822811,2026-05-26,Rogers Centre,256,0,0.0,False
+822812,2026-05-25,Rogers Centre,303,0,0.0,False
+822813,2026-05-24,Rogers Centre,297,0,0.0,False
+822814,2026-05-23,Rogers Centre,267,0,0.0,False
+822815,2026-05-13,Rogers Centre,311,0,0.0,False
+822816,2026-05-22,Rogers Centre,303,0,0.0,False
+822817,2026-05-12,Rogers Centre,378,0,0.0,False
+822818,2026-05-11,Rogers Centre,313,0,0.0,False
+822819,2026-05-10,Rogers Centre,249,0,0.0,False
+822820,2026-05-09,Rogers Centre,326,0,0.0,False
+822821,2026-04-29,Rogers Centre,258,0,0.0,False
+822822,2026-05-08,Rogers Centre,289,0,0.0,False
+822823,2026-04-28,Rogers Centre,240,0,0.0,False
+822824,2026-04-26,Rogers Centre,275,0,0.0,False
+822825,2026-04-27,Rogers Centre,271,0,0.0,False
+822826,2026-04-25,Rogers Centre,296,0,0.0,False
+822827,2026-04-24,Rogers Centre,302,0,0.0,False
+822828,2026-04-12,Rogers Centre,330,0,0.0,False
+822829,2026-04-10,Rogers Centre,311,0,0.0,False
+822830,2026-04-11,Rogers Centre,268,0,0.0,False
+822831,2026-04-07,Rogers Centre,286,0,0.0,False
+822832,2026-04-06,Rogers Centre,335,0,0.0,False
+822833,2026-04-08,Rogers Centre,304,0,0.0,False
+822834,2026-03-30,Rogers Centre,332,10,0.030120481927710843,False
+822835,2026-04-01,Rogers Centre,316,0,0.0,False
+822836,2026-03-31,Rogers Centre,297,0,0.0,False
+822837,2026-03-29,Rogers Centre,249,0,0.0,False
+822838,2026-03-28,Rogers Centre,358,0,0.0,False
+822839,2026-03-27,Rogers Centre,265,0,0.0,False
+822840,2026-09-22,Globe Life Field,311,0,0.0,False
+822841,2026-09-23,Globe Life Field,253,0,0.0,False
+822842,2026-09-24,Globe Life Field,265,0,0.0,False
+822843,2026-09-19,Globe Life Field,245,0,0.0,False
+822844,2026-09-20,Globe Life Field,304,0,0.0,False
+822845,2026-09-17,Globe Life Field,300,0,0.0,False
+822846,2026-09-16,Globe Life Field,274,0,0.0,False
+822847,2026-09-18,Globe Life Field,315,0,0.0,False
+822848,2026-09-06,Globe Life Field,324,8,0.024691358024691357,False
+822849,2026-09-15,Globe Life Field,303,0,0.0,False
+822850,2026-09-05,Globe Life Field,289,0,0.0,False
+822851,2026-09-02,Globe Life Field,328,0,0.0,False
+822852,2026-09-04,Globe Life Field,284,0,0.0,False
+822853,2026-09-03,Globe Life Field,244,0,0.0,False
+822854,2026-09-01,Globe Life Field,333,0,0.0,False
+822855,2026-08-31,Globe Life Field,268,0,0.0,False
+822856,2026-08-23,Globe Life Field,286,0,0.0,False
+822857,2026-08-21,Globe Life Field,324,0,0.0,False
+822858,2026-08-22,Globe Life Field,242,0,0.0,False
+822859,2026-08-18,Globe Life Field,283,0,0.0,False
+822860,2026-08-19,Globe Life Field,287,0,0.0,False
+822861,2026-08-20,Globe Life Field,259,0,0.0,False
+822862,2026-08-09,Globe Life Field,335,0,0.0,False
+822863,2026-08-07,Globe Life Field,232,0,0.0,False
+822864,2026-08-08,Globe Life Field,281,0,0.0,False
+822865,2026-08-04,Globe Life Field,304,0,0.0,False
+822866,2026-08-05,Globe Life Field,282,0,0.0,False
+822867,2026-08-03,Globe Life Field,295,0,0.0,False
+822868,2026-07-27,Globe Life Field,257,0,0.0,False
+822869,2026-07-25,Globe Life Field,267,0,0.0,False
+822870,2026-07-26,Globe Life Field,303,0,0.0,False
+822871,2026-07-21,Globe Life Field,287,0,0.0,False
+822872,2026-07-24,Globe Life Field,281,0,0.0,False
+822873,2026-07-22,Globe Life Field,289,0,0.0,False
+822874,2026-07-20,Globe Life Field,348,0,0.0,False
+822875,2026-07-11,Globe Life Field,315,0,0.0,False
+822876,2026-07-12,Globe Life Field,305,0,0.0,False
+822877,2026-07-09,Globe Life Field,320,0,0.0,False
+822878,2026-07-10,Globe Life Field,251,0,0.0,False
+822879,2026-07-05,Globe Life Field,295,0,0.0,False
+822880,2026-07-08,Globe Life Field,320,0,0.0,False
+822881,2026-07-07,Globe Life Field,303,0,0.0,False
+822882,2026-07-04,Globe Life Field,254,0,0.0,False
+822883,2026-06-21,Globe Life Field,252,0,0.0,False
+822884,2026-07-02,Globe Life Field,321,0,0.0,False
+822885,2026-06-20,Globe Life Field,348,0,0.0,False
+822886,2026-06-19,Globe Life Field,294,0,0.0,False
+822887,2026-06-15,Globe Life Field,220,1,0.004545454545454545,False
+822888,2026-06-16,Globe Life Field,286,0,0.0,False
+822889,2026-06-18,Globe Life Field,326,0,0.0,False
+822890,2026-06-07,Globe Life Field,277,0,0.0,False
+822891,2026-06-06,Globe Life Field,263,0,0.0,False
+822892,2026-06-05,Globe Life Field,273,0,0.0,False
+822893,2026-05-30,Globe Life Field,298,0,0.0,False
+822894,2026-05-29,Globe Life Field,294,0,0.0,False
+822895,2026-05-31,Globe Life Field,276,0,0.0,False
+822896,2026-05-28,Globe Life Field,271,0,0.0,False
+822897,2026-05-27,Globe Life Field,282,0,0.0,False
+822898,2026-05-26,Globe Life Field,257,0,0.0,False
+822899,2026-05-25,Globe Life Field,278,0,0.0,False
+822900,2026-05-13,Globe Life Field,322,0,0.0,False
+822901,2026-05-11,Globe Life Field,231,0,0.0,False
+822902,2026-05-10,Globe Life Field,243,0,0.0,False
+822903,2026-05-12,Globe Life Field,275,0,0.0,False
+822904,2026-05-08,Globe Life Field,303,0,0.0,False
+822905,2026-05-09,Globe Life Field,299,0,0.0,False
+822906,2026-04-27,Globe Life Field,296,0,0.0,False
+822907,2026-04-29,Globe Life Field,270,0,0.0,False
+822908,2026-04-28,Globe Life Field,289,1,0.0034602076124567475,False
+822909,2026-04-24,Globe Life Field,266,0,0.0,False
+822910,2026-04-25,Globe Life Field,267,0,0.0,False
+822911,2026-04-26,Globe Life Field,270,0,0.0,False
+822912,2026-04-23,Globe Life Field,273,0,0.0,False
+822913,2026-04-22,Globe Life Field,278,0,0.0,False
+822914,2026-04-21,Globe Life Field,288,0,0.0,False
+822915,2026-04-08,Globe Life Field,247,0,0.0,False
+822916,2026-04-07,Globe Life Field,221,0,0.0,False
+822917,2026-04-05,Globe Life Field,308,0,0.0,False
+822918,2026-04-06,Globe Life Field,263,0,0.0,False
+822919,2026-04-03,Globe Life Field,279,0,0.0,False
+822920,2026-04-04,Globe Life Field,270,0,0.0,False
+822921,2026-09-19,Tropicana Field,260,0,0.0,False
+822922,2026-09-20,Tropicana Field,238,0,0.0,False
+822923,2026-09-18,Tropicana Field,317,1,0.0031545741324921135,False
+822924,2026-09-17,Tropicana Field,303,0,0.0,False
+822925,2026-09-15,Tropicana Field,225,0,0.0,False
+822926,2026-09-16,Tropicana Field,232,0,0.0,False
+822927,2026-09-12,Tropicana Field,268,0,0.0,False
+822928,2026-09-13,Tropicana Field,306,0,0.0,False
+822929,2026-09-01,Tropicana Field,255,0,0.0,False
+822930,2026-09-11,Tropicana Field,232,0,0.0,False
+822931,2026-09-02,Tropicana Field,304,0,0.0,False
+822932,2026-08-31,Tropicana Field,273,0,0.0,False
+822933,2026-08-30,Tropicana Field,340,0,0.0,False
+822934,2026-08-20,Tropicana Field,294,0,0.0,False
+822935,2026-08-28,Tropicana Field,267,0,0.0,False
+822936,2026-08-29,Tropicana Field,264,0,0.0,False
+822937,2026-08-19,Tropicana Field,269,0,0.0,False
+822938,2026-08-18,Tropicana Field,286,0,0.0,False
+822939,2026-08-17,Tropicana Field,315,0,0.0,False
+822940,2026-08-16,Tropicana Field,343,0,0.0,False
+822941,2026-08-15,Tropicana Field,310,0,0.0,False
+822942,2026-08-14,Tropicana Field,314,0,0.0,False
+822943,2026-08-02,Tropicana Field,281,0,0.0,False
+822944,2026-08-01,Tropicana Field,242,0,0.0,False
+822945,2026-07-31,Tropicana Field,273,0,0.0,False
+822946,2026-07-30,Tropicana Field,302,0,0.0,False
+822947,2026-07-29,Tropicana Field,249,0,0.0,False
+822948,2026-07-25,Tropicana Field,262,0,0.0,False
+822949,2026-07-28,Tropicana Field,271,0,0.0,False
+822950,2026-07-26,Tropicana Field,224,0,0.0,False
+822951,2026-07-12,Tropicana Field,315,0,0.0,False
+822952,2026-07-24,Tropicana Field,292,0,0.0,False
+822953,2026-07-11,Tropicana Field,253,0,0.0,False
+822954,2026-07-09,Tropicana Field,294,0,0.0,False
+822955,2026-07-10,Tropicana Field,248,0,0.0,False
+822956,2026-07-07,Tropicana Field,268,0,0.0,False
+822957,2026-07-08,Tropicana Field,250,0,0.0,False
+822958,2026-07-06,Tropicana Field,258,0,0.0,False
+822959,2026-06-28,Tropicana Field,258,0,0.0,False
+822960,2026-06-27,Tropicana Field,248,0,0.0,False
+822961,2026-06-25,Tropicana Field,282,0,0.0,False
+822962,2026-06-26,Tropicana Field,243,0,0.0,False
+822963,2026-06-23,Tropicana Field,295,0,0.0,False
+822964,2026-06-22,Tropicana Field,258,0,0.0,False
+822965,2026-06-24,Tropicana Field,289,0,0.0,False
+822966,2026-06-19,Tropicana Field,234,0,0.0,False
+822967,2026-06-20,Tropicana Field,298,9,0.030201342281879196,False
+822968,2026-06-21,Tropicana Field,278,1,0.0035971223021582736,False
+822969,2026-06-09,Tropicana Field,218,11,0.05045871559633028,False
+822970,2026-06-10,Tropicana Field,279,0,0.0,False
+822971,2026-06-02,Tropicana Field,292,0,0.0,False
+822972,2026-06-08,Tropicana Field,275,0,0.0,False
+822973,2026-06-03,Tropicana Field,246,0,0.0,False
+822974,2026-06-01,Tropicana Field,342,0,0.0,False
+822975,2026-05-30,Tropicana Field,359,0,0.0,False
+822976,2026-05-31,Tropicana Field,291,0,0.0,False
+822977,2026-05-20,Tropicana Field,279,0,0.0,False
+822978,2026-05-29,Tropicana Field,279,0,0.0,False
+822979,2026-05-19,Tropicana Field,272,0,0.0,False
+822980,2026-05-18,Tropicana Field,342,0,0.0,False
+822981,2026-05-16,Tropicana Field,324,0,0.0,False
+822982,2026-05-17,Tropicana Field,299,0,0.0,False
+822983,2026-05-15,Tropicana Field,242,0,0.0,False
+822984,2026-05-04,Tropicana Field,260,0,0.0,False
+822985,2026-05-06,Tropicana Field,233,0,0.0,False
+822986,2026-05-05,Tropicana Field,266,0,0.0,False
+822987,2026-05-03,Tropicana Field,279,0,0.0,False
+822988,2026-05-02,Tropicana Field,265,0,0.0,False
+822989,2026-04-25,Tropicana Field,271,0,0.0,False
+822990,2026-05-01,Tropicana Field,232,1,0.004310344827586207,False
+822991,2026-04-26,Tropicana Field,269,0,0.0,False
+822992,2026-04-24,Tropicana Field,263,0,0.0,False
+822993,2026-04-22,Tropicana Field,239,0,0.0,False
+822994,2026-04-20,Tropicana Field,277,0,0.0,False
+822995,2026-04-21,Tropicana Field,385,0,0.0,False
+822996,2026-04-11,Tropicana Field,284,0,0.0,False
+822997,2026-04-10,Tropicana Field,308,0,0.0,False
+822998,2026-04-12,Tropicana Field,255,0,0.0,False
+822999,2026-04-07,Tropicana Field,299,0,0.0,False
+823000,2026-04-08,Tropicana Field,281,0,0.0,False
+823001,2026-09-20,Busch Stadium,269,0,0.0,False
+823002,2026-04-06,Tropicana Field,250,0,0.0,False
+823003,2026-09-19,Busch Stadium,409,2,0.004889975550122249,False
+823004,2026-09-16,Busch Stadium,313,0,0.0,False
+823005,2026-09-18,Busch Stadium,283,0,0.0,False
+823006,2026-09-14,Busch Stadium,297,0,0.0,False
+823007,2026-09-15,Busch Stadium,320,0,0.0,False
+823008,2026-09-13,Busch Stadium,262,0,0.0,False
+823009,2026-09-12,Busch Stadium,336,0,0.0,False
+823010,2026-08-30,Busch Stadium,297,0,0.0,False
+823011,2026-08-29,Busch Stadium,287,0,0.0,False
+823012,2026-09-11,Busch Stadium,297,0,0.0,False
+823013,2026-08-28,Busch Stadium,263,0,0.0,False
+823014,2026-08-27,Busch Stadium,290,0,0.0,False
+823015,2026-08-26,Busch Stadium,329,0,0.0,False
+823016,2026-08-25,Busch Stadium,310,0,0.0,False
+823017,2026-08-12,Busch Stadium,272,0,0.0,False
+823018,2026-08-10,Busch Stadium,331,1,0.0030211480362537764,False
+823019,2026-08-11,Busch Stadium,281,0,0.0,False
+823020,2026-08-09,Busch Stadium,292,0,0.0,False
+823021,2026-08-08,Busch Stadium,342,0,0.0,False
+823022,2026-07-29,Busch Stadium,298,0,0.0,False
+823023,2026-07-30,Busch Stadium,324,0,0.0,False
+823024,2026-08-07,Busch Stadium,274,0,0.0,False
+823025,2026-07-27,Busch Stadium,290,0,0.0,False
+823026,2026-07-28,Busch Stadium,323,0,0.0,False
+823027,2026-07-25,Busch Stadium,257,0,0.0,False
+823028,2026-07-26,Busch Stadium,337,0,0.0,False
+823029,2026-07-12,Busch Stadium,323,0,0.0,False
+823030,2026-07-11,Busch Stadium,249,0,0.0,False
+823031,2026-07-24,Busch Stadium,271,0,0.0,False
+823032,2026-07-08,Busch Stadium,268,0,0.0,False
+823033,2026-07-10,Busch Stadium,264,0,0.0,False
+823034,2026-07-09,Busch Stadium,307,0,0.0,False
+823035,2026-07-07,Busch Stadium,279,0,0.0,False
+823036,2026-07-06,Busch Stadium,277,0,0.0,False
+823037,2026-06-28,Busch Stadium,245,0,0.0,False
+823038,2026-06-27,Busch Stadium,267,0,0.0,False
+823039,2026-06-26,Busch Stadium,278,0,0.0,False
+823040,2026-06-22,Busch Stadium,254,0,0.0,False
+823041,2026-06-24,Busch Stadium,303,0,0.0,False
+823042,2026-07-23,Busch Stadium,310,0,0.0,False
+823043,2026-06-23,Busch Stadium,307,0,0.0,False
+823044,2026-06-17,Busch Stadium,280,0,0.0,False
+823045,2026-06-16,Busch Stadium,275,0,0.0,False
+823046,2026-06-15,Busch Stadium,221,0,0.0,False
+823047,2026-06-07,Busch Stadium,296,0,0.0,False
+823048,2026-06-06,Busch Stadium,289,0,0.0,False
+823049,2026-06-05,Busch Stadium,355,0,0.0,False
+823050,2026-06-01,Busch Stadium,279,0,0.0,False
+823051,2026-06-03,Busch Stadium,290,0,0.0,False
+823052,2026-06-02,Busch Stadium,287,0,0.0,False
+823053,2026-05-31,Busch Stadium,293,0,0.0,False
+823054,2026-05-30,Busch Stadium,277,0,0.0,False
+823055,2026-05-29,Busch Stadium,268,0,0.0,False
+823056,2026-05-21,Busch Stadium,271,0,0.0,False
+823057,2026-05-20,Busch Stadium,337,0,0.0,False
+823058,2026-05-17,Busch Stadium,262,0,0.0,False
+823059,2026-05-19,Busch Stadium,307,0,0.0,False
+823060,2026-05-16,Busch Stadium,234,0,0.0,False
+823061,2026-05-15,Busch Stadium,314,0,0.0,False
+823062,2026-07-07,Busch Stadium,278,0,0.0,False
+823063,2026-05-06,Busch Stadium,316,0,0.0,False
+823064,2026-05-04,Busch Stadium,294,0,0.0,False
+823065,2026-05-03,Busch Stadium,256,0,0.0,False
+823066,2026-05-01,Busch Stadium,308,0,0.0,False
+823067,2026-05-02,Busch Stadium,288,0,0.0,False
+823068,2026-04-26,Busch Stadium,289,0,0.0,False
+823069,2026-04-24,Busch Stadium,267,0,0.0,False
+823070,2026-04-25,Busch Stadium,322,0,0.0,False
+823071,2026-04-15,Busch Stadium,296,0,0.0,False
+823072,2026-04-14,Busch Stadium,315,0,0.0,False
+823073,2026-04-13,Busch Stadium,341,0,0.0,False
+823074,2026-04-11,Busch Stadium,295,0,0.0,False
+823075,2026-04-12,Busch Stadium,280,0,0.0,False
+823076,2026-04-10,Busch Stadium,275,0,0.0,False
+823077,2026-03-31,Busch Stadium,258,0,0.0,False
+823078,2026-04-01,Busch Stadium,319,0,0.0,False
+823079,2026-03-29,Busch Stadium,310,0,0.0,False
+823080,2026-03-30,Busch Stadium,269,0,0.0,False
+823081,2026-03-26,Busch Stadium,313,0,0.0,False
+823082,2026-03-28,Busch Stadium,307,0,0.0,False
+823083,2026-09-26,T-Mobile Park,307,0,0.0,False
+823084,2026-09-27,T-Mobile Park,313,0,0.0,False
+823085,2026-09-25,T-Mobile Park,288,0,0.0,False
+823086,2026-09-23,T-Mobile Park,346,0,0.0,False
+823087,2026-09-24,T-Mobile Park,313,1,0.003194888178913738,False
+823088,2026-09-10,T-Mobile Park,265,0,0.0,False
+823089,2026-09-22,T-Mobile Park,322,0,0.0,False
+823090,2026-09-09,T-Mobile Park,254,0,0.0,False
+823091,2026-09-06,T-Mobile Park,251,0,0.0,False
+823092,2026-09-08,T-Mobile Park,334,0,0.0,False
+823093,2026-09-04,T-Mobile Park,290,0,0.0,False
+823094,2026-09-05,T-Mobile Park,254,0,0.0,False
+823095,2026-09-03,T-Mobile Park,368,0,0.0,False
+823096,2026-08-26,T-Mobile Park,291,0,0.0,False
+823097,2026-08-24,T-Mobile Park,308,0,0.0,False
+823098,2026-08-25,T-Mobile Park,259,0,0.0,False
+823099,2026-08-23,T-Mobile Park,358,0,0.0,False
+823100,2026-08-22,T-Mobile Park,278,0,0.0,False
+823101,2026-08-21,T-Mobile Park,300,0,0.0,False
+823102,2026-08-08,T-Mobile Park,280,0,0.0,False
+823103,2026-08-07,T-Mobile Park,250,0,0.0,False
+823104,2026-08-09,T-Mobile Park,287,0,0.0,False
+823105,2026-08-06,T-Mobile Park,306,0,0.0,False
+823106,2026-08-05,T-Mobile Park,224,0,0.0,False
+823107,2026-08-02,T-Mobile Park,308,0,0.0,False
+823108,2026-08-04,T-Mobile Park,292,0,0.0,False
+823109,2026-08-01,T-Mobile Park,277,0,0.0,False
+823110,2026-07-22,T-Mobile Park,273,0,0.0,False
+823111,2026-07-31,T-Mobile Park,300,0,0.0,False
+823112,2026-07-20,T-Mobile Park,268,0,0.0,False
+823113,2026-07-19,T-Mobile Park,277,0,0.0,False
+823114,2026-07-21,T-Mobile Park,306,0,0.0,False
+823115,2026-07-17,T-Mobile Park,295,0,0.0,False
+823116,2026-07-18,T-Mobile Park,298,0,0.0,False
+823117,2026-07-05,T-Mobile Park,247,0,0.0,False
+823118,2026-07-04,T-Mobile Park,273,0,0.0,False
+823119,2026-07-02,T-Mobile Park,254,0,0.0,False
+823120,2026-07-03,T-Mobile Park,298,0,0.0,False
+823121,2026-06-29,T-Mobile Park,246,0,0.0,False
+823122,2026-06-30,T-Mobile Park,318,0,0.0,False
+823123,2026-06-21,T-Mobile Park,238,0,0.0,False
+823124,2026-06-19,T-Mobile Park,258,0,0.0,False
+823125,2026-06-18,T-Mobile Park,230,0,0.0,False
+823126,2026-06-20,T-Mobile Park,279,0,0.0,False
+823127,2026-06-17,T-Mobile Park,265,0,0.0,False
+823128,2026-06-16,T-Mobile Park,240,0,0.0,False
+823129,2026-06-02,T-Mobile Park,298,0,0.0,False
+823130,2026-06-03,T-Mobile Park,281,0,0.0,False
+823131,2026-06-01,T-Mobile Park,292,0,0.0,False
+823132,2026-05-30,T-Mobile Park,264,0,0.0,False
+823133,2026-05-31,T-Mobile Park,293,0,0.0,False
+823134,2026-05-20,T-Mobile Park,285,0,0.0,False
+823135,2026-05-29,T-Mobile Park,345,0,0.0,False
+823136,2026-05-19,T-Mobile Park,284,0,0.0,False
+823137,2026-05-18,T-Mobile Park,294,0,0.0,False
+823138,2026-05-17,T-Mobile Park,307,0,0.0,False
+823139,2026-05-16,T-Mobile Park,292,0,0.0,False
+823140,2026-05-15,T-Mobile Park,271,0,0.0,False
+823141,2026-05-06,T-Mobile Park,283,0,0.0,False
+823142,2026-05-05,T-Mobile Park,265,0,0.0,False
+823143,2026-05-04,T-Mobile Park,279,0,0.0,False
+823144,2026-05-02,T-Mobile Park,290,0,0.0,False
+823145,2026-05-03,T-Mobile Park,278,0,0.0,False
+823146,2026-05-01,T-Mobile Park,295,0,0.0,False
+823147,2026-04-22,T-Mobile Park,284,0,0.0,False
+823148,2026-04-21,T-Mobile Park,322,0,0.0,False
+823149,2026-04-20,T-Mobile Park,297,0,0.0,False
+823150,2026-04-19,T-Mobile Park,265,0,0.0,False
+823151,2026-04-18,T-Mobile Park,341,0,0.0,False
+823152,2026-04-17,T-Mobile Park,337,1,0.002967359050445104,False
+823153,2026-04-13,T-Mobile Park,240,0,0.0,False
+823154,2026-04-12,T-Mobile Park,260,0,0.0,False
+823155,2026-04-11,T-Mobile Park,359,0,0.0,False
+823156,2026-04-10,T-Mobile Park,355,0,0.0,False
+823157,2026-04-01,T-Mobile Park,282,0,0.0,False
+823158,2026-03-31,T-Mobile Park,251,0,0.0,False
+823159,2026-03-30,T-Mobile Park,291,10,0.03436426116838488,False
+823160,2026-03-29,T-Mobile Park,307,0,0.0,False
+823161,2026-03-28,T-Mobile Park,371,0,0.0,False
+823162,2026-03-27,T-Mobile Park,278,0,0.0,False
+823163,2026-03-26,T-Mobile Park,296,0,0.0,False
+823164,2026-09-27,Oracle Park,293,0,0.0,False
+823165,2026-09-26,Oracle Park,297,0,0.0,False
+823166,2026-09-22,Oracle Park,283,0,0.0,False
+823167,2026-09-25,Oracle Park,219,0,0.0,False
+823168,2026-09-23,Oracle Park,290,0,0.0,False
+823169,2026-09-21,Oracle Park,279,0,0.0,False
+823170,2026-09-12,Oracle Park,288,0,0.0,False
+823171,2026-09-13,Oracle Park,297,0,0.0,False
+823172,2026-09-09,Oracle Park,281,0,0.0,False
+823173,2026-09-11,Oracle Park,325,0,0.0,False
+823174,2026-09-08,Oracle Park,280,0,0.0,False
+823175,2026-09-07,Oracle Park,355,0,0.0,False
+823176,2026-08-29,Oracle Park,297,0,0.0,False
+823177,2026-08-29,Oracle Park,282,0,0.0,False
+823178,2026-08-28,Oracle Park,344,0,0.0,False
+823179,2026-08-27,Oracle Park,281,0,0.0,False
+823180,2026-08-26,Oracle Park,356,0,0.0,False
+823181,2026-08-25,Oracle Park,247,0,0.0,False
+823182,2026-08-16,Oracle Park,332,0,0.0,False
+823183,2026-08-24,Oracle Park,249,0,0.0,False
+823184,2026-08-15,Oracle Park,274,0,0.0,False
+823185,2026-08-14,Oracle Park,271,0,0.0,False
+823186,2026-08-11,Oracle Park,275,0,0.0,False
+823187,2026-08-12,Oracle Park,254,0,0.0,False
+823188,2026-08-08,Oracle Park,301,0,0.0,False
+823189,2026-08-10,Oracle Park,288,0,0.0,False
+823190,2026-08-09,Oracle Park,307,0,0.0,False
+823191,2026-08-07,Oracle Park,264,0,0.0,False
+823192,2026-07-29,Oracle Park,343,1,0.0029154518950437317,False
+823193,2026-07-28,Oracle Park,348,0,0.0,False
+823194,2026-07-26,Oracle Park,286,0,0.0,False
+823195,2026-07-27,Oracle Park,264,0,0.0,False
+823196,2026-07-24,Oracle Park,340,0,0.0,False
+823197,2026-07-25,Oracle Park,278,1,0.0035971223021582736,False
+823198,2026-07-11,Oracle Park,246,0,0.0,False
+823199,2026-07-12,Oracle Park,249,0,0.0,False
+823200,2026-07-10,Oracle Park,367,0,0.0,False
+823201,2026-07-09,Oracle Park,307,0,0.0,False
+823202,2026-07-08,Oracle Park,287,0,0.0,False
+823203,2026-07-07,Oracle Park,278,0,0.0,False
+823204,2026-06-28,Oracle Park,242,0,0.0,False
+823205,2026-07-06,Oracle Park,240,0,0.0,False
+823206,2026-06-26,Oracle Park,296,0,0.0,False
+823207,2026-06-27,Oracle Park,242,0,0.0,False
+823208,2026-06-24,Oracle Park,268,0,0.0,False
+823209,2026-06-25,Oracle Park,330,0,0.0,False
+823210,2026-06-23,Oracle Park,279,0,0.0,False
+823211,2026-06-12,Oracle Park,288,0,0.0,False
+823212,2026-06-14,Oracle Park,275,1,0.0036363636363636364,False
+823213,2026-06-13,Oracle Park,337,0,0.0,False
+823214,2026-06-09,Oracle Park,367,0,0.0,False
+823215,2026-06-10,Oracle Park,344,0,0.0,False
+823216,2026-05-26,Oracle Park,301,0,0.0,False
+823217,2026-05-27,Oracle Park,234,0,0.0,False
+823218,2026-06-08,Oracle Park,256,0,0.0,False
+823219,2026-05-25,Oracle Park,274,0,0.0,False
+823220,2026-05-24,Oracle Park,312,0,0.0,False
+823221,2026-05-10,Oracle Park,391,0,0.0,False
+823222,2026-05-23,Oracle Park,308,0,0.0,False
+823223,2026-05-22,Oracle Park,304,0,0.0,False
+823224,2026-05-09,Oracle Park,356,0,0.0,False
+823225,2026-05-08,Oracle Park,267,0,0.0,False
+823226,2026-05-06,Oracle Park,250,0,0.0,False
+823227,2026-05-05,Oracle Park,277,0,0.0,False
+823228,2026-05-04,Oracle Park,229,0,0.0,False
+823229,2026-04-25,Oracle Park,311,0,0.0,False
+823230,2026-04-26,Oracle Park,242,0,0.0,False
+823231,2026-04-22,Oracle Park,240,0,0.0,False
+823232,2026-04-24,Oracle Park,326,2,0.006134969325153374,False
+823233,2026-04-23,Oracle Park,241,0,0.0,False
+823234,2026-04-08,Oracle Park,274,0,0.0,False
+823235,2026-04-07,Oracle Park,294,0,0.0,False
+823236,2026-04-21,Oracle Park,293,0,0.0,False
+823237,2026-04-06,Oracle Park,324,0,0.0,False
+823238,2026-04-05,Oracle Park,274,0,0.0,False
+823239,2026-04-04,Oracle Park,281,0,0.0,False
+823240,2026-04-03,Oracle Park,372,1,0.002688172043010753,False
+823241,2026-03-28,Oracle Park,295,2,0.006779661016949152,False
+823242,2026-04-02,Oracle Park,287,0,0.0,False
+823243,2026-03-27,Oracle Park,275,0,0.0,False
+823244,2026-03-25,Oracle Park,258,0,0.0,False
+823245,2026-09-26,Petco Park,329,0,0.0,False
+823246,2026-09-27,Petco Park,300,0,0.0,False
+823247,2026-09-20,Petco Park,242,0,0.0,False
+823248,2026-09-25,Petco Park,289,0,0.0,False
+823249,2026-09-19,Petco Park,383,0,0.0,False
+823250,2026-09-08,Petco Park,262,0,0.0,False
+823251,2026-09-09,Petco Park,311,0,0.0,False
+823252,2026-09-18,Petco Park,285,0,0.0,False
+823253,2026-09-06,Petco Park,251,0,0.0,False
+823254,2026-09-07,Petco Park,257,0,0.0,False
+823255,2026-08-26,Petco Park,291,0,0.0,False
+823256,2026-09-04,Petco Park,254,0,0.0,False
+823257,2026-09-05,Petco Park,319,0,0.0,False
+823258,2026-08-23,Petco Park,302,4,0.013245033112582781,False
+823259,2026-08-25,Petco Park,257,0,0.0,False
+823260,2026-08-24,Petco Park,413,0,0.0,False
+823261,2026-08-22,Petco Park,294,0,0.0,False
+823262,2026-08-21,Petco Park,234,0,0.0,False
+823263,2026-08-12,Petco Park,374,0,0.0,False
+823264,2026-08-11,Petco Park,294,2,0.006802721088435374,False
+823265,2026-08-10,Petco Park,243,0,0.0,False
+823266,2026-08-07,Petco Park,308,0,0.0,False
+823267,2026-08-08,Petco Park,288,0,0.0,False
+823268,2026-08-09,Petco Park,233,0,0.0,False
+823269,2026-08-01,Petco Park,305,0,0.0,False
+823270,2026-08-02,Petco Park,329,3,0.00911854103343465,False
+823271,2026-07-30,Petco Park,300,1,0.0033333333333333335,False
+823272,2026-07-31,Petco Park,270,0,0.0,False
+823273,2026-07-29,Petco Park,241,0,0.0,False
+823274,2026-07-12,Petco Park,288,0,0.0,False
+823275,2026-07-28,Petco Park,356,0,0.0,False
+823276,2026-07-11,Petco Park,361,0,0.0,False
+823277,2026-07-09,Petco Park,268,0,0.0,False
+823278,2026-07-10,Petco Park,307,0,0.0,False
+823279,2026-07-08,Petco Park,291,0,0.0,False
+823280,2026-07-07,Petco Park,260,0,0.0,False
+823281,2026-06-28,Petco Park,301,0,0.0,False
+823282,2026-07-06,Petco Park,285,0,0.0,False
+823283,2026-06-27,Petco Park,341,0,0.0,False
+823284,2026-06-24,Petco Park,274,0,0.0,False
+823285,2026-06-26,Petco Park,266,0,0.0,False
+823286,2026-06-23,Petco Park,344,0,0.0,False
+823287,2026-06-10,Petco Park,303,0,0.0,False
+823288,2026-06-22,Petco Park,281,0,0.0,False
+823289,2026-06-08,Petco Park,299,0,0.0,False
+823290,2026-06-09,Petco Park,395,0,0.0,False
+823291,2026-06-07,Petco Park,315,0,0.0,False
+823292,2026-06-06,Petco Park,271,0,0.0,False
+823293,2026-06-05,Petco Park,283,0,0.0,False
+823294,2026-05-26,Petco Park,286,0,0.0,False
+823295,2026-05-27,Petco Park,246,0,0.0,False
+823296,2026-05-25,Petco Park,283,0,0.0,False
+823297,2026-05-24,Petco Park,340,0,0.0,False
+823298,2026-05-22,Petco Park,261,0,0.0,False
+823299,2026-05-20,Petco Park,292,0,0.0,False
+823300,2026-05-23,Petco Park,292,0,0.0,False
+823301,2026-05-18,Petco Park,260,0,0.0,False
+823302,2026-05-19,Petco Park,283,0,0.0,False
+823303,2026-05-08,Petco Park,268,0,0.0,False
+823304,2026-05-09,Petco Park,291,0,0.0,False
+823305,2026-05-10,Petco Park,317,0,0.0,False
+823306,2026-05-07,Petco Park,250,0,0.0,False
+823307,2026-05-03,Petco Park,276,0,0.0,False
+823308,2026-05-02,Petco Park,258,0,0.0,False
+823309,2026-05-01,Petco Park,309,0,0.0,False
+823310,2026-04-28,Petco Park,325,0,0.0,False
+823311,2026-04-27,Petco Park,348,0,0.0,False
+823312,2026-04-29,Petco Park,293,0,0.0,False
+823313,2026-04-16,Petco Park,279,0,0.0,False
+823314,2026-04-15,Petco Park,338,0,0.0,False
+823315,2026-04-14,Petco Park,240,0,0.0,False
+823316,2026-04-11,Petco Park,325,0,0.0,False
+823317,2026-04-12,Petco Park,285,0,0.0,False
+823318,2026-04-10,Petco Park,252,0,0.0,False
+823319,2026-04-09,Petco Park,354,0,0.0,False
+823320,2026-03-30,Petco Park,273,21,0.07692307692307693,False
+823321,2026-04-01,Petco Park,278,0,0.0,False
+823322,2026-03-31,Petco Park,305,0,0.0,False
+823323,2026-03-28,Petco Park,287,0,0.0,False
+823324,2026-03-27,Petco Park,288,0,0.0,False
+823325,2026-03-26,Petco Park,294,1,0.003401360544217687,False
+823326,2026-09-24,PNC Park,295,0,0.0,False
+823327,2026-09-23,PNC Park,295,0,0.0,False
+823328,2026-09-22,PNC Park,255,0,0.0,False
+823329,2026-09-20,PNC Park,320,0,0.0,False
+823330,2026-09-19,PNC Park,295,0,0.0,False
+823331,2026-09-18,PNC Park,296,0,0.0,False
+823332,2026-09-16,PNC Park,296,0,0.0,False
+823333,2026-09-15,PNC Park,294,0,0.0,False
+823334,2026-09-17,PNC Park,315,1,0.0031746031746031746,False
+823335,2026-09-05,PNC Park,273,0,0.0,False
+823336,2026-09-06,PNC Park,229,0,0.0,False
+823337,2026-09-03,PNC Park,292,0,0.0,False
+823338,2026-09-04,PNC Park,271,0,0.0,False
+823339,2026-09-02,PNC Park,305,0,0.0,False
+823340,2026-09-01,PNC Park,385,0,0.0,False
+823341,2026-08-18,PNC Park,213,0,0.0,False
+823342,2026-08-19,PNC Park,313,0,0.0,False
+823343,2026-08-17,PNC Park,330,2,0.006060606060606061,False
+823344,2026-08-16,PNC Park,280,0,0.0,False
+823345,2026-08-09,PNC Park,317,0,0.0,False
+823346,2026-08-14,PNC Park,306,0,0.0,False
+823347,2026-08-15,PNC Park,267,0,0.0,False
+823348,2026-08-08,PNC Park,281,0,0.0,False
+823349,2026-08-07,PNC Park,285,0,0.0,False
+823350,2026-07-28,PNC Park,411,0,0.0,False
+823351,2026-07-29,PNC Park,229,0,0.0,False
+823352,2026-07-24,PNC Park,282,0,0.0,False
+823353,2026-07-27,PNC Park,317,0,0.0,False
+823354,2026-07-26,PNC Park,289,0,0.0,False
+823355,2026-07-25,PNC Park,313,0,0.0,False
+823356,2026-07-11,PNC Park,302,0,0.0,False
+823357,2026-07-11,PNC Park,333,0,0.0,False
+823358,2026-07-12,PNC Park,328,0,0.0,False
+823359,2026-07-09,PNC Park,360,0,0.0,False
+823360,2026-07-08,PNC Park,268,0,0.0,False
+823361,2026-07-07,PNC Park,302,0,0.0,False
+823362,2026-06-28,PNC Park,323,0,0.0,False
+823363,2026-06-26,PNC Park,317,0,0.0,False
+823364,2026-06-27,PNC Park,309,0,0.0,False
+823365,2026-06-23,PNC Park,280,0,0.0,False
+823366,2026-06-25,PNC Park,262,0,0.0,False
+823367,2026-06-24,PNC Park,283,0,0.0,False
+823368,2026-06-14,PNC Park,319,0,0.0,False
+823369,2026-06-13,PNC Park,281,0,0.0,False
+823370,2026-06-12,PNC Park,280,0,0.0,False
+823371,2026-06-11,PNC Park,359,0,0.0,False
+823372,2026-06-10,PNC Park,314,0,0.0,False
+823373,2026-05-31,PNC Park,278,0,0.0,False
+823374,2026-06-09,PNC Park,374,0,0.0,False
+823375,2026-05-30,PNC Park,329,0,0.0,False
+823376,2026-05-27,PNC Park,325,0,0.0,False
+823377,2026-05-29,PNC Park,304,0,0.0,False
+823378,2026-05-28,PNC Park,343,0,0.0,False
+823379,2026-05-26,PNC Park,284,0,0.0,False
+823380,2026-05-25,PNC Park,268,0,0.0,False
+823381,2026-05-17,PNC Park,272,0,0.0,False
+823382,2026-05-16,PNC Park,291,0,0.0,False
+823383,2026-05-14,PNC Park,265,0,0.0,False
+823384,2026-05-15,PNC Park,373,0,0.0,False
+823385,2026-05-12,PNC Park,269,0,0.0,False
+823386,2026-05-13,PNC Park,253,0,0.0,False
+823387,2026-05-03,PNC Park,214,0,0.0,False
+823388,2026-05-02,PNC Park,340,0,0.0,False
+823389,2026-05-01,PNC Park,307,0,0.0,False
+823390,2026-04-28,PNC Park,307,0,0.0,False
+823391,2026-04-30,PNC Park,354,0,0.0,False
+823392,2026-04-29,PNC Park,321,0,0.0,False
+823393,2026-04-19,PNC Park,259,0,0.0,False
+823394,2026-04-18,PNC Park,432,1,0.0023148148148148147,False
+823395,2026-04-27,PNC Park,268,0,0.0,False
+823396,2026-04-16,PNC Park,335,0,0.0,False
+823397,2026-04-17,PNC Park,279,0,0.0,False
+823398,2026-04-14,PNC Park,324,0,0.0,False
+823399,2026-04-15,PNC Park,252,0,0.0,False
+823400,2026-04-13,PNC Park,332,0,0.0,False
+823401,2026-04-06,PNC Park,323,0,0.0,False
+823402,2026-04-07,PNC Park,266,0,0.0,False
+823403,2026-04-08,PNC Park,274,0,0.0,False
+823404,2026-04-04,PNC Park,328,0,0.0,False
+823405,2026-04-05,PNC Park,299,0,0.0,False
+823406,2026-04-03,PNC Park,297,0,0.0,False
+823407,2026-09-26,Citizens Bank Park,355,0,0.0,False
+823408,2026-09-27,Citizens Bank Park,270,0,0.0,False
+823409,2026-09-25,Citizens Bank Park,273,0,0.0,False
+823410,2026-09-23,Citizens Bank Park,271,0,0.0,False
+823411,2026-09-24,Citizens Bank Park,299,0,0.0,False
+823412,2026-09-22,Citizens Bank Park,268,0,0.0,False
+823413,2026-09-10,Citizens Bank Park,256,0,0.0,False
+823414,2026-09-08,Citizens Bank Park,309,1,0.003236245954692557,False
+823415,2026-09-07,Citizens Bank Park,227,0,0.0,False
+823416,2026-09-09,Citizens Bank Park,306,0,0.0,False
+823417,2026-09-06,Citizens Bank Park,270,0,0.0,False
+823418,2026-09-04,Citizens Bank Park,282,0,0.0,False
+823419,2026-09-05,Citizens Bank Park,282,0,0.0,False
+823420,2026-08-21,Citizens Bank Park,333,0,0.0,False
+823421,2026-08-23,Citizens Bank Park,292,0,0.0,False
+823422,2026-08-22,Citizens Bank Park,274,0,0.0,False
+823423,2026-08-18,Citizens Bank Park,315,0,0.0,False
+823424,2026-08-19,Citizens Bank Park,274,0,0.0,False
+823425,2026-08-09,Citizens Bank Park,351,0,0.0,False
+823426,2026-08-08,Citizens Bank Park,386,0,0.0,False
+823427,2026-08-17,Citizens Bank Park,316,0,0.0,False
+823428,2026-08-07,Citizens Bank Park,360,0,0.0,False
+823429,2026-08-05,Citizens Bank Park,374,2,0.0053475935828877,False
+823430,2026-08-06,Citizens Bank Park,300,0,0.0,False
+823431,2026-08-03,Citizens Bank Park,269,0,0.0,False
+823432,2026-08-04,Citizens Bank Park,246,0,0.0,False
+823433,2026-07-26,Citizens Bank Park,305,0,0.0,False
+823434,2026-07-24,Citizens Bank Park,257,0,0.0,False
+823435,2026-07-25,Citizens Bank Park,276,0,0.0,False
+823436,2026-07-20,Citizens Bank Park,289,0,0.0,False
+823437,2026-07-21,Citizens Bank Park,238,0,0.0,False
+823438,2026-07-22,Citizens Bank Park,305,0,0.0,False
+823439,2026-07-19,Citizens Bank Park,355,0,0.0,False
+823440,2026-07-16,Citizens Bank Park,258,0,0.0,False
+823441,2026-07-18,Citizens Bank Park,309,0,0.0,False
+823442,2026-07-02,Citizens Bank Park,329,0,0.0,False
+823444,2026-06-29,Citizens Bank Park,335,0,0.0,False
+823445,2026-06-30,Citizens Bank Park,276,0,0.0,False
+823446,2026-07-01,Citizens Bank Park,355,0,0.0,False
+823447,2026-06-20,Citizens Bank Park,297,0,0.0,False
+823448,2026-06-18,Citizens Bank Park,335,0,0.0,False
+823449,2026-06-21,Citizens Bank Park,301,0,0.0,False
+823450,2026-06-17,Citizens Bank Park,305,0,0.0,False
+823451,2026-06-16,Citizens Bank Park,270,0,0.0,False
+823452,2026-06-15,Citizens Bank Park,299,0,0.0,False
+823453,2026-06-07,Citizens Bank Park,359,0,0.0,False
+823454,2026-06-06,Citizens Bank Park,300,0,0.0,False
+823455,2026-06-05,Citizens Bank Park,288,0,0.0,False
+823456,2026-06-03,Citizens Bank Park,241,0,0.0,False
+823457,2026-06-04,Citizens Bank Park,299,0,0.0,False
+823458,2026-05-23,Citizens Bank Park,299,0,0.0,False
+823459,2026-05-24,Citizens Bank Park,262,0,0.0,False
+823460,2026-06-02,Citizens Bank Park,278,0,0.0,False
+823461,2026-05-22,Citizens Bank Park,217,0,0.0,False
+823462,2026-05-20,Citizens Bank Park,306,0,0.0,False
+823463,2026-05-10,Citizens Bank Park,258,0,0.0,False
+823464,2026-05-19,Citizens Bank Park,281,0,0.0,False
+823465,2026-05-18,Citizens Bank Park,254,0,0.0,False
+823466,2026-05-08,Citizens Bank Park,384,0,0.0,False
+823467,2026-05-07,Citizens Bank Park,293,0,0.0,False
+823468,2026-05-09,Citizens Bank Park,286,0,0.0,False
+823469,2026-05-05,Citizens Bank Park,282,0,0.0,False
+823470,2026-05-06,Citizens Bank Park,272,0,0.0,False
+823471,2026-04-30,Citizens Bank Park,341,0,0.0,False
+823472,2026-04-30,Citizens Bank Park,265,0,0.0,False
+823473,2026-04-28,Citizens Bank Park,274,0,0.0,False
+823474,2026-04-18,Citizens Bank Park,287,0,0.0,False
+823475,2026-04-19,Citizens Bank Park,320,0,0.0,False
+823476,2026-04-17,Citizens Bank Park,310,3,0.00967741935483871,False
+823477,2026-04-15,Citizens Bank Park,296,22,0.07432432432432433,False
+823478,2026-04-14,Citizens Bank Park,322,1,0.003105590062111801,False
+823479,2026-04-12,Citizens Bank Park,293,0,0.0,False
+823480,2026-04-11,Citizens Bank Park,292,0,0.0,False
+823481,2026-04-13,Citizens Bank Park,316,0,0.0,False
+823482,2026-04-10,Citizens Bank Park,282,0,0.0,False
+823483,2026-04-01,Citizens Bank Park,324,0,0.0,False
+823484,2026-03-30,Citizens Bank Park,339,0,0.0,False
+823485,2026-03-31,Citizens Bank Park,263,0,0.0,False
+823486,2026-03-26,Citizens Bank Park,291,0,0.0,False
+823487,2026-03-29,Citizens Bank Park,322,0,0.0,False
+823488,2026-03-28,Citizens Bank Park,341,0,0.0,False
+823489,2026-09-25,Yankee Stadium,323,2,0.006191950464396285,False
+823491,2026-09-25,Yankee Stadium,323,0,0.0,False
+823492,2026-09-23,Yankee Stadium,325,0,0.0,False
+823493,2026-09-24,Yankee Stadium,308,0,0.0,False
+823494,2026-09-22,Yankee Stadium,296,0,0.0,False
+823495,2026-09-13,Yankee Stadium,250,0,0.0,False
+823496,2026-09-12,Yankee Stadium,266,0,0.0,False
+823497,2026-09-09,Yankee Stadium,267,0,0.0,False
+823498,2026-09-11,Yankee Stadium,301,0,0.0,False
+823499,2026-09-10,Yankee Stadium,332,0,0.0,False
+823500,2026-09-08,Yankee Stadium,272,0,0.0,False
+823501,2026-08-29,Yankee Stadium,303,0,0.0,False
+823502,2026-08-30,Yankee Stadium,299,0,0.0,False
+823503,2026-08-27,Yankee Stadium,270,0,0.0,False
+823504,2026-08-28,Yankee Stadium,272,0,0.0,False
+823505,2026-08-25,Yankee Stadium,325,0,0.0,False
+823506,2026-08-26,Yankee Stadium,295,0,0.0,False
+823507,2026-08-23,Yankee Stadium,308,0,0.0,False
+823508,2026-08-13,Yankee Stadium,286,0,0.0,False
+823509,2026-08-22,Yankee Stadium,325,0,0.0,False
+823510,2026-08-21,Yankee Stadium,290,0,0.0,False
+823511,2026-08-12,Yankee Stadium,280,0,0.0,False
+823512,2026-08-11,Yankee Stadium,310,0,0.0,False
+823513,2026-08-09,Yankee Stadium,252,0,0.0,False
+823514,2026-08-08,Yankee Stadium,296,0,0.0,False
+823515,2026-08-07,Yankee Stadium,339,0,0.0,False
+823516,2026-08-05,Yankee Stadium,345,0,0.0,False
+823517,2026-08-04,Yankee Stadium,248,0,0.0,False
+823518,2026-07-22,Yankee Stadium,323,0,0.0,False
+823519,2026-07-22,Yankee Stadium,233,0,0.0,False
+823520,2026-08-03,Yankee Stadium,369,0,0.0,False
+823521,2026-07-19,Yankee Stadium,278,0,0.0,False
+823522,2026-07-20,Yankee Stadium,309,0,0.0,False
+823523,2026-07-19,Yankee Stadium,308,0,0.0,False
+823524,2026-07-17,Yankee Stadium,285,0,0.0,False
+823525,2026-07-05,Yankee Stadium,311,0,0.0,False
+823526,2026-07-04,Yankee Stadium,349,0,0.0,False
+823527,2026-07-03,Yankee Stadium,288,0,0.0,False
+823528,2026-06-30,Yankee Stadium,286,0,0.0,False
+823529,2026-06-29,Yankee Stadium,269,0,0.0,False
+823530,2026-07-01,Yankee Stadium,296,0,0.0,False
+823531,2026-06-21,Yankee Stadium,296,0,0.0,False
+823532,2026-06-20,Yankee Stadium,309,0,0.0,False
+823533,2026-06-18,Yankee Stadium,239,0,0.0,False
+823534,2026-06-19,Yankee Stadium,281,0,0.0,False
+823535,2026-06-16,Yankee Stadium,251,3,0.01195219123505976,False
+823536,2026-06-17,Yankee Stadium,319,0,0.0,False
+823537,2026-06-07,Yankee Stadium,266,0,0.0,False
+823538,2026-06-05,Yankee Stadium,231,0,0.0,False
+823539,2026-08-29,Yankee Stadium,300,0,0.0,False
+823540,2026-06-03,Yankee Stadium,271,0,0.0,False
+823541,2026-06-02,Yankee Stadium,348,0,0.0,False
+823542,2026-06-04,Yankee Stadium,261,0,0.0,False
+823543,2026-09-22,Yankee Stadium,224,1,0.004464285714285714,False
+823544,2026-05-24,Yankee Stadium,234,0,0.0,False
+823545,2026-05-21,Yankee Stadium,277,0,0.0,False
+823546,2026-05-22,Yankee Stadium,275,0,0.0,False
+823547,2026-05-20,Yankee Stadium,276,0,0.0,False
+823548,2026-05-19,Yankee Stadium,302,0,0.0,False
+823549,2026-05-18,Yankee Stadium,325,0,0.0,False
+823550,2026-05-06,Yankee Stadium,295,0,0.0,False
+823551,2026-05-07,Yankee Stadium,319,5,0.01567398119122257,False
+823552,2026-05-04,Yankee Stadium,281,0,0.0,False
+823553,2026-05-05,Yankee Stadium,292,0,0.0,False
+823554,2026-05-02,Yankee Stadium,326,0,0.0,False
+823555,2026-05-03,Yankee Stadium,320,0,0.0,False
+823556,2026-04-19,Yankee Stadium,284,0,0.0,False
+823557,2026-05-01,Yankee Stadium,297,0,0.0,False
+823558,2026-04-18,Yankee Stadium,283,0,0.0,False
+823559,2026-04-17,Yankee Stadium,279,0,0.0,False
+823560,2026-04-16,Yankee Stadium,332,0,0.0,False
+823561,2026-04-15,Yankee Stadium,251,0,0.0,False
+823562,2026-04-14,Yankee Stadium,324,0,0.0,False
+823563,2026-04-13,Yankee Stadium,390,0,0.0,False
+823564,2026-04-08,Yankee Stadium,309,0,0.0,False
+823565,2026-04-09,Yankee Stadium,247,0,0.0,False
+823566,2026-04-05,Yankee Stadium,338,0,0.0,False
+823567,2026-04-07,Yankee Stadium,298,0,0.0,False
+823568,2026-04-03,Yankee Stadium,290,0,0.0,False
+823569,2026-04-04,Yankee Stadium,379,0,0.0,False
+823570,2026-09-20,Citi Field,326,0,0.0,False
+823571,2026-09-19,Citi Field,341,0,0.0,False
+823572,2026-09-18,Citi Field,267,0,0.0,False
+823573,2026-09-17,Citi Field,246,0,0.0,False
+823574,2026-09-15,Citi Field,317,0,0.0,False
+823575,2026-09-14,Citi Field,295,0,0.0,False
+823576,2026-09-16,Citi Field,279,0,0.0,False
+823577,2026-09-05,Citi Field,303,0,0.0,False
+823578,2026-09-06,Citi Field,263,0,0.0,False
+823579,2026-09-04,Citi Field,297,0,0.0,False
+823580,2026-08-30,Citi Field,314,0,0.0,False
+823581,2026-08-27,Citi Field,304,0,0.0,False
+823582,2026-08-29,Citi Field,264,0,0.0,False
+823583,2026-08-28,Citi Field,284,0,0.0,False
+823584,2026-08-26,Citi Field,293,0,0.0,False
+823585,2026-08-25,Citi Field,314,0,0.0,False
+823586,2026-08-18,Citi Field,318,0,0.0,False
+823587,2026-08-19,Citi Field,284,0,0.0,False
+823588,2026-08-15,Citi Field,302,0,0.0,False
+823589,2026-08-17,Citi Field,251,0,0.0,False
+823590,2026-08-16,Citi Field,252,0,0.0,False
+823591,2026-08-14,Citi Field,257,0,0.0,False
+823592,2026-08-02,Citi Field,276,0,0.0,False
+823593,2026-07-31,Citi Field,257,0,0.0,False
+823594,2026-08-01,Citi Field,283,0,0.0,False
+823595,2026-07-30,Citi Field,273,0,0.0,False
+823596,2026-07-29,Citi Field,275,0,0.0,False
+823597,2026-07-27,Citi Field,293,1,0.0034129692832764505,False
+823598,2026-07-29,Citi Field,289,0,0.0,False
+823599,2026-07-26,Citi Field,335,0,0.0,False
+823600,2026-07-25,Citi Field,282,0,0.0,False
+823601,2026-07-24,Citi Field,264,0,0.0,False
+823602,2026-07-12,Citi Field,273,0,0.0,False
+823603,2026-07-11,Citi Field,305,0,0.0,False
+823604,2026-07-10,Citi Field,309,0,0.0,False
+823605,2026-07-08,Citi Field,328,0,0.0,False
+823606,2026-07-09,Citi Field,270,0,0.0,False
+823607,2026-07-07,Citi Field,378,0,0.0,False
+823608,2026-06-28,Citi Field,343,0,0.0,False
+823609,2026-06-27,Citi Field,292,0,0.0,False
+823610,2026-06-26,Citi Field,243,0,0.0,False
+823611,2026-06-24,Citi Field,331,0,0.0,False
+823612,2026-06-25,Citi Field,332,0,0.0,False
+823613,2026-06-24,Citi Field,308,0,0.0,False
+823614,2026-06-23,Citi Field,356,0,0.0,False
+823615,2026-06-14,Citi Field,303,0,0.0,False
+823616,2026-06-13,Citi Field,258,0,0.0,False
+823617,2026-06-12,Citi Field,323,0,0.0,False
+823618,2026-06-10,Citi Field,278,0,0.0,False
+823619,2026-06-11,Citi Field,287,0,0.0,False
+823620,2026-06-09,Citi Field,259,0,0.0,False
+823621,2026-05-31,Citi Field,315,0,0.0,False
+823622,2026-05-30,Citi Field,273,2,0.007326007326007326,False
+823623,2026-05-29,Citi Field,302,0,0.0,False
+823624,2026-05-26,Citi Field,311,0,0.0,False
+823625,2026-05-25,Citi Field,326,0,0.0,False
+823626,2026-05-27,Citi Field,323,0,0.0,False
+823627,2026-05-16,Citi Field,328,0,0.0,False
+823628,2026-05-17,Citi Field,331,0,0.0,False
+823629,2026-05-15,Citi Field,312,0,0.0,False
+823630,2026-05-14,Citi Field,264,0,0.0,False
+823631,2026-05-13,Citi Field,311,0,0.0,False
+823632,2026-05-12,Citi Field,361,0,0.0,False
+823633,2026-04-29,Citi Field,340,0,0.0,False
+823634,2026-04-30,Citi Field,276,0,0.0,False
+823635,2026-04-26,Citi Field,297,0,0.0,False
+823636,2026-04-28,Citi Field,276,0,0.0,False
+823637,2026-04-26,Citi Field,264,0,0.0,False
+823638,2026-04-24,Citi Field,268,0,0.0,False
+823639,2026-04-23,Citi Field,317,0,0.0,False
+823640,2026-04-21,Citi Field,301,0,0.0,False
+823641,2026-04-22,Citi Field,291,0,0.0,False
+823642,2026-04-12,Citi Field,256,0,0.0,False
+823643,2026-04-10,Citi Field,260,0,0.0,False
+823644,2026-04-11,Citi Field,329,0,0.0,False
+823645,2026-04-09,Citi Field,288,0,0.0,False
+823646,2026-04-08,Citi Field,293,0,0.0,False
+823647,2026-03-29,Citi Field,339,0,0.0,False
+823648,2026-04-07,Citi Field,339,0,0.0,False
+823649,2026-03-26,Citi Field,331,0,0.0,False
+823650,2026-09-27,Target Field,237,0,0.0,False
+823651,2026-03-28,Citi Field,335,1,0.0029850746268656717,False
+823652,2026-09-25,Target Field,292,0,0.0,False
+823653,2026-09-26,Target Field,299,0,0.0,False
+823654,2026-09-15,Target Field,296,0,0.0,False
+823655,2026-09-16,Target Field,398,0,0.0,False
+823656,2026-09-14,Target Field,309,0,0.0,False
+823657,2026-09-12,Target Field,283,0,0.0,False
+823658,2026-09-13,Target Field,293,0,0.0,False
+823659,2026-09-11,Target Field,300,0,0.0,False
+823660,2026-09-02,Target Field,406,0,0.0,False
+823661,2026-09-01,Target Field,319,0,0.0,False
+823662,2026-08-30,Target Field,248,0,0.0,False
+823663,2026-08-31,Target Field,294,0,0.0,False
+823664,2026-08-19,Target Field,305,0,0.0,False
+823665,2026-08-29,Target Field,289,0,0.0,False
+823666,2026-08-28,Target Field,323,0,0.0,False
+823667,2026-08-18,Target Field,229,0,0.0,False
+823668,2026-08-17,Target Field,293,0,0.0,False
+823669,2026-08-13,Field of Dreams,305,0,0.0,False
+823670,2026-08-16,Target Field,318,0,0.0,False
+823671,2026-08-15,Target Field,311,0,0.0,False
+823672,2026-08-12,Target Field,293,0,0.0,False
+823673,2026-08-11,Target Field,301,0,0.0,False
+823674,2026-07-30,Target Field,261,1,0.0038314176245210726,False
+823675,2026-08-10,Target Field,307,0,0.0,False
+823676,2026-07-28,Target Field,291,0,0.0,False
+823677,2026-07-29,Target Field,262,0,0.0,False
+823678,2026-07-26,Target Field,303,0,0.0,False
+823679,2026-07-25,Target Field,253,0,0.0,False
+823680,2026-07-24,Target Field,276,0,0.0,False
+823681,2026-07-12,Target Field,273,0,0.0,False
+823682,2026-07-11,Target Field,291,0,0.0,False
+823683,2026-07-09,Target Field,275,0,0.0,False
+823684,2026-07-08,Target Field,358,0,0.0,False
+823685,2026-07-10,Target Field,286,0,0.0,False
+823686,2026-06-28,Target Field,242,0,0.0,False
+823687,2026-07-07,Target Field,269,0,0.0,False
+823688,2026-06-26,Target Field,303,0,0.0,False
+823689,2026-06-27,Target Field,302,0,0.0,False
+823690,2026-06-23,Target Field,333,0,0.0,False
+823691,2026-06-24,Target Field,290,0,0.0,False
+823692,2026-06-22,Target Field,289,0,0.0,False
+823693,2026-06-14,Target Field,281,0,0.0,False
+823694,2026-06-13,Target Field,302,0,0.0,False
+823695,2026-06-12,Target Field,294,0,0.0,False
+823696,2026-06-07,Target Field,317,0,0.0,False
+823697,2026-06-06,Target Field,289,0,0.0,False
+823698,2026-06-04,Target Field,324,0,0.0,False
+823699,2026-06-05,Target Field,238,0,0.0,False
+823700,2026-06-02,Target Field,285,0,0.0,False
+823701,2026-06-03,Target Field,303,0,0.0,False
+823702,2026-06-01,Target Field,280,0,0.0,False
+823703,2026-05-20,Target Field,257,0,0.0,False
+823704,2026-05-19,Target Field,275,0,0.0,False
+823705,2026-05-18,Target Field,283,0,0.0,False
+823706,2026-05-16,Target Field,259,0,0.0,False
+823707,2026-05-15,Target Field,270,0,0.0,False
+823708,2026-05-17,Target Field,296,0,0.0,False
+823709,2026-05-14,Target Field,271,0,0.0,False
+823710,2026-05-13,Target Field,311,0,0.0,False
+823711,2026-05-03,Target Field,282,0,0.0,False
+823712,2026-05-12,Target Field,221,0,0.0,False
+823713,2026-05-01,Target Field,278,0,0.0,False
+823714,2026-04-30,Target Field,277,0,0.0,False
+823715,2026-05-02,Target Field,296,0,0.0,False
+823716,2026-04-28,Target Field,287,0,0.0,False
+823717,2026-04-29,Target Field,345,0,0.0,False
+823718,2026-04-19,Target Field,362,0,0.0,False
+823719,2026-04-27,Target Field,317,0,0.0,False
+823720,2026-04-17,Target Field,277,0,0.0,False
+823721,2026-04-18,Target Field,324,0,0.0,False
+823722,2026-04-15,Target Field,311,0,0.0,False
+823723,2026-04-14,Target Field,294,0,0.0,False
+823724,2026-04-09,Target Field,299,0,0.0,False
+823725,2026-04-13,Target Field,293,0,0.0,False
+823726,2026-04-08,Target Field,324,0,0.0,False
+823727,2026-04-07,Target Field,307,0,0.0,False
+823728,2026-04-06,Target Field,326,2,0.006134969325153374,False
+823729,2026-04-05,Target Field,289,0,0.0,False
+823730,2026-04-04,Target Field,311,0,0.0,False
+823731,2026-09-27,American Family Field,261,0,0.0,False
+823732,2026-04-03,Target Field,341,0,0.0,False
+823733,2026-09-26,American Family Field,285,0,0.0,False
+823734,2026-09-13,American Family Field,277,0,0.0,False
+823735,2026-09-25,American Family Field,304,0,0.0,False
+823736,2026-09-11,American Family Field,250,0,0.0,False
+823737,2026-09-12,American Family Field,339,0,0.0,False
+823738,2026-09-08,American Family Field,313,0,0.0,False
+823739,2026-09-09,American Family Field,324,0,0.0,False
+823740,2026-08-30,American Family Field,359,0,0.0,False
+823741,2026-08-29,American Family Field,280,0,0.0,False
+823742,2026-09-07,American Family Field,277,0,0.0,False
+823743,2026-08-22,American Family Field,311,0,0.0,False
+823744,2026-08-28,American Family Field,282,0,0.0,False
+823745,2026-08-23,Journey Bank Ballpark,318,0,0.0,False
+823746,2026-08-21,American Family Field,263,0,0.0,False
+823747,2026-08-20,American Family Field,337,0,0.0,False
+823748,2026-08-19,American Family Field,341,0,0.0,False
+823749,2026-08-18,American Family Field,336,1,0.002976190476190476,False
+823750,2026-08-07,American Family Field,308,0,0.0,False
+823751,2026-08-09,American Family Field,339,0,0.0,False
+823752,2026-08-08,American Family Field,292,0,0.0,False
+823753,2026-08-05,American Family Field,283,0,0.0,False
+823754,2026-08-06,American Family Field,267,0,0.0,False
+823755,2026-07-26,American Family Field,288,0,0.0,False
+823756,2026-08-04,American Family Field,265,0,0.0,False
+823757,2026-08-03,American Family Field,316,0,0.0,False
+823758,2026-07-25,American Family Field,286,0,0.0,False
+823759,2026-07-24,American Family Field,309,0,0.0,False
+823760,2026-07-21,American Family Field,302,5,0.016556291390728478,False
+823761,2026-07-22,American Family Field,319,0,0.0,False
+823762,2026-07-20,American Family Field,302,0,0.0,False
+823763,2026-07-18,American Family Field,323,0,0.0,False
+823764,2026-07-19,American Family Field,296,0,0.0,False
+823765,2026-07-02,American Family Field,292,0,0.0,False
+823766,2026-07-17,American Family Field,328,0,0.0,False
+823767,2026-07-01,American Family Field,275,0,0.0,False
+823768,2026-06-30,American Family Field,286,0,0.0,False
+823769,2026-06-28,American Family Field,316,0,0.0,False
+823770,2026-06-27,American Family Field,297,0,0.0,False
+823771,2026-06-29,American Family Field,300,0,0.0,False
+823772,2026-06-18,American Family Field,350,0,0.0,False
+823773,2026-06-26,American Family Field,310,0,0.0,False
+823774,2026-06-17,American Family Field,278,0,0.0,False
+823775,2026-06-16,American Family Field,269,0,0.0,False
+823776,2026-06-13,American Family Field,342,0,0.0,False
+823777,2026-06-14,American Family Field,269,0,0.0,False
+823778,2026-06-12,American Family Field,235,0,0.0,False
+823779,2026-06-04,American Family Field,372,1,0.002688172043010753,False
+823780,2026-06-03,American Family Field,253,0,0.0,False
+823781,2026-06-01,American Family Field,345,0,0.0,False
+823782,2026-06-02,American Family Field,337,0,0.0,False
+823783,2026-05-27,American Family Field,233,0,0.0,False
+823784,2026-05-25,American Family Field,277,0,0.0,False
+823785,2026-05-26,American Family Field,284,0,0.0,False
+823786,2026-05-24,American Family Field,290,0,0.0,False
+823787,2026-05-23,American Family Field,349,0,0.0,False
+823788,2026-05-22,American Family Field,308,0,0.0,False
+823789,2026-05-14,American Family Field,337,0,0.0,False
+823790,2026-05-12,American Family Field,271,0,0.0,False
+823791,2026-05-13,American Family Field,273,0,0.0,False
+823792,2026-05-09,American Family Field,331,0,0.0,False
+823793,2026-05-10,American Family Field,279,0,0.0,False
+823794,2026-05-08,American Family Field,258,0,0.0,False
+823795,2026-04-30,American Family Field,297,0,0.0,False
+823796,2026-04-29,American Family Field,327,0,0.0,False
+823797,2026-04-26,American Family Field,313,0,0.0,False
+823798,2026-04-28,American Family Field,308,0,0.0,False
+823799,2026-04-25,American Family Field,303,0,0.0,False
+823800,2026-04-24,American Family Field,258,0,0.0,False
+823801,2026-04-16,American Family Field,226,0,0.0,False
+823802,2026-04-14,American Family Field,335,0,0.0,False
+823803,2026-04-15,American Family Field,262,0,0.0,False
+823804,2026-04-12,American Family Field,268,0,0.0,False
+823805,2026-04-11,American Family Field,292,0,0.0,False
+823806,2026-04-01,American Family Field,291,0,0.0,False
+823807,2026-03-31,American Family Field,278,0,0.0,False
+823808,2026-04-10,American Family Field,302,0,0.0,False
+823809,2026-03-30,American Family Field,273,0,0.0,False
+823810,2026-03-29,American Family Field,348,0,0.0,False
+823811,2026-03-28,American Family Field,335,0,0.0,False
+823812,2026-03-26,American Family Field,341,0,0.0,False
+823813,2026-09-26,loanDepot park,292,0,0.0,False
+823814,2026-09-27,loanDepot park,255,0,0.0,False
+823815,2026-09-13,loanDepot park,310,0,0.0,False
+823816,2026-09-25,loanDepot park,217,0,0.0,False
+823817,2026-09-11,loanDepot park,306,0,0.0,False
+823818,2026-09-09,loanDepot park,385,0,0.0,False
+823819,2026-09-12,loanDepot park,289,0,0.0,False
+823820,2026-09-07,loanDepot park,322,0,0.0,False
+823821,2026-09-08,loanDepot park,287,0,0.0,False
+823822,2026-09-06,loanDepot park,305,0,0.0,False
+823823,2026-09-05,loanDepot park,339,0,0.0,False
+823824,2026-09-04,loanDepot park,315,0,0.0,False
+823825,2026-08-26,loanDepot park,271,0,0.0,False
+823826,2026-08-25,loanDepot park,365,0,0.0,False
+823827,2026-08-23,loanDepot park,302,0,0.0,False
+823828,2026-08-24,loanDepot park,319,0,0.0,False
+823829,2026-08-13,loanDepot park,264,0,0.0,False
+823830,2026-08-21,loanDepot park,282,0,0.0,False
+823831,2026-08-22,loanDepot park,289,0,0.0,False
+823832,2026-08-11,loanDepot park,237,0,0.0,False
+823833,2026-08-12,loanDepot park,295,0,0.0,False
+823834,2026-08-08,loanDepot park,285,0,0.0,False
+823835,2026-08-09,loanDepot park,319,0,0.0,False
+823836,2026-08-07,loanDepot park,306,0,0.0,False
+823837,2026-07-29,loanDepot park,267,0,0.0,False
+823838,2026-07-28,loanDepot park,250,0,0.0,False
+823839,2026-07-27,loanDepot park,320,0,0.0,False
+823840,2026-07-26,loanDepot park,274,0,0.0,False
+823841,2026-07-25,loanDepot park,296,0,0.0,False
+823842,2026-07-12,loanDepot park,303,0,0.0,False
+823843,2026-07-24,loanDepot park,301,0,0.0,False
+823844,2026-07-11,loanDepot park,281,0,0.0,False
+823845,2026-07-10,loanDepot park,264,0,0.0,False
+823846,2026-07-09,loanDepot park,268,0,0.0,False
+823847,2026-07-07,loanDepot park,331,0,0.0,False
+823848,2026-07-08,loanDepot park,226,0,0.0,False
+823849,2026-06-23,loanDepot park,285,0,0.0,False
+823850,2026-06-24,loanDepot park,246,0,0.0,False
+823851,2026-06-22,loanDepot park,296,0,0.0,False
+823852,2026-06-21,loanDepot park,220,0,0.0,False
+823853,2026-06-19,loanDepot park,287,0,0.0,False
+823854,2026-06-20,loanDepot park,323,0,0.0,False
+823855,2026-06-11,loanDepot park,234,0,0.0,False
+823856,2026-06-10,loanDepot park,274,0,0.0,False
+823857,2026-06-07,loanDepot park,269,0,0.0,False
+823858,2026-06-09,loanDepot park,333,0,0.0,False
+823859,2026-06-06,loanDepot park,296,0,0.0,False
+823860,2026-06-05,loanDepot park,266,0,0.0,False
+823861,2026-05-24,loanDepot park,279,0,0.0,False
+823862,2026-05-23,loanDepot park,247,0,0.0,False
+823863,2026-05-22,loanDepot park,245,0,0.0,False
+823864,2026-05-21,loanDepot park,295,0,0.0,False
+823865,2026-05-19,loanDepot park,340,0,0.0,False
+823866,2026-05-20,loanDepot park,263,0,0.0,False
+823867,2026-05-18,loanDepot park,315,0,0.0,False
+823868,2026-05-10,loanDepot park,279,0,0.0,False
+823869,2026-05-09,loanDepot park,287,0,0.0,False
+823870,2026-05-07,loanDepot park,273,0,0.0,False
+823871,2026-05-08,loanDepot park,287,0,0.0,False
+823872,2026-05-06,loanDepot park,296,0,0.0,False
+823873,2026-05-05,loanDepot park,325,0,0.0,False
+823874,2026-05-04,loanDepot park,276,1,0.0036231884057971015,False
+823875,2026-05-03,loanDepot park,282,0,0.0,False
+823876,2026-05-02,loanDepot park,254,0,0.0,False
+823877,2026-05-01,loanDepot park,348,0,0.0,False
+823878,2026-04-22,loanDepot park,244,0,0.0,False
+823879,2026-04-20,loanDepot park,272,0,0.0,False
+823880,2026-04-21,loanDepot park,328,0,0.0,False
+823881,2026-04-19,loanDepot park,291,0,0.0,False
+823882,2026-04-18,loanDepot park,302,0,0.0,False
+823883,2026-04-17,loanDepot park,357,0,0.0,False
+823884,2026-04-09,loanDepot park,282,0,0.0,False
+823885,2026-04-08,loanDepot park,307,0,0.0,False
+823886,2026-04-06,loanDepot park,237,0,0.0,False
+823887,2026-04-07,loanDepot park,314,0,0.0,False
+823888,2026-03-31,loanDepot park,285,1,0.0035087719298245615,False
+823889,2026-04-01,loanDepot park,247,0,0.0,False
+823890,2026-03-30,loanDepot park,299,0,0.0,False
+823891,2026-03-29,loanDepot park,268,0,0.0,False
+823892,2026-03-28,loanDepot park,272,0,0.0,False
+823893,2026-03-27,loanDepot park,233,0,0.0,False
+823894,2026-09-23,UNIQLO Field at Dodger Stadium,310,0,0.0,False
+823895,2026-09-24,UNIQLO Field at Dodger Stadium,277,0,0.0,False
+823896,2026-09-20,UNIQLO Field at Dodger Stadium,287,0,0.0,False
+823897,2026-09-22,UNIQLO Field at Dodger Stadium,294,0,0.0,False
+823898,2026-09-18,UNIQLO Field at Dodger Stadium,291,0,0.0,False
+823899,2026-09-19,UNIQLO Field at Dodger Stadium,322,1,0.003105590062111801,False
+823900,2026-09-09,UNIQLO Field at Dodger Stadium,285,0,0.0,False
+823901,2026-09-08,UNIQLO Field at Dodger Stadium,270,0,0.0,False
+823902,2026-09-07,UNIQLO Field at Dodger Stadium,265,0,0.0,False
+823903,2026-09-06,UNIQLO Field at Dodger Stadium,327,0,0.0,False
+823904,2026-09-05,UNIQLO Field at Dodger Stadium,306,0,0.0,False
+823905,2026-09-04,UNIQLO Field at Dodger Stadium,280,0,0.0,False
+823906,2026-09-02,UNIQLO Field at Dodger Stadium,327,0,0.0,False
+823907,2026-09-03,UNIQLO Field at Dodger Stadium,325,0,0.0,False
+823908,2026-09-01,UNIQLO Field at Dodger Stadium,333,0,0.0,False
+823909,2026-08-23,UNIQLO Field at Dodger Stadium,274,0,0.0,False
+823910,2026-08-22,UNIQLO Field at Dodger Stadium,293,0,0.0,False
+823911,2026-08-21,UNIQLO Field at Dodger Stadium,363,0,0.0,False
+823912,2026-08-16,UNIQLO Field at Dodger Stadium,295,0,0.0,False
+823913,2026-08-14,UNIQLO Field at Dodger Stadium,286,0,0.0,False
+823914,2026-08-15,UNIQLO Field at Dodger Stadium,282,0,0.0,False
+823915,2026-08-13,UNIQLO Field at Dodger Stadium,321,0,0.0,False
+823916,2026-08-12,UNIQLO Field at Dodger Stadium,271,0,0.0,False
+823917,2026-08-11,UNIQLO Field at Dodger Stadium,299,0,0.0,False
+823918,2026-08-10,UNIQLO Field at Dodger Stadium,291,0,0.0,False
+823919,2026-08-02,UNIQLO Field at Dodger Stadium,334,0,0.0,False
+823920,2026-08-01,UNIQLO Field at Dodger Stadium,224,0,0.0,False
+823921,2026-07-30,UNIQLO Field at Dodger Stadium,307,0,0.0,False
+823922,2026-07-31,UNIQLO Field at Dodger Stadium,306,0,0.0,False
+823923,2026-07-28,UNIQLO Field at Dodger Stadium,300,0,0.0,False
+823924,2026-07-29,UNIQLO Field at Dodger Stadium,270,0,0.0,False
+823925,2026-07-12,UNIQLO Field at Dodger Stadium,300,0,0.0,False
+823926,2026-07-11,UNIQLO Field at Dodger Stadium,276,0,0.0,False
+823927,2026-07-10,UNIQLO Field at Dodger Stadium,314,0,0.0,False
+823928,2026-07-08,UNIQLO Field at Dodger Stadium,247,0,0.0,False
+823929,2026-07-07,UNIQLO Field at Dodger Stadium,273,0,0.0,False
+823930,2026-07-06,UNIQLO Field at Dodger Stadium,324,0,0.0,False
+823931,2026-07-05,UNIQLO Field at Dodger Stadium,340,0,0.0,False
+823932,2026-07-04,UNIQLO Field at Dodger Stadium,262,0,0.0,False
+823933,2026-07-03,UNIQLO Field at Dodger Stadium,270,0,0.0,False
+823934,2026-06-21,UNIQLO Field at Dodger Stadium,329,0,0.0,False
+823935,2026-07-02,UNIQLO Field at Dodger Stadium,341,0,0.0,False
+823936,2026-06-19,UNIQLO Field at Dodger Stadium,308,0,0.0,False
+823937,2026-06-20,UNIQLO Field at Dodger Stadium,285,0,0.0,False
+823938,2026-06-15,UNIQLO Field at Dodger Stadium,263,0,0.0,False
+823939,2026-06-16,UNIQLO Field at Dodger Stadium,209,0,0.0,False
+823940,2026-06-17,UNIQLO Field at Dodger Stadium,303,0,0.0,False
+823941,2026-06-07,UNIQLO Field at Dodger Stadium,357,0,0.0,False
+823942,2026-06-06,UNIQLO Field at Dodger Stadium,274,0,0.0,False
+823943,2026-06-05,UNIQLO Field at Dodger Stadium,262,0,0.0,False
+823944,2026-05-31,UNIQLO Field at Dodger Stadium,336,0,0.0,False
+823945,2026-05-30,UNIQLO Field at Dodger Stadium,292,0,0.0,False
+823946,2026-05-29,UNIQLO Field at Dodger Stadium,231,0,0.0,False
+823947,2026-05-27,UNIQLO Field at Dodger Stadium,274,0,0.0,False
+823948,2026-05-25,UNIQLO Field at Dodger Stadium,262,0,0.0,False
+823949,2026-05-26,UNIQLO Field at Dodger Stadium,302,0,0.0,False
+823950,2026-05-14,UNIQLO Field at Dodger Stadium,296,0,0.0,False
+823951,2026-05-12,UNIQLO Field at Dodger Stadium,292,0,0.0,False
+823952,2026-05-13,UNIQLO Field at Dodger Stadium,277,0,0.0,False
+823953,2026-05-11,UNIQLO Field at Dodger Stadium,331,0,0.0,False
+823954,2026-05-10,UNIQLO Field at Dodger Stadium,249,0,0.0,False
+823955,2026-05-09,UNIQLO Field at Dodger Stadium,323,0,0.0,False
+823956,2026-04-28,UNIQLO Field at Dodger Stadium,276,0,0.0,False
+823957,2026-05-08,UNIQLO Field at Dodger Stadium,275,0,0.0,False
+823958,2026-04-29,UNIQLO Field at Dodger Stadium,275,0,0.0,False
+823959,2026-04-26,UNIQLO Field at Dodger Stadium,280,0,0.0,False
+823960,2026-04-25,UNIQLO Field at Dodger Stadium,355,0,0.0,False
+823961,2026-04-27,UNIQLO Field at Dodger Stadium,303,0,0.0,False
+823962,2026-04-24,UNIQLO Field at Dodger Stadium,290,0,0.0,False
+823963,2026-04-15,UNIQLO Field at Dodger Stadium,292,0,0.0,False
+823964,2026-04-13,UNIQLO Field at Dodger Stadium,247,0,0.0,False
+823965,2026-04-14,UNIQLO Field at Dodger Stadium,231,0,0.0,False
+823966,2026-04-12,UNIQLO Field at Dodger Stadium,327,0,0.0,False
+823967,2026-04-11,UNIQLO Field at Dodger Stadium,292,0,0.0,False
+823968,2026-04-10,UNIQLO Field at Dodger Stadium,315,0,0.0,False
+823969,2026-03-31,UNIQLO Field at Dodger Stadium,307,0,0.0,False
+823970,2026-04-01,UNIQLO Field at Dodger Stadium,274,0,0.0,False
+823971,2026-03-27,UNIQLO Field at Dodger Stadium,310,0,0.0,False
+823972,2026-03-30,UNIQLO Field at Dodger Stadium,291,0,0.0,False
+823973,2026-03-28,UNIQLO Field at Dodger Stadium,265,0,0.0,False
+823974,2026-03-26,UNIQLO Field at Dodger Stadium,280,0,0.0,False
+823975,2026-09-20,Angel Stadium,290,0,0.0,False
+823976,2026-09-19,Angel Stadium,373,1,0.002680965147453083,False
+823977,2026-09-18,Angel Stadium,252,1,0.003968253968253968,False
+823978,2026-09-17,Angel Stadium,294,0,0.0,False
+823979,2026-09-16,Angel Stadium,325,0,0.0,False
+823980,2026-09-15,Angel Stadium,252,0,0.0,False
+823981,2026-09-14,Angel Stadium,271,0,0.0,False
+823982,2026-08-31,Angel Stadium,307,0,0.0,False
+823983,2026-09-02,Angel Stadium,296,0,0.0,False
+823984,2026-09-01,Angel Stadium,312,0,0.0,False
+823985,2026-08-28,Angel Stadium,324,0,0.0,False
+823986,2026-08-29,Angel Stadium,307,0,0.0,False
+823987,2026-08-30,Angel Stadium,311,0,0.0,False
+823988,2026-08-26,Angel Stadium,284,0,0.0,False
+823989,2026-08-25,Angel Stadium,395,0,0.0,False
+823990,2026-08-15,Angel Stadium,231,0,0.0,False
+823991,2026-08-16,Angel Stadium,263,0,0.0,False
+823992,2026-08-24,Angel Stadium,287,8,0.027874564459930314,False
+823993,2026-08-14,Angel Stadium,324,0,0.0,False
+823994,2026-08-12,Angel Stadium,291,0,0.0,False
+823995,2026-08-13,Angel Stadium,310,0,0.0,False
+823996,2026-08-02,Angel Stadium,248,0,0.0,False
+823997,2026-08-11,Angel Stadium,234,0,0.0,False
+823998,2026-08-10,Angel Stadium,341,0,0.0,False
+823999,2026-07-31,Angel Stadium,306,0,0.0,False
+824000,2026-08-01,Angel Stadium,286,0,0.0,False
+824001,2026-07-27,Angel Stadium,345,1,0.002898550724637681,False
+824002,2026-07-29,Angel Stadium,314,0,0.0,False
+824003,2026-07-28,Angel Stadium,308,0,0.0,False
+824004,2026-07-22,Angel Stadium,280,0,0.0,False
+824005,2026-07-21,Angel Stadium,288,0,0.0,False
+824006,2026-07-20,Angel Stadium,272,0,0.0,False
+824007,2026-07-19,Angel Stadium,304,0,0.0,False
+824008,2026-07-18,Angel Stadium,285,0,0.0,False
+824009,2026-07-17,Angel Stadium,281,0,0.0,False
+824010,2026-07-05,Angel Stadium,315,0,0.0,False
+824011,2026-06-28,Angel Stadium,271,0,0.0,False
+824012,2026-07-04,Angel Stadium,284,0,0.0,False
+824013,2026-07-03,Angel Stadium,278,0,0.0,False
+824014,2026-06-26,Angel Stadium,307,0,0.0,False
+824015,2026-06-27,Angel Stadium,285,0,0.0,False
+824016,2026-06-22,Angel Stadium,275,0,0.0,False
+824017,2026-06-23,Angel Stadium,258,0,0.0,False
+824018,2026-06-24,Angel Stadium,350,0,0.0,False
+824019,2026-06-13,Angel Stadium,283,0,0.0,False
+824020,2026-06-12,Angel Stadium,228,4,0.017543859649122806,False
+824021,2026-06-14,Angel Stadium,306,0,0.0,False
+824022,2026-06-10,Angel Stadium,259,0,0.0,False
+824023,2026-06-09,Angel Stadium,313,0,0.0,False
+824024,2026-06-03,Angel Stadium,316,0,0.0,False
+824025,2026-06-08,Angel Stadium,326,0,0.0,False
+824026,2026-06-02,Angel Stadium,331,0,0.0,False
+824027,2026-06-01,Angel Stadium,335,0,0.0,False
+824028,2026-05-24,Angel Stadium,273,0,0.0,False
+824029,2026-05-22,Angel Stadium,270,0,0.0,False
+824030,2026-05-23,Angel Stadium,295,0,0.0,False
+824031,2026-05-21,Angel Stadium,314,0,0.0,False
+824032,2026-05-20,Angel Stadium,295,0,0.0,False
+824033,2026-05-19,Angel Stadium,321,0,0.0,False
+824034,2026-05-17,Angel Stadium,276,0,0.0,False
+824035,2026-05-18,Angel Stadium,249,0,0.0,False
+824036,2026-05-06,Angel Stadium,286,0,0.0,False
+824037,2026-05-15,Angel Stadium,282,0,0.0,False
+824038,2026-05-16,Angel Stadium,345,0,0.0,False
+824039,2026-05-04,Angel Stadium,274,0,0.0,False
+824040,2026-05-05,Angel Stadium,268,0,0.0,False
+824041,2026-05-01,Angel Stadium,259,259,1.0,True
+824042,2026-05-02,Angel Stadium,300,0,0.0,False
+824043,2026-05-03,Angel Stadium,284,0,0.0,False
+824044,2026-04-22,Angel Stadium,300,0,0.0,False
+824045,2026-04-21,Angel Stadium,253,3,0.011857707509881422,False
+824046,2026-04-20,Angel Stadium,296,11,0.037162162162162164,False
+824047,2026-04-19,Angel Stadium,309,2,0.006472491909385114,False
+824048,2026-04-17,Angel Stadium,321,67,0.2087227414330218,False
+824049,2026-04-18,Angel Stadium,306,39,0.12745098039215685,False
+824050,2026-04-08,Angel Stadium,311,0,0.0,False
+824051,2026-04-07,Angel Stadium,340,0,0.0,False
+824052,2026-04-06,Angel Stadium,241,0,0.0,False
+824053,2026-04-05,Angel Stadium,375,0,0.0,False
+824054,2026-04-04,Angel Stadium,247,0,0.0,False
+824055,2026-09-27,Kauffman Stadium,258,0,0.0,False
+824056,2026-04-03,Angel Stadium,295,0,0.0,False
+824057,2026-09-26,Kauffman Stadium,299,0,0.0,False
+824058,2026-09-25,Kauffman Stadium,358,0,0.0,False
+824059,2026-09-24,Kauffman Stadium,314,0,0.0,False
+824060,2026-09-23,Kauffman Stadium,293,0,0.0,False
+824061,2026-09-22,Kauffman Stadium,313,0,0.0,False
+824062,2026-09-07,Kauffman Stadium,322,1,0.003105590062111801,False
+824063,2026-09-08,Kauffman Stadium,361,0,0.0,False
+824064,2026-09-09,Kauffman Stadium,283,0,0.0,False
+824065,2026-09-06,Kauffman Stadium,286,0,0.0,False
+824066,2026-09-05,Kauffman Stadium,287,0,0.0,False
+824067,2026-09-04,Kauffman Stadium,264,0,0.0,False
+824068,2026-09-02,Kauffman Stadium,321,1,0.003115264797507788,False
+824069,2026-09-03,Kauffman Stadium,264,0,0.0,False
+824070,2026-09-01,Kauffman Stadium,253,0,0.0,False
+824071,2026-08-23,Kauffman Stadium,327,0,0.0,False
+824072,2026-08-21,Kauffman Stadium,288,0,0.0,False
+824073,2026-08-22,Kauffman Stadium,237,0,0.0,False
+824074,2026-08-20,Kauffman Stadium,325,0,0.0,False
+824075,2026-08-18,Kauffman Stadium,268,0,0.0,False
+824076,2026-08-19,Kauffman Stadium,280,0,0.0,False
+824077,2026-08-17,Kauffman Stadium,286,0,0.0,False
+824078,2026-08-09,Kauffman Stadium,292,0,0.0,False
+824079,2026-08-08,Kauffman Stadium,289,0,0.0,False
+824080,2026-08-06,Kauffman Stadium,296,0,0.0,False
+824081,2026-08-07,Kauffman Stadium,298,0,0.0,False
+824082,2026-08-05,Kauffman Stadium,240,0,0.0,False
+824083,2026-07-22,Kauffman Stadium,243,0,0.0,False
+824084,2026-08-04,Kauffman Stadium,293,0,0.0,False
+824085,2026-07-21,Kauffman Stadium,271,0,0.0,False
+824086,2026-07-19,Kauffman Stadium,327,0,0.0,False
+824087,2026-07-20,Kauffman Stadium,267,0,0.0,False
+824088,2026-07-18,Kauffman Stadium,266,0,0.0,False
+824089,2026-07-06,Kauffman Stadium,362,0,0.0,False
+824090,2026-07-17,Kauffman Stadium,322,0,0.0,False
+824091,2026-07-05,Kauffman Stadium,252,0,0.0,False
+824092,2026-07-04,Kauffman Stadium,305,0,0.0,False
+824093,2026-07-02,Kauffman Stadium,268,0,0.0,False
+824094,2026-07-01,Kauffman Stadium,247,0,0.0,False
+824095,2026-06-21,Kauffman Stadium,312,0,0.0,False
+824096,2026-06-30,Kauffman Stadium,296,0,0.0,False
+824097,2026-06-19,Kauffman Stadium,276,0,0.0,False
+824098,2026-06-18,Kauffman Stadium,351,0,0.0,False
+824099,2026-06-14,Kauffman Stadium,246,0,0.0,False
+824100,2026-06-13,Kauffman Stadium,314,0,0.0,False
+824101,2026-06-11,Kauffman Stadium,258,0,0.0,False
+824102,2026-06-12,Kauffman Stadium,372,0,0.0,False
+824103,2026-06-10,Kauffman Stadium,362,0,0.0,False
+824104,2026-05-27,Kauffman Stadium,280,0,0.0,False
+824105,2026-06-09,Kauffman Stadium,262,0,0.0,False
+824106,2026-05-26,Kauffman Stadium,332,0,0.0,False
+824107,2026-05-25,Kauffman Stadium,246,0,0.0,False
+824108,2026-05-24,Kauffman Stadium,291,1,0.003436426116838488,False
+824109,2026-05-23,Kauffman Stadium,234,0,0.0,False
+824110,2026-05-22,Kauffman Stadium,301,0,0.0,False
+824111,2026-05-20,Kauffman Stadium,310,0,0.0,False
+824112,2026-05-19,Kauffman Stadium,296,0,0.0,False
+824113,2026-05-10,Kauffman Stadium,310,0,0.0,False
+824114,2026-05-18,Kauffman Stadium,255,0,0.0,False
+824115,2026-05-09,Kauffman Stadium,233,0,0.0,False
+824116,2026-05-08,Kauffman Stadium,274,0,0.0,False
+824117,2026-05-07,Kauffman Stadium,366,0,0.0,False
+824118,2026-05-06,Kauffman Stadium,307,0,0.0,False
+824119,2026-05-05,Kauffman Stadium,243,0,0.0,False
+824120,2026-05-04,Kauffman Stadium,245,0,0.0,False
+824121,2026-04-25,Kauffman Stadium,342,0,0.0,False
+824122,2026-04-26,Kauffman Stadium,371,0,0.0,False
+824123,2026-04-22,Kauffman Stadium,284,0,0.0,False
+824124,2026-04-24,Kauffman Stadium,286,0,0.0,False
+824125,2026-04-20,Kauffman Stadium,411,0,0.0,False
+824126,2026-04-12,Kauffman Stadium,282,0,0.0,False
+824127,2026-04-21,Kauffman Stadium,309,0,0.0,False
+824128,2026-04-10,Kauffman Stadium,201,0,0.0,False
+824129,2026-04-11,Kauffman Stadium,224,0,0.0,False
+824130,2026-04-09,Kauffman Stadium,285,1,0.0035087719298245615,False
+824131,2026-04-05,Kauffman Stadium,336,0,0.0,False
+824132,2026-04-04,Kauffman Stadium,338,2,0.005917159763313609,False
+824133,2026-04-02,Kauffman Stadium,305,0,0.0,False
+824134,2026-04-04,Kauffman Stadium,319,0,0.0,False
+824135,2026-03-30,Kauffman Stadium,240,6,0.025,False
+824136,2026-04-01,Kauffman Stadium,381,54,0.14173228346456693,False
+824137,2026-09-19,Daikin Park,296,0,0.0,False
+824138,2026-09-18,Daikin Park,297,0,0.0,False
+824139,2026-09-20,Daikin Park,312,0,0.0,False
+824140,2026-09-16,Daikin Park,285,0,0.0,False
+824141,2026-09-17,Daikin Park,251,0,0.0,False
+824142,2026-09-06,Daikin Park,279,0,0.0,False
+824143,2026-09-15,Daikin Park,270,0,0.0,False
+824144,2026-09-03,Daikin Park,255,0,0.0,False
+824145,2026-09-05,Daikin Park,325,0,0.0,False
+824146,2026-09-04,Daikin Park,265,0,0.0,False
+824147,2026-09-02,Daikin Park,247,0,0.0,False
+824148,2026-09-01,Daikin Park,342,0,0.0,False
+824149,2026-08-31,Daikin Park,327,0,0.0,False
+824150,2026-08-23,Daikin Park,347,0,0.0,False
+824151,2026-08-22,Daikin Park,295,1,0.003389830508474576,False
+824152,2026-08-21,Daikin Park,310,0,0.0,False
+824153,2026-08-20,Daikin Park,318,0,0.0,False
+824154,2026-08-18,Daikin Park,272,0,0.0,False
+824155,2026-08-19,Daikin Park,319,0,0.0,False
+824156,2026-08-16,Daikin Park,288,0,0.0,False
+824157,2026-08-15,Daikin Park,286,0,0.0,False
+824158,2026-08-05,Daikin Park,312,0,0.0,False
+824159,2026-08-14,Daikin Park,360,0,0.0,False
+824160,2026-08-03,Daikin Park,258,0,0.0,False
+824161,2026-08-04,Daikin Park,257,0,0.0,False
+824162,2026-08-01,Daikin Park,308,0,0.0,False
+824163,2026-08-02,Daikin Park,294,0,0.0,False
+824164,2026-07-31,Daikin Park,321,0,0.0,False
+824165,2026-07-21,Daikin Park,261,0,0.0,False
+824166,2026-07-22,Daikin Park,253,0,0.0,False
+824167,2026-07-20,Daikin Park,310,0,0.0,False
+824168,2026-07-19,Daikin Park,296,0,0.0,False
+824169,2026-07-18,Daikin Park,343,0,0.0,False
+824170,2026-07-17,Daikin Park,342,0,0.0,False
+824171,2026-07-04,Daikin Park,320,0,0.0,False
+824172,2026-07-05,Daikin Park,276,0,0.0,False
+824173,2026-07-03,Daikin Park,232,0,0.0,False
+824174,2026-07-01,Daikin Park,359,0,0.0,False
+824175,2026-06-30,Daikin Park,275,0,0.0,False
+824176,2026-06-29,Daikin Park,279,0,0.0,False
+824177,2026-06-21,Daikin Park,226,0,0.0,False
+824178,2026-06-17,Daikin Park,251,0,0.0,False
+824179,2026-06-19,Daikin Park,280,0,0.0,False
+824180,2026-06-20,Daikin Park,254,0,0.0,False
+824181,2026-06-15,Daikin Park,322,0,0.0,False
+824182,2026-06-16,Daikin Park,265,0,0.0,False
+824183,2026-06-07,Daikin Park,294,0,0.0,False
+824184,2026-06-06,Daikin Park,340,0,0.0,False
+824185,2026-06-04,Daikin Park,287,0,0.0,False
+824186,2026-06-05,Daikin Park,283,0,0.0,False
+824187,2026-05-31,Daikin Park,257,0,0.0,False
+824188,2026-06-03,Daikin Park,406,0,0.0,False
+824189,2026-06-02,Daikin Park,335,0,0.0,False
+824190,2026-05-30,Daikin Park,321,0,0.0,False
+824191,2026-05-29,Daikin Park,315,0,0.0,False
+824192,2026-05-17,Daikin Park,255,0,0.0,False
+824193,2026-05-16,Daikin Park,271,0,0.0,False
+824194,2026-05-15,Daikin Park,241,0,0.0,False
+824195,2026-05-13,Daikin Park,321,0,0.0,False
+824196,2026-05-14,Daikin Park,326,0,0.0,False
+824197,2026-05-12,Daikin Park,318,0,0.0,False
+824198,2026-05-06,Daikin Park,295,0,0.0,False
+824199,2026-05-11,Daikin Park,280,0,0.0,False
+824200,2026-05-05,Daikin Park,241,0,0.0,False
+824201,2026-05-04,Daikin Park,316,1,0.0031645569620253164,False
+824202,2026-04-26,Daikin Park,268,0,0.0,False
+824203,2026-04-25,Daikin Park,320,0,0.0,False
+824204,2026-04-24,Daikin Park,324,0,0.0,False
+824205,2026-04-19,Daikin Park,349,0,0.0,False
+824206,2026-04-18,Daikin Park,332,0,0.0,False
+824207,2026-04-17,Daikin Park,305,0,0.0,False
+824208,2026-04-16,Daikin Park,336,0,0.0,False
+824209,2026-04-15,Daikin Park,290,0,0.0,False
+824210,2026-04-14,Daikin Park,308,0,0.0,False
+824211,2026-04-01,Daikin Park,302,0,0.0,False
+824212,2026-03-31,Daikin Park,273,0,0.0,False
+824213,2026-03-28,Daikin Park,348,0,0.0,False
+824214,2026-03-30,Daikin Park,277,0,0.0,False
+824215,2026-03-29,Daikin Park,353,0,0.0,False
+824216,2026-03-27,Daikin Park,321,2,0.006230529595015576,False
+824217,2026-09-27,Comerica Park,252,0,0.0,False
+824218,2026-03-26,Daikin Park,323,0,0.0,False
+824219,2026-09-26,Comerica Park,307,0,0.0,False
+824220,2026-09-25,Comerica Park,320,0,0.0,False
+824221,2026-09-21,Comerica Park,268,0,0.0,False
+824222,2026-09-22,Comerica Park,275,0,0.0,False
+824223,2026-09-23,Comerica Park,292,0,0.0,False
+824224,2026-09-12,Comerica Park,341,0,0.0,False
+824225,2026-09-13,Comerica Park,298,0,0.0,False
+824226,2026-09-09,Comerica Park,318,0,0.0,False
+824227,2026-09-11,Comerica Park,294,0,0.0,False
+824228,2026-09-08,Comerica Park,257,0,0.0,False
+824229,2026-09-07,Comerica Park,282,0,0.0,False
+824230,2026-08-29,Comerica Park,289,0,0.0,False
+824231,2026-08-28,Comerica Park,297,0,0.0,False
+824232,2026-08-30,Comerica Park,284,0,0.0,False
+824233,2026-08-25,Comerica Park,265,0,0.0,False
+824234,2026-08-26,Comerica Park,225,0,0.0,False
+824235,2026-08-24,Comerica Park,286,0,0.0,False
+824236,2026-08-16,Comerica Park,299,0,0.0,False
+824237,2026-08-14,Comerica Park,280,0,0.0,False
+824238,2026-08-13,Comerica Park,270,0,0.0,False
+824239,2026-08-15,Comerica Park,267,0,0.0,False
+824240,2026-08-11,Comerica Park,295,0,0.0,False
+824241,2026-08-12,Comerica Park,333,0,0.0,False
+824242,2026-07-29,Comerica Park,357,1,0.0028011204481792717,False
+824243,2026-07-28,Comerica Park,287,0,0.0,False
+824244,2026-07-25,Comerica Park,251,0,0.0,False
+824245,2026-07-27,Comerica Park,301,0,0.0,False
+824246,2026-07-26,Comerica Park,337,0,0.0,False
+824247,2026-07-23,Comerica Park,293,0,0.0,False
+824248,2026-07-24,Comerica Park,234,0,0.0,False
+824249,2026-07-11,Comerica Park,258,0,0.0,False
+824250,2026-07-12,Comerica Park,310,0,0.0,False
+824251,2026-07-09,Comerica Park,261,0,0.0,False
+824252,2026-07-10,Comerica Park,270,0,0.0,False
+824253,2026-07-08,Comerica Park,303,0,0.0,False
+824254,2026-07-07,Comerica Park,305,0,0.0,False
+824255,2026-06-26,Comerica Park,283,0,0.0,False
+824256,2026-06-28,Comerica Park,358,0,0.0,False
+824257,2026-06-27,Comerica Park,281,0,0.0,False
+824258,2026-06-25,Comerica Park,265,0,0.0,False
+824259,2026-06-24,Comerica Park,270,0,0.0,False
+824260,2026-06-21,Comerica Park,272,0,0.0,False
+824261,2026-06-22,Comerica Park,269,0,0.0,False
+824262,2026-06-23,Comerica Park,289,0,0.0,False
+824263,2026-06-20,Comerica Park,264,0,0.0,False
+824264,2026-06-19,Comerica Park,276,0,0.0,False
+824265,2026-06-11,Comerica Park,257,0,0.0,False
+824266,2026-06-10,Comerica Park,347,0,0.0,False
+824267,2026-06-09,Comerica Park,334,0,0.0,False
+824268,2026-06-07,Comerica Park,326,0,0.0,False
+824269,2026-06-06,Comerica Park,276,0,0.0,False
+824270,2026-05-27,Comerica Park,269,0,0.0,False
+824271,2026-06-05,Comerica Park,287,0,0.0,False
+824272,2026-05-28,Comerica Park,306,0,0.0,False
+824273,2026-05-20,Comerica Park,282,0,0.0,False
+824274,2026-05-21,Comerica Park,301,0,0.0,False
+824275,2026-05-26,Comerica Park,315,0,0.0,False
+824276,2026-05-19,Comerica Park,283,0,0.0,False
+824277,2026-05-18,Comerica Park,295,0,0.0,False
+824278,2026-05-16,Comerica Park,266,0,0.0,False
+824279,2026-05-17,Comerica Park,285,0,0.0,False
+824280,2026-05-15,Comerica Park,267,0,0.0,False
+824281,2026-05-05,Comerica Park,273,0,0.0,False
+824282,2026-05-06,Comerica Park,315,0,0.0,False
+824283,2026-05-04,Comerica Park,292,0,0.0,False
+824284,2026-05-02,Comerica Park,263,0,0.0,False
+824285,2026-05-03,Comerica Park,262,0,0.0,False
+824286,2026-04-22,Comerica Park,300,0,0.0,False
+824287,2026-05-01,Comerica Park,345,0,0.0,False
+824288,2026-04-23,Comerica Park,276,0,0.0,False
+824289,2026-04-16,Comerica Park,303,0,0.0,False
+824290,2026-04-21,Comerica Park,345,1,0.002898550724637681,False
+824291,2026-04-15,Comerica Park,263,0,0.0,False
+824292,2026-04-14,Comerica Park,250,0,0.0,False
+824293,2026-04-12,Comerica Park,262,0,0.0,False
+824294,2026-04-11,Comerica Park,280,0,0.0,False
+824295,2026-04-04,Comerica Park,331,0,0.0,False
+824296,2026-04-05,Comerica Park,303,0,0.0,False
+824297,2026-04-10,Comerica Park,244,0,0.0,False
+824298,2026-09-24,Coors Field,359,0,0.0,False
+824299,2026-04-03,Comerica Park,264,0,0.0,False
+824300,2026-09-20,Coors Field,268,0,0.0,False
+824301,2026-09-23,Coors Field,241,0,0.0,False
+824302,2026-09-22,Coors Field,259,0,0.0,False
+824303,2026-09-18,Coors Field,300,0,0.0,False
+824304,2026-09-19,Coors Field,275,0,0.0,False
+824305,2026-09-17,Coors Field,324,0,0.0,False
+824306,2026-09-16,Coors Field,287,0,0.0,False
+824307,2026-09-15,Coors Field,271,0,0.0,False
+824308,2026-09-14,Coors Field,302,0,0.0,False
+824309,2026-09-06,Coors Field,334,0,0.0,False
+824310,2026-09-05,Coors Field,300,0,0.0,False
+824311,2026-09-04,Coors Field,295,0,0.0,False
+824312,2026-09-02,Coors Field,339,0,0.0,False
+824313,2026-09-01,Coors Field,294,0,0.0,False
+824314,2026-08-31,Coors Field,263,0,0.0,False
+824315,2026-08-23,Coors Field,360,0,0.0,False
+824316,2026-08-22,Coors Field,267,0,0.0,False
+824317,2026-08-21,Coors Field,312,0,0.0,False
+824318,2026-08-19,Coors Field,326,0,0.0,False
+824319,2026-08-18,Coors Field,295,0,0.0,False
+824320,2026-08-17,Coors Field,306,3,0.00980392156862745,False
+824321,2026-08-04,Coors Field,336,0,0.0,False
+824322,2026-08-05,Coors Field,257,0,0.0,False
+824323,2026-08-02,Coors Field,259,0,0.0,False
+824324,2026-08-03,Coors Field,275,0,0.0,False
+824325,2026-07-31,Coors Field,227,0,0.0,False
+824326,2026-08-01,Coors Field,316,0,0.0,False
+824327,2026-07-22,Coors Field,299,0,0.0,False
+824328,2026-07-20,Coors Field,261,0,0.0,False
+824329,2026-07-21,Coors Field,292,0,0.0,False
+824330,2026-07-19,Coors Field,291,0,0.0,False
+824331,2026-07-18,Coors Field,252,0,0.0,False
+824332,2026-07-17,Coors Field,264,2,0.007575757575757576,False
+824333,2026-07-05,Coors Field,302,0,0.0,False
+824334,2026-07-04,Coors Field,279,0,0.0,False
+824335,2026-07-02,Coors Field,293,0,0.0,False
+824336,2026-07-03,Coors Field,332,0,0.0,False
+824337,2026-07-01,Coors Field,229,0,0.0,False
+824338,2026-06-30,Coors Field,317,0,0.0,False
+824339,2026-06-29,Coors Field,299,0,0.0,False
+824340,2026-06-23,Coors Field,259,0,0.0,False
+824341,2026-06-24,Coors Field,276,0,0.0,False
+824342,2026-06-20,Coors Field,275,0,0.0,False
+824343,2026-06-21,Coors Field,291,0,0.0,False
+824344,2026-06-22,Coors Field,240,0,0.0,False
+824345,2026-06-19,Coors Field,214,0,0.0,False
+824346,2026-06-11,Coors Field,291,0,0.0,False
+824347,2026-06-09,Coors Field,281,0,0.0,False
+824348,2026-06-10,Coors Field,300,0,0.0,False
+824349,2026-06-07,Coors Field,280,0,0.0,False
+824350,2026-06-05,Coors Field,342,0,0.0,False
+824351,2026-06-06,Coors Field,319,0,0.0,False
+824352,2026-05-30,Coors Field,289,0,0.0,False
+824353,2026-05-29,Coors Field,318,0,0.0,False
+824354,2026-05-31,Coors Field,396,0,0.0,False
+824355,2026-05-20,Coors Field,296,0,0.0,False
+824356,2026-05-19,Coors Field,263,0,0.0,False
+824357,2026-05-18,Coors Field,283,0,0.0,False
+824358,2026-05-17,Coors Field,315,0,0.0,False
+824359,2026-05-16,Coors Field,318,0,0.0,False
+824360,2026-05-15,Coors Field,263,0,0.0,False
+824361,2026-05-06,Coors Field,318,0,0.0,False
+824362,2026-05-07,Coors Field,279,0,0.0,False
+824363,2026-05-04,Coors Field,232,0,0.0,False
+824364,2026-05-03,Coors Field,344,0,0.0,False
+824365,2026-05-02,Coors Field,289,0,0.0,False
+824366,2026-05-01,Coors Field,294,0,0.0,False
+824367,2026-04-22,Coors Field,341,0,0.0,False
+824368,2026-04-23,Coors Field,332,0,0.0,False
+824369,2026-04-21,Coors Field,261,0,0.0,False
+824370,2026-04-20,Coors Field,311,0,0.0,False
+824371,2026-04-19,Coors Field,321,0,0.0,False
+824372,2026-04-18,Coors Field,265,0,0.0,False
+824373,2026-04-17,Coors Field,280,0,0.0,False
+824374,2026-04-08,Coors Field,319,0,0.0,False
+824375,2026-04-07,Coors Field,229,0,0.0,False
+824376,2026-04-06,Coors Field,275,0,0.0,False
+824377,2026-04-03,Coors Field,288,0,0.0,False
+824378,2026-04-04,Coors Field,279,0,0.0,False
+824379,2026-04-05,Coors Field,244,0,0.0,False
+824380,2026-09-19,Progressive Field,293,0,0.0,False
+824381,2026-09-20,Progressive Field,234,0,0.0,False
+824382,2026-09-16,Progressive Field,276,0,0.0,False
+824383,2026-09-18,Progressive Field,277,0,0.0,False
+824384,2026-09-15,Progressive Field,319,0,0.0,False
+824385,2026-09-06,Progressive Field,291,0,0.0,False
+824386,2026-09-14,Progressive Field,340,0,0.0,False
+824387,2026-09-04,Progressive Field,294,0,0.0,False
+824388,2026-09-03,Progressive Field,373,0,0.0,False
+824389,2026-09-05,Progressive Field,276,0,0.0,False
+824390,2026-09-02,Progressive Field,295,0,0.0,False
+824391,2026-09-01,Progressive Field,265,0,0.0,False
+824392,2026-08-29,Progressive Field,286,0,0.0,False
+824393,2026-08-30,Progressive Field,302,0,0.0,False
+824394,2026-08-19,Progressive Field,265,0,0.0,False
+824395,2026-08-20,Progressive Field,288,0,0.0,False
+824396,2026-08-28,Progressive Field,252,0,0.0,False
+824397,2026-08-16,Progressive Field,282,0,0.0,False
+824398,2026-08-18,Progressive Field,288,0,0.0,False
+824399,2026-08-14,Progressive Field,294,0,0.0,False
+824400,2026-08-15,Progressive Field,263,0,0.0,False
+824401,2026-08-06,Progressive Field,366,0,0.0,False
+824402,2026-08-05,Progressive Field,361,0,0.0,False
+824403,2026-08-04,Progressive Field,289,0,0.0,False
+824404,2026-08-02,Progressive Field,288,0,0.0,False
+824405,2026-08-01,Progressive Field,393,0,0.0,False
+824406,2026-07-23,Progressive Field,364,0,0.0,False
+824407,2026-07-31,Progressive Field,254,0,0.0,False
+824408,2026-07-22,Progressive Field,339,0,0.0,False
+824409,2026-07-21,Progressive Field,273,0,0.0,False
+824410,2026-07-20,Progressive Field,317,0,0.0,False
+824411,2026-07-19,Progressive Field,273,0,0.0,False
+824412,2026-07-18,Progressive Field,303,0,0.0,False
+824413,2026-07-05,Progressive Field,324,0,0.0,False
+824414,2026-07-18,Progressive Field,265,0,0.0,False
+824415,2026-07-04,Progressive Field,292,0,0.0,False
+824416,2026-07-02,Progressive Field,316,0,0.0,False
+824417,2026-07-03,Progressive Field,291,0,0.0,False
+824418,2026-06-30,Progressive Field,243,0,0.0,False
+824419,2026-07-01,Progressive Field,291,0,0.0,False
+824420,2026-06-29,Progressive Field,250,0,0.0,False
+824421,2026-06-27,Progressive Field,260,0,0.0,False
+824422,2026-06-28,Progressive Field,338,0,0.0,False
+824423,2026-06-26,Progressive Field,283,0,0.0,False
+824424,2026-09-04,Progressive Field,300,0,0.0,False
+824425,2026-06-12,Progressive Field,264,0,0.0,False
+824426,2026-06-13,Progressive Field,265,0,0.0,False
+824427,2026-06-08,Progressive Field,381,0,0.0,False
+824428,2026-06-10,Progressive Field,311,8,0.02572347266881029,False
+824429,2026-06-09,Progressive Field,305,4,0.013114754098360656,False
+824430,2026-05-31,Progressive Field,319,2,0.006269592476489028,False
+824431,2026-05-30,Progressive Field,324,0,0.0,False
+824432,2026-05-27,Progressive Field,256,0,0.0,False
+824433,2026-05-29,Progressive Field,220,0,0.0,False
+824434,2026-05-26,Progressive Field,307,0,0.0,False
+824435,2026-05-16,Progressive Field,296,0,0.0,False
+824436,2026-05-17,Progressive Field,288,0,0.0,False
+824437,2026-05-25,Progressive Field,304,0,0.0,False
+824438,2026-05-13,Progressive Field,285,0,0.0,False
+824439,2026-05-15,Progressive Field,326,0,0.0,False
+824440,2026-05-10,Progressive Field,301,0,0.0,False
+824441,2026-05-11,Progressive Field,346,0,0.0,False
+824442,2026-05-12,Progressive Field,326,0,0.0,False
+824443,2026-05-08,Progressive Field,307,0,0.0,False
+824444,2026-05-09,Progressive Field,356,0,0.0,False
+824445,2026-04-29,Progressive Field,155,0,0.0,False
+824446,2026-04-27,Progressive Field,290,0,0.0,False
+824447,2026-04-28,Progressive Field,257,0,0.0,False
+824448,2026-04-21,Progressive Field,326,0,0.0,False
+824449,2026-04-22,Progressive Field,288,0,0.0,False
+824450,2026-04-20,Progressive Field,319,0,0.0,False
+824451,2026-04-18,Progressive Field,267,0,0.0,False
+824452,2026-04-19,Progressive Field,307,0,0.0,False
+824453,2026-04-16,Progressive Field,278,0,0.0,False
+824454,2026-04-17,Progressive Field,324,0,0.0,False
+824455,2026-04-08,Progressive Field,309,0,0.0,False
+824456,2026-04-06,Progressive Field,297,0,0.0,False
+824457,2026-04-07,Progressive Field,316,0,0.0,False
+824458,2026-04-03,Progressive Field,277,0,0.0,False
+824459,2026-04-05,Progressive Field,288,0,0.0,False
+824460,2026-04-05,Progressive Field,347,0,0.0,False
+824461,2026-09-19,Great American Ball Park,267,0,0.0,False
+824462,2026-09-20,Great American Ball Park,277,0,0.0,False
+824463,2026-09-18,Great American Ball Park,309,0,0.0,False
+824464,2026-09-17,Great American Ball Park,299,0,0.0,False
+824465,2026-09-14,Great American Ball Park,259,0,0.0,False
+824466,2026-09-15,Great American Ball Park,281,0,0.0,False
+824467,2026-09-16,Great American Ball Park,337,0,0.0,False
+824468,2026-09-05,Great American Ball Park,307,0,0.0,False
+824469,2026-09-06,Great American Ball Park,365,0,0.0,False
+824470,2026-09-02,Great American Ball Park,306,0,0.0,False
+824471,2026-09-04,Great American Ball Park,373,0,0.0,False
+824472,2026-09-01,Great American Ball Park,293,0,0.0,False
+824473,2026-08-31,Great American Ball Park,297,0,0.0,False
+824474,2026-08-20,Great American Ball Park,341,0,0.0,False
+824475,2026-08-18,Great American Ball Park,276,0,0.0,False
+824476,2026-08-19,Great American Ball Park,326,0,0.0,False
+824477,2026-08-16,Great American Ball Park,324,0,0.0,False
+824478,2026-08-17,Great American Ball Park,301,0,0.0,False
+824479,2026-08-14,Great American Ball Park,245,0,0.0,False
+824480,2026-08-15,Great American Ball Park,307,0,0.0,False
+824481,2026-08-06,Great American Ball Park,286,0,0.0,False
+824482,2026-08-05,Great American Ball Park,259,0,0.0,False
+824483,2026-08-02,Great American Ball Park,308,0,0.0,False
+824484,2026-08-04,Great American Ball Park,281,0,0.0,False
+824485,2026-08-01,Great American Ball Park,299,0,0.0,False
+824486,2026-07-31,Great American Ball Park,316,0,0.0,False
+824487,2026-07-29,Great American Ball Park,350,0,0.0,False
+824488,2026-07-30,Great American Ball Park,337,0,0.0,False
+824489,2026-07-28,Great American Ball Park,255,0,0.0,False
+824490,2026-07-28,Great American Ball Park,320,0,0.0,False
+824491,2026-07-12,Great American Ball Park,295,0,0.0,False
+824492,2026-07-11,Great American Ball Park,293,0,0.0,False
+824493,2026-07-10,Great American Ball Park,272,0,0.0,False
+824494,2026-07-09,Great American Ball Park,244,0,0.0,False
+824495,2026-07-07,Great American Ball Park,329,0,0.0,False
+824496,2026-07-08,Great American Ball Park,355,0,0.0,False
+824497,2026-07-05,Great American Ball Park,269,0,0.0,False
+824498,2026-07-03,Great American Ball Park,275,0,0.0,False
+824499,2026-07-04,Great American Ball Park,321,0,0.0,False
+824500,2026-06-24,Great American Ball Park,368,0,0.0,False
+824501,2026-06-23,Great American Ball Park,281,0,0.0,False
+824502,2026-06-22,Great American Ball Park,276,0,0.0,False
+824503,2026-06-17,Great American Ball Park,282,0,0.0,False
+824504,2026-06-16,Great American Ball Park,322,0,0.0,False
+824505,2026-06-15,Great American Ball Park,317,0,0.0,False
+824506,2026-06-14,Great American Ball Park,296,0,0.0,False
+824507,2026-06-12,Great American Ball Park,358,0,0.0,False
+824508,2026-06-13,Great American Ball Park,264,0,0.0,False
+824509,2026-06-03,Great American Ball Park,299,0,0.0,False
+824510,2026-06-01,Great American Ball Park,309,0,0.0,False
+824511,2026-06-02,Great American Ball Park,321,0,0.0,False
+824512,2026-05-31,Great American Ball Park,286,0,0.0,False
+824513,2026-05-30,Great American Ball Park,278,0,0.0,False
+824514,2026-08-17,Great American Ball Park,320,0,0.0,False
+824515,2026-05-29,Great American Ball Park,289,0,0.0,False
+824516,2026-05-23,Great American Ball Park,341,0,0.0,False
+824517,2026-05-14,Great American Ball Park,300,0,0.0,False
+824518,2026-05-23,Great American Ball Park,310,0,0.0,False
+824519,2026-05-13,Great American Ball Park,357,0,0.0,False
+824520,2026-05-10,Great American Ball Park,280,0,0.0,False
+824521,2026-05-12,Great American Ball Park,344,0,0.0,False
+824522,2026-05-08,Great American Ball Park,280,6,0.02142857142857143,False
+824523,2026-05-09,Great American Ball Park,243,0,0.0,False
+824524,2026-04-30,Great American Ball Park,251,0,0.0,False
+824525,2026-04-29,Great American Ball Park,304,21,0.06907894736842106,False
+824526,2026-04-28,Great American Ball Park,272,0,0.0,False
+824527,2026-04-25,Great American Ball Park,318,0,0.0,False
+824528,2026-04-26,Great American Ball Park,316,0,0.0,False
+824529,2026-04-24,Great American Ball Park,371,0,0.0,False
+824530,2026-04-16,Great American Ball Park,286,0,0.0,False
+824531,2026-04-14,Great American Ball Park,256,0,0.0,False
+824532,2026-04-15,Great American Ball Park,279,0,0.0,False
+824533,2026-04-12,Great American Ball Park,343,0,0.0,False
+824534,2026-04-10,Great American Ball Park,303,0,0.0,False
+824535,2026-04-11,Great American Ball Park,347,0,0.0,False
+824536,2026-04-01,Great American Ball Park,305,0,0.0,False
+824537,2026-03-31,Great American Ball Park,321,0,0.0,False
+824538,2026-03-29,Great American Ball Park,301,0,0.0,False
+824539,2026-03-30,Great American Ball Park,269,0,0.0,False
+824540,2026-03-28,Great American Ball Park,383,0,0.0,False
+824541,2026-03-26,Great American Ball Park,257,0,0.0,False
+824542,2026-09-27,Rate Field,256,0,0.0,False
+824543,2026-09-26,Rate Field,292,0,0.0,False
+824544,2026-09-25,Rate Field,250,0,0.0,False
+824545,2026-09-19,Rate Field,279,0,0.0,False
+824546,2026-09-20,Rate Field,323,0,0.0,False
+824547,2026-09-18,Rate Field,349,0,0.0,False
+824548,2026-09-17,Rate Field,287,0,0.0,False
+824549,2026-09-09,Rate Field,298,0,0.0,False
+824550,2026-09-10,Rate Field,258,0,0.0,False
+824551,2026-09-08,Rate Field,300,0,0.0,False
+824552,2026-09-06,Rate Field,315,0,0.0,False
+824553,2026-09-05,Rate Field,281,0,0.0,False
+824554,2026-09-04,Rate Field,259,0,0.0,False
+824555,2026-08-26,Rate Field,369,0,0.0,False
+824556,2026-08-25,Rate Field,366,0,0.0,False
+824557,2026-08-24,Rate Field,346,0,0.0,False
+824558,2026-08-23,Rate Field,292,0,0.0,False
+824559,2026-08-21,Rate Field,265,0,0.0,False
+824560,2026-08-22,Rate Field,362,0,0.0,False
+824561,2026-08-13,Rate Field,343,0,0.0,False
+824562,2026-08-12,Rate Field,282,0,0.0,False
+824563,2026-08-11,Rate Field,293,0,0.0,False
+824564,2026-08-09,Rate Field,343,0,0.0,False
+824565,2026-08-08,Rate Field,282,0,0.0,False
+824566,2026-08-07,Rate Field,300,0,0.0,False
+824567,2026-07-29,Rate Field,368,0,0.0,False
+824568,2026-07-30,Rate Field,321,0,0.0,False
+824569,2026-07-28,Rate Field,281,0,0.0,False
+824570,2026-07-27,Rate Field,327,0,0.0,False
+824571,2026-07-25,Rate Field,288,0,0.0,False
+824572,2026-07-26,Rate Field,309,0,0.0,False
+824573,2026-07-24,Rate Field,348,0,0.0,False
+824574,2026-07-12,Rate Field,257,0,0.0,False
+824575,2026-07-10,Rate Field,282,0,0.0,False
+824576,2026-07-11,Rate Field,239,0,0.0,False
+824577,2026-07-09,Rate Field,253,0,0.0,False
+824578,2026-07-08,Rate Field,297,0,0.0,False
+824579,2026-07-07,Rate Field,318,0,0.0,False
+824580,2026-06-28,Rate Field,297,0,0.0,False
+824581,2026-06-27,Rate Field,265,0,0.0,False
+824582,2026-06-26,Rate Field,318,0,0.0,False
+824583,2026-06-24,Rate Field,358,0,0.0,False
+824584,2026-06-23,Rate Field,236,0,0.0,False
+824585,2026-06-22,Rate Field,335,0,0.0,False
+824586,2026-06-14,Rate Field,288,0,0.0,False
+824587,2026-06-13,Rate Field,305,0,0.0,False
+824588,2026-06-12,Rate Field,300,0,0.0,False
+824589,2026-08-20,Rate Field,268,0,0.0,False
+824590,2026-06-10,Rate Field,295,62,0.21016949152542372,False
+824591,2026-06-09,Rate Field,331,0,0.0,False
+824592,2026-05-31,Rate Field,252,0,0.0,False
+824593,2026-05-30,Rate Field,259,0,0.0,False
+824594,2026-05-29,Rate Field,271,0,0.0,False
+824595,2026-05-28,Rate Field,272,0,0.0,False
+824596,2026-05-27,Rate Field,263,0,0.0,False
+824597,2026-05-26,Rate Field,323,0,0.0,False
+824598,2026-05-25,Rate Field,262,0,0.0,False
+824599,2026-05-17,Rate Field,364,0,0.0,False
+824600,2026-05-16,Rate Field,290,0,0.0,False
+824601,2026-05-15,Rate Field,355,0,0.0,False
+824602,2026-05-14,Rate Field,274,0,0.0,False
+824603,2026-05-13,Rate Field,293,0,0.0,False
+824604,2026-05-12,Rate Field,294,0,0.0,False
+824605,2026-05-10,Rate Field,279,77,0.27598566308243727,False
+824606,2026-05-09,Rate Field,308,0,0.0,False
+824607,2026-05-08,Rate Field,299,0,0.0,False
+824608,2026-04-29,Rate Field,308,0,0.0,False
+824609,2026-04-27,Rate Field,312,2,0.00641025641025641,False
+824610,2026-04-28,Rate Field,309,0,0.0,False
+824611,2026-04-24,Rate Field,275,0,0.0,False
+824612,2026-04-26,Rate Field,248,0,0.0,False
+824613,2026-04-25,Rate Field,324,0,0.0,False
+824614,2026-04-16,Rate Field,364,0,0.0,False
+824615,2026-04-15,Rate Field,304,0,0.0,False
+824616,2026-04-14,Rate Field,312,0,0.0,False
+824617,2026-04-08,Rate Field,331,0,0.0,False
+824618,2026-04-07,Rate Field,348,0,0.0,False
+824619,2026-04-06,Rate Field,255,0,0.0,False
+824620,2026-04-05,Rate Field,280,0,0.0,False
+824621,2026-04-03,Rate Field,313,0,0.0,False
+824622,2026-04-04,Rate Field,298,0,0.0,False
+824623,2026-09-24,Wrigley Field,248,0,0.0,False
+824624,2026-09-22,Wrigley Field,418,0,0.0,False
+824625,2026-09-23,Wrigley Field,298,1,0.003355704697986577,False
+824626,2026-09-16,Wrigley Field,305,0,0.0,False
+824627,2026-09-15,Wrigley Field,294,0,0.0,False
+824628,2026-09-13,Wrigley Field,297,0,0.0,False
+824629,2026-09-14,Wrigley Field,295,0,0.0,False
+824630,2026-09-12,Wrigley Field,258,2,0.007751937984496124,False
+824631,2026-09-11,Wrigley Field,279,0,0.0,False
+824632,2026-09-03,Wrigley Field,237,0,0.0,False
+824633,2026-09-01,Wrigley Field,320,0,0.0,False
+824634,2026-09-02,Wrigley Field,327,0,0.0,False
+824635,2026-08-31,Wrigley Field,333,0,0.0,False
+824636,2026-08-30,Wrigley Field,284,0,0.0,False
+824637,2026-08-29,Wrigley Field,340,0,0.0,False
+824638,2026-08-28,Wrigley Field,352,0,0.0,False
+824639,2026-08-18,Wrigley Field,303,0,0.0,False
+824640,2026-08-19,Wrigley Field,275,0,0.0,False
+824641,2026-08-17,Wrigley Field,359,0,0.0,False
+824642,2026-08-16,Wrigley Field,324,0,0.0,False
+824643,2026-08-14,Wrigley Field,279,0,0.0,False
+824644,2026-08-15,Wrigley Field,282,0,0.0,False
+824645,2026-08-04,Wrigley Field,256,0,0.0,False
+824646,2026-08-05,Wrigley Field,315,0,0.0,False
+824647,2026-08-03,Wrigley Field,291,0,0.0,False
+824648,2026-08-02,Wrigley Field,295,0,0.0,False
+824649,2026-08-01,Wrigley Field,286,0,0.0,False
+824650,2026-07-22,Wrigley Field,282,0,0.0,False
+824651,2026-07-31,Wrigley Field,261,0,0.0,False
+824652,2026-07-21,Wrigley Field,337,0,0.0,False
+824653,2026-07-19,Wrigley Field,311,0,0.0,False
+824654,2026-07-20,Wrigley Field,370,0,0.0,False
+824655,2026-07-17,Wrigley Field,293,0,0.0,False
+824656,2026-07-05,Wrigley Field,281,0,0.0,False
+824657,2026-07-18,Wrigley Field,285,0,0.0,False
+824658,2026-07-04,Wrigley Field,261,0,0.0,False
+824659,2026-07-03,Wrigley Field,340,0,0.0,False
+824660,2026-07-01,Wrigley Field,295,0,0.0,False
+824661,2026-06-30,Wrigley Field,308,0,0.0,False
+824662,2026-06-29,Wrigley Field,302,0,0.0,False
+824663,2026-06-19,Wrigley Field,320,0,0.0,False
+824664,2026-08-06,Wrigley Field,330,0,0.0,False
+824665,2026-06-20,Wrigley Field,340,0,0.0,False
+824666,2026-06-15,Wrigley Field,335,0,0.0,False
+824667,2026-06-16,Wrigley Field,304,0,0.0,False
+824668,2026-06-17,Wrigley Field,307,0,0.0,False
+824669,2026-06-06,Wrigley Field,334,0,0.0,False
+824670,2026-06-07,Wrigley Field,301,0,0.0,False
+824671,2026-06-03,Wrigley Field,323,0,0.0,False
+824672,2026-06-04,Wrigley Field,275,0,0.0,False
+824673,2026-06-05,Wrigley Field,331,0,0.0,False
+824674,2026-05-23,Wrigley Field,257,0,0.0,False
+824675,2026-06-02,Wrigley Field,240,0,0.0,False
+824676,2026-05-24,Wrigley Field,303,1,0.0033003300330033004,False
+824677,2026-05-19,Wrigley Field,284,0,0.0,False
+824678,2026-05-20,Wrigley Field,276,0,0.0,False
+824679,2026-05-22,Wrigley Field,312,0,0.0,False
+824680,2026-05-18,Wrigley Field,257,257,1.0,True
+824681,2026-05-07,Wrigley Field,329,0,0.0,False
+824682,2026-05-05,Wrigley Field,335,0,0.0,False
+824683,2026-05-06,Wrigley Field,328,0,0.0,False
+824684,2026-05-04,Wrigley Field,272,0,0.0,False
+824685,2026-05-02,Wrigley Field,247,0,0.0,False
+824686,2026-05-01,Wrigley Field,322,0,0.0,False
+824687,2026-05-03,Wrigley Field,316,0,0.0,False
+824688,2026-04-22,Wrigley Field,276,0,0.0,False
+824689,2026-04-23,Wrigley Field,317,0,0.0,False
+824690,2026-04-21,Wrigley Field,311,0,0.0,False
+824691,2026-04-19,Wrigley Field,285,0,0.0,False
+824692,2026-04-20,Wrigley Field,289,0,0.0,False
+824693,2026-04-17,Wrigley Field,290,0,0.0,False
+824694,2026-04-18,Wrigley Field,276,0,0.0,False
+824695,2026-04-10,Wrigley Field,298,0,0.0,False
+824696,2026-04-12,Wrigley Field,324,0,0.0,False
+824697,2026-04-11,Wrigley Field,384,0,0.0,False
+824698,2026-04-01,Wrigley Field,296,0,0.0,False
+824699,2026-03-31,Wrigley Field,302,1,0.0033112582781456954,False
+824700,2026-03-29,Wrigley Field,281,0,0.0,False
+824701,2026-03-28,Wrigley Field,274,0,0.0,False
+824702,2026-03-30,Wrigley Field,271,0,0.0,False
+824703,2026-09-25,Fenway Park,289,0,0.0,False
+824704,2026-03-26,Wrigley Field,320,0,0.0,False
+824705,2026-09-27,Tropicana Field,299,0,0.0,False
+824706,2026-09-25,Fenway Park,280,0,0.0,False
+824707,2026-09-24,Fenway Park,282,0,0.0,False
+824708,2026-09-13,Fenway Park,291,0,0.0,False
+824709,2026-09-22,Fenway Park,334,0,0.0,False
+824710,2026-09-23,Fenway Park,250,0,0.0,False
+824711,2026-09-11,Fenway Park,289,0,0.0,False
+824712,2026-09-12,Fenway Park,255,0,0.0,False
+824713,2026-09-09,Fenway Park,279,0,0.0,False
+824714,2026-09-08,Fenway Park,328,0,0.0,False
+824715,2026-09-07,Fenway Park,306,0,0.0,False
+824716,2026-09-01,Fenway Park,334,0,0.0,False
+824717,2026-09-02,Fenway Park,293,0,0.0,False
+824718,2026-08-22,Fenway Park,314,0,0.0,False
+824719,2026-08-31,Fenway Park,307,0,0.0,False
+824720,2026-08-23,Fenway Park,248,0,0.0,False
+824721,2026-08-21,Fenway Park,297,0,0.0,False
+824722,2026-08-19,Fenway Park,362,0,0.0,False
+824723,2026-08-18,Fenway Park,307,0,0.0,False
+824724,2026-08-09,Fenway Park,279,0,0.0,False
+824725,2026-08-17,Fenway Park,290,0,0.0,False
+824726,2026-08-08,Fenway Park,303,0,0.0,False
+824727,2026-08-07,Fenway Park,285,0,0.0,False
+824728,2026-08-05,Fenway Park,271,0,0.0,False
+824729,2026-08-06,Fenway Park,443,0,0.0,False
+824730,2026-07-26,Fenway Park,269,0,0.0,False
+824731,2026-08-04,Fenway Park,276,0,0.0,False
+824732,2026-07-22,Fenway Park,296,0,0.0,False
+824733,2026-07-24,Fenway Park,335,0,0.0,False
+824734,2026-07-25,Fenway Park,258,0,0.0,False
+824735,2026-07-22,Fenway Park,241,0,0.0,False
+824736,2026-07-20,Fenway Park,248,0,0.0,False
+824737,2026-07-17,Fenway Park,263,0,0.0,False
+824738,2026-07-18,Fenway Park,277,0,0.0,False
+824739,2026-07-19,Fenway Park,262,0,0.0,False
+824740,2026-07-01,Fenway Park,356,0,0.0,False
+824741,2026-06-29,Fenway Park,256,1,0.00390625,False
+824742,2026-06-30,Fenway Park,283,0,0.0,False
+824743,2026-06-26,Fenway Park,250,0,0.0,False
+824744,2026-06-28,Fenway Park,298,0,0.0,False
+824745,2026-06-27,Fenway Park,245,0,0.0,False
+824746,2026-06-17,Fenway Park,292,0,0.0,False
+824747,2026-06-25,Fenway Park,292,0,0.0,False
+824748,2026-06-18,Fenway Park,238,0,0.0,False
+824749,2026-06-13,Fenway Park,309,0,0.0,False
+824750,2026-06-16,Fenway Park,324,0,0.0,False
+824751,2026-06-14,Fenway Park,282,0,0.0,False
+824752,2026-06-12,Fenway Park,291,0,0.0,False
+824753,2026-06-04,Fenway Park,300,0,0.0,False
+824754,2026-06-02,Fenway Park,274,0,0.0,False
+824755,2026-06-03,Fenway Park,301,0,0.0,False
+824756,2026-05-27,Fenway Park,257,0,0.0,False
+824757,2026-05-28,Fenway Park,327,0,0.0,False
+824758,2026-05-26,Fenway Park,310,0,0.0,False
+824759,2026-05-24,Fenway Park,316,0,0.0,False
+824760,2026-05-23,Fenway Park,294,0,0.0,False
+824761,2026-05-22,Fenway Park,313,0,0.0,False
+824762,2026-05-14,Fenway Park,284,0,0.0,False
+824763,2026-05-13,Fenway Park,237,0,0.0,False
+824764,2026-05-12,Fenway Park,250,0,0.0,False
+824765,2026-05-10,Fenway Park,283,0,0.0,False
+824766,2026-07-17,Fenway Park,248,0,0.0,False
+824767,2026-05-07,Fenway Park,282,0,0.0,False
+824768,2026-05-08,Fenway Park,261,0,0.0,False
+824769,2026-05-03,Fenway Park,345,0,0.0,False
+824770,2026-04-23,Fenway Park,265,0,0.0,False
+824771,2026-05-02,Fenway Park,289,0,0.0,False
+824772,2026-05-01,Fenway Park,264,0,0.0,False
+824773,2026-04-21,Fenway Park,268,0,0.0,False
+824774,2026-04-22,Fenway Park,249,0,0.0,False
+824775,2026-04-18,Fenway Park,287,0,0.0,False
+824776,2026-04-20,Fenway Park,321,0,0.0,False
+824777,2026-04-19,Fenway Park,301,0,0.0,False
+824778,2026-04-17,Fenway Park,260,0,0.0,False
+824779,2026-04-08,Fenway Park,278,0,0.0,False
+824780,2026-04-07,Fenway Park,282,0,0.0,False
+824781,2026-04-05,Fenway Park,306,0,0.0,False
+824782,2026-04-04,Fenway Park,300,0,0.0,False
+824783,2026-04-06,Fenway Park,339,0,0.0,False
+824784,2026-09-23,Oriole Park at Camden Yards,259,1,0.003861003861003861,False
+824785,2026-09-23,Oriole Park at Camden Yards,274,0,0.0,False
+824786,2026-04-03,Fenway Park,245,0,0.0,False
+824787,2026-09-21,Oriole Park at Camden Yards,250,0,0.0,False
+824788,2026-09-19,Oriole Park at Camden Yards,241,0,0.0,False
+824789,2026-09-20,Oriole Park at Camden Yards,279,0,0.0,False
+824790,2026-09-18,Oriole Park at Camden Yards,377,0,0.0,False
+824791,2026-09-09,Oriole Park at Camden Yards,288,1,0.003472222222222222,False
+824792,2026-09-08,Oriole Park at Camden Yards,310,0,0.0,False
+824793,2026-09-07,Oriole Park at Camden Yards,314,0,0.0,False
+824794,2026-09-06,Oriole Park at Camden Yards,288,0,0.0,False
+824795,2026-09-05,Oriole Park at Camden Yards,299,0,0.0,False
+824796,2026-09-03,Oriole Park at Camden Yards,259,0,0.0,False
+824797,2026-09-04,Oriole Park at Camden Yards,258,0,0.0,False
+824798,2026-08-22,Oriole Park at Camden Yards,266,4,0.015037593984962405,False
+824799,2026-08-23,Oriole Park at Camden Yards,280,0,0.0,False
+824800,2026-08-21,Oriole Park at Camden Yards,236,0,0.0,False
+824801,2026-08-19,Oriole Park at Camden Yards,322,0,0.0,False
+824802,2026-08-20,Oriole Park at Camden Yards,292,0,0.0,False
+824803,2026-08-18,Oriole Park at Camden Yards,291,0,0.0,False
+824804,2026-08-06,Oriole Park at Camden Yards,315,0,0.0,False
+824805,2026-08-04,Oriole Park at Camden Yards,264,0,0.0,False
+824806,2026-08-05,Oriole Park at Camden Yards,285,0,0.0,False
+824807,2026-08-02,Oriole Park at Camden Yards,208,0,0.0,False
+824808,2026-08-01,Oriole Park at Camden Yards,310,0,0.0,False
+824809,2026-07-31,Oriole Park at Camden Yards,288,0,0.0,False
+824810,2026-07-26,Oriole Park at Camden Yards,366,0,0.0,False
+824811,2026-07-25,Oriole Park at Camden Yards,291,0,0.0,False
+824812,2026-07-24,Oriole Park at Camden Yards,334,0,0.0,False
+824813,2026-07-11,Oriole Park at Camden Yards,241,0,0.0,False
+824814,2026-07-12,Oriole Park at Camden Yards,330,0,0.0,False
+824815,2026-07-08,Oriole Park at Camden Yards,316,0,0.0,False
+824816,2026-07-09,Oriole Park at Camden Yards,269,0,0.0,False
+824817,2026-07-10,Oriole Park at Camden Yards,254,0,0.0,False
+824818,2026-07-01,Oriole Park at Camden Yards,276,0,0.0,False
+824819,2026-06-30,Oriole Park at Camden Yards,302,0,0.0,False
+824820,2026-07-07,Oriole Park at Camden Yards,297,0,0.0,False
+824821,2026-06-28,Oriole Park at Camden Yards,289,0,0.0,False
+824822,2026-06-29,Oriole Park at Camden Yards,308,0,0.0,False
+824823,2026-06-14,Oriole Park at Camden Yards,294,0,0.0,False
+824824,2026-06-26,Oriole Park at Camden Yards,286,0,0.0,False
+824825,2026-06-27,Oriole Park at Camden Yards,351,0,0.0,False
+824826,2026-06-12,Oriole Park at Camden Yards,302,0,0.0,False
+824827,2026-06-11,Oriole Park at Camden Yards,281,0,0.0,False
+824828,2026-06-13,Oriole Park at Camden Yards,295,0,0.0,False
+824829,2026-06-08,Oriole Park at Camden Yards,306,0,0.0,False
+824830,2026-06-09,Oriole Park at Camden Yards,338,0,0.0,False
+824831,2026-06-10,Oriole Park at Camden Yards,264,0,0.0,False
+824832,2026-05-31,Oriole Park at Camden Yards,284,0,0.0,False
+824833,2026-05-30,Oriole Park at Camden Yards,307,0,0.0,False
+824834,2026-05-28,Oriole Park at Camden Yards,278,0,0.0,False
+824835,2026-05-29,Oriole Park at Camden Yards,278,0,0.0,False
+824836,2026-05-27,Oriole Park at Camden Yards,289,0,0.0,False
+824837,2026-05-26,Oriole Park at Camden Yards,249,0,0.0,False
+824838,2026-05-25,Oriole Park at Camden Yards,405,0,0.0,False
+824839,2026-05-24,Oriole Park at Camden Yards,289,0,0.0,False
+824840,2026-05-24,Oriole Park at Camden Yards,288,0,0.0,False
+824841,2026-05-13,Oriole Park at Camden Yards,296,0,0.0,False
+824842,2026-05-22,Oriole Park at Camden Yards,297,0,0.0,False
+824843,2026-05-12,Oriole Park at Camden Yards,287,0,0.0,False
+824844,2026-05-11,Oriole Park at Camden Yards,268,0,0.0,False
+824845,2026-05-10,Oriole Park at Camden Yards,284,0,0.0,False
+824846,2026-05-08,Oriole Park at Camden Yards,284,0,0.0,False
+824847,2026-05-09,Oriole Park at Camden Yards,326,0,0.0,False
+824848,2026-04-30,Oriole Park at Camden Yards,275,1,0.0036363636363636364,False
+824849,2026-04-28,Oriole Park at Camden Yards,275,0,0.0,False
+824850,2026-04-30,Oriole Park at Camden Yards,323,0,0.0,False
+824851,2026-04-25,Oriole Park at Camden Yards,338,0,0.0,False
+824852,2026-04-26,Oriole Park at Camden Yards,279,0,0.0,False
+824853,2026-04-14,Oriole Park at Camden Yards,302,0,0.0,False
+824854,2026-04-24,Oriole Park at Camden Yards,303,0,0.0,False
+824855,2026-04-15,Oriole Park at Camden Yards,300,0,0.0,False
+824856,2026-04-13,Oriole Park at Camden Yards,283,0,0.0,False
+824857,2026-04-11,Oriole Park at Camden Yards,287,0,0.0,False
+824858,2026-04-10,Oriole Park at Camden Yards,290,0,0.0,False
+824859,2026-04-12,Oriole Park at Camden Yards,298,0,0.0,False
+824860,2026-04-01,Oriole Park at Camden Yards,296,0,0.0,False
+824861,2026-03-31,Oriole Park at Camden Yards,293,0,0.0,False
+824862,2026-03-28,Oriole Park at Camden Yards,318,0,0.0,False
+824863,2026-03-30,Oriole Park at Camden Yards,304,0,0.0,False
+824864,2026-03-29,Oriole Park at Camden Yards,321,0,0.0,False
+824865,2026-03-26,Oriole Park at Camden Yards,251,14,0.055776892430278883,False
+824866,2026-09-24,Truist Park,301,0,0.0,False
+824867,2026-09-22,Truist Park,277,0,0.0,False
+824868,2026-09-23,Truist Park,302,0,0.0,False
+824869,2026-09-13,Truist Park,313,0,0.0,False
+824870,2026-09-12,Truist Park,283,0,0.0,False
+824871,2026-09-09,Truist Park,253,0,0.0,False
+824872,2026-09-10,Truist Park,224,0,0.0,False
+824873,2026-09-11,Truist Park,312,0,0.0,False
+824874,2026-08-29,Truist Park,277,0,0.0,False
+824875,2026-09-08,Truist Park,308,0,0.0,False
+824876,2026-08-30,Truist Park,274,0,0.0,False
+824877,2026-08-28,Truist Park,286,0,0.0,False
+824878,2026-08-26,Truist Park,343,0,0.0,False
+824879,2026-08-27,Truist Park,230,0,0.0,False
+824880,2026-08-16,Truist Park,252,0,0.0,False
+824881,2026-08-25,Truist Park,293,0,0.0,False
+824882,2026-08-14,Truist Park,280,0,0.0,False
+824883,2026-08-12,Truist Park,267,0,0.0,False
+824884,2026-08-15,Truist Park,303,0,0.0,False
+824885,2026-08-06,Truist Park,289,0,0.0,False
+824886,2026-08-11,Truist Park,254,0,0.0,False
+824887,2026-08-10,Truist Park,337,0,0.0,False
+824888,2026-08-04,Truist Park,247,0,0.0,False
+824889,2026-08-05,Truist Park,254,0,0.0,False
+824890,2026-08-01,Truist Park,257,0,0.0,False
+824891,2026-08-02,Truist Park,260,0,0.0,False
+824892,2026-07-31,Truist Park,296,0,0.0,False
+824893,2026-07-23,Truist Park,273,0,0.0,False
+824894,2026-07-30,Truist Park,238,0,0.0,False
+824895,2026-07-21,Truist Park,324,0,0.0,False
+824896,2026-07-22,Truist Park,322,0,0.0,False
+824897,2026-07-19,Truist Park,293,0,0.0,False
+824898,2026-07-20,Truist Park,233,0,0.0,False
+824899,2026-07-18,Truist Park,297,0,0.0,False
+824900,2026-07-06,Truist Park,388,0,0.0,False
+824901,2026-07-17,Truist Park,321,0,0.0,False
+824902,2026-07-05,Truist Park,324,0,0.0,False
+824903,2026-07-04,Truist Park,336,0,0.0,False
+824904,2026-07-03,Truist Park,305,0,0.0,False
+824905,2026-07-01,Truist Park,256,0,0.0,False
+824906,2026-07-02,Truist Park,297,0,0.0,False
+824907,2026-06-30,Truist Park,329,0,0.0,False
+824908,2026-06-21,Truist Park,290,0,0.0,False
+824909,2026-06-20,Truist Park,265,0,0.0,False
+824910,2026-06-19,Truist Park,264,0,0.0,False
+824911,2026-08-31,Truist Park,260,0,0.0,False
+824912,2026-06-16,Truist Park,310,0,0.0,False
+824913,2026-06-17,Truist Park,307,0,0.0,False
+824914,2026-06-05,Truist Park,293,0,0.0,False
+824915,2026-06-06,Truist Park,298,0,0.0,False
+824916,2026-06-07,Truist Park,291,0,0.0,False
+824917,2026-06-03,Truist Park,274,0,0.0,False
+824918,2026-06-02,Truist Park,259,0,0.0,False
+824919,2026-06-04,Truist Park,317,0,0.0,False
+824920,2026-05-23,Truist Park,266,0,0.0,False
+824921,2026-05-24,Truist Park,283,0,0.0,False
+824922,2026-05-22,Truist Park,351,0,0.0,False
+824923,2026-05-17,Truist Park,274,0,0.0,False
+824924,2026-05-16,Truist Park,222,0,0.0,False
+824925,2026-05-15,Truist Park,295,0,0.0,False
+824926,2026-05-14,Truist Park,282,0,0.0,False
+824927,2026-05-12,Truist Park,274,0,0.0,False
+824928,2026-05-13,Truist Park,260,0,0.0,False
+824929,2026-04-30,Truist Park,324,0,0.0,False
+824930,2026-04-29,Truist Park,273,0,0.0,False
+824931,2026-04-28,Truist Park,265,0,0.0,False
+824932,2026-04-24,Truist Park,280,0,0.0,False
+824933,2026-04-25,Truist Park,326,0,0.0,False
+824934,2026-04-26,Truist Park,289,0,0.0,False
+824935,2026-04-14,Truist Park,280,0,0.0,False
+824936,2026-04-15,Truist Park,275,0,0.0,False
+824937,2026-04-13,Truist Park,328,0,0.0,False
+824938,2026-04-12,Truist Park,296,0,0.0,False
+824939,2026-04-11,Truist Park,312,0,0.0,False
+824940,2026-04-01,Truist Park,274,0,0.0,False
+824941,2026-04-10,Truist Park,304,0,0.0,False
+824942,2026-03-31,Truist Park,288,0,0.0,False
+824943,2026-03-30,Truist Park,263,0,0.0,False
+824944,2026-03-29,Truist Park,248,0,0.0,False
+824945,2026-03-28,Truist Park,270,0,0.0,False
+824946,2026-03-27,Truist Park,276,0,0.0,False
+824947,2026-09-25,Sutter Health Park,314,0,0.0,False
+824948,2026-09-27,Sutter Health Park,328,0,0.0,False
+824949,2026-09-26,Sutter Health Park,294,0,0.0,False
+824950,2026-09-24,Sutter Health Park,286,0,0.0,False
+824951,2026-09-23,Sutter Health Park,309,0,0.0,False
+824952,2026-09-13,Sutter Health Park,335,0,0.0,False
+824953,2026-09-22,Sutter Health Park,342,0,0.0,False
+824954,2026-09-11,Sutter Health Park,316,14,0.04430379746835443,False
+824955,2026-09-12,Sutter Health Park,311,2,0.006430868167202572,False
+824956,2026-09-09,Sutter Health Park,248,0,0.0,False
+824957,2026-09-08,Sutter Health Park,261,0,0.0,False
+824958,2026-09-07,Sutter Health Park,299,0,0.0,False
+824959,2026-08-30,Sutter Health Park,303,0,0.0,False
+824960,2026-08-28,Sutter Health Park,306,0,0.0,False
+824961,2026-08-29,Sutter Health Park,281,0,0.0,False
+824962,2026-08-25,Sutter Health Park,249,0,0.0,False
+824963,2026-08-26,Sutter Health Park,242,0,0.0,False
+824964,2026-08-24,Sutter Health Park,301,1,0.0033222591362126247,False
+824965,2026-08-16,Sutter Health Park,285,0,0.0,False
+824966,2026-08-15,Sutter Health Park,286,0,0.0,False
+824967,2026-08-12,Sutter Health Park,295,0,0.0,False
+824968,2026-08-14,Sutter Health Park,328,0,0.0,False
+824969,2026-08-10,Sutter Health Park,297,0,0.0,False
+824970,2026-08-11,Sutter Health Park,261,0,0.0,False
+824971,2026-08-02,Sutter Health Park,340,0,0.0,False
+824972,2026-08-01,Sutter Health Park,328,0,0.0,False
+824973,2026-07-29,Sutter Health Park,339,0,0.0,False
+824974,2026-07-30,Sutter Health Park,242,0,0.0,False
+824975,2026-07-31,Sutter Health Park,299,0,0.0,False
+824976,2026-07-28,Sutter Health Park,259,0,0.0,False
+824977,2026-07-27,Sutter Health Park,273,0,0.0,False
+824978,2026-07-19,Sutter Health Park,300,0,0.0,False
+824979,2026-07-18,Sutter Health Park,288,3,0.010416666666666666,False
+824980,2026-07-05,Sutter Health Park,356,0,0.0,False
+824981,2026-07-17,Sutter Health Park,370,0,0.0,False
+824982,2026-07-03,Sutter Health Park,335,0,0.0,False
+824983,2026-07-04,Sutter Health Park,296,0,0.0,False
+824984,2026-06-30,Sutter Health Park,294,0,0.0,False
+824985,2026-07-01,Sutter Health Park,258,0,0.0,False
+824986,2026-06-29,Sutter Health Park,327,0,0.0,False
+824987,2026-06-21,Sutter Health Park,295,0,0.0,False
+824988,2026-06-20,Sutter Health Park,322,0,0.0,False
+824989,2026-06-18,Sutter Health Park,300,0,0.0,False
+824990,2026-06-19,Sutter Health Park,376,0,0.0,False
+824991,2026-06-16,Sutter Health Park,315,0,0.0,False
+824992,2026-06-17,Sutter Health Park,309,0,0.0,False
+824993,2026-06-15,Sutter Health Park,311,0,0.0,False
+824994,2026-06-14,Las Vegas Ballpark,359,5,0.013927576601671309,False
+824995,2026-06-13,Las Vegas Ballpark,291,0,0.0,False
+824996,2026-06-10,Las Vegas Ballpark,218,0,0.0,False
+824997,2026-06-12,Las Vegas Ballpark,287,0,0.0,False
+824998,2026-06-08,Las Vegas Ballpark,441,0,0.0,False
+824999,2026-06-09,Las Vegas Ballpark,283,0,0.0,False
+825000,2026-05-30,Sutter Health Park,303,0,0.0,False
+825001,2026-05-31,Sutter Health Park,311,0,0.0,False
+825002,2026-05-29,Sutter Health Park,309,0,0.0,False
+825003,2026-05-27,Sutter Health Park,294,0,0.0,False
+825004,2026-05-26,Sutter Health Park,257,0,0.0,False
+825005,2026-05-25,Sutter Health Park,291,0,0.0,False
+825006,2026-05-17,Sutter Health Park,307,0,0.0,False
+825007,2026-05-16,Sutter Health Park,275,0,0.0,False
+825008,2026-05-14,Sutter Health Park,291,0,0.0,False
+825009,2026-05-15,Sutter Health Park,266,0,0.0,False
+825010,2026-05-13,Sutter Health Park,275,0,0.0,False
+825011,2026-05-12,Sutter Health Park,321,0,0.0,False
+825012,2026-05-01,Sutter Health Park,339,0,0.0,False
+825013,2026-05-03,Sutter Health Park,268,0,0.0,False
+825014,2026-05-02,Sutter Health Park,329,0,0.0,False
+825015,2026-04-29,Sutter Health Park,305,0,0.0,False
+825016,2026-04-30,Sutter Health Park,286,0,0.0,False
+825017,2026-04-28,Sutter Health Park,345,0,0.0,False
+825018,2026-04-19,Sutter Health Park,319,0,0.0,False
+825019,2026-04-17,Sutter Health Park,322,0,0.0,False
+825020,2026-04-18,Sutter Health Park,364,0,0.0,False
+825021,2026-04-15,Sutter Health Park,321,0,0.0,False
+825022,2026-04-14,Sutter Health Park,285,1,0.0035087719298245615,False
+825023,2026-04-16,Sutter Health Park,341,0,0.0,False
+825024,2026-04-13,Sutter Health Park,266,0,0.0,False
+825025,2026-04-05,Sutter Health Park,410,0,0.0,False
+825026,2026-04-03,Sutter Health Park,326,0,0.0,False
+825027,2026-04-04,Sutter Health Park,343,0,0.0,False
+825028,2026-09-20,Chase Field,290,0,0.0,False
+825029,2026-09-19,Chase Field,268,0,0.0,False
+825030,2026-09-15,Chase Field,368,0,0.0,False
+825031,2026-09-16,Chase Field,301,0,0.0,False
+825032,2026-09-18,Chase Field,321,1,0.003115264797507788,False
+825033,2026-09-13,Chase Field,257,0,0.0,False
+825034,2026-09-14,Chase Field,331,0,0.0,False
+825035,2026-09-12,Chase Field,286,1,0.0034965034965034965,False
+825036,2026-09-11,Chase Field,296,0,0.0,False
+825037,2026-09-02,Chase Field,226,0,0.0,False
+825038,2026-09-01,Chase Field,310,0,0.0,False
+825039,2026-08-26,Chase Field,245,0,0.0,False
+825040,2026-08-31,Chase Field,311,0,0.0,False
+825041,2026-08-24,Chase Field,285,0,0.0,False
+825042,2026-08-25,Chase Field,274,0,0.0,False
+825043,2026-08-23,Chase Field,284,0,0.0,False
+825044,2026-08-22,Chase Field,325,0,0.0,False
+825045,2026-08-21,Chase Field,311,0,0.0,False
+825046,2026-08-11,Chase Field,260,0,0.0,False
+825047,2026-08-12,Chase Field,326,0,0.0,False
+825048,2026-08-10,Chase Field,292,0,0.0,False
+825049,2026-08-08,Chase Field,355,0,0.0,False
+825050,2026-08-09,Chase Field,267,0,0.0,False
+825051,2026-08-07,Chase Field,266,0,0.0,False
+825052,2026-08-05,Chase Field,310,0,0.0,False
+825053,2026-08-06,Chase Field,305,0,0.0,False
+825054,2026-08-04,Chase Field,293,0,0.0,False
+825055,2026-07-22,Chase Field,329,0,0.0,False
+825056,2026-07-21,Chase Field,342,0,0.0,False
+825057,2026-07-19,Chase Field,360,0,0.0,False
+825058,2026-07-20,Chase Field,299,0,0.0,False
+825059,2026-07-18,Chase Field,288,0,0.0,False
+825060,2026-07-17,Chase Field,301,0,0.0,False
+825061,2026-07-05,Chase Field,306,0,0.0,False
+825062,2026-07-03,Chase Field,354,0,0.0,False
+825063,2026-07-04,Chase Field,260,0,0.0,False
+825064,2026-07-01,Chase Field,302,0,0.0,False
+825065,2026-06-29,Chase Field,271,0,0.0,False
+825066,2026-06-30,Chase Field,274,0,0.0,False
+825067,2026-06-21,Chase Field,269,0,0.0,False
+825068,2026-06-20,Chase Field,363,0,0.0,False
+825069,2026-06-19,Chase Field,270,0,0.0,False
+825070,2026-06-16,Chase Field,268,0,0.0,False
+825071,2026-06-15,Chase Field,229,0,0.0,False
+825072,2026-06-17,Chase Field,274,0,0.0,False
+825073,2026-06-05,Chase Field,300,0,0.0,False
+825074,2026-06-07,Chase Field,268,0,0.0,False
+825075,2026-06-06,Chase Field,259,0,0.0,False
+825076,2026-06-04,Chase Field,250,0,0.0,False
+825077,2026-06-03,Chase Field,322,0,0.0,False
+825078,2026-06-01,Chase Field,241,0,0.0,False
+825079,2026-06-02,Chase Field,316,0,0.0,False
+825080,2026-05-23,Chase Field,281,0,0.0,False
+825081,2026-05-24,Chase Field,235,0,0.0,False
+825082,2026-05-22,Chase Field,278,0,0.0,False
+825083,2026-05-21,Chase Field,294,0,0.0,False
+825084,2026-05-20,Chase Field,240,0,0.0,False
+825085,2026-05-10,Chase Field,248,0,0.0,False
+825086,2026-05-19,Chase Field,270,0,0.0,False
+825087,2026-05-18,Chase Field,267,0,0.0,False
+825088,2026-05-08,Chase Field,285,0,0.0,False
+825089,2026-05-09,Chase Field,264,0,0.0,False
+825090,2026-05-07,Chase Field,273,0,0.0,False
+825091,2026-05-06,Chase Field,241,0,0.0,False
+825092,2026-05-05,Chase Field,290,0,0.0,False
+825093,2026-04-25,Estadio Alfredo Harp Helu,293,0,0.0,False
+825094,2026-04-26,Estadio Alfredo Harp Helu,322,0,0.0,False
+825095,2026-08-03,Chase Field,278,0,0.0,False
+825096,2026-04-23,Chase Field,291,0,0.0,False
+825097,2026-04-22,Chase Field,362,0,0.0,False
+825098,2026-04-18,Chase Field,238,0,0.0,False
+825099,2026-04-21,Chase Field,352,0,0.0,False
+825100,2026-04-19,Chase Field,270,0,0.0,False
+825101,2026-04-17,Chase Field,257,0,0.0,False
+825102,2026-04-05,Chase Field,298,0,0.0,False
+825103,2026-04-03,Chase Field,234,0,0.0,False
+825104,2026-04-04,Chase Field,244,0,0.0,False
+825105,2026-04-02,Chase Field,328,0,0.0,False
+825106,2026-04-01,Chase Field,240,0,0.0,False
+825107,2026-03-31,Chase Field,274,0,0.0,False
+825108,2026-03-30,Chase Field,342,0,0.0,False

@@ -1,0 +1,121 @@
+{
+ "train": {
+  "seasons": "2024 to 2025",
+  "pitchers": 178
+ },
+ "test": {
+  "seasons": "2025 to 2026",
+  "pitchers": 189
+ },
+ "rules": {
+  "min_pa": 100,
+  "min_pa_next": 80,
+  "relief_share": 0.7,
+  "relief_share_next": 0.5
+ },
+ "results": [
+  {
+   "model": "League average",
+   "predictors": "none",
+   "woba_rmse": 0.0436,
+   "woba_mae": 0.0338,
+   "woba_r": 0.0,
+   "xwoba_r": 0.0,
+   "era_r": 0.0
+  },
+  {
+   "model": "Same wOBA",
+   "predictors": "woba",
+   "woba_rmse": 0.0436,
+   "woba_mae": 0.034,
+   "woba_r": 0.127,
+   "xwoba_r": 0.166,
+   "era_r": 0.095
+  },
+  {
+   "model": "ERA",
+   "predictors": "era",
+   "woba_rmse": 0.0435,
+   "woba_mae": 0.0337,
+   "woba_r": 0.083,
+   "xwoba_r": 0.112,
+   "era_r": 0.068
+  },
+  {
+   "model": "FIP",
+   "predictors": "fip",
+   "woba_rmse": 0.0446,
+   "woba_mae": 0.0349,
+   "woba_r": 0.055,
+   "xwoba_r": 0.157,
+   "era_r": 0.056
+  },
+  {
+   "model": "xwOBA",
+   "predictors": "xwoba",
+   "woba_rmse": 0.0431,
+   "woba_mae": 0.034,
+   "woba_r": 0.222,
+   "xwoba_r": 0.337,
+   "era_r": 0.17
+  },
+  {
+   "model": "K-BB%",
+   "predictors": "kbb",
+   "woba_rmse": 0.0428,
+   "woba_mae": 0.0334,
+   "woba_r": 0.253,
+   "xwoba_r": 0.366,
+   "era_r": 0.18
+  },
+  {
+   "model": "Skills",
+   "predictors": "k_pct, bb_pct, whiff_pct, gb_pct",
+   "woba_rmse": 0.0426,
+   "woba_mae": 0.0334,
+   "woba_r": 0.261,
+   "xwoba_r": 0.374,
+   "era_r": 0.183
+  }
+ ],
+ "chosen": "Skills",
+ "coefficients": {
+  "const": 0.35899,
+  "k_pct": -0.22423,
+  "bb_pct": 0.18889,
+  "whiff_pct": -0.04977,
+  "gb_pct": 0.02335
+ },
+ "runs_per_pa_per_woba": 0.6409,
+ "runs_fit": {
+  "r2": 0.76,
+  "pitcher_seasons": 577
+ },
+ "residual_sd": 0.0426,
+ "buy_low_test": [
+  {
+   "group": "Top-quarter skills, ERA 4.00 or higher",
+   "pitchers": 7,
+   "era_2025": 4.68,
+   "era_2026": 2.8,
+   "woba_2026": 0.283,
+   "ip_2026": 444.0
+  },
+  {
+   "group": "Bottom-half skills, ERA under 3.00",
+   "pitchers": 14,
+   "era_2025": 2.4,
+   "era_2026": 3.7,
+   "woba_2026": 0.308,
+   "ip_2026": 704.7
+  },
+  {
+   "group": "Every reliever in the test",
+   "pitchers": 189,
+   "era_2025": 3.56,
+   "era_2026": 3.78,
+   "woba_2026": 0.312,
+   "ip_2026": 9871.3
+  }
+ ]
+}

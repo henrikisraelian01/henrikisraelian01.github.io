@@ -1,0 +1,14 @@
+check,coverage,note
+Duplicate pitches,Full,
+Missing tracking,Part,"Rows with no pitch type were left out of the copy, so only tracked rows missing speed or spin can be counted. The Retrosheet cross-check counts the automatic balls and strikes instead"
+Spin coverage,Full,
+Schema drift,Part,Only the 40 columns in the copy can be tested
+Implausible spin,Full,
+Value ranges,Part,Extension and arm angle are not in the copy
+Field agreement,Not run,api_break_x_arm is not in the copy
+Pitch sequence,Part,Rows left out of the copy leave gaps in pitch numbers. The Retrosheet cross-check separates those from real gaps
+Pitch tags vs movement,Full,Horizontal break is rebuilt from pfx_x and the pitcher's hand
+Outing-level shifts,Full,Release height and arm angle are reported as blank
+Innings count logic,Full,
+Totals vs official lines,Full,Official lines come from Retrosheet's 2026 play-by-play
+Player IDs,Part,The copy keeps the catcher (fielder_2) but not the other seven fielders

@@ -1,0 +1,8 @@
+model,predictors,woba_rmse,woba_mae,woba_r,xwoba_r,era_r
+League average,none,0.0436,0.0338,0.0,0.0,0.0
+Same wOBA,woba,0.0436,0.034,0.127,0.166,0.095
+ERA,era,0.0435,0.0337,0.083,0.112,0.068
+FIP,fip,0.0446,0.0349,0.055,0.157,0.056
+xwOBA,xwoba,0.0431,0.034,0.222,0.337,0.17
+K-BB%,kbb,0.0428,0.0334,0.253,0.366,0.18
+Skills,"k_pct, bb_pct, whiff_pct, gb_pct",0.0426,0.0334,0.261,0.374,0.183

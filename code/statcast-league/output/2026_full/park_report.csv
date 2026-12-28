@@ -1,0 +1,35 @@
+venue,games,outage_games,tracked,no_spin,no_spin_pct,park_wide_shift_games,shift_outings
+Angel Stadium,81,1,23896,396,1.66,11,83
+Wrigley Field,81,1,24448,262,1.07,15,75
+Rate Field,81,0,24313,141,0.58,16,159
+Kauffman Stadium,81,0,23811,66,0.28,7,81
+Las Vegas Ballpark,6,0,1879,5,0.27,4,28
+Petco Park,81,0,23823,32,0.13,12,117
+Citizens Bank Park,81,0,24089,29,0.12,10,82
+Rogers Centre,81,0,23726,25,0.11,10,79
+Great American Ball Park,81,0,24557,27,0.11,7,99
+Tropicana Field,82,0,22734,23,0.1,24,121
+Sutter Health Park,75,0,22878,21,0.09,7,74
+Oriole Park at Camden Yards,81,0,23688,21,0.09,5,64
+Progressive Field,81,0,24058,14,0.06,7,87
+T-Mobile Park,81,0,23418,12,0.05,9,93
+Yankee Stadium,80,0,23629,11,0.05,7,112
+Globe Life Field,81,0,23019,10,0.04,3,69
+American Family Field,80,0,23935,7,0.03,7,75
+Oracle Park,81,0,23556,8,0.03,6,73
+Coors Field,81,0,23567,5,0.02,74,337
+Citi Field,81,0,24131,4,0.02,15,106
+PNC Park,81,0,24408,4,0.02,13,80
+Daikin Park,81,0,24171,4,0.02,11,81
+loanDepot park,81,0,23295,2,0.01,24,98
+Target Field,80,0,23596,3,0.01,11,107
+Busch Stadium,81,0,23716,3,0.01,10,86
+Nationals Park,81,0,24417,2,0.01,10,78
+Comerica Park,81,0,23355,2,0.01,8,89
+Chase Field,79,0,22752,2,0.01,4,51
+Fenway Park,80,0,23093,1,0.0,11,86
+UNIQLO Field at Dodger Stadium,81,0,23702,1,0.0,6,74
+Estadio Alfredo Harp Helu,2,0,615,0,0.0,2,12
+Truist Park,81,0,23214,0,0.0,2,56
+Field of Dreams,1,0,305,0,0.0,0,0
+Journey Bank Ballpark,1,0,318,0,0.0,0,2

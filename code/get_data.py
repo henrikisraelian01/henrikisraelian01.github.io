@@ -3,6 +3,7 @@
     python get_data.py               # Lahman dump, payroll inputs and the Chadwick register
     python get_data.py --savant      # also pull Christian Scott's pitches from Baseball Savant (needs pybaseball)
     python get_data.py --retrosheet  # also pull the 2013-2026 Retrosheet files the arbitration database is built from (needs git)
+    python get_data.py --snapshot    # also pull the public 2024-2026 Statcast copies for the full-season audit and the reliever model (needs git)
 
 Everything comes from public GitHub repositories except the Savant export. Files that are already
 present are skipped.
@@ -56,6 +57,7 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--savant', action='store_true')
     ap.add_argument('--retrosheet', action='store_true')
+    ap.add_argument('--snapshot', action='store_true')
     a = ap.parse_args()
     for p, u in FILES.items():
         fetch(p, u)
@@ -63,3 +65,5 @@ if __name__ == '__main__':
         savant()
     if a.retrosheet:
         retrosheet()
+    if a.snapshot:
+        subprocess.run(['python', str(HERE / 'statcast-league' / 'fetch_snapshot.py'), '--all-seasons'], check=True)

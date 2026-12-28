@@ -1,0 +1,124 @@
+{
+ "source": {
+  "file": "statcast_2026.csv.gz",
+  "rows": 714114,
+  "columns": 40,
+  "games": 2429,
+  "rows_without_schedule": 0,
+  "schedule_games": 2429
+ },
+ "rows": 714114,
+ "tracked": 714112,
+ "pitchers": 868,
+ "games": 2429,
+ "seconds": 13.5,
+ "checks": {
+  "Duplicate pitches": {
+   "rows": 0,
+   "status": "Passed",
+   "found": "0 rows share a game, plate appearance and pitch number, in 0 games"
+  },
+  "Missing tracking": {
+   "rows": 2,
+   "status": "Resolved",
+   "found": "2 rows have no speed, spin or movement. Most are pitch clock calls with no pitch thrown"
+  },
+  "Spin coverage": {
+   "rows": 1143,
+   "status": "Routed",
+   "found": "1143 tracked pitches have no spin. 14 outings and 2 games lost spin on every pitch"
+  },
+  "Schema drift": {
+   "rows": 0,
+   "status": "Resolved",
+   "found": "2 columns are empty in every row: release_pos_z, arm_angle"
+  },
+  "Implausible spin": {
+   "rows": 260,
+   "status": "Resolved",
+   "found": "260 pitches read under 500 rpm on pitches other than knuckleballs"
+  },
+  "Value ranges": {
+   "rows": 289,
+   "status": "Routed",
+   "found": "release_spin_rate 260; hb 5; ivb 2; plate_x 8; plate_z 14. Not in this export: release_extension"
+  },
+  "Field agreement": {
+   "rows": 0,
+   "status": "Passed",
+   "found": "api_break_x_arm is not in this export, so the check was skipped"
+  },
+  "Pitch sequence": {
+   "rows": 350,
+   "status": "Routed",
+   "found": "350 of 183786 plate appearances skip a pitch number and 0 rows show more than 3 balls or 2 strikes"
+  },
+  "Pitch tags vs movement": {
+   "rows": 4082,
+   "status": "Routed",
+   "found": "4082 pitches sit much closer to another of the same pitcher's pitch types than to their own tag, across 438 pitcher-seasons. 300 pitch types were thrown 4 or fewer times in a season"
+  },
+  "Outing-level shifts": {
+   "rows": 2914,
+   "status": "Reviewed",
+   "found": "2914 of 20058 outings moved at least 2 inches or 1.5 mph from the pitcher's season fastball average. 368 games show a park-wide shift"
+  },
+  "Innings count logic": {
+   "rows": 537,
+   "status": "Resolved",
+   "found": "Counting outs from plate appearance results alone misses 1634 outs across 537 pitcher-seasons. The game-state count includes outs made on the bases"
+  },
+  "Totals vs official lines": {
+   "rows": 344,
+   "status": "Routed",
+   "found": "524 of 868 pitcher-seasons match the official innings, starts, strikeouts and walks exactly"
+  },
+  "Player IDs": {
+   "rows": 110,
+   "status": "Resolved",
+   "found": "868 of 868 pitchers; 662 of 662 batters; 111 of 111 fielders match the Chadwick register. 110 pitchers share their name with another register entry"
+  }
+ },
+ "crosscheck": {
+  "games_statcast": 2429,
+  "games_retrosheet": 2429,
+  "games_matched": 2429,
+  "games_matched_by_score": 0,
+  "final_scores_agree": 2429,
+  "pa_statcast": 183786,
+  "pa_retrosheet": 184333,
+  "pa_aligned": 183786,
+  "pa_statcast_only": 0,
+  "pa_retrosheet_only": 547,
+  "pitcher_agrees": 183786,
+  "result_agrees": 183415,
+  "pitches_agree": 183754,
+  "statcast_rows": 714114,
+  "retro_pitches": 714148,
+  "auto_balls": 542,
+  "auto_strikes": 92,
+  "result_no_row": 301,
+  "result_scoring_differs": 70,
+  "batter_agrees": 183764,
+  "batter_changed_mid_pa": 22,
+  "retro_only_no_pitch_ibb": 418,
+  "retro_only_no_pitch_other": 39,
+  "tracking_gap_pa": 90,
+  "tracking_gap_pitches": 349,
+  "tracking_gap_games": 15,
+  "outs_before_first_pitch": 6
+ },
+ "sequence_gaps": {
+  "Automatic ball or strike": 330,
+  "Pitch missing from the copy": 20
+ },
+ "totals": {
+  "pitcher_seasons": 868,
+  "match_as_is": 524,
+  "match_after_adding_missing_rows": 847,
+  "k_match": 868,
+  "bb_match": 868,
+  "outs_match": 847,
+  "gs_match": 867
+ }
+}

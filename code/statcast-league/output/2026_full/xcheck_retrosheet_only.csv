@@ -1,0 +1,548 @@
+GAME_ID,EVENT_ID,INN_CT,BAT_HOME_ID,BAT_ID,PIT_ID,RESP_PIT_ID,EVENT_CD,pitches,auto_balls,auto_strikes,truncated,replaced_batter,why
+ANA202604030,70,10,0,rodrj007,suteb001,suteb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202604050,100,11,1,netoz001,speig001,speig001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202604210,54,8,0,guerv002,pomed001,pomed001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202605020,75,9,1,troum001,kimbc001,kimbc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202605020,79,10,0,sotoj001,zefer001,zefer001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202605200,18,2,0,kurtn001,kochj001,kochj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202605200,80,10,0,mcnej002,silsc001,silsc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202605200,84,10,1,troum001,harrh002,harrh002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202605210,75,10,0,kurtn001,zefer001,zefer001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202605220,55,6,0,carte001,suteb001,suteb001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+ANA202606080,41,5,0,alvay001,rodrg003,rodrg003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202606100,57,8,1,troum001,deloe001,deloe001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202606100,70,10,0,lopej008,zefer001,zefer001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202606120,56,6,1,troum001,englm001,englm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202606120,68,8,0,camij001,farrm001,farrm001,3,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,69,8,0,vilar001,farrm001,farrm001,2,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,70,8,0,slata001,farrm001,farrm001,21,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,71,8,0,willb004,farrm001,farrm001,3,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,72,8,1,sirij001,englm001,englm001,2,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,73,8,1,netoz001,englm001,englm001,20,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,74,8,1,troum001,englm001,englm001,3,7,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,75,8,1,adelj001,englm001,englm001,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,76,9,0,simpc001,farrm001,farrm001,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,77,9,0,fortn001,farrm001,farrm001,20,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,78,9,0,wallt003,farrm001,farrm001,2,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,80,9,0,diazy001,farrm001,farrm001,14,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,81,9,0,aranj001,farrm001,farrm001,20,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,82,9,0,camij001,zefer001,zefer001,14,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202606120,83,9,0,mullc002,zefer001,zefer001,3,5,0,0,False,vilar001,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ANA202607200,66,9,1,lowej002,obrir001,obrir001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202607270,77,9,0,alvay001,bachs001,bachs001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202607290,53,6,0,alvay001,farrm001,farrm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202608100,58,7,1,troum001,silsc001,silsc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202608160,50,7,0,caglj001,fulmm001,fulmm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202608250,92,10,0,adelj001,weimb001,weimb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202608260,71,9,0,ramij003,watsr001,watsr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202608290,72,9,1,fraza001,duraj002,duraj002,15,0,4,0,False,perao002,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202609160,44,5,0,rodrj007,kikuy001,kikuy001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202609170,70,9,1,fraza001,hoffj003,hoffj003,15,0,4,0,False,perao002,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202609170,77,10,0,jeffr002,weimb001,weimb001,15,0,4,0,False,rodre008,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202609190,89,10,1,sirij001,roget001,roget001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ANA202609190,96,11,1,troum001,roget001,roget001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202604050,59,7,0,olsom001,thomr007,thomr007,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202604250,57,7,0,tatif002,clart003,clart003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202605090,4,1,0,vienm001,kellm002,kellm002,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+ARI202605210,65,8,1,vargi001,halvs001,halvs001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202606020,57,7,0,ohtas001,loaij001,loaij001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202606050,70,8,0,crewd001,delca001,delca001,16,1,1,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ARI202607030,86,10,1,carrc005,andeg002,andeg002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202607030,91,11,0,yelic001,thomr007,thomr007,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202608070,67,8,1,martk001,scott003,scott003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202608080,75,9,1,nootl001,diaze006,diaze006,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202608210,52,5,1,vargi001,garcj009,garcj009,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+ARI202609110,47,5,1,nootl001,junij001,junij001,15,0,4,0,False,gurrl001,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202609130,77,9,1,martk001,latzj001,latzj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202609150,79,10,1,carrc005,eknej001,eknej001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ARI202609150,85,11,0,stowk001,clart003,clart003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202604050,100,10,0,walkc002,harrh002,harrh002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202604160,80,8,1,langs001,junij001,junij001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202604160,88,9,0,smitj007,sterj001,sterj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202604170,32,4,0,montc004,civaa001,civaa001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202604180,99,10,1,kurtn001,hickj002,hickj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202604290,19,2,1,hernd006,wachm001,wachm001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+ATH202604300,66,7,1,kurtn001,schrj001,schrj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202605170,64,8,0,chapm001,suarj001,suarj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202606080,93,10,0,turab002,barls001,barls001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202606080,109,11,1,sodet001,uriba001,uriba001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202606080,119,12,1,kurtn001,patrc001,patrc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202606090,73,8,1,kurtn001,crowc001,crowc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202606100,15,2,1,cortc001,sprob001,sprob001,2,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,16,2,1,geloz001,sprob001,sprob001,3,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,17,2,1,butll001,sprob001,sprob001,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,18,3,0,chouj001,perkj001,perkj001,23,1,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,19,3,0,turab002,perkj001,perkj001,3,6,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,20,3,0,vauga001,perkj001,perkj001,14,6,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,21,3,0,bauej001,perkj001,perkj001,3,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,22,3,0,sancg002,perkj001,perkj001,14,8,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,23,3,0,frels001,perkj001,perkj001,2,10,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,24,3,1,bolth001,sprob001,sprob001,20,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,26,3,1,mcnej002,sprob001,sprob001,14,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,27,3,1,willa005,sprob001,sprob001,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606100,28,3,1,kurtn001,sprob001,sprob001,3,6,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202606130,56,6,1,kurtn001,hillj002,hillj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202606160,65,7,1,sodet001,ramiy002,ramiy002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202607050,28,3,0,hernh001,jumpg001,jumpg001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202608150,63,8,0,durae002,blews001,blews001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+ATH202608280,45,6,0,beavd001,blews001,blews001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202608280,78,10,0,alonp001,bassb002,bassb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATH202609130,22,3,0,canzd001,lopej007,lopej007,3,7,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202609130,23,3,0,ralec001,lopej007,lopej007,2,8,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+ATH202609270,23,3,0,walkc002,bassb002,bassb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATL202604240,77,8,1,acunr001,mayzt001,mayzt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATL202607060,97,10,1,olsom001,weavl001,weavl001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATL202608140,66,9,0,carrc005,kinlt001,kinlt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATL202608250,78,9,0,muncm001,igler001,igler001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATL202608260,77,8,0,freef001,fuend001,fuend001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATL202608260,83,8,1,olsom001,stewb001,stewb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATL202608260,91,9,1,rilea001,scott003,scott003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+ATL202608300,9,1,1,harrm004,adamm003,adamm003,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+ATL202609080,37,4,0,camij001,suteb001,suteb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202603290,65,7,1,basas001,abelm001,abelm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202603290,80,8,1,alonp001,banda001,banda001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+BAL202604280,56,7,0,alvay001,kitta001,kitta001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202605220,42,4,1,alonp001,hurtb001,hurtb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202605250,84,10,1,wardt002,seymi001,seymi001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202605250,94,11,1,alexb001,seymi001,seymi001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202605280,62,8,0,guerv002,nunea003,nunea003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202606120,65,7,1,alonp001,peraw002,peraw002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202607240,49,6,1,encac001,yound005,yound005,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202607240,74,9,1,hendg002,herne002,herne002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202607260,81,10,1,alonp001,yound005,yound005,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202607260,87,11,0,baldd001,kitta001,kitta001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202607260,93,11,1,hollj003,kinlt001,kinlt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202607310,64,7,1,wardt002,mayzt001,mayzt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BAL202608040,37,5,0,troum001,povic001,povic001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+BAL202609231,61,7,1,alonp001,littb002,littb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202604230,53,7,0,riceb001,weisg001,weisg001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202607240,80,8,1,contw001,macka001,macka001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202608060,97,10,1,duraj001,richt001,richt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202608060,116,12,0,muram001,bellb002,bellb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202608060,126,13,1,abrew002,fedde001,fedde001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202608220,79,9,1,rafac001,hents001,hents001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202608310,87,10,1,durbc002,crisc002,crisc002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202608310,88,10,1,duraj001,crisc002,crisc002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202609080,4,1,0,grisv001,sandp002,sandp002,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+BOS202609110,58,7,0,wittb002,mille002,mille002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+BOS202609110,76,9,0,wittb002,moraj003,moraj003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202604030,76,9,1,muram001,roget002,roget002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202604040,8,1,1,haysa001,fluhm001,fluhm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202604250,85,10,0,liled001,leasj001,leasj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202604290,74,10,1,vargm001,pomed001,pomed001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202605100,62,8,1,muram001,bazae001,bazae001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202605150,33,4,1,meidc001,cabre003,cabre003,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+CHA202605170,88,9,1,montc004,paled001,paled001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202605170,93,10,0,buscm003,davit006,davit006,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202605170,95,10,0,happi001,davit006,davit006,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202606140,34,5,0,ohtas001,fedde001,fedde001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202606280,46,4,1,teelk001,avill002,avill002,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+CHA202607300,83,11,0,chisj001,domis001,domis001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202607300,86,11,1,muram001,cruzf002,cruzf002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202608240,65,7,0,seagc001,richt001,richt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202609060,50,6,1,muram001,morra003,morra003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHA202609270,20,3,0,goodh001,kay-a001,kay-a001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202603310,36,5,0,troum001,tailj001,tailj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202604110,94,10,1,crowp001,ramiy002,ramiy002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202604110,101,11,0,cruzo001,thiec001,thiec001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202604110,107,11,1,happi001,ramiy002,ramiy002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202604230,91,9,1,brega001,alvaj004,alvaj004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202604230,96,10,1,suzus001,bankt001,bankt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202605020,24,3,1,happi001,nelsr003,nelsr003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202605060,85,10,1,brega001,burkb001,burkb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202605060,87,10,1,suzus001,burkb001,burkb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202605240,32,4,0,smitc010,imans001,imans001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+CHN202607040,50,6,1,suzus001,sorig001,sorig001,3,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CHN202607040,51,6,1,happi001,sorig001,sorig001,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CHN202607040,52,7,0,pagep001,rolir001,rolir001,2,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CHN202607040,53,7,0,churn001,rolir001,rolir001,14,6,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CHN202607040,54,7,0,wethj002,rolir001,rolir001,20,2,1,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CHN202607040,55,7,0,herri001,thort002,thort002,2,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CHN202607200,77,9,1,crowp001,jansk001,jansk001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202607200,88,10,0,mcgok003,assaj001,assaj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202608060,80,10,1,confm001,lee-c005,lee-c005,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202608060,86,11,0,gimea001,thort002,thort002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202608060,90,11,1,suzus001,littb002,littb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202608170,82,9,1,ramip001,hickj002,hickj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202608180,75,9,1,crowp001,richt001,richt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202608190,66,9,0,vargm001,civaa001,civaa001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202609220,60,7,1,buscm003,petem001,petem001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202609220,88,11,0,sanoj001,zefer001,zefer001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202609220,93,11,1,crowp001,eknej001,eknej001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CHN202609230,73,9,0,lopeo001,rea-c001,rea-c001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+CIN202604110,36,3,1,friet001,suteb001,suteb001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+CIN202604300,52,6,1,bledj001,senza001,senza001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202605140,25,4,0,younj004,burnc003,burnc003,6,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+CIN202605232,86,10,1,stews004,romej002,romej002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202605290,55,6,0,acunr001,marty001,marty001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202606120,76,8,1,lowen001,ginkk001,ginkk001,15,0,4,0,False,stept001,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202606120,82,9,0,vargi001,burkb001,burkb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202606140,3,1,0,moreg001,abboa001,abboa001,3,7,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CIN202606140,4,1,0,arenn001,abboa001,abboa001,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CIN202606140,5,1,1,dunnb001,gallz001,gallz001,2,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CIN202606140,6,1,1,bledj001,gallz001,gallz001,23,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CIN202606140,7,1,1,stews004,gallz001,gallz001,3,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CIN202606240,60,7,0,contw002,molls001,molls001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202607040,81,9,0,basas001,lowdr001,lowdr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202607300,82,9,1,stews004,sotog003,sotog003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202607310,81,8,1,stept001,montm003,montm003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202608190,71,8,1,stews004,bruij001,bruij001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202608200,70,9,0,herri001,burkb001,burkb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202609010,66,8,0,bogax001,burkb001,burkb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CIN202609010,71,8,1,mclam001,morea001,morea001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202604060,70,9,0,wittb002,allak001,allak001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202604170,63,7,1,ramij003,wolfg001,wolfg001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202604210,74,8,1,ramij003,kingb001,kingb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202604280,62,8,1,kwans001,seymi001,seymi001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202604290,31,4,0,mullc002,willg004,willg004,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+CLE202604290,49,6,1,bazzt001,leguc001,leguc001,2,1,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,50,6,1,naylb001,leguc001,leguc001,2,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,51,6,1,roccb001,leguc001,leguc001,20,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,52,6,1,kwans001,leguc001,leguc001,14,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,53,6,1,delac001,leguc001,leguc001,2,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,54,7,0,aranj001,willg004,willg004,3,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,55,7,0,diazy001,willg004,willg004,20,1,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,56,7,0,fralj001,willg004,willg004,19,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,57,7,0,mullc002,willg004,willg004,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,58,7,0,palar002,willg004,willg004,3,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,59,7,1,ramij003,gomey002,gomey002,21,4,1,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,60,7,1,manzk001,gomey002,gomey002,3,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,62,7,1,schnd002,gomey002,gomey002,2,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,63,7,1,marta008,gomey002,gomey002,2,6,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,64,8,0,feduh001,willg004,willg004,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,65,8,0,wallt003,willg004,willg004,3,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,66,8,0,simpc001,willg004,willg004,20,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,67,8,0,camij001,willg004,willg004,20,1,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,69,8,0,aranj001,sabre001,sabre001,3,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,70,8,1,bazzt001,gomey002,gomey002,2,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,71,8,1,naylb001,gomey002,gomey002,2,1,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,72,8,1,roccb001,gomey002,gomey002,20,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,73,8,1,kwans001,gomey002,gomey002,2,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,74,9,0,diazy001,smitc009,smitc009,20,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,75,9,0,fralj001,smitc009,smitc009,3,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,76,9,0,mullc002,smitc009,smitc009,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202604290,77,9,0,palar002,smitc009,smitc009,3,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+CLE202605090,70,9,1,fry-d001,orzee001,orzee001,15,0,4,0,False,hedga001,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202605090,78,10,1,ramij003,orzee001,orzee001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202605100,84,9,0,buxtb001,herrt002,herrt002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202605160,61,6,1,ramij003,molls001,molls001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202605300,23,3,0,contw001,messp001,messp001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202606080,83,10,0,riceb001,armss001,armss001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202606290,51,6,1,ariag002,ahlsr001,ahlsr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202607050,58,6,0,vargm001,sabre001,sabre001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202607230,82,11,0,buxtb001,holdc001,holdc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202607230,84,11,1,ramij003,roget001,roget001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202607230,90,12,0,lewir003,sabre001,sabre001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202607310,39,5,1,ramij003,bratm001,bratm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+CLE202608140,80,9,0,bogax001,festm001,festm001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+CLE202608180,4,1,0,eldrb002,griff001,griff001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+COL202604060,75,8,0,alvay001,mejij003,mejij003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+COL202604200,51,6,0,ohtas001,gordt002,gordt002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+COL202605010,76,9,0,olsom001,mejij003,mejij003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+COL202605310,55,5,0,arral001,agnoz001,agnoz001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+COL202606090,76,8,1,goodh001,milnh001,milnh001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+COL202607170,32,5,0,stews004,hughg001,hughg001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+COL202608040,76,9,0,hickl001,romaj004,romaj004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+COL202608040,85,10,1,carrc006,kellk004,kellk004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+COL202609020,71,9,1,amada001,walkj004,walkj004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+COL202609020,77,10,1,mccaj003,hoppa001,hoppa001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+DET202605280,36,5,0,troum001,flahj002,flahj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+DET202606070,43,6,0,wisdp001,sommd001,sommd001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+DET202607290,62,7,1,greer003,nunea003,nunea003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+DET202607290,83,10,1,greer003,wellt003,wellt003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+DET202608150,54,7,0,vargm001,sommd001,sommd001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+DET202608290,73,9,1,torrg001,dreyj001,dreyj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202603260,24,3,1,alvay001,sorij002,sorij002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202603290,75,8,1,alvay001,pomed001,pomed001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202603290,79,8,1,corrc001,pomed001,pomed001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202604160,65,7,1,alvay001,hillj002,hillj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202604240,29,3,1,altuj001,warrw001,warrw001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+HOU202604240,53,6,0,judga001,gordc001,gordc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202605130,43,5,1,alvay001,millb004,millb004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202606210,41,5,1,alvay001,ceccs001,ceccs001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202607180,58,7,1,alvay001,garcr006,garcr006,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202607310,12,2,0,lopen001,browh001,browh001,6,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+HOU202607310,67,7,1,alvay001,curvl001,curvl001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202608010,38,4,1,alvay001,degrj001,degrj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202608010,75,8,1,alvay001,silsc001,silsc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202608020,26,3,1,smitc010,rockk001,rockk001,9,2,0,0,True,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+HOU202608030,54,6,1,alvay001,fishb002,fishb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202608220,57,7,1,alvay001,medil002,medil002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202608220,73,9,0,geloz001,abreb002,abreb002,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+HOU202608230,18,2,1,alvay001,perkj001,perkj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202608230,61,6,1,alvay001,perkj001,perkj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202608230,78,8,1,alvay001,medil002,medil002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202608310,62,6,1,alvay001,richt001,richt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202609030,41,4,1,alvay001,castl003,castl003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202609050,24,3,1,alvay001,pfaab001,pfaab001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+HOU202609160,50,7,0,wittb002,kingb001,kingb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+KCA202604041,13,2,0,turab002,avill002,avill002,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+KCA202604050,73,8,0,turab002,cruzs001,cruzs001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+KCA202604120,61,7,0,muram001,schrj001,schrj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+KCA202607170,74,9,1,wittb002,millm004,millm004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+KCA202607210,59,7,1,pasqv001,smitd010,smitd010,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+KCA202608190,72,8,1,wittb002,rom-d001,rom-d001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+KCA202609070,74,10,0,martk001,kimbc001,kimbc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+KCA202609080,85,10,1,wittb002,walsb001,walsb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202604100,69,8,1,ohtas001,curvl001,curvl001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202604140,59,8,1,ohtas001,raleb001,raleb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202604290,48,6,0,hickl001,glast001,glast001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202604290,80,9,1,ohtas001,faucc001,faucc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202605120,53,7,0,arral001,treib001,treib001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202606170,79,9,0,diazy001,vesia001,vesia001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607050,34,5,0,machm001,dreyj001,dreyj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607060,73,9,0,goodh001,scott003,scott003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607060,79,9,1,ohtas001,senza001,senza001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607060,92,11,1,muncm001,hergj001,hergj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607080,59,8,0,carrc006,vesia001,vesia001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607110,10,2,0,arenn001,yamay001,yamay001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+LAN202607110,43,6,0,arenn001,yamay001,yamay001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607290,35,4,1,ohtas001,hance001,hance001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607310,57,6,1,muncm001,bellb002,bellb002,15,0,4,0,False,herne001,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202607310,83,9,0,duraj001,phile001,phile001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202608010,18,2,1,ohtas001,tollp001,tollp001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202608020,20,2,1,ohtas001,bennj003,bennj003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202608110,79,10,0,caglj001,halvs001,halvs001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202608110,81,10,1,freef001,ercel001,ercel001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202608110,83,10,1,tuckk001,ercel001,ercel001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202608150,59,8,0,bauej001,hernj004,hernj004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202608210,81,10,0,cruzo001,phile001,phile001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202608210,84,10,1,bettm001,sotog003,sotog003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202609030,41,5,0,bernl001,skubt001,skubt001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+LAN202609060,54,6,0,woodj004,millb005,millb005,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202609070,66,8,1,hernt002,willb003,willb003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+LAN202609090,4,1,0,bledj001,yamay001,yamay001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+MIA202604070,87,10,0,stews004,kingj002,kingj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIA202605090,54,6,1,jimel003,littz001,littz001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+MIA202605240,79,9,1,edwax001,willd004,willd004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIA202606070,64,8,1,edwax001,sulsc001,sulsc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIA202606090,85,8,1,edwax001,garcb002,garcb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIA202606190,64,7,1,stowk001,walkr001,walkr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIA202606220,71,8,1,edwax001,latzj001,latzj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIA202608210,80,9,1,marsj002,beetc001,beetc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIA202609070,89,9,1,ramia004,warra003,warra003,8,0,0,0,True,navab001,Plate appearance ended before a pitch. No Statcast row
+MIA202609110,51,6,1,stowk001,phile001,phile001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIA202609120,66,7,1,sanoj001,wrobj001,wrobj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202603260,38,4,1,contw002,newcs001,newcs001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202603310,61,7,1,yelic001,gomey002,gomey002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202604110,48,6,1,yelic001,lordb001,lordb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202604120,36,5,0,woodj004,woodb005,woodb005,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202604140,86,10,0,sancj003,andeg002,andeg002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202604150,64,8,1,bauej001,roget002,roget002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202604280,77,8,1,hamid002,mccaj001,mccaj001,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+MIL202605090,75,10,0,judga001,ashba003,ashba003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202605230,59,7,1,turab002,hurtk001,hurtk001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202606130,87,9,0,schwk001,megit001,megit001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202607180,42,4,1,chouj001,gibsc001,gibsc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202608090,78,9,1,chouj001,fundk001,fundk001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202608090,83,10,1,mitcg001,gomey002,gomey002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202609080,64,8,1,sancg002,rolir001,rolir001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIL202609080,83,10,1,contw002,thiec001,thiec001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIN202604190,85,10,0,bensw001,actog001,actog001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIN202605180,40,5,1,marta007,murrj001,murrj001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+MIN202606220,68,9,0,ohtas001,morra003,morra003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIN202606260,86,10,1,carav001,hergj001,hergj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIN202606270,47,6,0,karrk001,roget001,roget001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIN202607120,15,2,1,rodea001,sorij002,sorij002,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+MIN202608160,63,8,0,marsb002,morra003,morra003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+MIN202608190,67,7,1,jeffr002,lee-d005,lee-d005,15,0,4,0,False,larnt001,"Automatic intentional walk. No pitch, so no Statcast row"
+MIN202609020,94,11,0,torrg001,roget001,roget001,15,0,4,0,False,mckiz001,"Automatic intentional walk. No pitch, so no Statcast row"
+MIN202609160,96,12,1,lee-b002,schrj001,schrj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202604050,87,9,1,wella002,benda001,benda001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202604160,57,6,1,escaj001,bachs001,bachs001,8,2,0,0,True,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202605040,23,3,1,judga001,baz-s001,baz-s001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202605050,63,7,1,judga001,beekj001,beekj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202605220,62,8,0,diazy001,hillt002,hillt002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202606160,2,1,0,vargm001,coleg001,coleg001,2,1,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,3,1,0,benia002,coleg001,coleg001,23,4,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,4,1,0,montc004,coleg001,coleg001,2,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,5,1,1,riceb001,martd006,martd006,3,6,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,6,1,1,bellc002,martd006,martd006,2,1,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,7,1,1,goldp001,martd006,martd006,3,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,8,2,0,montb002,coleg001,coleg001,3,8,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,9,2,0,meidc001,coleg001,coleg001,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,10,2,0,gonzj004,coleg001,coleg001,2,7,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,11,2,1,chisj001,martd006,martd006,3,6,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,12,2,1,jones002,martd006,martd006,23,5,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,13,2,1,cabaj001,martd006,martd006,2,7,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,14,2,1,mcmar001,martd006,martd006,2,3,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202606160,15,3,0,petet002,coleg001,coleg001,2,2,0,0,False,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+NYA202607010,79,10,1,riceb001,montk001,montk001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202607010,84,11,0,greer003,dovac001,dovac001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202607170,61,8,1,goldp001,vesia001,vesia001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202608070,81,10,1,jones002,kinlt001,kinlt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYA202608120,67,7,1,ramoh002,speig001,speig001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYN202605130,47,6,0,shorz001,brazh001,brazh001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+NYN202606120,41,4,1,sotoj001,ritcj001,ritcj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYN202606260,34,4,1,maurr002,wheez001,wheez001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+NYN202607080,72,8,1,sotoj001,cuasj001,cuasj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYN202607250,72,8,1,alvaf001,scott003,scott003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYN202608250,82,10,1,bengc001,megit001,megit001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYN202609150,71,9,1,sotoj001,garcr006,garcr006,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+NYN202609150,81,10,1,ewina001,hoppa001,hoppa001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202604302,84,9,1,harpb003,winnk001,winnk001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202605060,62,8,0,rookb001,alvaj004,alvaj004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202605080,90,10,1,marsb002,vodnv001,vodnv001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202606020,39,5,1,schwk001,vasqr001,vasqr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202606030,37,5,1,schwk001,buehw001,buehw001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202607160,35,5,0,sotoj001,nolaa001,nolaa001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202607200,44,5,1,harpb003,sheee001,sheee001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202607200,51,6,0,ohtas001,kerko001,kerko001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202607220,34,5,0,ohtas001,nolaa001,nolaa001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202608090,72,8,1,schwk001,roget002,roget002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202608090,86,10,1,marsb002,fishb002,fishb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202608090,93,11,1,schwk001,fishb002,fishb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202608090,103,12,1,bohma001,estrl002,estrl002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202608170,58,6,1,turnt001,kingj002,kingj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202608210,54,6,1,schwk001,gracg001,gracg001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PHI202609260,36,5,0,camij001,alvaj004,alvaj004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202604040,80,9,1,ohear001,helsr001,helsr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202604160,63,7,0,abrac001,ramiy002,ramiy002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202604180,97,12,0,diazy001,ramiy002,ramiy002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202604180,101,12,1,reynb001,jax-g001,jax-g001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202604190,46,5,1,cruzo001,englm001,englm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202604290,80,9,0,burla001,ramiy002,ramiy002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202605160,15,2,0,harpb003,chanb001,chanb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202607090,82,9,0,smitd008,santd003,santd003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202607270,79,10,0,martk001,montm003,montm003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202607280,99,11,0,keplm001,dotew001,dotew001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202607280,101,11,1,reynb001,carrg002,carrg002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202609020,75,9,1,loweb001,folej001,folej001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202609020,78,10,0,dever001,dovac001,dovac001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+PIT202609050,71,8,1,gonzn001,murpl001,murpl001,6,3,0,0,True,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+SDN202603300,51,7,0,dever001,morgd001,morgd001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202604090,100,12,1,merrj002,bellv001,bellv001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202604090,101,12,1,machm001,bellv001,bellv001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202604110,59,6,1,castn001,bernb001,bernb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202605070,10,1,1,laurr001,libem001,libem001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+SDN202605100,76,10,1,merrj002,gracg001,gracg001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202606090,58,6,1,andum001,burkb001,burkb001,15,0,4,0,False,johnb005,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202606090,78,8,1,frant002,fergc001,fergc001,15,0,4,0,False,wagnw001,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202606230,57,6,0,albio001,matsy001,matsy001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202606260,48,6,0,bettm001,matsy001,matsy001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202607120,65,8,0,kirka001,morea001,morea001,15,0,4,0,False,keyss001,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202608010,81,9,1,tatif002,smitd010,smitd010,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202608120,82,10,1,tatif002,megit001,megit001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202608120,92,11,0,chouj001,morea001,morea001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202608240,81,10,0,florr004,morea001,morea001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SDN202609190,32,3,0,lopeo001,mizec001,mizec001,4,4,0,0,True,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+SDN202609260,27,3,1,merrj002,loaij001,loaij001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202604210,77,9,0,sodet001,wilcc001,wilcc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202605200,78,8,1,perej004,eiseb001,eiseb001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+SEA202605290,88,10,1,naylj001,morij002,morij002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202605310,79,10,1,ralel001,loaij001,loaij001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202606200,50,6,0,narvc002,ferrj002,ferrj002,6,4,0,0,True,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+SEA202607180,75,10,0,schmc003,ferrj002,ferrj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202607200,57,7,1,canzd001,fergc001,fergc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202608010,70,8,1,refsr001,roget001,roget001,15,0,4,0,False,emerc001,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202608010,77,9,1,rodrj007,morra003,morra003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202608050,44,6,1,canzd001,hanib001,hanib001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202608090,53,6,0,camij001,ferrj002,ferrj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202608210,68,8,0,crowp001,bazae001,bazae001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202608210,87,10,1,naylj001,zefer001,zefer001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202609040,76,8,1,crawj002,alvae002,alvae002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202609100,64,8,1,arozr001,ahlsr001,ahlsr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202609220,18,2,0,alvay001,gilbl002,gilbl002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202609260,50,5,1,montl003,johnr010,johnr010,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SEA202609260,65,6,1,ralec001,weimb001,weimb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202605100,96,11,1,arral001,ramiy002,ramiy002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202605100,102,12,0,ozunm001,borur001,borur001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202605100,107,12,1,gilbd001,lawrj002,lawrj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202606230,51,6,1,gilbd001,barnm002,barnm002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202607100,26,3,1,dever001,gordt002,gordt002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202607240,75,9,0,troum001,mille002,mille002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202608100,77,10,0,tramt001,folej001,folej001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202608140,34,4,1,kennb002,freek001,freek001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+SFN202608260,78,8,1,dever001,santt001,santt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202609120,79,9,0,tatif002,seymc001,seymc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SFN202609270,78,10,0,muncm001,david005,david005,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202603260,87,8,1,burla001,gomey002,gomey002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202603290,23,3,0,palar002,may-d003,may-d003,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+SLN202603300,67,8,0,sotoj001,sorig001,sorig001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202603310,57,7,1,herri001,lover001,lover001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202604010,84,11,1,herri001,myert001,myert001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202604100,71,8,1,herri001,moraj003,moraj003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202604150,54,6,1,herri001,herrt002,herrt002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202605030,73,9,0,hernt002,shusj001,shusj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202605040,36,4,1,wethj002,patrc001,patrc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202605150,93,11,1,wethj002,cruzs001,cruzs001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202607071,53,7,0,contw002,romej002,romej002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202607260,78,10,0,suare001,bruij001,bruij001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+SLN202608260,73,8,0,alonp001,sorig001,sorig001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202604110,73,9,0,riceb001,biggh001,biggh001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202604110,86,10,1,diazy001,bednd001,bednd001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202605030,76,10,1,camij001,kilic001,kilic001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202605050,64,8,0,varsd001,leguc001,leguc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202605060,61,8,1,aranj001,varll001,varll001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202606100,40,5,1,camij001,bennj003,bennj003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202606200,82,9,1,camij001,beetc001,beetc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202606270,65,8,1,wallt003,clart003,clart003,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+TBA202607090,45,5,0,chisj001,leguc001,leguc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202607110,59,7,1,camij001,gilbl002,gilbl002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202608140,83,9,1,hickl001,sandc002,sandc002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202608150,82,10,0,hendg002,bakeb001,bakeb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202608170,69,7,1,vilar001,walkj004,walkj004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202608200,52,7,0,kirka001,leguc001,leguc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202608290,58,7,0,merrj002,kellk004,kellk004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202608290,66,7,1,camij001,morea001,morea001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202608300,71,9,0,songs001,rodrm001,rodrm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TBA202608300,85,10,1,diazy001,matsy001,matsy001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202604060,60,8,1,seagc001,crisc002,crisc002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202605270,73,9,0,alvay001,collg001,collg001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202606160,32,4,0,clemk001,quanc001,quanc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202606190,56,6,0,wagnw001,degrj001,degrj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202607120,56,7,0,alvay001,grayp001,grayp001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202607200,72,9,0,muram001,cornj003,cornj003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202608040,68,8,1,diaze005,sanmr001,sanmr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202608040,80,9,1,seagc001,smitd010,smitd010,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202608080,57,8,0,hollj003,silsc001,silsc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202608210,70,9,1,pedej001,watsr001,watsr001,15,0,4,0,False,diaze005,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202608210,79,10,1,nimmb001,joycb001,joycb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202608220,58,8,0,sirij001,ahlsr001,ahlsr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609050,72,10,0,diazy001,latzj001,latzj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609060,17,2,0,camij001,gorem001,gorem001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609060,81,8,1,langw001,sulsc001,sulsc001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609190,48,6,1,lopen001,sewap001,sewap001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609190,68,8,1,jansd001,cellb001,cellb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609230,32,5,0,sotoj001,alext001,alext001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609230,52,7,0,sotoj001,latzj001,latzj001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609230,67,9,0,sotoj001,montj004,montj004,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TEX202609240,20,3,0,sotoj001,rockk001,rockk001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202603280,92,10,1,guerv002,barls001,barls001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202603280,99,11,1,varsd001,medil002,medil002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202603310,71,8,1,guerv002,agnoz001,agnoz001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202604010,77,10,0,goodh001,littb002,littb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202604070,69,9,0,ohtas001,hoffj003,hoffj003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202604080,57,7,0,muncm001,roget002,roget002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202605230,58,7,1,pinay001,siske001,siske001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+TOR202605270,44,5,1,guerv002,petem001,petem001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202605270,50,6,0,morec001,hoffj003,hoffj003,4,3,0,0,True,,Tracking gap. Retrosheet has pitches that the Statcast file does not
+TOR202606230,35,4,0,alvay001,nanct001,nanct001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202606230,96,11,0,alvay001,fishb002,fishb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202606240,51,7,0,alvay001,hoffj003,hoffj003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202606290,58,8,0,sotoj001,roget002,roget002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202607170,43,5,0,gricr001,macka001,macka001,15,0,4,0,False,benia002,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202607180,48,6,1,kirka001,newcs001,newcs001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202607200,75,9,0,camij001,littb002,littb002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202608020,55,8,0,burla001,miles001,miles001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202608120,66,8,1,gimea001,guert001,guert001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202608130,55,8,0,yoshm002,lee-c005,lee-c005,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202608150,56,7,1,kirka001,blacp001,blacp001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202608150,69,8,1,kirka001,deloy001,deloy001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202608160,48,7,0,goldp001,littb002,littb002,15,0,4,0,False,mcmar001,"Automatic intentional walk. No pitch, so no Statcast row"
+TOR202608250,50,6,0,wittb002,fluhm001,fluhm001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202604180,84,10,0,ramoh002,lover001,lover001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202604180,86,10,1,abrac001,walkr001,walkr001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202604180,95,11,1,woodj004,kilic001,kilic001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202604210,52,5,1,woodj004,doddd001,doddd001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202604220,72,8,1,woodj004,kinlt001,kinlt001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202605070,59,7,0,keasl001,poulp001,poulp001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202605180,85,10,0,sotoj001,varlg001,varlg001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202605180,88,10,1,woodj004,brazh001,brazh001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202607260,56,6,1,woodj004,thomr007,thomr007,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202608070,42,5,1,housb001,mey-l001,mey-l001,8,0,0,0,True,,Plate appearance ended before a pitch. No Statcast row
+WAS202608090,66,8,1,ruizk001,antot001,antot001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202608270,66,6,1,liled001,mejij003,mejij003,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202608290,70,9,0,stowk001,lordb001,lordb001,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202609020,41,6,0,harrm004,cornr002,cornr002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"
+WAS202609120,89,10,1,liled001,fermj002,fermj002,15,0,4,0,False,,"Automatic intentional walk. No pitch, so no Statcast row"

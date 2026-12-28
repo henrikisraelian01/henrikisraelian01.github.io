@@ -1,0 +1,261 @@
+game_date,game_pk,venue,pitcher,player_name,pitch_type,release_speed,release_spin_rate
+2026-03-30,823972,UNIQLO Field at Dodger Stadium,671922,"Smith, Cade",FS,87.1,499.0
+2026-03-30,823159,T-Mobile Park,518585,"Cruz, Fernando",FS,79.0,420.0
+2026-04-01,823970,UNIQLO Field at Dodger Stadium,671922,"Smith, Cade",FS,86.6,498.0
+2026-03-31,824699,Wrigley Field,676962,"Brown, Ben",SI,96.9,33.0
+2026-04-05,822756,Nationals Park,808963,"Sasaki, Roki",FO,85.4,491.0
+2026-04-05,822756,Nationals Park,808963,"Sasaki, Roki",FO,83.6,490.0
+2026-04-05,822756,Nationals Park,808963,"Sasaki, Roki",FO,84.3,472.0
+2026-04-05,822756,Nationals Park,808963,"Sasaki, Roki",FO,85.7,442.0
+2026-04-04,825027,Sutter Health Park,837227,"Imai, Tatsuya",SL,84.6,405.0
+2026-04-04,825027,Sutter Health Park,665622,"Medina, Luis",SI,100.0,41.0
+2026-04-04,825027,Sutter Health Park,663687,"Harris, Hogan",CH,84.9,192.0
+2026-04-08,824779,Fenway Park,543243,"Gray, Sonny",CU,78.2,67.0
+2026-04-08,824779,Fenway Park,681982,"Anderson, Grant",FF,91.3,19.0
+2026-04-07,823567,Yankee Stadium,518585,"Cruz, Fernando",FS,78.3,408.0
+2026-04-06,822918,Globe Life Field,669302,"Gilbert, Logan",FS,81.0,293.0
+2026-04-06,822918,Globe Life Field,669302,"Gilbert, Logan",FS,82.4,433.0
+2026-04-09,823565,Yankee Stadium,605488,"Springs, Jeffrey",SL,83.0,243.0
+2026-04-14,823072,Busch Stadium,671922,"Smith, Cade",FS,88.3,470.0
+2026-04-13,823400,PNC Park,686894,"Wiemer, Joey",CH,64.2,445.0
+2026-04-13,823073,Busch Stadium,671922,"Smith, Cade",FS,88.2,477.0
+2026-04-13,823400,PNC Park,686894,"Wiemer, Joey",CH,67.1,423.0
+2026-04-12,823966,UNIQLO Field at Dodger Stadium,808963,"Sasaki, Roki",FO,83.1,474.0
+2026-04-12,823966,UNIQLO Field at Dodger Stadium,808963,"Sasaki, Roki",FO,82.4,488.0
+2026-04-12,823966,UNIQLO Field at Dodger Stadium,808963,"Sasaki, Roki",FO,85.7,489.0
+2026-04-12,823966,UNIQLO Field at Dodger Stadium,808963,"Sasaki, Roki",FO,85.7,478.0
+2026-04-12,823642,Citi Field,642547,"Peralta, Freddy",FF,91.8,289.0
+2026-04-12,823642,Citi Field,642547,"Peralta, Freddy",CU,78.7,33.0
+2026-04-12,823154,T-Mobile Park,669302,"Gilbert, Logan",FS,81.5,484.0
+2026-04-12,823966,UNIQLO Field at Dodger Stadium,808963,"Sasaki, Roki",FO,85.2,465.0
+2026-04-12,823966,UNIQLO Field at Dodger Stadium,808963,"Sasaki, Roki",FO,85.5,498.0
+2026-04-12,823642,Citi Field,650644,"Civale, Aaron",FC,86.9,254.0
+2026-04-12,823642,Citi Field,650644,"Civale, Aaron",SI,90.7,45.0
+2026-04-17,825019,Sutter Health Park,663436,"Martin, Davis",SL,87.9,189.0
+2026-04-17,825019,Sutter Health Park,686993,"Sterner, Justin",FF,92.3,95.0
+2026-04-19,824371,Coors Field,808963,"Sasaki, Roki",FO,82.8,499.0
+2026-04-19,824371,Coors Field,808963,"Sasaki, Roki",FO,85.0,482.0
+2026-04-19,824371,Coors Field,808963,"Sasaki, Roki",FO,83.3,426.0
+2026-04-19,824371,Coors Field,808963,"Sasaki, Roki",FO,84.6,499.0
+2026-04-19,824371,Coors Field,808963,"Sasaki, Roki",FO,83.9,484.0
+2026-04-19,824777,Fenway Park,681252,"Anderson, Jack",FS,79.3,467.0
+2026-04-19,824371,Coors Field,808963,"Sasaki, Roki",FO,83.8,457.0
+2026-04-19,824371,Coors Field,808963,"Sasaki, Roki",FO,83.0,432.0
+2026-04-19,824371,Coors Field,808963,"Sasaki, Roki",FO,84.3,496.0
+2026-04-18,824451,Progressive Field,671922,"Smith, Cade",FS,85.7,492.0
+2026-04-22,824044,Angel Stadium,667755,"Soriano, José",KC,84.8,83.0
+2026-04-22,824688,Wrigley Field,592836,"Walker, Taijuan",SI,92.2,164.0
+2026-04-22,824044,Angel Stadium,641778,"Lauer, Eric",CU,75.9,276.0
+2026-04-22,824044,Angel Stadium,667755,"Soriano, José",KC,84.4,158.0
+2026-04-22,824044,Angel Stadium,641778,"Lauer, Eric",CU,74.9,70.0
+2026-04-22,824688,Wrigley Field,676962,"Brown, Ben",FF,96.3,67.0
+2026-04-21,824773,Fenway Park,681252,"Anderson, Jack",FS,80.4,482.0
+2026-04-21,824773,Fenway Park,681252,"Anderson, Jack",FS,79.2,469.0
+2026-04-21,825099,Chase Field,543510,"McCann, James",CU,55.2,173.0
+2026-04-21,824773,Fenway Park,681252,"Anderson, Jack",FS,80.0,435.0
+2026-04-26,824528,Great American Ball Park,683742,"Franco, Jose",SL,85.3,441.0
+2026-04-24,822827,Rogers Centre,671922,"Smith, Cade",FS,83.8,493.0
+2026-04-24,822827,Rogers Centre,671922,"Smith, Cade",FS,85.1,485.0
+2026-04-28,823310,Petco Park,621111,"Buehler, Walker",FF,94.5,121.0
+2026-04-28,823310,Petco Park,621111,"Buehler, Walker",SL,88.4,192.0
+2026-05-01,825012,Sutter Health Park,671922,"Smith, Cade",FS,86.7,456.0
+2026-05-01,825012,Sutter Health Park,671922,"Smith, Cade",FS,85.2,471.0
+2026-05-08,823303,Petco Park,673513,"Matsui, Yuki",FS,84.0,250.0
+2026-05-08,823303,Petco Park,673513,"Matsui, Yuki",FF,91.2,396.0
+2026-05-07,824117,Kauffman Stadium,671922,"Smith, Cade",FS,88.0,499.0
+2026-05-11,823953,UNIQLO Field at Dodger Stadium,808963,"Sasaki, Roki",FO,86.4,493.0
+2026-05-11,823953,UNIQLO Field at Dodger Stadium,808963,"Sasaki, Roki",FO,84.9,445.0
+2026-05-10,824605,Rate Field,669302,"Gilbert, Logan",FS,79.5,243.0
+2026-05-10,824605,Rate Field,669302,"Gilbert, Logan",CH,84.8,86.0
+2026-05-10,824605,Rate Field,669302,"Gilbert, Logan",FS,81.0,71.0
+2026-05-10,824605,Rate Field,669302,"Gilbert, Logan",SL,87.3,453.0
+2026-05-10,824605,Rate Field,669302,"Gilbert, Logan",FF,95.3,372.0
+2026-05-10,824605,Rate Field,669302,"Gilbert, Logan",FC,90.7,404.0
+2026-05-10,824605,Rate Field,622554,"Domínguez, Seranthony",SI,95.8,103.0
+2026-05-10,824605,Rate Field,656794,"Newcomb, Sean",CU,80.0,228.0
+2026-05-10,824605,Rate Field,660825,"Bazardo, Eduard",SI,95.3,59.0
+2026-05-14,824517,Great American Ball Park,686894,"Wiemer, Joey",CH,68.2,138.0
+2026-05-15,823629,Citi Field,605280,"Holmes, Clay",CH,87.4,488.0
+2026-05-15,824037,Angel Stadium,686799,"Kochanowicz, Jack",CH,89.8,94.0
+2026-05-15,824037,Angel Stadium,683618,"Henriquez, Edgardo",FF,100.9,88.0
+2026-05-15,824037,Angel Stadium,595014,"Treinen, Blake",FF,94.2,75.0
+2026-05-15,825009,Sutter Health Park,665622,"Medina, Luis",FF,97.7,193.0
+2026-05-18,822980,Tropicana Field,669432,"Rogers, Trevor",SI,93.3,377.0
+2026-05-18,823549,Yankee Stadium,518585,"Cruz, Fernando",FS,80.1,483.0
+2026-05-22,824110,Kauffman Stadium,669302,"Gilbert, Logan",FS,81.7,106.0
+2026-05-29,824433,Progressive Field,671922,"Smith, Cade",FS,85.7,493.0
+2026-05-27,825003,Sutter Health Park,669302,"Gilbert, Logan",FS,81.6,457.0
+2026-05-27,825003,Sutter Health Park,669302,"Gilbert, Logan",FS,81.0,466.0
+2026-05-31,823133,T-Mobile Park,622491,"Castillo, Luis",SI,96.8,39.0
+2026-05-30,823622,Citi Field,681035,"Scott, Christian",ST,81.4,66.0
+2026-05-30,823622,Citi Field,681035,"Scott, Christian",ST,80.5,70.0
+2026-05-30,823622,Citi Field,681035,"Scott, Christian",FS,81.1,351.0
+2026-06-10,824103,Kauffman Stadium,663738,"Lynch IV, Daniel",CH,86.7,136.0
+2026-06-10,824103,Kauffman Stadium,596001,"Junis, Jakob",SI,93.9,92.0
+2026-06-10,824103,Kauffman Stadium,663738,"Lynch IV, Daniel",CH,86.7,26.0
+2026-06-09,824830,Oriole Park at Camden Yards,669302,"Gilbert, Logan",FS,80.6,488.0
+2026-06-09,824830,Oriole Park at Camden Yards,669302,"Gilbert, Logan",FS,81.8,498.0
+2026-06-09,824591,Rate Field,628452,"Iglesias, Raisel",CH,88.9,16.0
+2026-06-09,824591,Rate Field,656457,"Gilbert, Tyler",SI,88.7,63.0
+2026-06-13,824426,Progressive Field,671922,"Smith, Cade",FS,85.6,474.0
+2026-06-13,824426,Progressive Field,671922,"Smith, Cade",FS,85.3,422.0
+2026-06-13,824426,Progressive Field,671922,"Smith, Cade",FS,85.6,493.0
+2026-06-12,824425,Progressive Field,671922,"Smith, Cade",FS,87.5,486.0
+2026-06-15,823452,Citizens Bank Park,554430,"Wheeler, Zack",SI,96.7,25.0
+2026-06-14,824994,Las Vegas Ballpark,666126,"Cortes, Carlos",EP,58.8,134.0
+2026-06-14,824994,Las Vegas Ballpark,666126,"Cortes, Carlos",EP,59.7,192.0
+2026-06-14,824994,Las Vegas Ballpark,666126,"Cortes, Carlos",EP,60.4,110.0
+2026-06-14,824994,Las Vegas Ballpark,666126,"Cortes, Carlos",EP,60.4,191.0
+2026-06-14,824994,Las Vegas Ballpark,666126,"Cortes, Carlos",EP,61.2,128.0
+2026-06-14,824994,Las Vegas Ballpark,666126,"Cortes, Carlos",EP,65.4,347.0
+2026-06-14,824994,Las Vegas Ballpark,666126,"Cortes, Carlos",EP,58.5,106.0
+2026-06-14,824994,Las Vegas Ballpark,666126,"Cortes, Carlos",EP,60.9,250.0
+2026-06-14,823212,Oracle Park,657277,"Webb, Logan",SI,92.5,165.0
+2026-06-19,824097,Kauffman Stadium,700241,"McGreevy, Michael",CH,86.3,35.0
+2026-06-18,823772,American Family Field,671922,"Smith, Cade",FS,85.3,493.0
+2026-06-24,824259,Comerica Park,518585,"Cruz, Fernando",FS,79.5,437.0
+2026-06-24,824583,Rate Field,671922,"Smith, Cade",FS,85.5,492.0
+2026-06-23,824262,Comerica Park,518585,"Cruz, Fernando",FS,79.1,486.0
+2026-06-28,824744,Fenway Park,607074,"Rodón, Carlos",CH,85.4,71.0
+2026-06-28,824744,Fenway Park,607074,"Rodón, Carlos",FF,94.4,56.0
+2026-06-28,823608,Citi Field,673540,"Senga, Kodai",FF,94.8,78.0
+2026-06-28,823204,Oracle Park,592662,"Ray, Robbie",CH,87.1,2.0
+2026-06-27,824421,Progressive Field,671922,"Smith, Cade",FS,85.4,478.0
+2026-06-27,822794,Rogers Centre,656302,"Cease, Dylan",SL,88.7,123.0
+2026-06-27,824421,Progressive Field,671922,"Smith, Cade",FS,86.2,497.0
+2026-07-01,823530,Yankee Stadium,518585,"Cruz, Fernando",FS,79.7,483.0
+2026-06-30,824661,Wrigley Field,571510,"Boyd, Matthew",FF,93.3,135.0
+2026-06-30,824661,Wrigley Field,665871,"Assad, Javier",SL,85.9,253.0
+2026-07-03,823527,Yankee Stadium,518585,"Cruz, Fernando",FS,79.8,455.0
+2026-07-03,823527,Yankee Stadium,518585,"Cruz, Fernando",FS,79.2,468.0
+2026-07-03,822714,Nationals Park,682997,"Callihan, Tyler",FA,57.5,448.0
+2026-07-08,823202,Oracle Park,656302,"Cease, Dylan",SL,90.5,36.0
+2026-07-08,823202,Oracle Park,657277,"Webb, Logan",SI,92.1,41.0
+2026-07-08,823202,Oracle Park,657277,"Webb, Logan",SI,89.8,106.0
+2026-07-08,823202,Oracle Park,702352,"Bivens, Spencer",SI,95.0,406.0
+2026-07-08,823202,Oracle Park,657277,"Webb, Logan",SI,91.6,342.0
+2026-07-08,823684,Target Field,671922,"Smith, Cade",FS,87.0,484.0
+2026-07-08,823202,Oracle Park,676254,"Walker, Ryan",SI,93.5,56.0
+2026-07-08,823202,Oracle Park,656302,"Cease, Dylan",SL,87.9,93.0
+2026-07-08,823202,Oracle Park,702352,"Bivens, Spencer",SI,95.3,100.0
+2026-07-08,823202,Oracle Park,676254,"Walker, Ryan",SI,93.8,48.0
+2026-07-08,823202,Oracle Park,676254,"Walker, Ryan",SI,93.9,192.0
+2026-07-08,823202,Oracle Park,656302,"Cease, Dylan",SL,87.3,80.0
+2026-07-17,823524,Yankee Stadium,518585,"Cruz, Fernando",FS,80.2,483.0
+2026-07-17,823524,Yankee Stadium,518585,"Cruz, Fernando",FS,79.2,474.0
+2026-07-17,824090,Kauffman Stadium,606996,"Hart, Kyle",FS,86.9,465.0
+2026-07-22,825055,Chase Field,814305,"Tur, Yunior",FS,86.8,426.0
+2026-07-22,823518,Yankee Stadium,518585,"Cruz, Fernando",FS,79.2,486.0
+2026-07-21,824409,Progressive Field,681252,"Anderson, Jack",FS,80.5,480.0
+2026-07-25,824734,Fenway Park,543243,"Gray, Sonny",SI,91.7,65.0
+2026-07-25,823435,Citizens Bank Park,677960,"Weathers, Ryan",CH,88.7,182.0
+2026-07-25,823355,PNC Park,682997,"Callihan, Tyler",SL,56.2,264.0
+2026-07-24,823759,American Family Field,675660,"Drohan, Shane",SI,94.0,19.0
+2026-07-24,823759,American Family Field,675660,"Drohan, Shane",SI,95.1,20.0
+2026-07-24,823759,American Family Field,675660,"Drohan, Shane",SI,94.9,34.0
+2026-07-24,823601,Citi Field,808963,"Sasaki, Roki",FO,88.3,329.0
+2026-07-23,824406,Progressive Field,671922,"Smith, Cade",FS,87.5,490.0
+2026-07-23,824406,Progressive Field,681252,"Anderson, Jack",FS,83.2,410.0
+2026-07-28,824490,Great American Ball Park,671922,"Smith, Cade",FS,88.7,491.0
+2026-07-27,824245,Comerica Park,664991,"Wolfram, Grant",SL,87.1,245.0
+2026-07-31,824325,Coors Field,608379,"Wacha, Michael",FF,93.0,343.0
+2026-07-31,824325,Coors Field,608379,"Wacha, Michael",CH,82.6,16.0
+2026-07-31,824164,Daikin Park,670032,"Lopez, Nicky",EP,55.8,153.0
+2026-07-31,824164,Daikin Park,670032,"Lopez, Nicky",EP,54.4,119.0
+2026-07-31,824164,Daikin Park,670032,"Lopez, Nicky",EP,55.2,256.0
+2026-07-30,822946,Tropicana Field,641329,"Baker, Bryan",FF,95.2,107.0
+2026-07-30,822946,Tropicana Field,641329,"Baker, Bryan",FF,95.4,345.0
+2026-07-30,824568,Rate Field,518585,"Cruz, Fernando",FS,80.6,353.0
+2026-07-30,822946,Tropicana Field,668984,"Legumina, Casey",SI,91.0,373.0
+2026-07-30,822946,Tropicana Field,668984,"Legumina, Casey",CH,84.4,181.0
+2026-07-30,822946,Tropicana Field,668984,"Legumina, Casey",SI,90.5,211.0
+2026-07-30,822946,Tropicana Field,668984,"Legumina, Casey",FF,91.2,286.0
+2026-07-29,823192,Oracle Park,683734,"Vaughn, Andrew",FA,54.4,179.0
+2026-07-29,823192,Oracle Park,683734,"Vaughn, Andrew",FA,48.0,70.0
+2026-08-01,824972,Sutter Health Park,678022,"Perkins, Jack",CH,89.1,108.0
+2026-08-05,824402,Progressive Field,671922,"Smith, Cade",FS,90.1,495.0
+2026-08-05,824402,Progressive Field,671922,"Smith, Cade",FS,89.9,491.0
+2026-08-09,824724,Fenway Park,669372,"Ginn, J.T.",CH,85.9,461.0
+2026-08-11,824970,Sutter Health Park,814305,"Tur, Yunior",FS,87.0,455.0
+2026-08-11,824970,Sutter Health Park,814305,"Tur, Yunior",FS,85.9,495.0
+2026-08-14,824643,Wrigley Field,605280,"Holmes, Clay",CH,88.0,477.0
+2026-08-18,824803,Oriole Park at Camden Yards,518585,"Cruz, Fernando",FS,79.1,458.0
+2026-08-20,824395,Progressive Field,671922,"Smith, Cade",FS,90.9,437.0
+2026-08-20,824395,Progressive Field,671922,"Smith, Cade",FS,88.0,493.0
+2026-08-19,824801,Oriole Park at Camden Yards,518585,"Cruz, Fernando",FS,80.8,470.0
+2026-08-24,823097,T-Mobile Park,669302,"Gilbert, Logan",FS,79.6,482.0
+2026-08-24,823097,T-Mobile Park,669302,"Gilbert, Logan",FS,79.5,440.0
+2026-08-24,823097,T-Mobile Park,669302,"Gilbert, Logan",FS,82.6,479.0
+2026-08-24,823097,T-Mobile Park,669302,"Gilbert, Logan",FS,84.5,488.0
+2026-08-24,823097,T-Mobile Park,669302,"Gilbert, Logan",FS,83.9,398.0
+2026-08-24,823992,Angel Stadium,671922,"Smith, Cade",FS,87.1,473.0
+2026-08-23,824071,Kauffman Stadium,663738,"Lynch IV, Daniel",SL,84.1,35.0
+2026-08-27,822771,Rogers Centre,664702,"Straw, Myles",CU,46.5,95.0
+2026-08-27,822771,Rogers Centre,664702,"Straw, Myles",CU,43.7,144.0
+2026-08-27,822771,Rogers Centre,664702,"Straw, Myles",CU,52.4,81.0
+2026-08-25,823989,Angel Stadium,671922,"Smith, Cade",FS,86.3,489.0
+2026-08-25,823989,Angel Stadium,671922,"Smith, Cade",FS,85.7,425.0
+2026-08-30,824393,Progressive Field,671922,"Smith, Cade",FS,88.7,493.0
+2026-08-30,824393,Progressive Field,671922,"Smith, Cade",FS,87.3,482.0
+2026-08-29,824637,Wrigley Field,624431,"Trevino, Jose",FA,53.5,49.0
+2026-08-28,823985,Angel Stadium,691725,"Painter, Andrew",FF,98.2,51.0
+2026-09-02,824634,Wrigley Field,676879,"Ashby, Aaron",SI,98.4,373.0
+2026-09-02,824634,Wrigley Field,669020,"Rolison, Ryan",SI,96.2,82.0
+2026-09-01,822854,Globe Life Field,814305,"Tur, Yunior",FS,85.8,488.0
+2026-09-01,822854,Globe Life Field,814305,"Tur, Yunior",FS,87.4,491.0
+2026-09-01,822929,Tropicana Field,697811,"Ross, Dylan",FS,89.5,498.0
+2026-09-01,824070,Kauffman Stadium,663969,"Phillips, Tyler",ST,84.2,189.0
+2026-09-01,822929,Tropicana Field,697811,"Ross, Dylan",FS,87.9,383.0
+2026-08-31,824635,Wrigley Field,605280,"Holmes, Clay",FC,84.3,118.0
+2026-08-31,824635,Wrigley Field,605280,"Holmes, Clay",ST,80.3,218.0
+2026-08-31,824635,Wrigley Field,605280,"Holmes, Clay",SI,92.3,26.0
+2026-09-04,824424,Progressive Field,671922,"Smith, Cade",FS,88.0,464.0
+2026-09-04,824424,Progressive Field,671922,"Smith, Cade",FS,87.3,361.0
+2026-09-04,824424,Progressive Field,671922,"Smith, Cade",FS,87.1,492.0
+2026-09-03,824069,Kauffman Stadium,645261,"Alcantara, Sandy",ST,84.8,75.0
+2026-09-07,824715,Fenway Park,678394,"Bello, Brayan",ST,88.4,47.0
+2026-09-07,824715,Fenway Park,678394,"Bello, Brayan",ST,85.9,147.0
+2026-09-07,824715,Fenway Park,680570,"Rodriguez, Grayson",CU,79.5,73.0
+2026-09-06,824385,Progressive Field,671922,"Smith, Cade",FS,86.7,457.0
+2026-09-06,824385,Progressive Field,671922,"Smith, Cade",FS,89.5,493.0
+2026-09-06,823091,T-Mobile Park,814305,"Tur, Yunior",FS,87.0,458.0
+2026-09-06,823091,T-Mobile Park,814305,"Tur, Yunior",FS,85.7,435.0
+2026-09-06,824385,Progressive Field,671922,"Smith, Cade",FS,87.2,484.0
+2026-09-12,824955,Sutter Health Park,814305,"Tur, Yunior",FS,85.6,434.0
+2026-09-12,824955,Sutter Health Park,814305,"Tur, Yunior",FS,87.1,458.0
+2026-09-12,824955,Sutter Health Park,814305,"Tur, Yunior",FS,85.3,432.0
+2026-09-17,822924,Tropicana Field,814305,"Tur, Yunior",FS,86.6,442.0
+2026-09-17,822924,Tropicana Field,814305,"Tur, Yunior",FS,85.4,490.0
+2026-09-16,823979,Angel Stadium,672841,"Vargas, Carlos",SI,96.2,86.0
+2026-09-16,823979,Angel Stadium,672841,"Vargas, Carlos",SI,95.2,112.0
+2026-09-15,823980,Angel Stadium,669302,"Gilbert, Logan",FS,81.9,407.0
+2026-09-15,824384,Progressive Field,671922,"Smith, Cade",FS,87.1,485.0
+2026-09-20,823975,Angel Stadium,665152,"Kremer, Dean",FS,78.5,30.0
+2026-09-20,824381,Progressive Field,671922,"Smith, Cade",FS,88.3,464.0
+2026-09-20,824381,Progressive Field,671922,"Smith, Cade",FS,86.7,453.0
+2026-09-20,824381,Progressive Field,671922,"Smith, Cade",FS,86.6,449.0
+2026-09-20,824381,Progressive Field,671922,"Smith, Cade",FS,88.7,456.0
+2026-09-20,824381,Progressive Field,671922,"Smith, Cade",FS,87.2,465.0
+2026-09-20,824381,Progressive Field,671922,"Smith, Cade",FS,86.5,443.0
+2026-09-20,824381,Progressive Field,671922,"Smith, Cade",FS,85.4,478.0
+2026-09-18,824383,Progressive Field,671922,"Smith, Cade",FS,87.9,450.0
+2026-09-23,824060,Kauffman Stadium,607200,"Fedde, Erick",ST,83.5,54.0
+2026-09-22,823089,T-Mobile Park,669302,"Gilbert, Logan",FS,80.6,457.0
+2026-09-22,823089,T-Mobile Park,669302,"Gilbert, Logan",FS,80.1,488.0
+2026-09-22,824061,Kauffman Stadium,641743,"Kay, Anthony",ST,82.2,198.0
+2026-09-22,824061,Kauffman Stadium,641743,"Kay, Anthony",SI,95.7,154.0
+2026-09-22,824061,Kauffman Stadium,702273,"Schultz, Noah",SI,96.4,74.0
+2026-09-22,824709,Fenway Park,671922,"Smith, Cade",FS,88.1,483.0
+2026-09-22,823089,T-Mobile Park,669302,"Gilbert, Logan",FS,80.6,469.0
+2026-09-22,823089,T-Mobile Park,669302,"Gilbert, Logan",FS,80.8,486.0
+2026-09-26,824949,Sutter Health Park,814305,"Tur, Yunior",FS,87.0,443.0
+2026-09-26,824949,Sutter Health Park,814305,"Tur, Yunior",FS,84.9,416.0
+2026-09-26,824949,Sutter Health Park,814305,"Tur, Yunior",FS,86.0,498.0
+2026-09-26,824949,Sutter Health Park,814305,"Tur, Yunior",FS,87.4,480.0
+2026-09-26,824949,Sutter Health Park,814305,"Tur, Yunior",FS,86.0,435.0
+2026-09-26,824949,Sutter Health Park,814305,"Tur, Yunior",FS,84.1,441.0
+2026-09-26,824057,Kauffman Stadium,671922,"Smith, Cade",FS,85.7,417.0
+2026-09-26,824057,Kauffman Stadium,671922,"Smith, Cade",FS,86.7,407.0
+2026-09-25,824058,Kauffman Stadium,702070,"Cameron, Noah",FC,91.3,467.0
+2026-09-25,824058,Kauffman Stadium,702070,"Cameron, Noah",SL,87.0,98.0
+2026-09-24,824707,Fenway Park,671922,"Smith, Cade",FS,88.7,464.0

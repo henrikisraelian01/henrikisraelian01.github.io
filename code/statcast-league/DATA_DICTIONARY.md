@@ -25,7 +25,7 @@ A Baseball Savant pitch-level export, one row per pitch, in Savant's own column 
 | `hb` | Arm-side horizontal break in inches (`api_break_x_arm` × 12, or `pfx_x` with the sign set by hand when that field is missing) |
 | `ivb` | Induced vertical break in inches (`pfx_z` × 12) |
 | `is_pitch` | True when the row has tracking. False rows are pitch clock calls and similar |
-| `venue` | Park, taken from the home team code |
+| `venue` | Park. The schedule's park name in the full-season run, otherwise the home team code |
 | `dq_duplicate` | Shares a game, plate appearance and pitch number with another row |
 | `dq_untracked` | No speed, spin or movement |
 | `dq_spin_missing` | Tracked, but no spin |
@@ -94,3 +94,38 @@ A Baseball Savant pitch-level export, one row per pitch, in Savant's own column 
 | `official_comparison.csv` | The innings table plus `IP`, `GS`, `SO`, `BB` from the official file, `outs_official` and `matched` |
 | `namesake_pitchers.csv` | `pitcher`, `name`, `register_entries_with_name` |
 | `summary.json` | Row, pitcher and game counts, run time and every check's result |
+
+## Full-season run: columns added by snapshot.py
+
+| Column | Meaning |
+|---|---|
+| `home_team`, `away_team` | Savant club codes, from MLB's schedule through `game_pk` |
+| `venue_name` | The park the game was played in, from the schedule |
+| `game_year`, `game_type` | Season from `game_date`, and R. The copy holds regular-season games only |
+
+## Retrosheet tables (data/retrosheet_2026_*)
+
+| File and column | Meaning |
+|---|---|
+| `retrosheet_2026_pa.csv.gz` | One row per Retrosheet event that ends a plate appearance, including ones cut short when the inning ended |
+| `GAME_ID`, `EVENT_ID` | Retrosheet game ID (home club, date, game number) and event number |
+| `INN_CT`, `BAT_HOME_ID` | Inning, and 1 when the home team bats |
+| `BAT_ID`, `PIT_ID`, `RESP_PIT_ID` | Batter, pitcher on the mound and the pitcher charged with the batter |
+| `EVENT_CD` | Retrosheet event code (2 out, 3 strikeout, 14 walk, 15 intentional walk, 20 to 23 single to home run, and so on) |
+| `pitches`, `auto_balls`, `auto_strikes` | Pitches thrown, and pitch clock calls with no pitch (codes V and A) |
+| `truncated`, `replaced_batter` | Plate appearance cut short, and the batter a pinch hitter replaced during it |
+| `retrosheet_2026_games.csv` | One row per game: ID, date, game number, clubs, park, innings and final score |
+| `retrosheet_2026_prepitch_outs.csv` | Outs a pitcher made on the bases before his first pitch, with the pitcher before him (`prev_pit`) |
+
+## Full-season outputs
+
+| File and column | Meaning |
+|---|---|
+| `coverage.csv`: `coverage`, `note` | Full, Part or Not run on the 40-column copy, and why |
+| `official_comparison.csv`: `k`, `bb`, `outs`, `gs` | Statcast's counts |
+| `SO`, `BB`, `outs_official`, `GS` | Retrosheet's season line |
+| `k_adj`, `bb_adj`, `outs_adj` | Statcast's counts after adding back missing rows and moving plays to the responsible pitcher |
+| `all_match_after`, `note` | Everything matches after that step, or the reason it does not |
+| `sequence_gaps_explained.csv`: `explained_by` | Automatic ball or strike, pitch missing from the copy, or not aligned |
+| `xcheck_*.csv`: `batter_agrees`, `result_note`, `batter_note`, `why` | How each disagreement is explained |
+| `xcheck_games.csv`: `score_agrees`, `statcast_only_pa`, `retro_only_pa` | Final scores agree, and plate appearances only one source has |
