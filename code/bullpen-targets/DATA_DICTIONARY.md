@@ -35,13 +35,13 @@ One row per candidate pitcher and pitch type in 2026: `pitches`, `velo`, `whiff_
 | `runs_per_pa_per_woba` | Runs per plate appearance for each point of wOBA |
 | `buy_low_test` | The two out-of-sample groups in the README, with their ERA before and after |
 
-## output/targets_2027.csv (70 rows)
+## output/targets_2027.csv (61 rows)
 
-Every 2027 arbitration-eligible reliever not on the Mets with 100 or more batters faced in 2026.
+Every 2027 arbitration-eligible reliever with 100 or more batters faced in 2026 who is still on one-year terms (status `tendered` or `settled` in the arbitration database as of Dec. 27, 2026) and is not on the Mets. Extensions, non-tenders and 40-man removals are left out.
 
 | Column | Meaning |
 |---|---|
-| `player`, `team`, `service` | From the arbitration database |
+| `player`, `team`, `status`, `service` | From the arbitration database. `team` is his club on Dec. 27, 2026 |
 | `pa`, `ip`, `era`, `fip`, `P_SV`, `P_HLD`, rates | His 2026 season, as above |
 | `proj_woba` | 2027 projection from the chosen model |
 | `runs_saved` | Runs saved over 250 batters against an average reliever's projection |

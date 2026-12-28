@@ -1,0 +1,189 @@
+{
+ "n": 21,
+ "players": [
+  {
+   "player": "F\u00e9lix Bautista",
+   "agreed_salary": 2.35,
+   "mlbtr_projection": 2.4,
+   "comp_estimate": 2.5,
+   "blended": 2.45
+  },
+  {
+   "player": "Eli White",
+   "agreed_salary": 1.325,
+   "mlbtr_projection": 1.4,
+   "comp_estimate": 1.58,
+   "blended": 1.49
+  },
+  {
+   "player": "Romy Gonz\u00e1lez",
+   "agreed_salary": 1.4,
+   "mlbtr_projection": 1.8,
+   "comp_estimate": 1.79,
+   "blended": 1.79
+  },
+  {
+   "player": "Andruw Monasterio",
+   "agreed_salary": 1.65,
+   "mlbtr_projection": 1.6,
+   "comp_estimate": 1.78,
+   "blended": 1.69
+  },
+  {
+   "player": "Jahmai Jones",
+   "agreed_salary": 0.95,
+   "mlbtr_projection": 0.9,
+   "comp_estimate": 1.09,
+   "blended": 1.0
+  },
+  {
+   "player": "Oswaldo Cabrera",
+   "agreed_salary": 1.0,
+   "mlbtr_projection": 1.1,
+   "comp_estimate": 1.66,
+   "blended": 1.38
+  },
+  {
+   "player": "Colin Holderman",
+   "agreed_salary": 2.175,
+   "mlbtr_projection": 2.3,
+   "comp_estimate": 1.49,
+   "blended": 1.9
+  },
+  {
+   "player": "Matt Festa",
+   "agreed_salary": 1.5,
+   "mlbtr_projection": 1.5,
+   "comp_estimate": 1.59,
+   "blended": 1.55
+  },
+  {
+   "player": "Blake Perkins",
+   "agreed_salary": 0.95,
+   "mlbtr_projection": 0.9,
+   "comp_estimate": 1.08,
+   "blended": 0.99
+  },
+  {
+   "player": "Nick Allen",
+   "agreed_salary": 1.95,
+   "mlbtr_projection": 1.8,
+   "comp_estimate": 2.09,
+   "blended": 1.94
+  },
+  {
+   "player": "Bennett Sousa",
+   "agreed_salary": 1.26,
+   "mlbtr_projection": 1.3,
+   "comp_estimate": 1.17,
+   "blended": 1.24
+  },
+  {
+   "player": "Randy Dobnak",
+   "agreed_salary": 1.35,
+   "mlbtr_projection": 2.3,
+   "comp_estimate": 1.67,
+   "blended": 1.99
+  },
+  {
+   "player": "Jose Siri",
+   "agreed_salary": 2.5,
+   "mlbtr_projection": 2.3,
+   "comp_estimate": 3.36,
+   "blended": 2.83
+  },
+  {
+   "player": "Tayler Saucedo",
+   "agreed_salary": 1.3,
+   "mlbtr_projection": 1.5,
+   "comp_estimate": 1.28,
+   "blended": 1.39
+  },
+  {
+   "player": "Sam Bachman",
+   "agreed_salary": 1.05,
+   "mlbtr_projection": 1.1,
+   "comp_estimate": 1.03,
+   "blended": 1.06
+  },
+  {
+   "player": "Alex Call",
+   "agreed_salary": 2.175,
+   "mlbtr_projection": 1.9,
+   "comp_estimate": 2.26,
+   "blended": 2.08
+  },
+  {
+   "player": "\u00c1ngel Zerpa",
+   "agreed_salary": 1.195,
+   "mlbtr_projection": 1.3,
+   "comp_estimate": 1.09,
+   "blended": 1.2
+  },
+  {
+   "player": "Cionel P\u00e9rez",
+   "agreed_salary": 1.9,
+   "mlbtr_projection": 1.2,
+   "comp_estimate": 1.86,
+   "blended": 1.53
+  },
+  {
+   "player": "Tanner Banks",
+   "agreed_salary": 1.3,
+   "mlbtr_projection": 1.4,
+   "comp_estimate": 1.33,
+   "blended": 1.36
+  },
+  {
+   "player": "Camilo Doval",
+   "agreed_salary": 6.3,
+   "mlbtr_projection": 6.6,
+   "comp_estimate": 7.65,
+   "blended": 7.13
+  },
+  {
+   "player": "Logan O'Hoppe",
+   "agreed_salary": 3.1,
+   "mlbtr_projection": 3.1,
+   "comp_estimate": 3.13,
+   "blended": 3.11
+  }
+ ],
+ "mlbtr_projection": {
+  "mae": 0.189,
+  "median_ape": 5.7,
+  "within_10": 71.4
+ },
+ "comp_estimate": {
+  "mae": 0.272,
+  "median_ape": 7.9,
+  "within_10": 57.1
+ },
+ "blended": {
+  "mae": 0.189,
+  "median_ape": 4.6,
+  "within_10": 61.9
+ },
+ "totals": {
+  "all": {
+   "n": 296,
+   "mlbtr": 982.6,
+   "comps": 972.2,
+   "blend": 977.4
+  },
+  "open": {
+   "n": 210,
+   "mlbtr": 777.3,
+   "comps": 761.8,
+   "blend": 769.6
+  },
+  "status": {
+   "tendered": 210,
+   "settled": 36,
+   "non_tendered": 27,
+   "removed": 15,
+   "extended": 5,
+   "option": 3
+  }
+ }
+}

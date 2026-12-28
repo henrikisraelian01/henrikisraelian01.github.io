@@ -3,7 +3,9 @@
 Inputs
 - data/raw/tracker_YYYY.txt   every case in MLB Trade Rumors' arbitration tracker, 2023 to 2026
 - data/raw/filings.txt        every player who exchanged figures, with the figures and the result
-- data/raw/projections_2027.txt  the 2027 class with service time and MLBTR's projection
+- data/raw/projections_2027.txt  the 2027 class with service time and MLBTR's projection (Oct. 2, 2026)
+- data/raw/class_moves_2027.txt  what has happened to each of those players since then: one-year deals,
+  extensions, club options, non-tenders, removals and trades, with a source for each (class_moves_sources.txt)
 - data/seasons/stats_YYYY.csv  season lines built by build_season_stats.py from Retrosheet
 - Retrosheet roster files, to match each name in the trackers to a Retrosheet player ID
 
@@ -176,6 +178,41 @@ def load_2027():
     return e
 
 
+FG_TO_RETRO = {'ARI': 'ARI', 'ATH': 'ATH', 'ATL': 'ATL', 'BAL': 'BAL', 'BOS': 'BOS', 'CHC': 'CHN', 'CHW': 'CHA',
+               'CIN': 'CIN', 'CLE': 'CLE', 'COL': 'COL', 'DET': 'DET', 'HOU': 'HOU', 'KCR': 'KCA', 'LAA': 'ANA',
+               'LAD': 'LAN', 'MIA': 'MIA', 'MIL': 'MIL', 'MIN': 'MIN', 'NYM': 'NYN', 'NYY': 'NYA', 'PHI': 'PHI',
+               'PIT': 'PIT', 'SDP': 'SDN', 'SEA': 'SEA', 'SFG': 'SFN', 'STL': 'SLN', 'TBR': 'TBA', 'TEX': 'TEX',
+               'TOR': 'TOR', 'WSN': 'WAS'}
+# what each status means for the class: only 'tendered' players are still headed for a 2027 salary negotiation
+OPEN = {'tendered'}
+SIGNED = {'settled', 'extended', 'option'}
+
+
+def load_moves(elig):
+    """Attach each player's status as of Dec. 27, 2026. A player with no reported move was tendered and is unsigned."""
+    src = {l[0]: dict(publisher=l[1], title=l[2], date=l[3], url=l[4])
+           for l in read_lines(os.path.join(RAW, 'class_moves_sources.txt'))}
+    mv = pd.DataFrame([dict(pkey=norm(l[0]), status=l[1], new_team=l[2], agreed_salary=float(l[3]) if l[3] else np.nan,
+                            terms=l[4], status_date=l[5], status_source=src[l[6]]['url'])
+                       for l in read_lines(os.path.join(RAW, 'class_moves_2027.txt'))])
+    if mv.pkey.duplicated().any():
+        sys.exit(f'player listed twice in class_moves_2027.txt: {mv[mv.pkey.duplicated()].pkey.tolist()}')
+    e = elig.assign(pkey=elig['player'].map(norm)).merge(mv, on='pkey', how='left')
+    unknown = set(mv.pkey) - set(e.pkey)
+    if unknown:
+        sys.exit(f'moves for players not in the 2027 class: {sorted(unknown)}')
+    traded = e['status'] == 'traded'
+    e.loc[traded, 'status'] = 'tendered'                        # a trade moves the player but he is still unsigned
+    e['status'] = e['status'].fillna('tendered')
+    e['current_team_code'] = e['new_team'].map(FG_TO_RETRO).fillna(e['team_code'])
+    e['moved'] = e['current_team_code'] != e['team_code']
+    e['in_open_class'] = e['status'].isin(OPEN)
+    e['terms'] = e['terms'].fillna('')
+    e['status_date'] = e['status_date'].fillna('')
+    e['status_source'] = e['status_source'].fillna('')
+    return e.drop(columns=['pkey', 'new_team'])
+
+
 STAT = ['B_G', 'B_PA', 'B_AB', 'B_R', 'B_H', 'B_2B', 'B_3B', 'B_HR', 'B_RBI', 'B_BB', 'B_IBB', 'B_SO', 'B_HP', 'B_SH',
         'B_SF', 'B_SB', 'B_CS', 'P_G', 'P_GS', 'P_GF', 'P_W', 'P_L', 'P_SV', 'P_HLD', 'P_OUT', 'P_TBF', 'P_R', 'P_ER',
         'P_H', 'P_HR', 'P_BB', 'P_SO', 'P_HP', 'F_P_G', 'F_C_G', 'F_1B_G', 'F_2B_G', 'F_3B_G', 'F_SS_G', 'F_LF_G',
@@ -219,7 +256,7 @@ def role(platform, career):
 def main():
     ros = rosters()
     cases = match_ids(load_cases(), ros)
-    elig = match_ids(load_2027(), ros)
+    elig = load_moves(match_ids(load_2027(), ros))
     people = pd.concat([cases[['retro_id', 'season']], elig[['retro_id', 'season']]]).dropna()
     seasons_df = all_seasons()
     platform, career = lines_for(people, seasons_df)

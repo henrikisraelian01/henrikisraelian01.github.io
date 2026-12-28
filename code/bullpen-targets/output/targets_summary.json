@@ -11,7 +11,7 @@
  "base_proj_woba": 0.3212,
  "league_relief_era": 3.84,
  "season_pa": 250,
- "candidates": 70,
+ "candidates": 61,
  "relievers_projected": 288,
  "pricing_rank_corr": {
   "P_SV": 0.702,
@@ -45,14 +45,6 @@
    "runs_per_10m": 6.99
   },
   {
-   "player": "Mason Miller",
-   "team": "Padres",
-   "runs_saved": 9.94,
-   "salary_2027": 6.99,
-   "mets_cost": 14.68,
-   "runs_per_10m": 6.77
-  },
-  {
    "player": "Jeremiah Estrada",
    "team": "Padres",
    "runs_saved": 1.76,
@@ -83,6 +75,14 @@
    "salary_2027": 4.03,
    "mets_cost": 8.46,
    "runs_per_10m": 4.82
+  },
+  {
+   "player": "Yohan Ram\u00edrez",
+   "team": "Pirates",
+   "runs_saved": 1.54,
+   "salary_2027": 1.53,
+   "mets_cost": 3.21,
+   "runs_per_10m": 4.8
   }
  ]
 }

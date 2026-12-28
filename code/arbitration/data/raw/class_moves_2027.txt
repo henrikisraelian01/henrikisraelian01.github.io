@@ -1,0 +1,101 @@
+# Moves since Oct. 2, 2026 that change a 2027 arbitration-class player's status.
+# player|status|new_team|salary_m|terms|date|source_key
+# status: settled (one-year deal, avoids arbitration), extended (multi-year), option (club option exercised),
+#         non_tendered, removed (designated/released/outrighted off the 40-man before the tender deadline), traded
+Taylor Trammell|non_tendered||||2026-11-20|mlbtr_nt_al
+Davis Schneider|non_tendered||||2026-11-20|mlbtr_nt_al
+David Fry|non_tendered||||2026-11-20|mlbtr_nt_al
+Luke Raley|non_tendered||||2026-11-20|mlbtr_nt_al
+José Buttó|non_tendered|TEX|||2026-11-20|mlbtr_nt_al
+Cole Sulser|non_tendered||||2026-11-20|mlbtr_nt_al
+Connor Wong|non_tendered||||2026-11-20|mlbtr_nt_al
+Anthony Gose|non_tendered||||2026-11-20|mlbtr_nt_al
+Nick Mears|non_tendered||||2026-11-20|mlbtr_nt_al
+Kyle Isbel|non_tendered||||2026-11-20|mlbtr_nt_al
+Matt Vierling|non_tendered||||2026-11-20|mlbtr_nt_al
+Bailey Ober|non_tendered||||2026-11-20|mlbtr_nt_al
+Trevor Larnach|non_tendered||||2026-11-20|mlbtr_nt_al
+Fernando Cruz|non_tendered||||2026-11-20|mlbtr_nt_al
+Luis Gil|non_tendered||||2026-11-20|mlbtr_nt_al
+Michael Grove|non_tendered||||2026-11-20|mlbtr_nt_nl
+James Karinchak|non_tendered||||2026-11-20|mlbtr_nt_nl
+Nolan Gorman|non_tendered||||2026-11-20|mlbtr_nt_nl
+Ethan Roberts|non_tendered||||2026-11-20|mlbtr_nt_nl
+Gabriel Arias|non_tendered||||2026-11-20|mlbtr_nt_nl
+Jake Cousins|non_tendered||||2026-11-20|mlbtr_nt_nl
+Rowan Wick|non_tendered||||2026-11-20|mlbtr_nt_nl
+Christopher Morel|non_tendered||||2026-11-20|mlbtr_nt_nl
+Josiah Gray|non_tendered||||2026-11-20|mlbtr_nt_nl
+JP Sears|non_tendered||||2026-11-20|mlbtr_nt_nl
+Bryan De La Cruz|non_tendered||||2026-11-20|mlbtr_nt_nl
+Jimmy Herget|non_tendered||||2026-11-20|mlbtr_nt_nl
+Pavin Smith|removed||||2026-11-20|nyrd
+Luke Williams|removed||||2026-11-20|nyrd
+Codi Heuer|removed||||2026-11-20|nyrd
+Albert Suárez|removed||||2026-11-20|nyrd
+Leody Taveras|removed||||2026-11-20|nyrd
+Zack Kelly|removed||||2026-11-20|nyrd
+Tyler Austin|removed||||2026-11-20|nyrd
+Jake Meyers|removed||||2026-11-20|nyrd
+Alex Lange|removed||||2026-11-20|nyrd
+Alec Marsh|removed||||2026-11-20|nyrd
+Cristian Pache|removed||||2026-11-20|nyrd
+Andrew Knizner|removed||||2026-11-20|nyrd
+Jesse Scholtens|removed||||2026-11-20|nyrd
+Sam Bachman|settled||1.05|one year|2026-11-20|mlbtr_pretender
+Tayler Saucedo|settled||1.3|one year|2026-11-20|mlbtr_pretender
+Jose Siri|settled||2.5|one year|2026-11-20|mlbtr_pretender
+Bennett Sousa|settled||1.26|one year|2026-11-20|mlbtr_pretender
+Nick Allen|settled||1.95|one year|2026-11-20|mlbtr_pretender
+Angel Zerpa|settled||1.195|one year|2026-11-20|mlbtr_pretender
+Joey Ortiz|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Grant Anderson|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Ryan Walker|settled|MIL||one year, salary not reported; acquired from Giants Nov. 15|2026-11-20|mlbtr_pretender
+DL Hall|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Alex Call|settled||2.175|one year|2026-11-20|mlbtr_pretender
+Camilo Doval|settled||6.3|one year|2026-11-20|mlbtr_pretender
+Matt Festa|settled||1.5|one year|2026-11-20|mlbtr_pretender
+Colin Holderman|settled||2.175|one year|2026-11-20|mlbtr_pretender
+Blake Perkins|settled||0.95|one year|2026-11-20|mlbtr_pretender
+Andrew Nardi|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Cionel Pérez|settled||1.9|one year|2026-11-20|mlbtr_pretender
+Austin Warren|settled|||one year, salary not reported; designated for assignment Dec. 1|2026-11-20|mlbtr_pretender
+Félix Bautista|settled||2.35|one year|2026-11-20|mlbtr_pretender
+Jhony Brito|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Bryan Hoeing|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Tanner Banks|settled||1.3|one year|2026-11-20|mlbtr_pretender
+Derek Hill|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Rafael Marchán|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Akil Baddoo|settled|PIT||split contract with the Pirates, salary not reported|2026-11-20|mlbtr_pretender
+Logan O'Hoppe|settled||3.1|one year|2026-11-20|mlbtr_pretender
+Andruw Monasterio|settled||1.65|one year|2026-11-20|mlbtr_pretender
+Romy Gonzalez|settled||1.4|one year|2026-11-20|mlbtr_pretender
+Eli White|settled||1.325|one year|2026-11-20|mlbtr_pretender
+Jahmai Jones|settled||0.95|one year|2026-11-20|mlbtr_pretender
+Tommy Nance|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Cole Sands|settled|||one year, salary not reported|2026-11-20|mlbtr_pretender
+Randy Dobnak|settled||1.35|one year|2026-11-20|nyrd
+Chris Murphy|settled|||one year, salary not reported|2026-12-01|nyrd
+Oswaldo Cabrera|settled||1.0|one year|2026-11-20|nyrd
+Jordan Leasure|traded|PHI||acquired from White Sox|2026-11-20|nyrd
+Mason Miller|extended||13.833|six years, $83M (2027-32); $5M signing bonus; player options 2031 and 2032|2026-12-01|mlb_miller
+Gavin Sheets|extended||3.667|three years, $11M; 2028 and 2029 player options|2026-11-20|nyrd
+Alec Burleson|extended||13.75|four years, $55M|2026-11-20|nyrd
+Taj Bradley|extended||14.4|five years, $72M (2027-31)|2026-11-30|nyrd
+Jacob Young|extended||5.75|four years, $23M, plus an $8M 2031 option|2026-11-20|nyrd
+Isaac Paredes|option||13.35|Astros exercised $13.35M club option|2026-11-01|nyrd
+Royce Lewis|traded|LAD||tendered, then traded for RHP Bobby Miller and C Francisco Espinoza|2026-11-20|mlb_lewis
+Jarren Duran|traded|SDP||traded for RHP Ryan Lynch, OF Alex Conover and RHP Kannon Kemp|2026-12-01|espn_tracker
+Bryce Miller|traded|KCR||club option declined Oct. 29; traded in the Maikel Garcia deal|2026-11-18|espn_tracker
+José A. Ferrer|traded|KCR||traded with Bryce Miller and Logan Evans for Maikel Garcia, James McArthur and L.P. Langevin|2026-11-18|fg_tracker
+James McArthur|traded|SEA||traded in the Maikel Garcia deal|2026-11-18|fg_tracker
+Henry Davis|traded|ARI||traded for Tim Tawa|2026-11-26|espn_tracker
+Johan Oviedo|traded|ARI||traded for Luke Dotson and a player to be named|2026-11-20|fg_tracker
+José Caballero|traded|SEA||traded for Michael Rucker and Nate Taylor|2026-11-30|espn_tracker
+Michael Rucker|traded|NYY||traded for José Caballero|2026-11-30|espn_tracker
+Nick Fortes|traded|BOS||acquired from Rays|2026-11-18|espn_tracker
+William Contreras|option||15.5|Brewers exercised his club option for 2027 ($14.5M base, $15.5M per MLB.com)|2026-11-02|mlb_contreras
+Taylor Walls|option||3.1|Rays exercised $3.1M club option|2026-11-02|mlb_walls
+Joey Bart|settled|CHC||claimed off waivers from White Sox, agreed to a 2027 contract, salary not reported|2026-11-20|suntimes_bart
+Jared Koenig|removed|||not among the 13 arbitration-eligible players the Brewers listed at the tender deadline|2026-11-20|rtb_brewers
+Bryse Wilson|removed|||not among the 13 arbitration-eligible players the Brewers listed at the tender deadline|2026-11-20|rtb_brewers

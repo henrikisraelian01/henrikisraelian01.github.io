@@ -1,0 +1,14 @@
+# key|publisher|title|date|url
+mlbtr_nt_al|MLB Trade Rumors|2026 Non-Tenders: American League|2026-11-20|https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html
+mlbtr_nt_nl|MLB Trade Rumors|2026 Non-Tenders: National League|2026-11-20|https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html
+mlbtr_pretender|MLB Trade Rumors|Players Avoiding Arbitration Prior To The 2026 Non-Tender Deadline|2026-11-20|https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html
+nyrd|Nyrdcast|MLB Arbitration Tracker 2026-27|2026-11-20|https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/
+mlb_miller|MLB.com|Star closer Miller signs long-term extension with Padres|2026-12-02|https://mlb.com/news/mason-miller-padres-contract-extension
+mlb_lewis|MLB.com|Twins deal '17 top pick Lewis to Dodgers for pitcher, catching prospect|2026-11-21|https://www.mlb.com/news/royce-lewis-traded-from-twins-to-dodgers
+espn_tracker|ESPN|MLB free agency tracker: 2026-27 offseason trades, moves|2026-12-01|https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027
+fg_tracker|FanGraphs RosterResource|2027 Offseason Tracker|2026-12-27|https://www.fangraphs.com/roster-resource/offseason-tracker/red-sox?teamchange=add
+cb_offseason|Complete Baseball|MLB offseason tracker 2026-27: signings and trades|2026-12-14|https://completebaseball.com/offseason/
+mlb_contreras|MLB.com|Brewers pick up William Contreras' option, extend qualifying offer to Jake Bauers|2026-11-02|https://mlb.com/news/brewers-pick-up-william-contreras-option-extend-jake-bauers-qualifying-offer
+mlb_walls|MLB.com|Rays exercise club option for newly minted Gold Glove winner Walls|2026-11-02|https://www.mlb.com/news/taylor-walls-option-exercised-by-rays
+suntimes_bart|Chicago Sun-Times|White Sox trade Jordan Leasure to Phillies, tender contract offers to four arbitration-eligible players|2026-11-20|https://chicago.suntimes.com/white-sox/2026/11/20/white-sox-trade-jordan-leasure-to-phillies-tender-contract-offers-to-four-arbitration-eligible-players
+rtb_brewers|Reviewing the Brew|Brewers to officially retain 13 arbitration-eligible players as non-tender deadline passes|2026-11-20|https://reviewingthebrew.com/brewers-to-officially-retain-13-arbitration-eligible-players-as-non-tender-deadline-passes-01m7xjj2mknp

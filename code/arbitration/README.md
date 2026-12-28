@@ -13,7 +13,7 @@ The interactive version is on the site at [tools/arbitration.html](https://henri
 | `comps.py` | The comparable-player finder |
 | `backtest.py` | Chooses the finder's two settings on the 2025 class, then tests them on 2026 |
 | `estimate_2027.py` | Comparable estimates for every player in the 2027 class, with the comparables behind each one |
-| `tests/` | 17 tests. They check the database, the hearing records, the season lines against Lahman and Fox Sports, the backtest and the 2027 estimates |
+| `tests/` | 18 tests. They check the database, the status of each 2027 player, the hearing records, the season lines against Lahman and Fox Sports, the backtest and the 2027 estimates |
 | `DATA_DICTIONARY.md` | Every table, column and file |
 | `SOURCES.md` | Every source, with the facts taken from it |
 
@@ -25,7 +25,13 @@ The interactive version is on the site at [tools/arbitration.html](https://henri
 | MLB Trade Rumors model | 8.5% | 55.9% | 88.7% | $0.40M |
 | Average of the two | 7.9% | 60.3% | 89.2% | $0.40M |
 
-The finder trails MLBTR's model for hitters and starters and beats it for relievers (7.3% median error against 9.6%). The average of the two beats either one, so the 2027 table reports all three. For the 2027 class the totals are $982.6 million from MLBTR, $972.2 million from comparables and $977.4 million blended.
+The finder trails MLBTR's model for hitters and starters and beats it for relievers (7.3% median error against 9.6%). The average of the two beats either one, so the 2027 table reports all three. For the full October list of 296 players, the totals are $982.6 million from MLBTR, $972.2 million from comparables and $977.4 million blended.
+
+## What has happened since October
+
+The class comes from MLBTR's Oct. 2 list, and a lot has changed. By Dec. 27, 36 players had settled for 2027, five had signed extensions (Mason Miller's six years and $83 million with the Padres is the biggest), three had club options picked up, 27 were non-tendered and 15 were taken off 40-man rosters. Fifteen changed clubs. Each move is in `data/raw/class_moves_2027.txt` with its source. The 210 players still unsigned add up to $777.3 million from MLBTR, $761.8 million from comparables and $769.6 million blended.
+
+Twenty-one of the early settlements had a reported salary. Against them, the blend missed by a median of 4.6%, MLBTR by 5.7% and the comparables by 7.9%. MLBTR landed within 10% more often (71% against 62%). These are mostly role players near the non-tender line, so the sample is small and unusual.
 
 ## How the comparables are chosen
 

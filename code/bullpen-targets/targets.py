@@ -4,8 +4,11 @@
 
 Value is the chosen model's 2027 projection, turned into runs saved over a 250-batter season against an
 average reliever. Cost is the player's 2027 salary from the arbitration database (the blend of comparable
-players and MLB Trade Rumors), times what each added dollar costs the Mets under the tax: $2.10 if the
-2026 tax lines carry into 2027, from the payroll model. Players already on the Mets are left out.
+players and MLB Trade Rumors, or the agreed salary for a player who has already settled), times what each
+added dollar costs the Mets under the tax: $2.10 if the 2026 tax lines carry into 2027, from the payroll
+model. The pool is the relievers still on one-year 2027 terms as of Dec. 27, 2026: tendered and unsigned,
+or settled. Players who signed extensions, were non-tendered or were removed from 40-man rosters are left
+out, and so are players now on the Mets.
 
 With --snapshot, it also writes each candidate's 2026 pitch mix from the Statcast copy, for the
 development notes in the memo. Without it, the shipped data/pitch_mix_2026.csv is used.
@@ -24,6 +27,11 @@ SEASON_PA = 250                 # batters a high-leverage reliever faces in a se
 MIN_PA_2026 = 100
 CLUB = 'Mets'
 CLUB_CODE = 'NYM'
+TEAM_NAME = {'ANA': 'Angels', 'HOU': 'Astros', 'ATH': 'Athletics', 'TOR': 'Blue Jays', 'ATL': 'Braves', 'MIL': 'Brewers',
+             'SLN': 'Cardinals', 'CHN': 'Cubs', 'ARI': 'Diamondbacks', 'LAN': 'Dodgers', 'SFN': 'Giants', 'CLE': 'Guardians',
+             'MIA': 'Marlins', 'SEA': 'Mariners', 'NYN': 'Mets', 'WAS': 'Nationals', 'BAL': 'Orioles', 'SDN': 'Padres',
+             'PHI': 'Phillies', 'PIT': 'Pirates', 'TEX': 'Rangers', 'TBA': 'Rays', 'BOS': 'Red Sox', 'CIN': 'Reds',
+             'COL': 'Rockies', 'KCA': 'Royals', 'DET': 'Tigers', 'MIN': 'Twins', 'CHA': 'White Sox', 'NYA': 'Yankees'}
 
 
 def mets_cost_per_dollar():
@@ -65,9 +73,10 @@ def main(argv=None):
     est = pd.read_csv(ROOT / 'arbitration' / 'output' / 'estimates_2027.csv')[['player', 'team', 'comp_estimate', 'blended']]
     elig = elig.merge(est, on=['player', 'team'], how='left')
     c = elig.merge(rel, on='retro_id', how='inner')
-    c = c[c.team != CLUB].copy()
+    c = c[c.status.isin(['tendered', 'settled']) & (c.current_team_code != 'NYN')].copy()
+    c['team'] = c.current_team_code.map(TEAM_NAME)
     per_dollar, mets = mets_cost_per_dollar()
-    c['salary_2027'] = c.blended
+    c['salary_2027'] = c.agreed_salary.fillna(c.blended)
     c['mets_cost'] = c.salary_2027 * per_dollar
     c['runs_per_10m'] = c.runs_saved / c.mets_cost * 10
     # what the 2026 ERA "says" against what the model expects, both as runs over 250 batters
@@ -76,7 +85,7 @@ def main(argv=None):
     c['gap_runs'] = c.runs_saved - c.era_runs_saved
     from scipy.stats import norm                                               # chance he beats an average reliever, from the test's error
     c['p_better_than_average'] = norm.cdf((base - c.proj_woba) / mt['residual_sd'])
-    cols = ['player', 'team', 'service', 'throws', 'pa', 'ip', 'era', 'fip', 'P_SV', 'P_HLD', 'k_pct', 'bb_pct', 'whiff_pct', 'gb_pct', 'xwoba', 'woba',
+    cols = ['player', 'team', 'status', 'service', 'throws', 'pa', 'ip', 'era', 'fip', 'P_SV', 'P_HLD', 'k_pct', 'bb_pct', 'whiff_pct', 'gb_pct', 'xwoba', 'woba',
             'fb_velo', 'babip', 'proj_woba', 'runs_saved', 'p_better_than_average', 'era_runs_saved', 'gap_runs', 'mlbtr_projection', 'comp_estimate', 'salary_2027', 'mets_cost', 'runs_per_10m',
             'pitcher', 'retro_id']
     c = c[cols].sort_values('runs_saved', ascending=False).reset_index(drop=True)

@@ -10,8 +10,8 @@ The result is the decision memo on the site, *Trade for Justin Slaten, a relieve
 |---|---|
 | `features.py` | One row per pitcher-season from a Statcast file: strikeout, walk, whiff, chase, zone and ground-ball rates, wOBA and xwOBA allowed, fastball velocity and run value. Runs, innings and starts come from Retrosheet |
 | `reliever_model.py` | Tests seven predictors. It chooses on 2024 to 2025, tests on 2025 to 2026 and refits the chosen model on both |
-| `targets.py` | Projects every 2026 reliever for 2027, joins the arbitration class and its salary estimates, and prices each one for the Mets |
-| `tests/` | 10 tests. They pin the samples, the out-of-sample results, the buy-low groups, the Mets cost and every figure in the memo |
+| `targets.py` | Projects every 2026 reliever for 2027, joins the arbitration class and its salary estimates, and prices each one for the Mets. Only relievers still on one-year terms count, so Mason Miller (six-year extension, Dec. 1) and the non-tendered relievers are out |
+| `tests/` | 11 tests. They pin the samples, the out-of-sample results, the buy-low groups, the pool of relievers still on one-year terms, the Mets cost and every figure in the memo |
 | `DATA_DICTIONARY.md` | Every column in the data and output files |
 
 ## The test

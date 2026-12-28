@@ -160,6 +160,22 @@ def test_2027_estimates(rerun):
     assert round(v.loc['Louis Varland', 'comp_estimate'], 2) == 2.80
 
 
+def test_class_status_as_of_dec_27(rerun):
+    e = pd.read_csv(HERE / 'data' / 'eligible_2027.csv')
+    assert e['status'].value_counts().to_dict() == {'tendered': 210, 'settled': 36, 'non_tendered': 27, 'removed': 15,
+                                                    'extended': 5, 'option': 3}
+    v = e.set_index('player')
+    assert v.loc['Mason Miller', 'status'] == 'extended' and round(v.loc['Mason Miller', 'agreed_salary'], 3) == 13.833
+    assert v.loc['Jarren Duran', 'current_team_code'] == 'SDN' and v.loc['Jarren Duran', 'status'] == 'tendered'
+    assert v.loc['William Contreras', 'status'] == 'option'
+    has_source = e['status_source'].fillna('') != ''
+    assert (has_source == ((e['status'] != 'tendered') | e['moved'])).all()     # every reported move carries a source
+    chk = json.load(open(rerun / 'early_check_2027.json'))
+    assert chk['n'] == 21
+    assert chk['totals']['open'] == {'n': 210, 'mlbtr': 777.3, 'comps': 761.8, 'blend': 769.6}
+    assert chk['blended']['median_ape'] == 4.6 and chk['mlbtr_projection']['median_ape'] == 5.7
+
+
 def test_comparables_follow_the_cba_rules(rerun):
     est = json.load(open(rerun / 'estimates_2027.json'))
     cases = q('select season, player, team, role, service_class, first_time from cases')

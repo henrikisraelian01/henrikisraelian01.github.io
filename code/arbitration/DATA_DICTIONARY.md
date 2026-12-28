@@ -10,6 +10,8 @@ Money is in US$ millions unless a column says otherwise. Service time is written
 | `filings.txt` | season, player, player_figure, club_figure, resolution, final_salary, terms, source code | Every player who exchanged figures. The resolution is `player_won`, `club_won`, `settled` or `multiyear`. The source code maps to a URL in `build_arb_db.py` (`FILING_URL`) |
 | `projections_2027.txt` | club, player, service, MLBTR projection, note | MLB Trade Rumors, "Projected Arbitration Salaries For 2027," Oct. 2, 2026 |
 | `projections_2026.txt` | club, player, service, MLBTR projection | MLB Trade Rumors, "Projected Arbitration Salaries For 2026," Oct. 6, 2025. Used only to score the backtest |
+| `class_moves_2027.txt` | player, status, new club, salary, terms, date, source key | Every reported change to a 2027 class player between Oct. 2 and Dec. 27, 2026. The status is `settled` (one-year deal), `extended` (multi-year deal), `option` (club option exercised), `non_tendered`, `removed` (designated, released or not listed by his club at the tender deadline) or `traded` |
+| `class_moves_sources.txt` | key, publisher, title, date, URL | The source behind each key in `class_moves_2027.txt` |
 
 Each file's first lines name its source and the date it was read.
 
@@ -57,7 +59,18 @@ CSV copies of the two main tables are in `data/arbitration_cases.csv` and `data/
 
 ### eligible_2027 (296 rows)
 
-The same columns as `cases` where they apply, plus `note` from the MLBTR projection post. `first_time` is 0 when he has a 2023 to 2026 case in the data.
+The same columns as `cases` where they apply, plus `note` from the MLBTR projection post. `first_time` is 0 when he has a 2023 to 2026 case in the data. The status columns come from `class_moves_2027.txt`:
+
+| Column | Meaning |
+|---|---|
+| `status` | `tendered` (unsigned and headed for a 2027 negotiation, 210 players), `settled` (36), `extended` (5), `option` (3), `non_tendered` (27) or `removed` (15). A traded player keeps `tendered` unless he also signed |
+| `current_team_code` | Retrosheet code of his club on Dec. 27, 2026. `team_code` stays the club MLBTR listed in October |
+| `moved` | 1 if he changed clubs |
+| `in_open_class` | 1 if he is still unsigned |
+| `agreed_salary` | 2027 salary in US$ millions when reported. For an extension, the average annual value |
+| `terms`, `status_date`, `status_source` | What the deal or move was, when, and the URL it comes from |
+
+A player with no reported move was tendered and is unsigned. That is an assumption from the sources above, which cover every non-tender and pre-tender deal MLB Trade Rumors listed, the extensions and trades in ESPN's tracker and the 40-man removals in the Nyrdcast tracker.
 
 ### platform_stats and career_stats (1,174 rows each)
 
@@ -74,8 +87,9 @@ Names the matcher could not tie to a Retrosheet ID. It is empty.
 | `tuning_2025.csv` | Every pair of settings tried on the 2025 class, sorted best first |
 | `backtest.json` | 2026 test results for the comparables, MLBTR and their average, overall and by role |
 | `backtest_2026.csv` | Each 2026 one-year case with its actual salary, comparable estimate and MLBTR projection |
-| `estimates_2027.csv` | Each 2027 player with his MLBTR projection, comparable estimate, blend and his platform line |
+| `estimates_2027.csv` | Each 2027 player with his MLBTR projection, comparable estimate, blend, platform line and status as of Dec. 27, 2026 |
 | `estimates_2027.json` | The same, plus each comparable's season, salary, prior salary, platform line and weight |
+| `early_check_2027.json` | Class totals for all 296 players and for the 210 still unsigned, and the error of each method on the 21 settlements with a reported salary |
 
 The error measures are the median absolute percent error, the share of cases within 10% and 25% of the actual salary, and the mean absolute error in US$ millions.
 

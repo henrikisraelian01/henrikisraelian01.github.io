@@ -5,7 +5,7 @@ Python and SQL behind seven projects on the site. Every project has tests that p
 ```
 pip install -r requirements.txt     # exact versions the results were produced with
 python get_data.py                  # every public input, from public GitHub repositories
-python -m pytest                    # 107 tests. See REPRODUCE.md for what to expect
+python -m pytest                    # 109 tests. See REPRODUCE.md for what to expect
 ```
 
 [REPRODUCE.md](REPRODUCE.md) walks through a full rebuild, project by project.

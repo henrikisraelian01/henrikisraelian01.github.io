@@ -12,6 +12,12 @@
   "platform_2026": "334 PA, 0.239/0.342/0.379, 8 HR, 33 RBI, 2 SB",
   "comps": "Tyler O'Neill (2024, $5.85M); Austin Slater (2024, $4.00M); Trent Grisham (2025, $5.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ARI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyler O'Neill",
@@ -61,6 +67,12 @@
   "platform_2026": "122 PA, 0.183/0.262/0.294, 3 HR, 12 RBI, 2 SB",
   "comps": "Luis Urias (2024, $5.00M); Jake Cave (2024, $1.00M); Jose Trevino (2024, $2.73M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "ARI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Luis Urias",
@@ -110,6 +122,12 @@
   "platform_2026": "549 PA, 0.311/0.388/0.486, 16 HR, 83 RBI, 6 SB",
   "comps": "Tyler Stephenson (2025, $4.92M); Josh Naylor (2024, $6.50M); Harold Ramirez (2024, $3.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ARI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyler Stephenson",
@@ -159,6 +177,12 @@
   "platform_2026": "15 GS, 3-5, 87.1 IP, 4.95 ERA, 66 K",
   "comps": "Jesus Luzardo (2025, $6.22M); Dane Dunning (2025, $2.66M); Cal Quantrill (2024, $6.55M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ARI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jesus Luzardo",
@@ -208,6 +232,12 @@
   "platform_2026": "467 PA, 0.262/0.328/0.474, 23 HR, 58 RBI, 3 SB",
   "comps": "Will Smith (2024, $8.55M); Isaac Paredes (2026, $9.35M); Tyler Stephenson (2025, $4.92M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ATH",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Will Smith",
@@ -257,6 +287,12 @@
   "platform_2026": "60 G, 0 SV, 13 HLD, 73.0 IP, 3.08 ERA, 93 K",
   "comps": "Nick Sandlin (2025, $1.63M); Reid Detmers (2026, $2.62M); Dylan Lee (2026, $2.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ATH",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Nick Sandlin",
@@ -306,6 +342,12 @@
   "platform_2026": "435 PA, 0.256/0.322/0.475, 22 HR, 55 RBI, 16 SB",
   "comps": "Jazz Chisholm Jr. (2024, $2.62M); Jeremy Pena (2025, $4.10M); Anthony Volpe (2026, $3.48M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ATH",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jazz Chisholm Jr.",
@@ -355,6 +397,12 @@
   "platform_2026": "74 G, 17 SV, 13 HLD, 70.1 IP, 3.33 ERA, 88 K",
   "comps": "Calvin Faucher (2026, $1.80M); Mason Miller (2026, $4.00M); Jason Adam (2023, $1.77M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ATH",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Calvin Faucher",
@@ -404,6 +452,12 @@
   "platform_2026": "71 G, 0 SV, 31 HLD, 67.0 IP, 3.09 ERA, 77 K",
   "comps": "Tyler Rogers (2024, $3.20M); Bryan Abreu (2025, $3.45M); Erik Swanson (2024, $2.75M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ATL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyler Rogers",
@@ -453,6 +507,12 @@
   "platform_2026": "9 G, 0 SV, 1 HLD, 9.2 IP, 4.20 ERA, 8 K",
   "comps": "Sean Newcomb (2024, $1.00M); Cole Sulser (2025, $0.90M); Jose Ruiz (2025, $1.23M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "ATL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Sean Newcomb",
@@ -502,6 +562,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Tyler Wells (2025, $2.08M); Adrian Morejon (2024, $0.85M); Lucas Gilbreath (2025, $0.79M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ATL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyler Wells",
@@ -551,6 +617,12 @@
   "platform_2026": "3 G, 0 SV, 0 HLD, 7.0 IP, 4.20 ERA, 6 K",
   "comps": "Matt Foster (2024, $0.75M); Jimmy Herget (2025, $0.85M); Mason Thompson (2025, $0.77M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "ATL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Matt Foster",
@@ -600,6 +672,12 @@
   "platform_2026": "1 PA, 0.000/1.000/0.000, 0 HR, 0 RBI, 0 SB",
   "comps": "Oswaldo Cabrera (2026, $1.20M); Triston Casas (2026, $1.61M); Emmanuel Rivera (2025, $1.00M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "ATL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Oswaldo Cabrera",
@@ -649,6 +727,12 @@
   "platform_2026": "26 GS, 8-8, 149.0 IP, 4.11 ERA, 121 K",
   "comps": "Dean Kremer (2025, $2.95M); JP Sears (2026, $2.75M); Joe Ryan (2025, $3.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ATL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Dean Kremer",
@@ -698,6 +782,12 @@
   "platform_2026": "482 PA, 0.219/0.288/0.345, 8 HR, 56 RBI, 11 SB",
   "comps": "Jonathan India (2026, $8.00M); Sam Haggerty (2026, $1.25M); Jake Bauers (2026, $2.70M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "BAL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Jonathan India",
@@ -747,6 +837,12 @@
   "platform_2026": "2 G, 0 SV, 0 HLD, 1.2 IP, 4.20 ERA, 3 K",
   "comps": "A.J. Puk (2026, $3.10M); Andrew Kittredge (2024, $2.63M); Brusdar Graterol (2026, $2.80M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "BAL",
+  "agreed_salary": 2.35,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "A.J. Puk",
@@ -796,6 +892,12 @@
   "platform_2026": "8 G, 0 SV, 1 HLD, 9.2 IP, 4.20 ERA, 6 K",
   "comps": "Cole Sulser (2025, $0.90M); Sean Newcomb (2024, $1.00M); Jose Ruiz (2025, $1.23M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "BAL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Cole Sulser",
@@ -845,6 +947,12 @@
   "platform_2026": "702 PA, 0.225/0.309/0.403, 24 HR, 59 RBI, 10 SB",
   "comps": "Randy Arozarena (2025, $11.30M); Luis Garc\u00eda Jr. (2026, $6.88M); Taylor Ward (2025, $7.83M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BAL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Randy Arozarena",
@@ -894,6 +1002,12 @@
   "platform_2026": "28 G, 1 SV, 0 HLD, 63.0 IP, 3.86 ERA, 46 K",
   "comps": "Dylan Covey (2024, $0.85M); Daniel Lynch IV (2026, $1.02M); Bryse Wilson (2024, $1.00M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "BAL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Dylan Covey",
@@ -943,6 +1057,12 @@
   "platform_2026": "Did not play in the majors",
   "comps": "Scott Kingery (2025, $0.77M); Gavin Lux (2024, $1.23M); Triston Casas (2026, $1.61M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BAL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Scott Kingery",
@@ -992,6 +1112,12 @@
   "platform_2026": "392 PA, 0.226/0.317/0.370, 13 HR, 40 RBI, 10 SB",
   "comps": "Lars Nootbaar (2025, $2.95M); Seth Brown (2024, $2.60M); Alek Thomas (2026, $1.96M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BAL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Lars Nootbaar",
@@ -1041,6 +1167,12 @@
   "platform_2026": "1 GS, 0-1, 3.0 IP, 4.20 ERA, 1 K",
   "comps": "JT Brubaker (2025, $1.82M); Walker Buehler (2024, $8.03M); Dustin May (2025, $2.13M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "JT Brubaker",
@@ -1090,6 +1222,12 @@
   "platform_2026": "0 GS, 0-0, 3.2 IP, 4.20 ERA, 3 K",
   "comps": "JT Brubaker (2025, $1.82M); Dustin May (2025, $2.13M); Walker Buehler (2024, $8.03M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ARI",
+  "agreed_salary": null,
+  "terms": "traded for Luke Dotson and a player to be named",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.fangraphs.com/roster-resource/offseason-tracker/red-sox?teamchange=add",
   "comp_detail": [
    {
     "player": "JT Brubaker",
@@ -1139,6 +1277,12 @@
   "platform_2026": "410 PA, 0.242/0.315/0.426, 13 HR, 60 RBI, 0 SB",
   "comps": "Tyler Stephenson (2026, $6.80M); Ryan Jeffers (2026, $6.70M); Danny Jansen (2024, $5.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyler Stephenson",
@@ -1188,6 +1332,12 @@
   "platform_2026": "608 PA, 0.207/0.266/0.361, 20 HR, 69 RBI, 21 SB",
   "comps": "Randy Arozarena (2025, $11.30M); Daulton Varsho (2025, $8.20M); Cedric Mullins (2024, $6.33M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SDN",
+  "agreed_salary": null,
+  "terms": "traded for RHP Ryan Lynch, OF Alex Conover and RHP Kannon Kemp",
+  "status_date": "2026-12-01",
+  "status_source": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
   "comp_detail": [
    {
     "player": "Randy Arozarena",
@@ -1237,6 +1387,12 @@
   "platform_2026": "204 PA, 0.246/0.289/0.398, 6 HR, 29 RBI, 5 SB",
   "comps": "Jake Cave (2024, $1.00M); Tyrone Taylor (2025, $3.02M); Kyle Isbel (2026, $2.70M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "BOS",
+  "agreed_salary": 1.325,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Jake Cave",
@@ -1286,6 +1442,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Josiah Gray (2026, $1.35M); Luis Garcia (2025, $1.88M); JT Brubaker (2024, $2.27M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Josiah Gray",
@@ -1335,6 +1497,12 @@
   "platform_2026": "238 PA, 0.233/0.308/0.348, 4 HR, 25 RBI, 3 SB",
   "comps": "Joey Bart (2026, $2.53M); Reese McGuire (2024, $1.50M); Alejandro Kirk (2025, $4.60M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Joey Bart",
@@ -1384,6 +1552,12 @@
   "platform_2026": "73 PA, 0.185/0.264/0.308, 1 HR, 7 RBI, 1 SB",
   "comps": "Jose Trevino (2024, $2.73M); Jake Cave (2024, $1.00M); Garrett Stubbs (2025, $0.93M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "BOS",
+  "agreed_salary": 1.4,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Jose Trevino",
@@ -1433,6 +1607,12 @@
   "platform_2026": "Did not play in the majors",
   "comps": "Jose Trevino (2024, $2.73M); Luis Urias (2024, $5.00M); Garrett Stubbs (2025, $0.93M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jose Trevino",
@@ -1482,6 +1662,12 @@
   "platform_2026": "347 PA, 0.233/0.295/0.371, 6 HR, 43 RBI, 4 SB",
   "comps": "Michael Massey (2026, $1.57M); Geraldo Perdomo (2025, $2.55M); Emmanuel Rivera (2025, $1.00M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "BOS",
+  "agreed_salary": 1.65,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Michael Massey",
@@ -1531,6 +1717,12 @@
   "platform_2026": "17 G, 0 SV, 4 HLD, 16.1 IP, 3.31 ERA, 14 K",
   "comps": "Garrett Crochet (2024, $0.80M); Kyle Nelson (2025, $0.82M); Jimmy Herget (2025, $0.85M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Garrett Crochet",
@@ -1580,6 +1772,12 @@
   "platform_2026": "63 G, 1 SV, 9 HLD, 60.2 IP, 3.26 ERA, 60 K",
   "comps": "Will Vest (2025, $1.40M); Tanner Banks (2026, $1.20M); Kevin Ginkel (2024, $1.23M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Will Vest",
@@ -1629,6 +1827,12 @@
   "platform_2026": "681 PA, 0.248/0.327/0.446, 24 HR, 76 RBI, 8 SB",
   "comps": "Alec Burleson (2026, $3.30M); Kerry Carpenter (2026, $3.27M); TJ Friedl (2026, $3.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Alec Burleson",
@@ -1678,6 +1882,12 @@
   "platform_2026": "57 G, 5 SV, 15 HLD, 51.1 IP, 2.98 ERA, 74 K",
   "comps": "Fernando Cruz (2026, $1.45M); Kevin Ginkel (2024, $1.23M); Cionel Perez (2024, $1.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Fernando Cruz",
@@ -1727,6 +1937,12 @@
   "platform_2026": "36 G, 0 SV, 17 HLD, 31.1 IP, 4.60 ERA, 39 K",
   "comps": "Sam Moll (2025, $1.01M); Steven Wilson (2025, $0.95M); John Schreiber (2024, $1.18M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Sam Moll",
@@ -1776,6 +1992,12 @@
   "platform_2026": "181 PA, 0.206/0.298/0.369, 6 HR, 16 RBI, 3 SB",
   "comps": "David Fry (2026, $1.38M); Edmundo Sosa (2023, $0.95M); Kyle Garlick (2023, $0.75M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "BOS",
+  "agreed_salary": 0.95,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "David Fry",
@@ -1825,6 +2047,12 @@
   "platform_2026": "40 G, 0 SV, 20 HLD, 40.2 IP, 3.10 ERA, 41 K",
   "comps": "Sam Hentges (2024, $1.16M); Colin Holderman (2025, $1.50M); Reed Garrett (2026, $1.30M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Sam Hentges",
@@ -1874,6 +2102,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Walker Buehler (2024, $8.03M); JT Brubaker (2025, $1.82M); Dustin May (2025, $2.13M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Walker Buehler",
@@ -1923,6 +2157,12 @@
   "platform_2026": "15 GS, 5-5, 80.0 IP, 5.96 ERA, 71 K",
   "comps": "Dane Dunning (2025, $2.66M); Cal Quantrill (2024, $6.55M); Triston McKenzie (2025, $1.95M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Dane Dunning",
@@ -1972,6 +2212,12 @@
   "platform_2026": "2 GS, 1-1, 9.1 IP, 4.20 ERA, 7 K",
   "comps": "Josiah Gray (2026, $1.35M); JT Brubaker (2024, $2.27M); Kyle Wright (2025, $1.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Josiah Gray",
@@ -2021,6 +2267,12 @@
   "platform_2026": "28 G, 2 SV, 0 HLD, 94.1 IP, 3.63 ERA, 63 K",
   "comps": "Reid Detmers (2026, $2.62M); Trent Thornton (2024, $1.20M); Carlos Hernandez (2025, $1.16M)",
   "note": "Cubs hold $3.3MM club option",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Reid Detmers",
@@ -2070,6 +2322,12 @@
   "platform_2026": "Did not play in the majors",
   "comps": "Gavin Lux (2024, $1.23M); Scott Kingery (2025, $0.77M); Triston Casas (2026, $1.61M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Gavin Lux",
@@ -2119,6 +2377,12 @@
   "platform_2026": "254 PA, 0.237/0.340/0.377, 6 HR, 28 RBI, 0 SB",
   "comps": "Alejandro Kirk (2024, $2.80M); Gabriel Moreno (2026, $2.55M); Joey Bart (2025, $1.18M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Alejandro Kirk",
@@ -2168,6 +2432,12 @@
   "platform_2026": "149 PA, 0.243/0.282/0.371, 5 HR, 14 RBI, 4 SB",
   "comps": "Michael Massey (2026, $1.57M); Oswaldo Cabrera (2026, $1.20M); Emmanuel Rivera (2025, $1.00M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Michael Massey",
@@ -2217,6 +2487,12 @@
   "platform_2026": "60 G, 3 SV, 9 HLD, 63.0 IP, 3.14 ERA, 55 K",
   "comps": "Anthony Banda (2025, $1.00M); Jacob Webb (2024, $1.00M); Tayler Saucedo (2025, $0.94M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Anthony Banda",
@@ -2266,6 +2542,12 @@
   "platform_2026": "23 G, 0 SV, 0 HLD, 25.2 IP, 4.21 ERA, 17 K",
   "comps": "Garrett Crochet (2024, $0.80M); JoJo Romero (2024, $0.86M); Nate Pearson (2024, $0.80M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Garrett Crochet",
@@ -2315,6 +2597,12 @@
   "platform_2026": "710 PA, 0.242/0.352/0.393, 20 HR, 77 RBI, 3 SB",
   "comps": "Spencer Steer (2026, $4.00M); Andrew Vaughn (2024, $3.25M); Ryan Mountcastle (2024, $4.14M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Spencer Steer",
@@ -2364,6 +2652,12 @@
   "platform_2026": "20 G, 1 SV, 2 HLD, 68.0 IP, 1.85 ERA, 65 K",
   "comps": "Beau Brieske (2025, $1.02M); Brennan Bernardino (2026, $0.93M); Bennett Sousa (2026, $0.91M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Beau Brieske",
@@ -2413,6 +2707,12 @@
   "platform_2026": "32 G, 3 SV, 3 HLD, 29.2 IP, 3.64 ERA, 30 K",
   "comps": "James McArthur (2026, $0.81M); James Karinchak (2023, $1.50M); Bennett Sousa (2026, $0.91M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "James McArthur",
@@ -2462,6 +2762,12 @@
   "platform_2026": "128 PA, 0.214/0.305/0.357, 4 HR, 13 RBI, 0 SB",
   "comps": "Jose Trevino (2025, $3.42M); Jake Rogers (2026, $3.05M); Luis Torrens (2026, $2.27M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "CHN",
+  "agreed_salary": null,
+  "terms": "claimed off waivers from White Sox, agreed to a 2027 contract, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://chicago.suntimes.com/white-sox/2026/11/20/white-sox-trade-jordan-leasure-to-phillies-tender-contract-offers-to-four-arbitration-eligible-players",
   "comp_detail": [
    {
     "player": "Jose Trevino",
@@ -2511,6 +2817,12 @@
   "platform_2026": "60 G, 0 SV, 11 HLD, 67.0 IP, 2.96 ERA, 56 K",
   "comps": "Steven Wilson (2026, $1.52M); Nick Sandlin (2025, $1.63M); John King (2025, $1.60M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Steven Wilson",
@@ -2560,6 +2872,12 @@
   "platform_2026": "223 PA, 0.233/0.275/0.362, 6 HR, 16 RBI, 14 SB",
   "comps": "Leody Taveras (2025, $4.75M); Taylor Ward (2024, $4.80M); Josh Rojas (2024, $3.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Leody Taveras",
@@ -2609,6 +2927,12 @@
   "platform_2026": "704 PA, 0.250/0.363/0.474, 33 HR, 93 RBI, 22 SB",
   "comps": "Spencer Torkelson (2026, $4.08M); Alec Bohm (2024, $4.00M); Spencer Steer (2026, $4.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CHA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Spencer Torkelson",
@@ -2658,6 +2982,12 @@
   "platform_2026": "33 G, 1 SV, 2 HLD, 33.2 IP, 4.81 ERA, 35 K",
   "comps": "Nate Pearson (2024, $0.80M); JoJo Romero (2024, $0.86M); Yohan Ramirez (2026, $0.82M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "CHA",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-12-01",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Nate Pearson",
@@ -2707,6 +3037,12 @@
   "platform_2026": "18 G, 0 SV, 3 HLD, 18.2 IP, 6.27 ERA, 18 K",
   "comps": "Gabe Speier (2025, $0.84M); Kevin Kelly (2026, $0.93M); Scott Effross (2025, $0.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "acquired from White Sox",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Gabe Speier",
@@ -2756,6 +3092,12 @@
   "platform_2026": "58 G, 1 SV, 11 HLD, 55.0 IP, 3.11 ERA, 57 K",
   "comps": "Jeff Hoffman (2024, $2.20M); Enyel De Los Santos (2026, $1.60M); Steven Okert (2026, $2.33M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jeff Hoffman",
@@ -2805,6 +3147,12 @@
   "platform_2026": "21 GS, 3-6, 108.2 IP, 4.97 ERA, 83 K",
   "comps": "Adrian Houser (2024, $5.05M); Paul Blackburn (2025, $4.05M); Austin Gomber (2025, $6.35M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Adrian Houser",
@@ -2854,6 +3202,12 @@
   "platform_2026": "35 G, 1 SV, 11 HLD, 35.1 IP, 4.08 ERA, 40 K",
   "comps": "Kris Bubic (2025, $3.00M); Tyler Alexander (2024, $1.95M); Jose Suarez (2025, $1.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Kris Bubic",
@@ -2903,6 +3257,12 @@
   "platform_2026": "44 G, 5 SV, 11 HLD, 40.2 IP, 6.42 ERA, 36 K",
   "comps": "Yency Almonte (2024, $1.90M); Sam Moll (2026, $0.88M); Taylor Clarke (2024, $1.25M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Yency Almonte",
@@ -2952,6 +3312,12 @@
   "platform_2026": "384 PA, 0.238/0.319/0.421, 16 HR, 40 RBI, 3 SB",
   "comps": "Ryan Mountcastle (2025, $6.79M); Isaac Paredes (2026, $9.35M); Andrew Vaughn (2026, $7.65M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ryan Mountcastle",
@@ -3001,6 +3367,12 @@
   "platform_2026": "545 PA, 0.217/0.324/0.416, 24 HR, 58 RBI, 6 SB",
   "comps": "Gavin Sheets (2026, $4.50M); Willi Castro (2024, $3.30M); Luis Torrens (2025, $1.50M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Gavin Sheets",
@@ -3050,6 +3422,12 @@
   "platform_2026": "496 PA, 0.185/0.274/0.334, 15 HR, 40 RBI, 20 SB",
   "comps": "Thairo Estrada (2024, $4.70M); Leody Taveras (2025, $4.75M); Daulton Varsho (2024, $5.65M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Thairo Estrada",
@@ -3099,6 +3477,12 @@
   "platform_2026": "9 GS, 5-5, 52.2 IP, 5.30 ERA, 36 K",
   "comps": "Touki Toussaint (2024, $1.30M); Ryan Weathers (2026, $1.35M); Casey Mize (2024, $0.83M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Touki Toussaint",
@@ -3148,6 +3532,12 @@
   "platform_2026": "32 GS, 6-11, 166.0 IP, 4.61 ERA, 131 K",
   "comps": "JP Sears (2026, $2.75M); Dean Kremer (2025, $2.95M); Joe Ryan (2025, $3.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "JP Sears",
@@ -3197,6 +3587,12 @@
   "platform_2026": "636 PA, 0.283/0.365/0.515, 30 HR, 79 RBI, 30 SB",
   "comps": "CJ Abrams (2026, $4.20M); Gunnar Henderson (2026, $8.50M); Anthony Volpe (2026, $3.48M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "CJ Abrams",
@@ -3246,6 +3642,12 @@
   "platform_2026": "25 PA, 0.182/0.217/0.273, 0 HR, 0 RBI, 1 SB",
   "comps": "Ben Rortvedt (2026, $1.25M); Nick Fortes (2026, $2.54M); Santiago Espinal (2024, $2.73M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "CIN",
+  "agreed_salary": 1.0,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Ben Rortvedt",
@@ -3295,6 +3697,12 @@
   "platform_2026": "334 PA, 0.257/0.344/0.377, 8 HR, 27 RBI, 10 SB",
   "comps": "Edward Olivares (2024, $1.35M); Eli White (2026, $0.90M); Tyler Freeman (2026, $1.52M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Edward Olivares",
@@ -3344,6 +3752,12 @@
   "platform_2026": "660 PA, 0.240/0.298/0.401, 23 HR, 94 RBI, 5 SB",
   "comps": "Anthony Santander (2024, $11.70M); Mike Yastrzemski (2025, $9.25M); Taylor Ward (2026, $12.18M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Anthony Santander",
@@ -3393,6 +3807,12 @@
   "platform_2026": "637 PA, 0.282/0.382/0.349, 3 HR, 32 RBI, 10 SB",
   "comps": "Alex Verdugo (2024, $8.70M); Luis Arraez (2025, $14.00M); Willi Castro (2025, $6.40M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Alex Verdugo",
@@ -3442,6 +3862,12 @@
   "platform_2026": "54 G, 1 SV, 11 HLD, 52.2 IP, 2.73 ERA, 50 K",
   "comps": "Nick Anderson (2024, $1.57M); Dennis Santana (2025, $1.40M); Jose Ruiz (2025, $1.23M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "CLE",
+  "agreed_salary": 2.175,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Nick Anderson",
@@ -3491,6 +3917,12 @@
   "platform_2026": "214 PA, 0.201/0.313/0.364, 8 HR, 20 RBI, 0 SB",
   "comps": "Nick Fortes (2026, $2.54M); Royce Lewis (2026, $2.85M); Edmundo Sosa (2024, $1.70M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Nick Fortes",
@@ -3540,6 +3972,12 @@
   "platform_2026": "66 G, 1 SV, 7 HLD, 66.2 IP, 3.78 ERA, 69 K",
   "comps": "Nick Sandlin (2025, $1.63M); Steven Wilson (2026, $1.52M); John King (2025, $1.60M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "CLE",
+  "agreed_salary": 1.5,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Nick Sandlin",
@@ -3589,6 +4027,12 @@
   "platform_2026": "345 PA, 0.206/0.272/0.335, 10 HR, 37 RBI, 3 SB",
   "comps": "Alejandro Kirk (2024, $2.80M); Logan O'Hoppe (2026, $2.62M); Tyler Stephenson (2024, $2.52M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Alejandro Kirk",
@@ -3638,6 +4082,12 @@
   "platform_2026": "32 GS, 14-8, 184.1 IP, 3.76 ERA, 248 K",
   "comps": "Hunter Brown (2026, $5.71M); Bailey Ober (2025, $3.55M); Dane Dunning (2024, $3.33M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Hunter Brown",
@@ -3687,6 +4137,12 @@
   "platform_2026": "101 PA, 0.157/0.250/0.258, 1 HR, 11 RBI, 3 SB",
   "comps": "Garrett Mitchell (2026, $0.95M); Derek Hill (2026, $0.90M); Connor Wong (2026, $1.38M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "CLE",
+  "agreed_salary": 0.95,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Garrett Mitchell",
@@ -3736,6 +4192,12 @@
   "platform_2026": "68 G, 1 SV, 32 HLD, 60.1 IP, 2.98 ERA, 57 K",
   "comps": "Yennier Cano (2026, $1.60M); Matt Brash (2026, $1.55M); Griffin Jax (2025, $2.37M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Yennier Cano",
@@ -3785,6 +4247,12 @@
   "platform_2026": "67 G, 0 SV, 18 HLD, 56.2 IP, 3.02 ERA, 54 K",
   "comps": "Cionel Perez (2024, $1.20M); Fernando Cruz (2026, $1.45M); Matt Brash (2026, $1.55M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Cionel Perez",
@@ -3834,6 +4302,12 @@
   "platform_2026": "592 PA, 0.253/0.313/0.391, 15 HR, 73 RBI, 20 SB",
   "comps": "Jeremy Pena (2025, $4.10M); Bryson Stott (2025, $3.20M); Anthony Volpe (2026, $3.48M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jeremy Pena",
@@ -3883,6 +4357,12 @@
   "platform_2026": "69 G, 41 SV, 1 HLD, 74.0 IP, 1.95 ERA, 107 K",
   "comps": "David Bednar (2024, $4.51M); Jason Foley (2025, $3.15M); Jhoan Duran (2025, $4.12M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "David Bednar",
@@ -3932,6 +4412,12 @@
   "platform_2026": "21 GS, 5-7, 121.0 IP, 4.91 ERA, 99 K",
   "comps": "Edward Cabrera (2025, $1.95M); Bailey Falter (2025, $2.22M); Matthew Liberatore (2026, $2.26M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "CLE",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Edward Cabrera",
@@ -3981,6 +4467,12 @@
   "platform_2026": "51 G, 3 SV, 11 HLD, 53.2 IP, 5.70 ERA, 47 K",
   "comps": "Erik Swanson (2025, $3.00M); Drew Smith (2024, $2.23M); Jalen Beeks (2024, $1.68M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "COL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Erik Swanson",
@@ -4030,6 +4522,12 @@
   "platform_2026": "596 PA, 0.291/0.334/0.475, 15 HR, 83 RBI, 32 SB",
   "comps": "Jazz Chisholm Jr. (2025, $5.85M); Steven Kwan (2026, $7.72M); Cedric Mullins (2024, $6.33M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "COL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jazz Chisholm Jr.",
@@ -4079,6 +4577,12 @@
   "platform_2026": "22 GS, 7-10, 123.1 IP, 5.40 ERA, 92 K",
   "comps": "Austin Gomber (2024, $3.15M); Michael Kopech (2024, $3.00M); Trevor Rogers (2025, $2.60M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "COL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Austin Gomber",
@@ -4128,6 +4632,12 @@
   "platform_2026": "74 G, 2 SV, 15 HLD, 64.0 IP, 2.81 ERA, 49 K",
   "comps": "Steven Wilson (2026, $1.52M); Dylan Lee (2026, $2.20M); John King (2025, $1.60M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "COL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Steven Wilson",
@@ -4177,6 +4687,12 @@
   "platform_2026": "574 PA, 0.245/0.310/0.529, 41 HR, 88 RBI, 5 SB",
   "comps": "Cal Raleigh (2025, $5.60M); Shea Langeliers (2026, $5.25M); Riley Greene (2026, $5.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "COL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Cal Raleigh",
@@ -4226,6 +4742,12 @@
   "platform_2026": "180 PA, 0.200/0.261/0.291, 1 HR, 11 RBI, 2 SB",
   "comps": "Mauricio Dubon (2023, $1.40M); Nick Gordon (2024, $0.90M); Kyle Lewis (2023, $1.61M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "COL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Mauricio Dubon",
@@ -4275,6 +4797,12 @@
   "platform_2026": "27 G, 2 SV, 7 HLD, 26.2 IP, 6.07 ERA, 27 K",
   "comps": "Kevin Ginkel (2026, $2.73M); Erik Swanson (2025, $3.00M); Jalen Beeks (2024, $1.68M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Kevin Ginkel",
@@ -4324,6 +4852,12 @@
   "platform_2026": "423 PA, 0.199/0.288/0.294, 4 HR, 26 RBI, 3 SB",
   "comps": "Tyrone Taylor (2026, $3.80M); Mauricio Dubon (2026, $6.10M); Ryan Mountcastle (2026, $6.79M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyrone Taylor",
@@ -4373,6 +4907,12 @@
   "platform_2026": "291 PA, 0.207/0.255/0.335, 5 HR, 31 RBI, 4 SB",
   "comps": "Tyrone Taylor (2026, $3.80M); Trent Grisham (2025, $5.00M); Tyler O'Neill (2024, $5.85M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Tyrone Taylor",
@@ -4422,6 +4962,12 @@
   "platform_2026": "592 PA, 0.280/0.370/0.474, 21 HR, 75 RBI, 3 SB",
   "comps": "Taylor Ward (2025, $7.83M); Austin Hays (2024, $6.30M); Will Smith (2024, $8.55M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Taylor Ward",
@@ -4471,6 +5017,12 @@
   "platform_2026": "612 PA, 0.230/0.331/0.435, 26 HR, 77 RBI, 1 SB",
   "comps": "Vladimir Guerrero Jr. (2024, $19.90M); Andrew Vaughn (2025, $5.85M); Nathaniel Lowe (2025, $10.30M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Vladimir Guerrero Jr.",
@@ -4520,6 +5072,12 @@
   "platform_2026": "259 PA, 0.208/0.276/0.416, 13 HR, 36 RBI, 0 SB",
   "comps": "Seth Brown (2025, $2.70M); Mike Yastrzemski (2024, $7.90M); Ramon Laureano (2024, $5.15M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Seth Brown",
@@ -4569,6 +5127,12 @@
   "platform_2026": "67 G, 2 SV, 15 HLD, 72.0 IP, 2.75 ERA, 55 K",
   "comps": "Joel Payamps (2025, $3.00M); Kevin Ginkel (2025, $2.42M); Tim Mayza (2024, $3.59M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Joel Payamps",
@@ -4618,6 +5182,12 @@
   "platform_2026": "18 G, 0 SV, 1 HLD, 25.1 IP, 4.97 ERA, 24 K",
   "comps": "Brock Burke (2025, $1.15M); Josh Sborz (2025, $1.10M); Julian Merryweather (2025, $1.23M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Brock Burke",
@@ -4667,6 +5237,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Johan Oviedo (2025, $0.85M); Trevor Rogers (2024, $1.53M); Ryan Weathers (2026, $1.35M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Johan Oviedo",
@@ -4716,6 +5292,12 @@
   "platform_2026": "175 PA, 0.180/0.246/0.348, 7 HR, 17 RBI, 3 SB",
   "comps": "Derek Hill (2026, $0.90M); Luke Raley (2026, $2.05M); Dylan Carlson (2024, $2.35M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Derek Hill",
@@ -4765,6 +5347,12 @@
   "platform_2026": "39 PA, 0.250/0.308/0.333, 0 HR, 2 RBI, 3 SB",
   "comps": "Ryan McKenna (2024, $0.80M); Mauricio Dubon (2023, $1.40M); Kyle Garlick (2023, $0.75M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "DET",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ryan McKenna",
@@ -4814,6 +5402,12 @@
   "platform_2026": "659 PA, 0.262/0.360/0.447, 25 HR, 94 RBI, 0 SB",
   "comps": "Christian Walker (2024, $10.90M); Josh Naylor (2025, $10.90M); Anthony Santander (2024, $11.70M)",
   "note": "Astros hold $13.35MM club option",
+  "status": "option",
+  "current_team_code": "HOU",
+  "agreed_salary": 13.35,
+  "terms": "Astros exercised $13.35M club option",
+  "status_date": "2026-11-01",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Christian Walker",
@@ -4863,6 +5457,12 @@
   "platform_2026": "29 GS, 8-10, 155.2 IP, 3.82 ERA, 154 K",
   "comps": "Eric Lauer (2026, $4.40M); John Means (2024, $3.33M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "HOU",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Eric Lauer",
@@ -4901,6 +5501,12 @@
   "platform_2026": "483 PA, 0.277/0.325/0.477, 22 HR, 56 RBI, 12 SB",
   "comps": "Gleyber Torres (2024, $14.20M); Jazz Chisholm Jr. (2026, $10.20M); Willi Castro (2025, $6.40M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "HOU",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Gleyber Torres",
@@ -4950,6 +5556,12 @@
   "platform_2026": "153 PA, 0.213/0.268/0.326, 3 HR, 11 RBI, 1 SB",
   "comps": "Jake Cave (2024, $1.00M); Matt Vierling (2026, $3.23M); Chas McCormick (2025, $3.40M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "HOU",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Jake Cave",
@@ -4999,6 +5611,12 @@
   "platform_2026": "20 GS, 6-4, 107.1 IP, 3.19 ERA, 124 K",
   "comps": "Aaron Civale (2024, $4.90M); Logan Gilbert (2026, $10.93M); David Peterson (2025, $4.62M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "HOU",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Aaron Civale",
@@ -5048,6 +5666,12 @@
   "platform_2026": "361 PA, 0.285/0.313/0.459, 14 HR, 45 RBI, 0 SB",
   "comps": "Tyler Stephenson (2025, $4.92M); Adley Rutschman (2026, $7.25M); Ryan Jeffers (2025, $4.55M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "HOU",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyler Stephenson",
@@ -5097,6 +5721,12 @@
   "platform_2026": "11 GS, 6-2, 61.0 IP, 3.25 ERA, 46 K",
   "comps": "Clarke Schmidt (2025, $3.60M); Kyle Bradish (2026, $3.55M); Kris Bubic (2024, $2.35M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "HOU",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Clarke Schmidt",
@@ -5146,6 +5776,12 @@
   "platform_2026": "162 PA, 0.283/0.327/0.393, 3 HR, 14 RBI, 2 SB",
   "comps": "Santiago Espinal (2024, $2.73M); Nick Madrigal (2024, $1.81M); Edmundo Sosa (2024, $1.70M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "HOU",
+  "agreed_salary": 1.95,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Santiago Espinal",
@@ -5195,6 +5831,12 @@
   "platform_2026": "35 G, 0 SV, 14 HLD, 30.0 IP, 6.00 ERA, 32 K",
   "comps": "Jonathan Hernandez (2024, $1.25M); Ryan Thompson (2024, $1.35M); Beau Brieske (2026, $1.16M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "HOU",
+  "agreed_salary": 1.26,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Jonathan Hernandez",
@@ -5244,6 +5886,12 @@
   "platform_2026": "289 PA, 0.192/0.285/0.341, 8 HR, 22 RBI, 4 SB",
   "comps": "Edmundo Sosa (2024, $1.70M); Nick Fortes (2026, $2.54M); Mauricio Dubon (2024, $3.50M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "HOU",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Edmundo Sosa",
@@ -5293,6 +5941,12 @@
   "platform_2026": "5 GS, 0-1, 33.2 IP, 6.68 ERA, 29 K",
   "comps": "Kyle Wright (2024, $1.80M); Triston McKenzie (2024, $1.60M); Johan Oviedo (2025, $0.85M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "HOU",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Kyle Wright",
@@ -5342,6 +5996,12 @@
   "platform_2026": "323 PA, 0.224/0.268/0.323, 6 HR, 24 RBI, 6 SB",
   "comps": "Tyrone Taylor (2026, $3.80M); Tyler O'Neill (2024, $5.85M); Trent Grisham (2025, $5.00M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Tyrone Taylor",
@@ -5391,6 +6051,12 @@
   "platform_2026": "42 G, 4 SV, 6 HLD, 46.0 IP, 4.11 ERA, 41 K",
   "comps": "Danny Coulombe (2024, $2.30M); Ryan Yarbrough (2024, $3.90M); Jeff Hoffman (2024, $2.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Danny Coulombe",
@@ -5440,6 +6106,12 @@
   "platform_2026": "21 G, 0 SV, 5 HLD, 19.1 IP, 5.12 ERA, 15 K",
   "comps": "Brusdar Graterol (2026, $2.80M); Jonathan Loaisiga (2024, $2.50M); Erik Swanson (2025, $3.00M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Brusdar Graterol",
@@ -5489,6 +6161,12 @@
   "platform_2026": "59 G, 10 SV, 3 HLD, 60.0 IP, 6.75 ERA, 60 K",
   "comps": "Dennis Santana (2025, $1.40M); Jose Ruiz (2025, $1.23M); Michael Tonkin (2025, $1.00M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Dennis Santana",
@@ -5538,6 +6216,12 @@
   "platform_2026": "56 G, 1 SV, 13 HLD, 86.0 IP, 4.08 ERA, 56 K",
   "comps": "Trent Thornton (2025, $2.00M); Keegan Akin (2025, $1.48M); Taylor Clarke (2024, $1.25M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Trent Thornton",
@@ -5587,6 +6271,12 @@
   "platform_2026": "452 PA, 0.274/0.305/0.430, 13 HR, 50 RBI, 3 SB",
   "comps": "Luis Rengifo (2024, $4.40M); Gavin Lux (2025, $3.33M); Brendan Donovan (2026, $5.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Luis Rengifo",
@@ -5636,6 +6326,12 @@
   "platform_2026": "Did not play in the majors",
   "comps": "Luis Torrens (2025, $1.50M); Gavin Sheets (2026, $4.50M); Willi Castro (2024, $3.30M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Luis Torrens",
@@ -5685,6 +6381,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Lucas Gilbreath (2025, $0.79M); Tyler Wells (2025, $2.08M); Adrian Morejon (2024, $0.85M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "traded in the Maikel Garcia deal",
+  "status_date": "2026-11-18",
+  "status_source": "https://www.fangraphs.com/roster-resource/offseason-tracker/red-sox?teamchange=add",
   "comp_detail": [
    {
     "player": "Lucas Gilbreath",
@@ -5734,6 +6436,12 @@
   "platform_2026": "13 GS, 3-5, 74.1 IP, 3.51 ERA, 49 K",
   "comps": "Luis Gil (2026, $2.16M); Ryan Weathers (2026, $1.35M); Touki Toussaint (2024, $1.30M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "KCA",
+  "agreed_salary": 1.35,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Luis Gil",
@@ -5783,6 +6491,12 @@
   "platform_2026": "52 G, 13 SV, 5 HLD, 48.1 IP, 5.59 ERA, 34 K",
   "comps": "A.J. Puk (2024, $1.80M); Yennier Cano (2026, $1.60M); Justin Anderson (2025, $0.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "A.J. Puk",
@@ -5832,6 +6546,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Casey Mize (2024, $0.83M); Johan Oviedo (2025, $0.85M); Huascar Ynoa (2024, $0.82M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Casey Mize",
@@ -5881,6 +6601,12 @@
   "platform_2026": "32 GS, 7-8, 185.0 IP, 3.36 ERA, 211 K",
   "comps": "Brady Singer (2025, $8.75M); MacKenzie Gore (2026, $5.60M); Joe Ryan (2026, $6.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ANA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Brady Singer",
@@ -5930,6 +6656,12 @@
   "platform_2026": "251 PA, 0.241/0.296/0.417, 10 HR, 33 RBI, 9 SB",
   "comps": "Gavin Sheets (2026, $4.50M); Willi Castro (2024, $3.30M); Luis Torrens (2025, $1.50M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "ANA",
+  "agreed_salary": 2.5,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Gavin Sheets",
@@ -5979,6 +6711,12 @@
   "platform_2026": "343 PA, 0.209/0.273/0.360, 12 HR, 29 RBI, 10 SB",
   "comps": "Ramon Laureano (2024, $5.15M); Seth Brown (2025, $2.70M); Chas McCormick (2025, $3.40M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ANA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ramon Laureano",
@@ -6028,6 +6766,12 @@
   "platform_2026": "200 PA, 0.175/0.223/0.220, 1 HR, 10 RBI, 1 SB",
   "comps": "Garrett Stubbs (2025, $0.93M); Jose Trevino (2024, $2.73M); Jake Rogers (2025, $2.64M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ANA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Garrett Stubbs",
@@ -6077,6 +6821,12 @@
   "platform_2026": "28 G, 0 SV, 12 HLD, 21.1 IP, 2.53 ERA, 26 K",
   "comps": "Nick Anderson (2024, $1.57M); Cole Sulser (2025, $0.90M); Sean Newcomb (2024, $1.00M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "ANA",
+  "agreed_salary": 1.3,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Nick Anderson",
@@ -6126,6 +6876,12 @@
   "platform_2026": "704 PA, 0.239/0.330/0.436, 27 HR, 77 RBI, 24 SB",
   "comps": "Randy Arozarena (2024, $8.10M); Jarren Duran (2026, $7.70M); Daulton Varsho (2024, $5.65M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ANA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Randy Arozarena",
@@ -6175,6 +6931,12 @@
   "platform_2026": "20 GS, 5-8, 98.2 IP, 6.02 ERA, 85 K",
   "comps": "David Peterson (2024, $2.15M); Touki Toussaint (2024, $1.30M); Tylor Megill (2025, $1.98M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ANA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "David Peterson",
@@ -6224,6 +6986,12 @@
   "platform_2026": "16 G, 5 SV, 2 HLD, 15.1 IP, 4.11 ERA, 18 K",
   "comps": "Jose Quijada (2024, $0.84M); Garrett Crochet (2024, $0.80M); Jimmy Herget (2025, $0.85M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ANA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jose Quijada",
@@ -6273,6 +7041,12 @@
   "platform_2026": "446 PA, 0.276/0.351/0.385, 7 HR, 49 RBI, 1 SB",
   "comps": "Ramon Urias (2024, $2.10M); Josh Smith (2026, $3.23M); Josh Jung (2026, $2.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ANA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ramon Urias",
@@ -6322,6 +7096,12 @@
   "platform_2026": "370 PA, 0.226/0.282/0.334, 7 HR, 25 RBI, 12 SB",
   "comps": "Zach McKinstry (2025, $1.65M); Emmanuel Rivera (2025, $1.00M); Ezequiel Dur\u00e1n (2026, $1.38M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ANA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Zach McKinstry",
@@ -6371,6 +7151,12 @@
   "platform_2026": "44 G, 1 SV, 17 HLD, 48.2 IP, 4.81 ERA, 49 K",
   "comps": "Zach Pop (2025, $0.90M); Nick Sandlin (2024, $1.07M); Matt Festa (2026, $1.00M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "ANA",
+  "agreed_salary": 1.05,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Zach Pop",
@@ -6420,6 +7206,12 @@
   "platform_2026": "28 G, 1 SV, 9 HLD, 26.2 IP, 2.70 ERA, 25 K",
   "comps": "Jonathan Loaisiga (2024, $2.50M); Caleb Thielbar (2024, $3.23M); Andrew Kittredge (2024, $2.63M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "LAN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jonathan Loaisiga",
@@ -6469,6 +7261,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Cole Sulser (2025, $0.90M); Sean Newcomb (2024, $1.00M); Jose Ruiz (2025, $1.23M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "LAN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Cole Sulser",
@@ -6518,6 +7316,12 @@
   "platform_2026": "195 PA, 0.233/0.349/0.307, 1 HR, 20 RBI, 1 SB",
   "comps": "Santiago Espinal (2024, $2.73M); Nick Fortes (2026, $2.54M); Nick Madrigal (2024, $1.81M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "LAN",
+  "agreed_salary": 2.175,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Santiago Espinal",
@@ -6567,6 +7371,12 @@
   "platform_2026": "22 GS, 5-8, 112.1 IP, 4.57 ERA, 132 K",
   "comps": "Nick Lodolo (2025, $1.98M); Touki Toussaint (2024, $1.30M); Tylor Megill (2025, $1.98M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "LAN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Nick Lodolo",
@@ -6616,6 +7426,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Casey Mize (2024, $0.83M); Huascar Ynoa (2024, $0.82M); Johan Oviedo (2025, $0.85M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "LAN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Casey Mize",
@@ -6665,6 +7481,12 @@
   "platform_2026": "574 PA, 0.274/0.343/0.468, 23 HR, 85 RBI, 13 SB",
   "comps": "Randy Arozarena (2023, $4.15M); Nathaniel Lowe (2023, $4.05M); Taylor Ward (2023, $2.75M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "LAN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Randy Arozarena",
@@ -6714,6 +7536,12 @@
   "platform_2026": "35 G, 2 SV, 9 HLD, 34.1 IP, 2.62 ERA, 41 K",
   "comps": "Caleb Thielbar (2024, $3.23M); Ryan Thompson (2026, $3.95M); Jonathan Loaisiga (2024, $2.50M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Caleb Thielbar",
@@ -6763,6 +7591,12 @@
   "platform_2026": "25 G, 0 SV, 10 HLD, 22.2 IP, 5.16 ERA, 27 K",
   "comps": "Josh Sborz (2025, $1.10M); Sam Moll (2026, $0.88M); Jose Quijada (2025, $1.07M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Josh Sborz",
@@ -6812,6 +7646,12 @@
   "platform_2026": "20 GS, 9-1, 111.0 IP, 2.68 ERA, 121 K",
   "comps": "Clarke Schmidt (2025, $3.60M); Edward Cabrera (2026, $4.45M); Justin Steele (2025, $6.55M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Clarke Schmidt",
@@ -6861,6 +7701,12 @@
   "platform_2026": "69 G, 3 SV, 19 HLD, 68.1 IP, 3.56 ERA, 73 K",
   "comps": "James Karinchak (2024, $1.90M); Jason Adam (2024, $2.70M); Brusdar Graterol (2024, $2.70M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "James Karinchak",
@@ -6910,6 +7756,12 @@
   "platform_2026": "29 GS, 8-11, 159.0 IP, 3.91 ERA, 170 K",
   "comps": "Ryan Pepiot (2026, $3.02M); MacKenzie Gore (2025, $2.89M); Jos\u00e9 Soriano (2026, $2.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ryan Pepiot",
@@ -6959,6 +7811,12 @@
   "platform_2026": "687 PA, 0.305/0.349/0.437, 11 HR, 71 RBI, 34 SB",
   "comps": "Bryson Stott (2025, $3.20M); Jeremy Pena (2025, $4.10M); CJ Abrams (2026, $4.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Bryson Stott",
@@ -7008,6 +7866,12 @@
   "platform_2026": "44 G, 1 SV, 11 HLD, 39.2 IP, 5.67 ERA, 42 K",
   "comps": "Josh Sborz (2024, $1.02M); Steven Wilson (2025, $0.95M); Nate Pearson (2024, $0.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Josh Sborz",
@@ -7057,6 +7921,12 @@
   "platform_2026": "255 PA, 0.216/0.333/0.366, 6 HR, 17 RBI, 34 SB",
   "comps": "Tyler Freeman (2026, $1.52M); Josh Lowe (2026, $2.60M); Eli White (2026, $0.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyler Freeman",
@@ -7106,6 +7976,12 @@
   "platform_2026": "595 PA, 0.280/0.360/0.371, 6 HR, 52 RBI, 21 SB",
   "comps": "Bryson Stott (2025, $3.20M); Geraldo Perdomo (2025, $2.55M); Jeremy Pena (2025, $4.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Bryson Stott",
@@ -7155,6 +8031,12 @@
   "platform_2026": "53 G, 4 SV, 6 HLD, 58.2 IP, 4.91 ERA, 44 K",
   "comps": "Cole Sands (2026, $1.10M); John Schreiber (2024, $1.18M); Justin Anderson (2025, $0.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Cole Sands",
@@ -7204,6 +8086,12 @@
   "platform_2026": "512 PA, 0.239/0.331/0.459, 21 HR, 65 RBI, 1 SB",
   "comps": "Alec Burleson (2026, $3.30M); Kerry Carpenter (2026, $3.27M); Trevor Larnach (2025, $2.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Alec Burleson",
@@ -7253,6 +8141,12 @@
   "platform_2026": "331 PA, 0.306/0.390/0.444, 6 HR, 43 RBI, 0 SB",
   "comps": "Alec Bohm (2026, $10.20M); LaMonte Wade Jr. (2025, $5.00M); Ryan Mountcastle (2026, $6.79M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Alec Bohm",
@@ -7302,6 +8196,12 @@
   "platform_2026": "640 PA, 0.270/0.341/0.417, 18 HR, 94 RBI, 1 SB",
   "comps": "Gleyber Torres (2024, $14.20M); Anthony Santander (2024, $11.70M); Willy Adames (2024, $12.25M)",
   "note": "Brewers hold $14.5MM club option",
+  "status": "option",
+  "current_team_code": "MIL",
+  "agreed_salary": 15.5,
+  "terms": "Brewers exercised his club option for 2027 ($14.5M base, $15.5M per MLB.com)",
+  "status_date": "2026-11-02",
+  "status_source": "https://mlb.com/news/brewers-pick-up-william-contreras-option-extend-jake-bauers-qualifying-offer",
   "comp_detail": [
    {
     "player": "Gleyber Torres",
@@ -7351,6 +8251,12 @@
   "platform_2026": "16 G, 0 SV, 0 HLD, 35.1 IP, 4.33 ERA, 31 K",
   "comps": "Ryan Borucki (2024, $1.60M); Enyel De Los Santos (2026, $1.60M); Jeff Hoffman (2024, $2.20M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "not among the 13 arbitration-eligible players the Brewers listed at the tender deadline",
+  "status_date": "2026-11-20",
+  "status_source": "https://reviewingthebrew.com/brewers-to-officially-retain-13-arbitration-eligible-players-as-non-tender-deadline-passes-01m7xjj2mknp",
   "comp_detail": [
    {
     "player": "Ryan Borucki",
@@ -7400,6 +8306,12 @@
   "platform_2026": "63 G, 30 SV, 7 HLD, 61.2 IP, 2.63 ERA, 69 K",
   "comps": "Paul Sewald (2024, $7.35M); David Bednar (2026, $9.00M); Clay Holmes (2024, $6.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Paul Sewald",
@@ -7449,6 +8361,12 @@
   "platform_2026": "12 G, 2 SV, 2 HLD, 12.2 IP, 6.39 ERA, 8 K",
   "comps": "Julian Merryweather (2025, $1.23M); Sam Moll (2026, $0.88M); Jorge Alcala (2024, $0.79M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "MIL",
+  "agreed_salary": 1.195,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Julian Merryweather",
@@ -7498,6 +8416,12 @@
   "platform_2026": "531 PA, 0.262/0.354/0.416, 11 HR, 65 RBI, 14 SB",
   "comps": "Trevor Larnach (2026, $4.47M); Jake Fraley (2025, $3.12M); Zach McKinstry (2026, $4.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Trevor Larnach",
@@ -7547,6 +8471,12 @@
   "platform_2026": "680 PA, 0.268/0.366/0.450, 21 HR, 100 RBI, 19 SB",
   "comps": "Randy Arozarena (2024, $8.10M); Jarren Duran (2026, $7.70M); Thairo Estrada (2024, $4.70M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Randy Arozarena",
@@ -7596,6 +8526,12 @@
   "platform_2026": "Did not play in the majors",
   "comps": "Scott Kingery (2025, $0.77M); Gavin Lux (2024, $1.23M); Jake McCarthy (2026, $1.52M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "split contract with the Pirates, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Scott Kingery",
@@ -7645,6 +8581,12 @@
   "platform_2026": "47 G, 0 SV, 6 HLD, 61.1 IP, 1.91 ERA, 64 K",
   "comps": "Anthony Banda (2025, $1.00M); Kevin Ginkel (2024, $1.23M); Tanner Banks (2026, $1.20M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Anthony Banda",
@@ -7694,6 +8636,12 @@
   "platform_2026": "384 PA, 0.230/0.295/0.319, 4 HR, 40 RBI, 7 SB",
   "comps": "Nolan Jones (2026, $2.00M); Alek Thomas (2026, $1.96M); Dylan Carlson (2024, $2.35M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Nolan Jones",
@@ -7743,6 +8691,12 @@
   "platform_2026": "415 PA, 0.270/0.328/0.402, 9 HR, 47 RBI, 9 SB",
   "comps": "Geraldo Perdomo (2025, $2.55M); Romy Gonz\u00e1lez (2026, $1.60M); Alek Thomas (2026, $1.96M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Geraldo Perdomo",
@@ -7792,6 +8746,12 @@
   "platform_2026": "98 PA, 0.154/0.214/0.275, 3 HR, 10 RBI, 0 SB",
   "comps": "Connor Wong (2026, $1.38M); Triston Casas (2026, $1.61M); Matt Thaiss (2025, $1.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Connor Wong",
@@ -7841,6 +8801,12 @@
   "platform_2026": "387 PA, 0.245/0.314/0.336, 4 HR, 26 RBI, 30 SB",
   "comps": "Taylor Walls (2025, $1.35M); Geraldo Perdomo (2025, $2.55M); Bryson Stott (2025, $3.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Taylor Walls",
@@ -7890,6 +8856,12 @@
   "platform_2026": "52 G, 0 SV, 6 HLD, 59.0 IP, 3.36 ERA, 52 K",
   "comps": "Anthony Banda (2025, $1.00M); Jacob Webb (2024, $1.00M); Brock Burke (2024, $1.03M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Anthony Banda",
@@ -7939,6 +8911,12 @@
   "platform_2026": "9 G, 0 SV, 1 HLD, 7.0 IP, 4.20 ERA, 7 K",
   "comps": "Gabe Speier (2025, $0.84M); Kevin Kelly (2026, $0.93M); Scott Effross (2025, $0.80M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "not among the 13 arbitration-eligible players the Brewers listed at the tender deadline",
+  "status_date": "2026-11-20",
+  "status_source": "https://reviewingthebrew.com/brewers-to-officially-retain-13-arbitration-eligible-players-as-non-tender-deadline-passes-01m7xjj2mknp",
   "comp_detail": [
    {
     "player": "Gabe Speier",
@@ -7988,6 +8966,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Ken Waldichuk (2026, $0.82M); Luis Medina (2026, $0.83M); Hayden Wesneski (2026, $0.97M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ken Waldichuk",
@@ -8037,6 +9021,12 @@
   "platform_2026": "39 G, 2 SV, 10 HLD, 34.1 IP, 4.46 ERA, 33 K",
   "comps": "Erik Swanson (2025, $3.00M); Caleb Thielbar (2024, $3.23M); Drew Smith (2024, $2.23M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Erik Swanson",
@@ -8086,6 +9076,12 @@
   "platform_2026": "17 GS, 5-5, 90.1 IP, 4.68 ERA, 86 K",
   "comps": "Shane Bieber (2024, $13.12M); Adrian Houser (2024, $5.05M); Austin Gomber (2025, $6.35M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Shane Bieber",
@@ -8135,6 +9131,12 @@
   "platform_2026": "24 GS, 7-7, 131.0 IP, 4.47 ERA, 96 K",
   "comps": "Austin Gomber (2025, $6.35M); Aaron Civale (2025, $8.00M); David Peterson (2026, $8.10M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "MIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Austin Gomber",
@@ -8184,6 +9186,12 @@
   "platform_2026": "27 GS, 7-10, 144.2 IP, 3.79 ERA, 159 K",
   "comps": "Shane Bieber (2024, $13.12M); Zac Gallen (2025, $13.50M); Corbin Burnes (2024, $15.64M)",
   "note": "$13MM 2027 mutual option, $100K buyout",
+  "status": "tendered",
+  "current_team_code": "MIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Shane Bieber",
@@ -8233,6 +9241,12 @@
   "platform_2026": "433 PA, 0.269/0.352/0.436, 13 HR, 48 RBI, 2 SB",
   "comps": "Alex Verdugo (2024, $8.70M); Ryan Jeffers (2026, $6.70M); Mike Yastrzemski (2025, $9.25M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "MIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Alex Verdugo",
@@ -8282,6 +9296,12 @@
   "platform_2026": "509 PA, 0.227/0.287/0.380, 15 HR, 57 RBI, 16 SB",
   "comps": "Andrew Vaughn (2025, $5.85M); Jes\u00fas S\u00e1nchez (2026, $6.80M); Zach McKinstry (2026, $4.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "LAN",
+  "agreed_salary": null,
+  "terms": "tendered, then traded for RHP Bobby Miller and C Francisco Espinoza",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlb.com/news/royce-lewis-traded-from-twins-to-dodgers",
   "comp_detail": [
    {
     "player": "Andrew Vaughn",
@@ -8331,6 +9351,12 @@
   "platform_2026": "13 G, 1 SV, 3 HLD, 12.0 IP, 8.25 ERA, 11 K",
   "comps": "Josh Taylor (2024, $1.10M); Julian Merryweather (2025, $1.23M); Sam Moll (2026, $0.88M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "MIN",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Josh Taylor",
@@ -8380,6 +9406,12 @@
   "platform_2026": "57 G, 0 SV, 9 HLD, 59.2 IP, 3.92 ERA, 68 K",
   "comps": "Brock Burke (2024, $1.03M); Jacob Webb (2024, $1.00M); \u00c1ngel Zerpa (2026, $1.09M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "MIN",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Brock Burke",
@@ -8429,6 +9461,12 @@
   "platform_2026": "583 PA, 0.239/0.298/0.460, 27 HR, 81 RBI, 10 SB",
   "comps": "Andrew Vaughn (2024, $3.25M); Alec Bohm (2024, $4.00M); Spencer Steer (2026, $4.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "MIN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Andrew Vaughn",
@@ -8478,6 +9516,12 @@
   "platform_2026": "31 GS, 12-6, 178.1 IP, 3.73 ERA, 205 K",
   "comps": "Hunter Brown (2026, $5.71M); Bailey Ober (2025, $3.55M); Dane Dunning (2024, $3.33M)",
   "note": "",
+  "status": "extended",
+  "current_team_code": "MIN",
+  "agreed_salary": 14.4,
+  "terms": "five years, $72M (2027-31)",
+  "status_date": "2026-11-30",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Hunter Brown",
@@ -8527,6 +9571,12 @@
   "platform_2026": "40 G, 0 SV, 6 HLD, 45.1 IP, 4.76 ERA, 44 K",
   "comps": "Enyel De Los Santos (2026, $1.60M); Ryan Borucki (2024, $1.60M); Steven Okert (2026, $2.33M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "NYN",
+  "agreed_salary": 1.9,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Enyel De Los Santos",
@@ -8576,6 +9626,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "JT Brubaker (2025, $1.82M); Dustin May (2025, $2.13M); Walker Buehler (2024, $8.03M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "JT Brubaker",
@@ -8625,6 +9681,12 @@
   "platform_2026": "105 PA, 0.173/0.229/0.245, 1 HR, 6 RBI, 1 SB",
   "comps": "Luis Torrens (2025, $1.50M); Willi Castro (2024, $3.30M); Gavin Sheets (2026, $4.50M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Luis Torrens",
@@ -8674,6 +9736,12 @@
   "platform_2026": "420 PA, 0.233/0.311/0.399, 16 HR, 43 RBI, 0 SB",
   "comps": "Taylor Ward (2024, $4.80M); Royce Lewis (2026, $2.85M); Nick Fortes (2026, $2.54M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Taylor Ward",
@@ -8723,6 +9791,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Lucas Gilbreath (2025, $0.79M); Carlos Hernandez (2025, $1.16M); Adrian Morejon (2024, $0.85M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Lucas Gilbreath",
@@ -8772,6 +9846,12 @@
   "platform_2026": "41 G, 0 SV, 3 HLD, 50.1 IP, 4.11 ERA, 55 K",
   "comps": "Nate Pearson (2024, $0.80M); JoJo Romero (2024, $0.86M); Tayler Saucedo (2025, $0.94M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported; designated for assignment Dec. 1",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Nate Pearson",
@@ -8821,6 +9901,12 @@
   "platform_2026": "295 PA, 0.212/0.258/0.394, 13 HR, 41 RBI, 0 SB",
   "comps": "Jake Burger (2026, $3.20M); Jake Bauers (2024, $1.35M); Seth Brown (2024, $2.60M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jake Burger",
@@ -8870,6 +9956,12 @@
   "platform_2026": "473 PA, 0.238/0.311/0.374, 11 HR, 56 RBI, 5 SB",
   "comps": "Josh Jung (2026, $2.90M); Josh Smith (2026, $3.23M); Ramon Urias (2024, $2.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Josh Jung",
@@ -8919,6 +10011,12 @@
   "platform_2026": "8 PA, 0.125/0.125/0.125, 0 HR, 0 RBI, 0 SB",
   "comps": "Garrett Mitchell (2026, $0.95M); Derek Hill (2026, $0.90M); Connor Wong (2026, $1.38M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Garrett Mitchell",
@@ -8968,6 +10066,12 @@
   "platform_2026": "18 G, 1 SV, 5 HLD, 19.0 IP, 3.32 ERA, 20 K",
   "comps": "Garrett Crochet (2024, $0.80M); Victor Gonzalez (2024, $0.86M); JoJo Romero (2024, $0.86M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Garrett Crochet",
@@ -9017,6 +10121,12 @@
   "platform_2026": "0 GS, 0-0, 0.2 IP, 4.20 ERA, 2 K",
   "comps": "JT Brubaker (2025, $1.82M); Dustin May (2025, $2.13M); Walker Buehler (2024, $8.03M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "JT Brubaker",
@@ -9066,6 +10176,12 @@
   "platform_2026": "543 PA, 0.277/0.309/0.521, 30 HR, 92 RBI, 5 SB",
   "comps": "Gleyber Torres (2024, $14.20M); Anthony Santander (2024, $11.70M); Christian Walker (2024, $10.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Gleyber Torres",
@@ -9115,6 +10231,12 @@
   "platform_2026": "25 GS, 5-8, 137.1 IP, 3.60 ERA, 143 K",
   "comps": "Griffin Canning (2024, $2.60M); Aaron Civale (2024, $4.90M); Nick Lodolo (2026, $4.72M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Griffin Canning",
@@ -9164,6 +10286,12 @@
   "platform_2026": "61 G, 2 SV, 19 HLD, 54.2 IP, 3.13 ERA, 67 K",
   "comps": "Joel Payamps (2025, $3.00M); Ryan Thompson (2025, $2.96M); Colin Poche (2024, $2.38M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Joel Payamps",
@@ -9213,6 +10341,12 @@
   "platform_2026": "456 PA, 0.231/0.290/0.365, 14 HR, 51 RBI, 34 SB",
   "comps": "Thairo Estrada (2024, $4.70M); Leody Taveras (2025, $4.75M); Jarren Duran (2026, $7.70M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "traded for Michael Rucker and Nate Taylor",
+  "status_date": "2026-11-30",
+  "status_source": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
   "comp_detail": [
    {
     "player": "Thairo Estrada",
@@ -9262,6 +10396,12 @@
   "platform_2026": "246 PA, 0.245/0.321/0.336, 2 HR, 28 RBI, 12 SB",
   "comps": "Josh Rojas (2024, $3.10M); Santiago Espinal (2024, $2.73M); Thairo Estrada (2024, $4.70M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Josh Rojas",
@@ -9311,6 +10451,12 @@
   "platform_2026": "9 G, 0 SV, 0 HLD, 27.1 IP, 4.61 ERA, 17 K",
   "comps": "Tyler Wells (2025, $2.08M); Carlos Hernandez (2025, $1.16M); Adrian Morejon (2024, $0.85M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Tyler Wells",
@@ -9360,6 +10506,12 @@
   "platform_2026": "442 PA, 0.245/0.305/0.411, 13 HR, 46 RBI, 4 SB",
   "comps": "Seth Brown (2024, $2.60M); Lars Nootbaar (2025, $2.95M); Alek Thomas (2026, $1.96M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Seth Brown",
@@ -9409,6 +10561,12 @@
   "platform_2026": "388 PA, 0.186/0.292/0.332, 14 HR, 32 RBI, 4 SB",
   "comps": "Logan O'Hoppe (2026, $2.62M); Alejandro Kirk (2024, $2.80M); Tyler Stephenson (2024, $2.52M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Logan O'Hoppe",
@@ -9458,6 +10616,12 @@
   "platform_2026": "65 PA, 0.153/0.215/0.153, 0 HR, 3 RBI, 0 SB",
   "comps": "Jake Rogers (2026, $3.05M); Luis Torrens (2026, $2.27M); Jose Trevino (2025, $3.42M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jake Rogers",
@@ -9507,6 +10671,12 @@
   "platform_2026": "568 PA, 0.260/0.304/0.408, 18 HR, 62 RBI, 11 SB",
   "comps": "Alex Verdugo (2024, $8.70M); Mike Yastrzemski (2025, $9.25M); Lane Thomas (2025, $7.83M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Alex Verdugo",
@@ -9556,6 +10726,12 @@
   "platform_2026": "61 G, 33 SV, 0 HLD, 59.1 IP, 1.82 ERA, 84 K",
   "comps": "David Bednar (2026, $9.00M); Paul Sewald (2024, $7.35M); Ryan Helsley (2025, $8.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "David Bednar",
@@ -9605,6 +10781,12 @@
   "platform_2026": "608 PA, 0.256/0.334/0.401, 10 HR, 67 RBI, 27 SB",
   "comps": "Willi Castro (2025, $6.40M); Cedric Mullins (2025, $8.72M); Lane Thomas (2025, $7.83M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Willi Castro",
@@ -9654,6 +10836,12 @@
   "platform_2026": "32 G, 0 SV, 2 HLD, 36.1 IP, 6.19 ERA, 38 K",
   "comps": "Brock Burke (2025, $1.15M); Tyler Alexander (2024, $1.95M); Jose Suarez (2025, $1.10M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "PHI",
+  "agreed_salary": 1.3,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Brock Burke",
@@ -9703,6 +10891,12 @@
   "platform_2026": "216 PA, 0.241/0.291/0.442, 11 HR, 31 RBI, 13 SB",
   "comps": "Sam Hilliard (2025, $1.00M); Tyrone Taylor (2025, $3.02M); Edmundo Sosa (2025, $3.00M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Sam Hilliard",
@@ -9752,6 +10946,12 @@
   "platform_2026": "95 PA, 0.099/0.137/0.165, 2 HR, 6 RBI, 0 SB",
   "comps": "Jose Trevino (2024, $2.73M); Garrett Stubbs (2025, $0.93M); Jake Rogers (2025, $2.64M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Jose Trevino",
@@ -9801,6 +11001,12 @@
   "platform_2026": "86 PA, 0.280/0.349/0.413, 2 HR, 12 RBI, 0 SB",
   "comps": "Dylan Carlson (2024, $2.35M); Luke Raley (2026, $2.05M); Pavin Smith (2025, $1.50M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Dylan Carlson",
@@ -9850,6 +11056,12 @@
   "platform_2026": "62 G, 2 SV, 17 HLD, 58.0 IP, 4.97 ERA, 63 K",
   "comps": "Steven Okert (2024, $1.06M); Bryan Baker (2026, $1.27M); Fernando Cruz (2026, $1.45M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PHI",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Steven Okert",
@@ -9899,6 +11111,12 @@
   "platform_2026": "66 G, 2 SV, 10 HLD, 85.0 IP, 2.86 ERA, 102 K",
   "comps": "Keegan Akin (2025, $1.48M); Jimmy Herget (2026, $1.55M); Trent Thornton (2025, $2.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Keegan Akin",
@@ -9948,6 +11166,12 @@
   "platform_2026": "419 PA, 0.280/0.368/0.486, 20 HR, 67 RBI, 30 SB",
   "comps": "Jazz Chisholm Jr. (2025, $5.85M); Jeremy Pe\u00f1a (2026, $9.47M); Cedric Mullins (2024, $6.33M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jazz Chisholm Jr.",
@@ -9997,6 +11221,12 @@
   "platform_2026": "37 G, 2 SV, 7 HLD, 123.0 IP, 3.95 ERA, 97 K",
   "comps": "Bryse Wilson (2024, $1.00M); Tanner Banks (2026, $1.20M); Peter Lambert (2024, $1.25M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Bryse Wilson",
@@ -10046,6 +11276,12 @@
   "platform_2026": "362 PA, 0.238/0.307/0.302, 3 HR, 29 RBI, 13 SB",
   "comps": "Zach McKinstry (2025, $1.65M); Ezequiel Dur\u00e1n (2026, $1.38M); Emmanuel Rivera (2025, $1.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Zach McKinstry",
@@ -10095,6 +11331,12 @@
   "platform_2026": "159 PA, 0.267/0.373/0.467, 7 HR, 20 RBI, 6 SB",
   "comps": "Tyler Heineman (2026, $1.24M); Alex Jackson (2026, $1.35M); Joey Bart (2025, $1.18M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Tyler Heineman",
@@ -10144,6 +11386,12 @@
   "platform_2026": "298 PA, 0.172/0.272/0.312, 10 HR, 38 RBI, 3 SB",
   "comps": "Matt Thaiss (2025, $1.00M); Ben Rortvedt (2025, $1.12M); Alejandro Kirk (2024, $2.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "ARI",
+  "agreed_salary": null,
+  "terms": "traded for Tim Tawa",
+  "status_date": "2026-11-26",
+  "status_source": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
   "comp_detail": [
    {
     "player": "Matt Thaiss",
@@ -10193,6 +11441,12 @@
   "platform_2026": "608 PA, 0.303/0.367/0.388, 6 HR, 61 RBI, 7 SB",
   "comps": "Geraldo Perdomo (2025, $2.55M); Brendan Donovan (2025, $2.85M); Romy Gonz\u00e1lez (2026, $1.60M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Geraldo Perdomo",
@@ -10242,6 +11496,12 @@
   "platform_2026": "21 GS, 5-6, 101.2 IP, 3.72 ERA, 123 K",
   "comps": "Nick Lodolo (2025, $1.98M); Touki Toussaint (2024, $1.30M); Tylor Megill (2025, $1.98M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Nick Lodolo",
@@ -10291,6 +11551,12 @@
   "platform_2026": "32 GS, 10-11, 174.1 IP, 3.82 ERA, 200 K",
   "comps": "Bailey Ober (2025, $3.55M); Hunter Brown (2026, $5.71M); Joe Ryan (2025, $3.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Bailey Ober",
@@ -10340,6 +11606,12 @@
   "platform_2026": "451 PA, 0.244/0.344/0.364, 10 HR, 49 RBI, 1 SB",
   "comps": "Josh Rojas (2023, $2.58M); Alex Kirilloff (2024, $1.35M); Connor Joe (2024, $2.12M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "PIT",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Josh Rojas",
@@ -10389,6 +11661,12 @@
   "platform_2026": "419 PA, 0.212/0.313/0.397, 17 HR, 48 RBI, 4 SB",
   "comps": "Mike Yastrzemski (2025, $9.25M); Trent Grisham (2025, $5.00M); Tyler O'Neill (2024, $5.85M)",
   "note": "",
+  "status": "extended",
+  "current_team_code": "SDN",
+  "agreed_salary": 3.667,
+  "terms": "three years, $11M; 2028 and 2029 player options",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Mike Yastrzemski",
@@ -10438,6 +11716,12 @@
   "platform_2026": "248 PA, 0.265/0.363/0.433, 8 HR, 30 RBI, 0 SB",
   "comps": "Joey Bart (2026, $2.53M); Reese McGuire (2024, $1.50M); Pavin Smith (2026, $2.25M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SDN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Joey Bart",
@@ -10487,6 +11771,12 @@
   "platform_2026": "66 G, 38 SV, 0 HLD, 70.0 IP, 1.67 ERA, 129 K",
   "comps": "Evan Phillips (2024, $4.00M); Jason Adam (2024, $2.70M); Brusdar Graterol (2024, $2.70M)",
   "note": "",
+  "status": "extended",
+  "current_team_code": "SDN",
+  "agreed_salary": 13.833,
+  "terms": "six years, $83M (2027-32); $5M signing bonus; player options 2031 and 2032",
+  "status_date": "2026-12-01",
+  "status_source": "https://mlb.com/news/mason-miller-padres-contract-extension",
   "comp_detail": [
    {
     "player": "Evan Phillips",
@@ -10536,6 +11826,12 @@
   "platform_2026": "265 PA, 0.203/0.274/0.315, 4 HR, 24 RBI, 1 SB",
   "comps": "Nick Fortes (2026, $2.54M); Ben Rortvedt (2026, $1.25M); Santiago Espinal (2024, $2.73M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SDN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Nick Fortes",
@@ -10585,6 +11881,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Matt Foster (2024, $0.75M); Mason Thompson (2025, $0.77M); J.P. Feyereisen (2024, $0.77M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "SDN",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Matt Foster",
@@ -10634,6 +11936,12 @@
   "platform_2026": "6 GS, 3-4, 32.2 IP, 4.68 ERA, 25 K",
   "comps": "Kutter Crawford (2026, $2.75M); Bailey Falter (2026, $3.60M); Braxton Garrett (2026, $1.53M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "SDN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Kutter Crawford",
@@ -10683,6 +11991,12 @@
   "platform_2026": "33 G, 1 SV, 12 HLD, 31.0 IP, 3.48 ERA, 38 K",
   "comps": "Sam Moll (2025, $1.01M); Fernando Cruz (2026, $1.45M); John Schreiber (2024, $1.18M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SDN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Sam Moll",
@@ -10732,6 +12046,12 @@
   "platform_2026": "5 G, 0 SV, 1 HLD, 9.0 IP, 4.20 ERA, 6 K",
   "comps": "Penn Murfee (2025, $0.78M); Lucas Gilbreath (2024, $0.76M); Scott Effross (2025, $0.80M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "SDN",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Penn Murfee",
@@ -10781,6 +12101,12 @@
   "platform_2026": "45 G, 0 SV, 11 HLD, 36.2 IP, 3.19 ERA, 41 K",
   "comps": "Ryan Borucki (2024, $1.60M); Enyel De Los Santos (2026, $1.60M); Jeff Hoffman (2024, $2.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SFN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ryan Borucki",
@@ -10830,6 +12156,12 @@
   "platform_2026": "80 PA, 0.219/0.287/0.356, 2 HR, 4 RBI, 0 SB",
   "comps": "Austin Wynns (2026, $1.10M); Tyler Wade (2025, $0.90M); Sam Haggerty (2026, $1.25M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "SFN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Austin Wynns",
@@ -10879,6 +12211,12 @@
   "platform_2026": "66 G, 1 SV, 8 HLD, 60.2 IP, 4.15 ERA, 66 K",
   "comps": "Gregory Soto (2025, $5.35M); Scott Barlow (2024, $6.70M); David Bednar (2026, $9.00M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "SFN",
+  "agreed_salary": 6.3,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Gregory Soto",
@@ -10928,6 +12266,12 @@
   "platform_2026": "24 G, 0 SV, 2 HLD, 26.0 IP, 4.15 ERA, 15 K",
   "comps": "Jose Ruiz (2025, $1.23M); Nick Anderson (2024, $1.57M); Sean Newcomb (2024, $1.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SFN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jose Ruiz",
@@ -10977,6 +12321,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Cole Sulser (2025, $0.90M); Sean Newcomb (2024, $1.00M); Jose Ruiz (2025, $1.23M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "SFN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Cole Sulser",
@@ -11026,6 +12376,12 @@
   "platform_2026": "33 G, 3 SV, 5 HLD, 32.2 IP, 7.16 ERA, 23 K",
   "comps": "Steven Wilson (2025, $0.95M); Keegan Akin (2024, $0.82M); Yohan Ramirez (2026, $0.82M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "MIL",
+  "agreed_salary": null,
+  "terms": "one year, salary not reported; acquired from Giants Nov. 15",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Steven Wilson",
@@ -11075,6 +12431,12 @@
   "platform_2026": "409 PA, 0.271/0.301/0.483, 21 HR, 55 RBI, 9 SB",
   "comps": "Jazz Chisholm Jr. (2024, $2.62M); Romy Gonz\u00e1lez (2026, $1.60M); Trevor Larnach (2025, $2.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SFN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jazz Chisholm Jr.",
@@ -11124,6 +12486,12 @@
   "platform_2026": "3 G, 0 SV, 0 HLD, 2.0 IP, 4.20 ERA, 5 K",
   "comps": "Penn Murfee (2025, $0.78M); Lucas Gilbreath (2024, $0.76M); Scott Effross (2025, $0.80M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Penn Murfee",
@@ -11173,6 +12541,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Lucas Gilbreath (2024, $0.76M); Scott Effross (2025, $0.80M); Penn Murfee (2025, $0.78M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SFN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Lucas Gilbreath",
@@ -11222,6 +12596,12 @@
   "platform_2026": "32 GS, 12-11, 186.0 IP, 3.73 ERA, 205 K",
   "comps": "Dylan Cease (2025, $13.75M); Framber Valdez (2025, $18.00M); Brady Singer (2026, $12.75M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Dylan Cease",
@@ -11271,6 +12651,12 @@
   "platform_2026": "159 PA, 0.277/0.371/0.409, 3 HR, 15 RBI, 1 SB",
   "comps": "Austin Slater (2024, $4.00M); Luis Rengifo (2025, $5.95M); Edmundo Sosa (2026, $4.40M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Austin Slater",
@@ -11320,6 +12706,12 @@
   "platform_2026": "54 G, 1 SV, 21 HLD, 46.0 IP, 2.93 ERA, 45 K",
   "comps": "Ryan Thompson (2026, $3.95M); Caleb Thielbar (2024, $3.23M); John Schreiber (2026, $3.71M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ryan Thompson",
@@ -11369,6 +12761,12 @@
   "platform_2026": "30 GS, 9-11, 174.2 IP, 4.33 ERA, 148 K",
   "comps": "Dylan Cease (2024, $8.00M); Dean Kremer (2026, $5.75M); Brady Singer (2025, $8.75M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Dylan Cease",
@@ -11418,6 +12816,12 @@
   "platform_2026": "50 PA, 0.106/0.160/0.191, 1 HR, 4 RBI, 0 SB",
   "comps": "Luis Torrens (2025, $1.50M); Willi Castro (2024, $3.30M); Gavin Sheets (2026, $4.50M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Luis Torrens",
@@ -11467,6 +12871,12 @@
   "platform_2026": "20 G, 0 SV, 6 HLD, 16.2 IP, 0.54 ERA, 15 K",
   "comps": "Jose Quijada (2025, $1.07M); Cole Sulser (2026, $1.05M); Josh Sborz (2025, $1.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jose Quijada",
@@ -11516,6 +12926,12 @@
   "platform_2026": "287 PA, 0.225/0.284/0.439, 15 HR, 39 RBI, 1 SB",
   "comps": "Seth Brown (2025, $2.70M); Tyrone Taylor (2025, $3.02M); Sam Hilliard (2025, $1.00M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Seth Brown",
@@ -11565,6 +12981,12 @@
   "platform_2026": "21 GS, 4-10, 118.2 IP, 4.17 ERA, 119 K",
   "comps": "Justin Steele (2025, $6.55M); Bailey Falter (2026, $3.60M); Edward Cabrera (2026, $4.45M)",
   "note": "Mariners hold $6.075MM option, $15K buyout",
+  "status": "tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "club option declined Oct. 29; traded in the Maikel Garcia deal",
+  "status_date": "2026-11-18",
+  "status_source": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
   "comp_detail": [
    {
     "player": "Justin Steele",
@@ -11614,6 +13036,12 @@
   "platform_2026": "30 GS, 12-10, 173.0 IP, 4.01 ERA, 175 K",
   "comps": "Hunter Brown (2026, $5.71M); Bailey Ober (2025, $3.55M); Joe Ryan (2025, $3.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Hunter Brown",
@@ -11663,6 +13091,12 @@
   "platform_2026": "73 G, 1 SV, 27 HLD, 67.1 IP, 4.01 ERA, 70 K",
   "comps": "Mark Leiter Jr. (2024, $1.50M); Bryan Baker (2026, $1.27M); Joel Payamps (2024, $1.65M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Mark Leiter Jr.",
@@ -11712,6 +13146,12 @@
   "platform_2026": "73 G, 3 SV, 14 HLD, 64.2 IP, 4.18 ERA, 54 K",
   "comps": "Cionel Perez (2024, $1.20M); Tyler Holton (2026, $1.57M); Steven Okert (2024, $1.06M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "KCA",
+  "agreed_salary": null,
+  "terms": "traded with Bryce Miller and Logan Evans for Maikel Garcia, James McArthur and L.P. Langevin",
+  "status_date": "2026-11-18",
+  "status_source": "https://www.fangraphs.com/roster-resource/offseason-tracker/red-sox?teamchange=add",
   "comp_detail": [
    {
     "player": "Cionel Perez",
@@ -11761,6 +13201,12 @@
   "platform_2026": "37 G, 0 SV, 2 HLD, 43.2 IP, 5.56 ERA, 50 K",
   "comps": "Yohan Ramirez (2026, $0.82M); Nate Pearson (2024, $0.80M); Keegan Akin (2024, $0.82M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "NYA",
+  "agreed_salary": null,
+  "terms": "traded for Jos\u00e9 Caballero",
+  "status_date": "2026-11-30",
+  "status_source": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
   "comp_detail": [
    {
     "player": "Yohan Ramirez",
@@ -11810,6 +13256,12 @@
   "platform_2026": "533 PA, 0.264/0.336/0.484, 23 HR, 77 RBI, 2 SB",
   "comps": "Alec Burleson (2026, $3.30M); Kerry Carpenter (2026, $3.27M); Chas McCormick (2024, $2.85M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Alec Burleson",
@@ -11859,6 +13311,12 @@
   "platform_2026": "37 G, 1 SV, 3 HLD, 40.2 IP, 3.32 ERA, 31 K",
   "comps": "Beau Brieske (2025, $1.02M); Brennan Bernardino (2026, $0.93M); Bennett Sousa (2026, $0.91M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Beau Brieske",
@@ -11908,6 +13366,12 @@
   "platform_2026": "16 G, 0 SV, 1 HLD, 19.0 IP, 4.74 ERA, 17 K",
   "comps": "Scott Effross (2025, $0.80M); Lucas Gilbreath (2024, $0.76M); Penn Murfee (2025, $0.78M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SEA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Scott Effross",
@@ -11957,6 +13421,12 @@
   "platform_2026": "29 GS, 12-9, 162.0 IP, 3.83 ERA, 110 K",
   "comps": "Dean Kremer (2026, $5.75M); Brady Singer (2025, $8.75M); Aaron Civale (2024, $4.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SLN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Dean Kremer",
@@ -12006,6 +13476,12 @@
   "platform_2026": "302 PA, 0.184/0.272/0.308, 9 HR, 33 RBI, 0 SB",
   "comps": "Chas McCormick (2025, $3.40M); Adley Rutschman (2026, $7.25M); Seth Brown (2025, $2.70M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "SLN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "Chas McCormick",
@@ -12055,6 +13531,12 @@
   "platform_2026": "670 PA, 0.279/0.343/0.473, 26 HR, 116 RBI, 4 SB",
   "comps": "Alec Bohm (2025, $7.70M); Vladimir Guerrero Jr. (2024, $19.90M); Josh Naylor (2024, $6.50M)",
   "note": "",
+  "status": "extended",
+  "current_team_code": "SLN",
+  "agreed_salary": 13.75,
+  "terms": "four years, $55M",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Alec Bohm",
@@ -12104,6 +13586,12 @@
   "platform_2026": "31 GS, 6-14, 155.0 IP, 5.23 ERA, 154 K",
   "comps": "Brady Singer (2024, $4.85M); Andre Pallante (2026, $4.00M); Patrick Sandoval (2024, $5.03M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SLN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Brady Singer",
@@ -12153,6 +13641,12 @@
   "platform_2026": "532 PA, 0.232/0.308/0.317, 5 HR, 56 RBI, 10 SB",
   "comps": "Geraldo Perdomo (2025, $2.55M); Jeremy Pena (2025, $4.10M); Bryson Stott (2025, $3.20M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SLN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Geraldo Perdomo",
@@ -12202,6 +13696,12 @@
   "platform_2026": "667 PA, 0.269/0.327/0.466, 29 HR, 102 RBI, 22 SB",
   "comps": "Riley Greene (2026, $5.00M); Chas McCormick (2024, $2.85M); William Contreras (2025, $6.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SLN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Riley Greene",
@@ -12251,6 +13751,12 @@
   "platform_2026": "717 PA, 0.241/0.353/0.382, 19 HR, 69 RBI, 8 SB",
   "comps": "Andrew Vaughn (2024, $3.25M); Alec Bohm (2024, $4.00M); Josh Jung (2026, $2.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SLN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Andrew Vaughn",
@@ -12300,6 +13806,12 @@
   "platform_2026": "211 PA, 0.217/0.275/0.312, 4 HR, 12 RBI, 2 SB",
   "comps": "Nick Fortes (2025, $1.86M); Freddy Fermin (2026, $2.10M); Luis Campusano (2025, $1.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SLN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Nick Fortes",
@@ -12349,6 +13861,12 @@
   "platform_2026": "30 GS, 10-5, 140.0 IP, 3.66 ERA, 132 K",
   "comps": "Matthew Liberatore (2026, $2.26M); Clarke Schmidt (2024, $2.02M); Ben Lively (2025, $2.25M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "SLN",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Matthew Liberatore",
@@ -12398,6 +13916,12 @@
   "platform_2026": "24 GS, 10-7, 118.0 IP, 3.36 ERA, 106 K",
   "comps": "Ranger Suarez (2025, $8.80M); Kris Bubic (2026, $6.15M); Nestor Cortes (2025, $7.60M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ranger Suarez",
@@ -12447,6 +13971,12 @@
   "platform_2026": "63 PA, 0.278/0.365/0.315, 0 HR, 3 RBI, 1 SB",
   "comps": "Sam Haggerty (2026, $1.25M); Tyler Wade (2025, $0.90M); Austin Wynns (2026, $1.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Sam Haggerty",
@@ -12496,6 +14026,12 @@
   "platform_2026": "57 G, 6 SV, 15 HLD, 72.0 IP, 2.38 ERA, 72 K",
   "comps": "Keegan Akin (2026, $2.98M); Lucas Sims (2024, $2.85M); Adri\u00e1n Morej\u00f3n (2026, $3.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Keegan Akin",
@@ -12545,6 +14081,12 @@
   "platform_2026": "51 G, 3 SV, 12 HLD, 56.1 IP, 4.31 ERA, 56 K",
   "comps": "Drew Smith (2024, $2.23M); Justin Topa (2026, $1.23M); Caleb Ferguson (2024, $2.40M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Drew Smith",
@@ -12594,6 +14136,12 @@
   "platform_2026": "433 PA, 0.222/0.309/0.298, 2 HR, 36 RBI, 21 SB",
   "comps": "Mauricio Dubon (2026, $6.10M); Willi Castro (2025, $6.40M); Jorge Mateo (2025, $3.55M)",
   "note": "Rays hold $3.1MM club option",
+  "status": "option",
+  "current_team_code": "TBA",
+  "agreed_salary": 3.1,
+  "terms": "Rays exercised $3.1M club option",
+  "status_date": "2026-11-02",
+  "status_source": "https://www.mlb.com/news/taylor-walls-option-exercised-by-rays",
   "comp_detail": [
    {
     "player": "Mauricio Dubon",
@@ -12643,6 +14191,12 @@
   "platform_2026": "23 GS, 8-10, 112.1 IP, 3.53 ERA, 116 K",
   "comps": "Kris Bubic (2026, $6.15M); Zack Littell (2025, $5.72M); Adrian Houser (2024, $5.05M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Kris Bubic",
@@ -12692,6 +14246,12 @@
   "platform_2026": "51 G, 2 SV, 23 HLD, 41.1 IP, 4.79 ERA, 54 K",
   "comps": "Hunter Harvey (2025, $3.70M); Ryan Thompson (2026, $3.95M); John Schreiber (2026, $3.71M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Hunter Harvey",
@@ -12741,6 +14301,12 @@
   "platform_2026": "323 PA, 0.258/0.304/0.376, 6 HR, 35 RBI, 0 SB",
   "comps": "Alejandro Kirk (2025, $4.60M); Joey Bart (2026, $2.53M); Christian Bethancourt (2024, $2.05M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "BOS",
+  "agreed_salary": null,
+  "terms": "acquired from Rays",
+  "status_date": "2026-11-18",
+  "status_source": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
   "comp_detail": [
    {
     "player": "Alejandro Kirk",
@@ -12790,6 +14356,12 @@
   "platform_2026": "65 G, 41 SV, 2 HLD, 62.1 IP, 1.44 ERA, 63 K",
   "comps": "Devin Williams (2024, $7.25M); Trevor Megill (2026, $4.70M); Kyle Finnegan (2024, $5.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Devin Williams",
@@ -12839,6 +14411,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Luis Garcia (2025, $1.88M); Josiah Gray (2026, $1.35M); Kyle Wright (2025, $1.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Luis Garcia",
@@ -12888,6 +14466,12 @@
   "platform_2026": "71 G, 4 SV, 35 HLD, 73.2 IP, 2.44 ERA, 63 K",
   "comps": "Dylan Lee (2026, $2.20M); Brusdar Graterol (2024, $2.70M); Steven Wilson (2026, $1.52M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Dylan Lee",
@@ -12937,6 +14521,12 @@
   "platform_2026": "399 PA, 0.235/0.330/0.374, 10 HR, 57 RBI, 17 SB",
   "comps": "Thairo Estrada (2024, $4.70M); Edmundo Sosa (2024, $1.70M); Nick Madrigal (2024, $1.81M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Thairo Estrada",
@@ -12986,6 +14576,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Lucas Gilbreath (2025, $0.79M); Adrian Morejon (2024, $0.85M); Carlos Hernandez (2025, $1.16M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Lucas Gilbreath",
@@ -13035,6 +14631,12 @@
   "platform_2026": "6 G, 0 SV, 2 HLD, 6.2 IP, 4.20 ERA, 10 K",
   "comps": "Kyle Nelson (2025, $0.82M); J.P. Feyereisen (2024, $0.77M); Andrew Nardi (2026, $0.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Kyle Nelson",
@@ -13084,6 +14686,12 @@
   "platform_2026": "370 PA, 0.266/0.300/0.429, 11 HR, 50 RBI, 17 SB",
   "comps": "Edward Olivares (2024, $1.35M); Eli White (2026, $0.90M); Jake Fraley (2024, $2.15M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Edward Olivares",
@@ -13133,6 +14741,12 @@
   "platform_2026": "12 G, 0 SV, 0 HLD, 47.2 IP, 4.34 ERA, 37 K",
   "comps": "Nate Pearson (2024, $0.80M); JoJo Romero (2024, $0.86M); Yohan Ramirez (2026, $0.82M)",
   "note": "",
+  "status": "removed",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Nate Pearson",
@@ -13182,6 +14796,12 @@
   "platform_2026": "668 PA, 0.274/0.358/0.434, 22 HR, 92 RBI, 0 SB",
   "comps": "Andrew Vaughn (2024, $3.25M); Alec Bohm (2024, $4.00M); Josh Jung (2026, $2.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TBA",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Andrew Vaughn",
@@ -13231,6 +14851,12 @@
   "platform_2026": "34 GS, 8-11, 173.0 IP, 4.58 ERA, 174 K",
   "comps": "Aaron Civale (2025, $8.00M); David Peterson (2026, $8.10M); Austin Gomber (2025, $6.35M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Aaron Civale",
@@ -13280,6 +14906,12 @@
   "platform_2026": "620 PA, 0.228/0.302/0.421, 28 HR, 90 RBI, 4 SB",
   "comps": "Vladimir Guerrero Jr. (2024, $19.90M); Andrew Vaughn (2025, $5.85M); Taylor Ward (2025, $7.83M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Vladimir Guerrero Jr.",
@@ -13329,6 +14961,12 @@
   "platform_2026": "597 PA, 0.260/0.320/0.419, 17 HR, 83 RBI, 12 SB",
   "comps": "Zach McKinstry (2026, $4.20M); Andrew Vaughn (2025, $5.85M); Alec Bohm (2025, $7.70M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Zach McKinstry",
@@ -13378,6 +15016,12 @@
   "platform_2026": "444 PA, 0.299/0.365/0.462, 12 HR, 42 RBI, 1 SB",
   "comps": "Harold Ramirez (2024, $3.80M); LaMonte Wade Jr. (2024, $3.50M); Ramon Urias (2025, $3.15M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Harold Ramirez",
@@ -13427,6 +15071,12 @@
   "platform_2026": "274 PA, 0.219/0.275/0.303, 4 HR, 24 RBI, 0 SB",
   "comps": "Nick Fortes (2026, $2.54M); Ben Rortvedt (2026, $1.25M); Josh Rojas (2024, $3.10M)",
   "note": "",
+  "status": "settled",
+  "current_team_code": "TEX",
+  "agreed_salary": 3.1,
+  "terms": "one year",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
   "comp_detail": [
    {
     "player": "Nick Fortes",
@@ -13476,6 +15126,12 @@
   "platform_2026": "8 GS, 0-5, 44.0 IP, 4.30 ERA, 22 K",
   "comps": "Casey Mize (2024, $0.83M); Ryan Weathers (2026, $1.35M); Huascar Ynoa (2024, $0.82M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Casey Mize",
@@ -13525,6 +15181,12 @@
   "platform_2026": "20 G, 0 SV, 5 HLD, 18.2 IP, 2.41 ERA, 11 K",
   "comps": "Jose Quijada (2024, $0.84M); Kyle Nelson (2025, $0.82M); Eli Morgan (2025, $0.95M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Jose Quijada",
@@ -13574,6 +15236,12 @@
   "platform_2026": "471 PA, 0.238/0.333/0.421, 17 HR, 44 RBI, 15 SB",
   "comps": "Brandon Marsh (2025, $3.00M); Josh Lowe (2026, $2.60M); TJ Friedl (2026, $3.80M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Brandon Marsh",
@@ -13623,6 +15291,12 @@
   "platform_2026": "455 PA, 0.194/0.288/0.315, 9 HR, 40 RBI, 17 SB",
   "comps": "Akil Baddoo (2024, $1.55M); Mauricio Dubon (2023, $1.40M); Connor Joe (2024, $2.12M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Akil Baddoo",
@@ -13672,6 +15346,12 @@
   "platform_2026": "58 G, 30 SV, 3 HLD, 72.0 IP, 2.12 ERA, 83 K",
   "comps": "Mason Miller (2026, $4.00M); Calvin Faucher (2026, $1.80M); Jason Adam (2023, $1.77M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TEX",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Mason Miller",
@@ -13721,6 +15401,12 @@
   "platform_2026": "621 PA, 0.259/0.285/0.364, 9 HR, 48 RBI, 7 SB",
   "comps": "Ty France (2024, $6.78M); Zach McKinstry (2026, $4.20M); Andrew Vaughn (2025, $5.85M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TOR",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Ty France",
@@ -13770,6 +15456,12 @@
   "platform_2026": "32 GS, 12-8, 177.1 IP, 3.91 ERA, 169 K",
   "comps": "Mitch Keller (2024, $5.44M); Nick Lodolo (2026, $4.72M); Dean Kremer (2026, $5.75M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TOR",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Mitch Keller",
@@ -13819,6 +15511,12 @@
   "platform_2026": "243 PA, 0.203/0.290/0.321, 6 HR, 15 RBI, 4 SB",
   "comps": "Luis Urias (2024, $5.00M); Chas McCormick (2025, $3.40M); Jake Cave (2024, $1.00M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TOR",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Luis Urias",
@@ -13868,6 +15566,12 @@
   "platform_2026": "Did not pitch in the majors",
   "comps": "Matt Foster (2024, $0.75M); Jimmy Herget (2025, $0.85M); Mason Thompson (2025, $0.77M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TOR",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Matt Foster",
@@ -13917,6 +15621,12 @@
   "platform_2026": "19 GS, 9-9, 110.2 IP, 4.96 ERA, 106 K",
   "comps": "Edward Cabrera (2025, $1.95M); Bailey Falter (2025, $2.22M); Andre Pallante (2025, $2.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TOR",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Edward Cabrera",
@@ -13966,6 +15676,12 @@
   "platform_2026": "71 G, 35 SV, 5 HLD, 78.0 IP, 1.27 ERA, 97 K",
   "comps": "Mason Miller (2026, $4.00M); Calvin Faucher (2026, $1.80M); Jason Adam (2023, $1.77M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TOR",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Mason Miller",
@@ -14015,6 +15731,12 @@
   "platform_2026": "450 PA, 0.277/0.327/0.387, 10 HR, 41 RBI, 1 SB",
   "comps": "Connor Joe (2024, $2.12M); Alex Call (2026, $1.60M); Jesus Sanchez (2024, $2.10M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "TOR",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Connor Joe",
@@ -14064,6 +15786,12 @@
   "platform_2026": "156 PA, 0.145/0.310/0.315, 5 HR, 16 RBI, 1 SB",
   "comps": "Jack Suwinski (2026, $1.25M); Mauricio Dubon (2023, $1.40M); Kyle Lewis (2023, $1.61M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "TOR",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
   "comp_detail": [
    {
     "player": "Jack Suwinski",
@@ -14113,6 +15841,12 @@
   "platform_2026": "0 GS, 0-0, 4.0 IP, 4.20 ERA, 2 K",
   "comps": "JT Brubaker (2025, $1.82M); Dustin May (2025, $2.13M); Walker Buehler (2024, $8.03M)",
   "note": "",
+  "status": "non_tendered",
+  "current_team_code": "WAS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
   "comp_detail": [
    {
     "player": "JT Brubaker",
@@ -14162,6 +15896,12 @@
   "platform_2026": "654 PA, 0.261/0.336/0.497, 33 HR, 106 RBI, 34 SB",
   "comps": "Kyle Tucker (2024, $12.00M); Jazz Chisholm Jr. (2025, $5.85M); Jeremy Pe\u00f1a (2026, $9.47M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "WAS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Kyle Tucker",
@@ -14211,6 +15951,12 @@
   "platform_2026": "38 G, 4 SV, 10 HLD, 35.0 IP, 4.11 ERA, 31 K",
   "comps": "Nick Anderson (2024, $1.57M); Jose Ruiz (2025, $1.23M); Dennis Santana (2025, $1.40M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "WAS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Nick Anderson",
@@ -14260,6 +16006,12 @@
   "platform_2026": "44 G, 0 SV, 7 HLD, 38.2 IP, 5.35 ERA, 41 K",
   "comps": "Sam Hentges (2025, $1.34M); Steven Wilson (2026, $1.52M); Ryan Thompson (2024, $1.35M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "WAS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Sam Hentges",
@@ -14309,6 +16061,12 @@
   "platform_2026": "20 GS, 2-10, 106.2 IP, 5.48 ERA, 110 K",
   "comps": "Brady Singer (2024, $4.85M); Andre Pallante (2026, $4.00M); Bailey Falter (2026, $3.60M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "WAS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Brady Singer",
@@ -14358,6 +16116,12 @@
   "platform_2026": "5 G, 0 SV, 0 HLD, 9.1 IP, 4.20 ERA, 8 K",
   "comps": "Adrian Morejon (2024, $0.85M); Lucas Gilbreath (2025, $0.79M); Tyler Wells (2025, $2.08M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "WAS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Adrian Morejon",
@@ -14407,6 +16171,12 @@
   "platform_2026": "471 PA, 0.252/0.318/0.390, 10 HR, 50 RBI, 18 SB",
   "comps": "Josh Lowe (2026, $2.60M); Kyle Isbel (2025, $1.75M); Brandon Marsh (2025, $3.00M)",
   "note": "",
+  "status": "extended",
+  "current_team_code": "WAS",
+  "agreed_salary": 5.75,
+  "terms": "four years, $23M, plus an $8M 2031 option",
+  "status_date": "2026-11-20",
+  "status_source": "https://www.nyrdcast.com/mlb-arbitration-tracker-2026-27/",
   "comp_detail": [
    {
     "player": "Josh Lowe",
@@ -14456,6 +16226,12 @@
   "platform_2026": "22 G, 1 SV, 7 HLD, 39.2 IP, 6.58 ERA, 34 K",
   "comps": "Joey Wentz (2026, $0.90M); Justin Lawrence (2025, $0.97M); Zach Pop (2025, $0.90M)",
   "note": "",
+  "status": "tendered",
+  "current_team_code": "WAS",
+  "agreed_salary": null,
+  "terms": "",
+  "status_date": "",
+  "status_source": "",
   "comp_detail": [
    {
     "player": "Joey Wentz",

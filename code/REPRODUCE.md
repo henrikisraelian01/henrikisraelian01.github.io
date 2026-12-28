@@ -42,10 +42,10 @@ python -m pytest
 
 | What you have | What you should see |
 |---|---|
-| Every input: the Savant file, the Statcast copies, the Retrosheet files and the Chadwick tools | 107 passed |
-| `python get_data.py --snapshot` on top of the default downloads | 95 passed, 12 skipped. Ten Statcast tests need Scott's pitches and two arbitration tests rebuild from Retrosheet |
-| The default downloads from `python get_data.py` | 93 passed, 14 skipped. The other two rerun the full 2026 season and rebuild the reliever features |
-| No downloads at all | 84 passed, 23 skipped. Each skip says which file it needs |
+| Every input: the Savant file, the Statcast copies, the Retrosheet files and the Chadwick tools | 109 passed |
+| `python get_data.py --snapshot` on top of the default downloads | 97 passed, 12 skipped. Ten Statcast tests need Scott's pitches and two arbitration tests rebuild from Retrosheet |
+| The default downloads from `python get_data.py` | 95 passed, 14 skipped. The other two rerun the full 2026 season and rebuild the reliever features |
+| No downloads at all | 86 passed, 23 skipped. Each skip says which file it needs |
 
 For the two arbitration rebuilds, point the tests at the files: `RETROSHEET=arbitration/data/retrosheet CHADWICK_BIN=/path/to/chadwick/bin python -m pytest`.
 

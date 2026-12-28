@@ -73,7 +73,7 @@ def test_runs_conversion(rerun):
 
 def test_mets_cost_and_pricing(rerun):
     _, _, s = rerun
-    assert s['cost_per_dollar'] == 2.1 and s['candidates'] == 70
+    assert s['cost_per_dollar'] == 2.1 and s['candidates'] == 61
     assert s['pricing_rank_corr'] == {'P_SV': 0.702, 'era': -0.017, 'k_pct': 0.47, 'proj_woba': 0.177}
 
 
@@ -86,7 +86,14 @@ def test_memo_figures(rerun):
     la = v.loc['Jacob Latz']
     assert (round(la.runs_saved, 1), round(la.salary_2027, 2), round(la.p_better_than_average, 2)) == (4.3, 2.91, 0.73)
     assert 'Mets' not in set(t.team)
-    assert t.iloc[0].player == 'Mason Miller'
+    assert t.iloc[0].player == 'Jhoan Duran'
+
+
+def test_pool_is_players_still_on_one_year_terms(rerun):
+    _, t, _ = rerun
+    assert set(t.status) <= {'tendered', 'settled'}
+    assert 'Mason Miller' not in set(t.player)          # six-year extension with the Padres, Dec. 1, 2026
+    assert 'Cole Sulser' not in set(t.player)           # non-tendered by the Rays
 
 
 def test_pitch_mix_behind_the_development_plan():
