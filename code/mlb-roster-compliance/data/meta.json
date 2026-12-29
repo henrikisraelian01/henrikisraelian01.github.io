@@ -1,0 +1,460 @@
+{
+ "playerFields": [
+  {
+   "key": "club",
+   "header": "Club",
+   "required": true,
+   "hint": "Three-letter club code, e.g. NYM"
+  },
+  {
+   "key": "name",
+   "header": "Player",
+   "required": true,
+   "hint": "Player name"
+  },
+  {
+   "key": "pos",
+   "header": "Pos",
+   "required": true,
+   "hint": "Position, e.g. SS or SP/RP"
+  },
+  {
+   "key": "bt",
+   "header": "Bats/Throws",
+   "required": false,
+   "hint": "L, R or S"
+  },
+  {
+   "key": "age",
+   "header": "Age",
+   "required": false,
+   "hint": "Age in years, e.g. 24.3"
+  },
+  {
+   "key": "dob",
+   "header": "Born",
+   "required": false,
+   "hint": "MM/DD/YYYY"
+  },
+  {
+   "key": "level",
+   "header": "Level",
+   "required": true,
+   "hint": "MLB, AAA, AA, A+, A, Rk, Inj or DFA"
+  },
+  {
+   "key": "on40",
+   "header": "On 40-man",
+   "required": true,
+   "hint": "Y or N"
+  },
+  {
+   "key": "status",
+   "header": "Status",
+   "required": true,
+   "hint": "ACTIVE, OPTIONED, INJURED, IL10, IL15, IL60, MILB or DFA"
+  },
+  {
+   "key": "optionsLeft",
+   "header": "Options left",
+   "required": false,
+   "hint": "0-4 or n/a"
+  },
+  {
+   "key": "mls",
+   "header": "MLB service",
+   "required": false,
+   "hint": "Y.DDD with DDD under 172, e.g. 3.102"
+  },
+  {
+   "key": "fgRule5",
+   "header": "Rule 5 (FanGraphs)",
+   "required": false,
+   "hint": "R5 or Dec'27"
+  },
+  {
+   "key": "signed",
+   "header": "Signed",
+   "required": false,
+   "hint": "Draft year (2024) or month and year (JUL 2015)"
+  },
+  {
+   "key": "signTeam",
+   "header": "Signing club",
+   "required": false,
+   "hint": "Club that first signed him"
+  },
+  {
+   "key": "rd",
+   "header": "Draft round",
+   "required": false,
+   "hint": "Round number"
+  },
+  {
+   "key": "pick",
+   "header": "Draft pick",
+   "required": false,
+   "hint": "Overall pick"
+  },
+  {
+   "key": "how",
+   "header": "How acquired",
+   "required": false,
+   "hint": "e.g. Trade (CLE) Jan'21"
+  },
+  {
+   "key": "timesOptioned",
+   "header": "Times optioned this season",
+   "required": false,
+   "hint": "0-5"
+  },
+  {
+   "key": "rule5Pick",
+   "header": "Rule 5 pick",
+   "required": false,
+   "hint": "Y or N"
+  },
+  {
+   "key": "twoWay",
+   "header": "Two-way player",
+   "required": false,
+   "hint": "Y or N"
+  },
+  {
+   "key": "superTwo",
+   "header": "Super Two 2027",
+   "required": false,
+   "hint": "Y or N"
+  },
+  {
+   "key": "arbStatus",
+   "header": "Arbitration status",
+   "required": false,
+   "hint": "tendered, settled, extended..."
+  },
+  {
+   "key": "arbEstimate",
+   "header": "Arbitration estimate ($M)",
+   "required": false,
+   "hint": "Millions, e.g. 3.4"
+  },
+  {
+   "key": "source",
+   "header": "Source",
+   "required": false,
+   "hint": "Where the row came from"
+  }
+ ],
+ "clubFields": [
+  {
+   "key": "code",
+   "header": "Club",
+   "required": true
+  },
+  {
+   "key": "name",
+   "header": "Name",
+   "required": true
+  },
+  {
+   "key": "cbtPayroll",
+   "header": "2027 tax payroll ($M)",
+   "required": false
+  },
+  {
+   "key": "payorStatus",
+   "header": "Tax payor status if over in 2027",
+   "required": false
+  }
+ ],
+ "rules": [
+  {
+   "id": "LCK-01",
+   "title": "Lockout transaction freeze",
+   "severity": "violation",
+   "effective": {
+    "from": "2026-12-02",
+    "to": "until a new agreement"
+   },
+   "explain": "Since the lockout began on Dec. 2, 2026, clubs cannot sign, trade, option, release or otherwise move players on 40-man rosters. Minor leaguers who are not on a 40-man roster are not affected.",
+   "exceptions": "Moves involving only players off the 40-man roster.",
+   "sources": [
+    "Baseball America, \"How an MLB Lockout Could Affect the Rule 5 Draft,\" https://www.baseballamerica.com/stories/how-an-mlb-lockout-could-affect-the-rule-5-draft/"
+   ]
+  },
+  {
+   "id": "ROS-01",
+   "title": "Active roster limit",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "26 active players from Opening Day through Aug. 31, and 28 from Sept. 1. A club may add one player from its 40-man roster as the 27th man for a doubleheader.",
+   "exceptions": "27th man for a doubleheader.",
+   "sources": [
+    "MLB.com Glossary, \"26-man Roster.\"",
+    "MLB.com, \"MLB, MLBPA Agree to New CBA; Season to Start April 7,\" March 11, 2022"
+   ]
+  },
+  {
+   "id": "ROS-02",
+   "title": "Active pitcher limit",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "No more than 13 pitchers on the active roster, or 14 from Sept. 1. Designated two-way players do not count.",
+   "exceptions": "Designated two-way players.",
+   "sources": [
+    "MLB.com Glossary, \"26-man Roster.\""
+   ]
+  },
+  {
+   "id": "ROS-03",
+   "title": "40-man roster limit",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A club may carry no more than 40 players on its reserve list. In season, the 60-day injured list does not count against it.",
+   "exceptions": "Players on the 60-day injured list, in season only.",
+   "sources": [
+    "MLB.com Glossary, \"26-man Roster.\""
+   ]
+  },
+  {
+   "id": "OPT-01",
+   "title": "Option years remaining",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A 40-man player gets three option years, plus a fourth if he has fewer than five full pro seasons. A player out of options must be designated and clear outright waivers before he can go to the minors.",
+   "exceptions": "None. An out-of-options player goes through outright waivers.",
+   "sources": [
+    "MLB.com Glossary, \"Minor League Options.\""
+   ]
+  },
+  {
+   "id": "OPT-02",
+   "title": "Five optional assignments per season",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-05-02",
+    "to": "2026-12-01"
+   },
+   "explain": "A player can be optioned no more than five times in a season. After that he has to clear outright waivers to go down.",
+   "exceptions": "Options during spring training, and returning a player after he served as the 27th man in a doubleheader, do not count.",
+   "sources": [
+    "MLB.com, \"MLB, MLBPA Agree to New CBA; Season to Start April 7,\" March 11, 2022",
+    "The Cub Reporter, \"Restrictions on Optioning/Recalling Players to/from the Minors\" (Arizona Phil), https://www.thecubreporter.com/book/mlb-roster-rules-presented-arizona-phil-2"
+   ]
+  },
+  {
+   "id": "OPT-03",
+   "title": "Consent to an option (5+ years of service)",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A player with five or more years of Major League service cannot be optioned without his consent.",
+   "exceptions": "The player agrees in writing.",
+   "sources": [
+    "MLB.com Glossary, \"Minor League Options.\""
+   ]
+  },
+  {
+   "id": "OPT-04",
+   "title": "Minimum stay after an option",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "An optioned position player has to stay down 10 days, and a pitcher or two-way player 15, before he can be recalled.",
+   "exceptions": "Recalled to replace a player placed on the injured list, or as the 27th man for a doubleheader.",
+   "sources": [
+    "MLB.com Glossary, \"Minor League Options.\"",
+    "MLB.com Glossary, \"27th Man,\" https://www.mlb.com/glossary/transactions/27th-man"
+   ]
+  },
+  {
+   "id": "OPT-05",
+   "title": "When an option year is used",
+   "severity": "info",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "An option year is used once the player spends 20 or more days on optional assignment in a season. Each season counts once, however many times he goes down.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Minor League Options.\""
+   ]
+  },
+  {
+   "id": "R5-02",
+   "title": "Rule 5 pick stays in the majors",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A Rule 5 pick has to stay on the 26-man roster all season and be active at least 90 days. Otherwise he goes on outright waivers and is offered back to his old club for $50,000.",
+   "exceptions": "Time on the injured list counts toward the season, but he must be active at least 90 days.",
+   "sources": [
+    "MLB.com Glossary, \"Rule 5 Draft.\""
+   ]
+  },
+  {
+   "id": "OUT-01",
+   "title": "Designation window",
+   "severity": "info",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A designated player comes off the 40-man roster at once. Within seven days the club must trade him or place him on outright or release waivers.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Designate for Assignment (DFA).\""
+   ]
+  },
+  {
+   "id": "OUT-02",
+   "title": "Right to refuse an outright assignment",
+   "severity": "decision",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A player with three or more years of service, or one outrighted before, can refuse an outright assignment and elect free agency. Any club can claim him on outright waivers first.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Designate for Assignment (DFA).\"",
+    "MLB.com Glossary, \"Outright Waivers.\""
+   ]
+  },
+  {
+   "id": "VET-01",
+   "title": "10-and-5 trade veto",
+   "severity": "decision",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A player with 10 years of Major League service, the last five with the same club, can veto any trade.",
+   "exceptions": "Contractual no-trade clauses are separate and are not on file.",
+   "sources": [
+    "MLB.com Glossary, \"10-and-5 Rights.\""
+   ]
+  },
+  {
+   "id": "IL-01",
+   "title": "Injured list placement",
+   "severity": "violation",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "The injured list is in use from spring training through the end of the season. Position players go on the 10-day list, pitchers and two-way players the 15-day list, and anyone can go on the 60-day list, which frees a 40-man spot.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Injured List.\""
+   ]
+  },
+  {
+   "id": "R5-01",
+   "title": "Rule 5 protection",
+   "severity": "decision",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A player who was 18 or younger on the June 5 before he signed must be added to the 40-man roster before his fifth Rule 5 draft, and one who was 19 or older before his fourth, or another club can take him for $100,000. A player who signs after the season ends counts from the next year's draft. The Major League phase of the 2026 draft was postponed by the lockout, so unprotected eligible players stay exposed until it is held.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Rule 5 Draft.\"",
+    "MLB.com, \"A History of the Rule 5 Draft,\" https://www.mlb.com/news/complete-history-of-the-mlb-rule-5-draft-c210225288",
+    "Blake Williams, \"MLB Phase of 2026 Rule 5 Draft Indefinitely Postponed,\" Dodger Blue, December 3, 2026"
+   ]
+  },
+  {
+   "id": "SVC-01",
+   "title": "Super Two",
+   "severity": "info",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "Players with two to three years of service, at least 86 days the prior season, and in the top 22 percent of that group by service get a fourth year of arbitration. For the 2027 class the lowest qualifier had 2.133.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Super Two.\"",
+    "MLB Trade Rumors, \"Projected Arbitration Salaries For 2027,\" Oct. 2, 2026 (Matt Swartz model)"
+   ]
+  },
+  {
+   "id": "SVC-02",
+   "title": "Arbitration and free agency",
+   "severity": "info",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "Players with three to six years of service are eligible for salary arbitration if not already signed for the next season. Six full years makes a player a free agent.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Salary Arbitration and Arbitration Eligibility.\""
+   ]
+  },
+  {
+   "id": "OPT-06",
+   "title": "Out of options in the minors",
+   "severity": "decision",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A 40-man player with no options left who is projected to open in the minors cannot simply be sent down. He has to make the team or clear outright waivers.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Minor League Options.\""
+   ]
+  },
+  {
+   "id": "CBT-01",
+   "title": "Competitive balance tax",
+   "severity": "info",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "Payroll over the base threshold is taxed in four $20 million tiers. The rate rises with each tier and with each straight year over. 2027 has no agreed threshold, so the 2026 lines are carried forward.",
+   "exceptions": "",
+   "sources": [
+    "MLB.com Glossary, \"Competitive Balance Tax.\"",
+    "MLB Trade Rumors, \"Nine Teams Combine For Record $502.9MM In Luxury Tax Bills,\" Dec. 2026"
+   ]
+  },
+  {
+   "id": "CBT-02",
+   "title": "Draft pick penalty",
+   "severity": "decision",
+   "effective": {
+    "from": "2022-03-10",
+    "to": "2026-12-01"
+   },
+   "explain": "A club $40 million or more over the base threshold has its top draft pick moved back 10 spots, unless it is in the top six.",
+   "exceptions": "Picks in the top six.",
+   "sources": [
+    "MLB.com Glossary, \"Competitive Balance Tax.\""
+   ]
+  }
+ ]
+}

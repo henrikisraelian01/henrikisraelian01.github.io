@@ -1,0 +1,41 @@
+# source: MLB.com, Cincinnati Reds 40-man roster, https://www.mlb.com/reds/roster/40-man (stored copy 2026-12-29 08:30 UTC)
+P|Andrew Abbott|41|L/L|06/01/1999
+P|Tejay Antone|70|R/R|12/05/1993
+P|Graham Ashcraft|23|L/R|02/11/1998
+P|Chase Burns|26|R/R|01/16/2003
+P|Duncan Davitt||R/R|09/23/1999
+P|Enyel De Los Santos|65|R/R|12/25/1995
+P|Jose Franco|74|R/R|11/25/2000
+P|Julian Garcia|57|L/R|05/13/1995
+P|Hunter Greene|21|R/R|08/06/1999
+P|Jimmy Herget|49|R/R|09/09/1993
+P|Nick Lodolo|40|L/L|02/05/1998
+P|Rhett Lowder|25|R/R|03/08/2002
+P|Zach Maxwell|78|R/R|01/26/2001
+P|Zach McCambley|62|L/R|05/04/1999
+P|Luis Mey|47|R/R|06/24/2001
+P|Frankie Montas|48|R/R|03/21/1993
+P|Chase Petty|61|R/R|04/04/2003
+P|Connor Phillips|34|R/R|05/04/2001
+P|Tony Santillan|64|R/R|04/15/1997
+P|Carson Spiers|68|R/R|11/11/1997
+P|Cole Sulser|63|R/R|03/12/1990
+P|Brandon Williamson|55|R/L|04/02/1998
+C|Will Banfield|60|R/R|11/18/1999
+C|Tyler Stephenson|37|R/R|08/16/1996
+C|Jose Trevino|35|R/R|11/28/1992
+IF|Edwin Arroyo|2|S/R|08/25/2003
+IF|Juan Brito|46|S/R|09/24/2001
+IF|Oswaldo Cabrera|16|S/R|03/01/1999
+IF|Elly De La Cruz|44|S/R|01/11/2002
+IF|Carter Graham||R/R|09/17/2001
+IF|Ke'Bryan Hayes|3|R/R|01/28/1997
+IF|Matt McLain|9|R/R|08/06/1999
+IF|Spencer Steer|7|R/R|12/07/1997
+IF|Sal Stewart|27|R/R|12/07/2003
+OF|JJ Bleday|22|L/L|11/10/1997
+OF|Blake Dunn|59|R/R|09/05/1998
+OF|Carlos Jorge|38|L/R|09/22/2003
+OF|Noelvi Marte|4|R/R|10/16/2001
+OF|Dane Myers|17|R/R|03/08/1996
+OF|Héctor Rodríguez|43|L/R|03/11/2004

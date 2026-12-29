@@ -1,0 +1,692 @@
+[
+ {
+  "code": "ARI",
+  "short": "Diamondbacks",
+  "name": "Arizona Diamondbacks",
+  "league": "NL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "Reno Aces",
+   "AA": "Amarillo Sod Poodles",
+   "A+": "Hillsboro Hops",
+   "A": "Visalia Rawhide",
+   "Rk": "ACL D-backs"
+  },
+  "cbtPayroll": 199000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/diamondbacks (stored copy 2026-12-29 01:39 UTC)",
+  "fortySource": "MLB.com, Arizona Diamondbacks 40-man roster, https://www.mlb.com/dbacks/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 169,
+   "forty": 38
+  }
+ },
+ {
+  "code": "ATH",
+  "short": "Athletics",
+  "name": "Athletics",
+  "league": "AL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "Las Vegas Aviators",
+   "AA": "Midland RockHounds",
+   "A+": "Lansing Lugnuts",
+   "A": "Stockton Ports",
+   "Rk": "ACL Athletics"
+  },
+  "cbtPayroll": 127000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/athletics (read 2026-12-29)",
+  "fortySource": "MLB.com, Athletics 40-man roster, https://www.mlb.com/athletics/roster/40-man (stored copy 2026-12-25 19:20 UTC)",
+  "counts": {
+   "org": 162,
+   "forty": 40
+  }
+ },
+ {
+  "code": "ATL",
+  "short": "Braves",
+  "name": "Atlanta Braves",
+  "league": "NL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Gwinnett Stripers",
+   "AA": "Columbus Clingstones",
+   "A+": "Rome Emperors",
+   "A": "Augusta GreenJackets",
+   "Rk": "FCL Braves"
+  },
+  "cbtPayroll": 254000000,
+  "payorStatus": 2,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/braves (read 2026-12-29)",
+  "fortySource": "MLB.com, Atlanta Braves 40-man roster, https://www.mlb.com/braves/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 165,
+   "forty": 40
+  }
+ },
+ {
+  "code": "BAL",
+  "short": "Orioles",
+  "name": "Baltimore Orioles",
+  "league": "AL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Norfolk Tides",
+   "AA": "Chesapeake Baysox",
+   "A+": "Frederick Keys",
+   "A": "Delmarva Shorebirds",
+   "Rk": "FCL Orioles"
+  },
+  "cbtPayroll": 202000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/orioles (read 2026-12-29)",
+  "fortySource": "MLB.com, Baltimore Orioles 40-man roster, https://www.mlb.com/orioles/roster/40-man (stored copy 2026-12-28 12:15 UTC)",
+  "counts": {
+   "org": 181,
+   "forty": 40
+  }
+ },
+ {
+  "code": "BOS",
+  "short": "Red Sox",
+  "name": "Boston Red Sox",
+  "league": "AL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Worcester Red Sox",
+   "AA": "Portland Sea Dogs",
+   "A+": "Greenville Drive",
+   "A": "Salem RidgeYaks",
+   "Rk": "FCL Red Sox"
+  },
+  "cbtPayroll": 261000000,
+  "payorStatus": 3,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/red-sox (stored copy 2026-12-29 13:38 UTC)",
+  "fortySource": "MLB.com, Boston Red Sox 40-man roster, https://www.mlb.com/redsox/roster/40-man (stored copy 2026-12-29 12:47 UTC)",
+  "counts": {
+   "org": 178,
+   "forty": 39
+  }
+ },
+ {
+  "code": "CHC",
+  "short": "Cubs",
+  "name": "Chicago Cubs",
+  "league": "NL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Iowa Cubs",
+   "AA": "Knoxville Smokies",
+   "A+": "South Bend Cubs",
+   "A": "Myrtle Beach Pelicans",
+   "Rk": "ACL Cubs"
+  },
+  "cbtPayroll": 225000000,
+  "payorStatus": 2,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/cubs (stored copy 2026-12-27 16:37 UTC)",
+  "fortySource": "MLB.com, Chicago Cubs 40-man roster, https://www.mlb.com/cubs/roster/40-man (stored copy 2026-12-29 02:34 UTC)",
+  "counts": {
+   "org": 161,
+   "forty": 40
+  }
+ },
+ {
+  "code": "CHW",
+  "short": "White Sox",
+  "name": "Chicago White Sox",
+  "league": "AL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Charlotte Knights",
+   "AA": "Birmingham Barons",
+   "A+": "Winston-Salem Dash",
+   "A": "Kannapolis Cannon Ballers",
+   "Rk": "ACL White Sox"
+  },
+  "cbtPayroll": 147000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/white-sox (stored copy 2026-12-29 07:59 UTC)",
+  "fortySource": "MLB.com, Chicago White Sox 40-man roster, https://www.mlb.com/whitesox/roster/40-man (stored copy 2026-12-29 12:47 UTC)",
+  "counts": {
+   "org": 162,
+   "forty": 40
+  }
+ },
+ {
+  "code": "CIN",
+  "short": "Reds",
+  "name": "Cincinnati Reds",
+  "league": "NL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Louisville Bats",
+   "AA": "Chattanooga Lookouts",
+   "A+": "Dayton Dragons",
+   "A": "Daytona Tortugas",
+   "Rk": "ACL Reds"
+  },
+  "cbtPayroll": 134000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/reds (stored copy 2026-12-29 07:59 UTC)",
+  "fortySource": "MLB.com, Cincinnati Reds 40-man roster, https://www.mlb.com/reds/roster/40-man (stored copy 2026-12-29 08:30 UTC)",
+  "counts": {
+   "org": 181,
+   "forty": 40
+  }
+ },
+ {
+  "code": "CLE",
+  "short": "Guardians",
+  "name": "Cleveland Guardians",
+  "league": "AL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Columbus Clippers",
+   "AA": "Akron RubberDucks",
+   "A+": "Lake County Captains",
+   "A": "Lynchburg Hillcats",
+   "Rk": "ACL Guardians"
+  },
+  "cbtPayroll": 150000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/guardians (read 2026-12-29)",
+  "fortySource": "MLB.com, Cleveland Guardians 40-man roster, https://www.mlb.com/guardians/roster/40-man (stored copy 2026-12-29 06:35 UTC)",
+  "counts": {
+   "org": 172,
+   "forty": 40
+  }
+ },
+ {
+  "code": "COL",
+  "short": "Rockies",
+  "name": "Colorado Rockies",
+  "league": "NL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "Albuquerque Isotopes",
+   "AA": "Hartford Yard Goats",
+   "A+": "Spokane Indians",
+   "A": "Fresno Grizzlies",
+   "Rk": "ACL Rockies"
+  },
+  "cbtPayroll": 158000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/rockies (read 2026-12-29)",
+  "fortySource": "MLB.com, Colorado Rockies 40-man roster, https://www.mlb.com/rockies/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 183,
+   "forty": 40
+  }
+ },
+ {
+  "code": "DET",
+  "short": "Tigers",
+  "name": "Detroit Tigers",
+  "league": "AL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Toledo Mud Hens",
+   "AA": "Erie SeaWolves",
+   "A+": "West Michigan Whitecaps",
+   "A": "Lakeland Flying Tigers",
+   "Rk": "FCL Tigers"
+  },
+  "cbtPayroll": 225000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/tigers (stored copy 2026-12-29 07:59 UTC)",
+  "fortySource": "MLB.com, Detroit Tigers 40-man roster, https://www.mlb.com/tigers/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 187,
+   "forty": 40
+  }
+ },
+ {
+  "code": "HOU",
+  "short": "Astros",
+  "name": "Houston Astros",
+  "league": "AL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "Sugar Land Space Cowboys",
+   "AA": "Corpus Christi Hooks",
+   "A+": "Asheville Tourists",
+   "A": "Fayetteville Woodpeckers",
+   "Rk": "FCL Astros"
+  },
+  "cbtPayroll": 221000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/astros (read 2026-12-29)",
+  "fortySource": "MLB.com, Houston Astros 40-man roster, https://www.mlb.com/astros/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 172,
+   "forty": 40
+  }
+ },
+ {
+  "code": "KCR",
+  "short": "Royals",
+  "name": "Kansas City Royals",
+  "league": "AL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Omaha Storm Chasers",
+   "AA": "NW Arkansas Naturals",
+   "A+": "Quad Cities River Bandits",
+   "A": "Columbia Fireflies",
+   "Rk": "ACL Royals"
+  },
+  "cbtPayroll": 160000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/royals (stored copy 2026-12-27 13:22 UTC)",
+  "fortySource": "MLB.com, Kansas City Royals 40-man roster, https://www.mlb.com/royals/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 179,
+   "forty": 40
+  }
+ },
+ {
+  "code": "LAA",
+  "short": "Angels",
+  "name": "Los Angeles Angels",
+  "league": "AL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "Salt Lake Bees",
+   "AA": "Rocket City Trash Pandas",
+   "A+": "Tri-City Dust Devils",
+   "A": "Rancho Cucamonga Quakes",
+   "Rk": "ACL Angels"
+  },
+  "cbtPayroll": 131000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/angels (read 2026-12-29)",
+  "fortySource": "MLB.com, Los Angeles Angels 40-man roster, https://www.mlb.com/angels/roster/40-man (stored copy 2026-12-28 23:44 UTC)",
+  "counts": {
+   "org": 157,
+   "forty": 39
+  }
+ },
+ {
+  "code": "LAD",
+  "short": "Dodgers",
+  "name": "Los Angeles Dodgers",
+  "league": "NL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "OKC Comets",
+   "AA": "Tulsa Drillers",
+   "A+": "Great Lakes Loons",
+   "A": "Ontario Tower Buzzers",
+   "Rk": "ACL Dodgers"
+  },
+  "cbtPayroll": 406000000,
+  "payorStatus": 3,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/dodgers (stored copy 2026-12-29 14:26 UTC)",
+  "fortySource": "MLB.com, Los Angeles Dodgers 40-man roster, https://www.mlb.com/dodgers/roster/40-man (stored copy 2026-12-24 16:51 UTC)",
+  "counts": {
+   "org": 170,
+   "forty": 40
+  }
+ },
+ {
+  "code": "MIA",
+  "short": "Marlins",
+  "name": "Miami Marlins",
+  "league": "NL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Jacksonville Jumbo Shrimp",
+   "AA": "Pensacola Blue Wahoos",
+   "A+": "Beloit Sky Carp",
+   "A": "Jupiter Hammerheads",
+   "Rk": "FCL Marlins"
+  },
+  "cbtPayroll": 112000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/marlins (read 2026-12-29)",
+  "fortySource": "MLB.com, Miami Marlins 40-man roster, https://www.mlb.com/marlins/roster/40-man (stored copy 2026-12-28 18:00 UTC)",
+  "counts": {
+   "org": 187,
+   "forty": 40
+  }
+ },
+ {
+  "code": "MIL",
+  "short": "Brewers",
+  "name": "Milwaukee Brewers",
+  "league": "NL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Nashville Sounds",
+   "AA": "Biloxi Shuckers",
+   "A+": "Wisconsin Timber Rattlers",
+   "A": "Wilson Warbirds",
+   "Rk": "ACL Brewers"
+  },
+  "cbtPayroll": 160000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/brewers (stored copy 2026-12-28 00:33 UTC)",
+  "fortySource": "MLB.com, Milwaukee Brewers 40-man roster, https://www.mlb.com/brewers/roster/40-man (stored copy 2026-12-28 18:00 UTC)",
+  "counts": {
+   "org": 169,
+   "forty": 40
+  }
+ },
+ {
+  "code": "MIN",
+  "short": "Twins",
+  "name": "Minnesota Twins",
+  "league": "AL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "St. Paul Saints",
+   "AA": "Wichita Wind Surge",
+   "A+": "Cedar Rapids Kernels",
+   "A": "Fort Myers Mighty Mussels",
+   "Rk": "FCL Twins"
+  },
+  "cbtPayroll": 206000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/twins (read 2026-12-29)",
+  "fortySource": "MLB.com, Minnesota Twins 40-man roster, https://www.mlb.com/twins/roster/40-man (stored copy 2026-12-28 18:00 UTC)",
+  "counts": {
+   "org": 171,
+   "forty": 39
+  }
+ },
+ {
+  "code": "NYM",
+  "short": "Mets",
+  "name": "New York Mets",
+  "league": "NL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Syracuse Mets",
+   "AA": "Binghamton Rumble Ponies",
+   "A+": "Brooklyn Cyclones",
+   "A": "St. Lucie Mets",
+   "Rk": "FCL Mets"
+  },
+  "cbtPayroll": 384000000,
+  "payorStatus": 3,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/mets (stored copy retrieved 2026-12-28 07:03 UTC)",
+  "fortySource": "MLB.com, New York Mets 40-man roster, https://www.mlb.com/mets/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 185,
+   "forty": 40
+  }
+ },
+ {
+  "code": "NYY",
+  "short": "Yankees",
+  "name": "New York Yankees",
+  "league": "AL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "SWB RailRiders",
+   "AA": "Somerset Patriots",
+   "A+": "Hudson Valley Renegades",
+   "A": "Tampa Tarpons",
+   "Rk": "FCL Yankees"
+  },
+  "cbtPayroll": 336000000,
+  "payorStatus": 3,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/yankees (read 2026-12-29)",
+  "fortySource": "MLB.com, New York Yankees 40-man roster, https://www.mlb.com/yankees/roster/40-man (stored copy 2026-12-28 17:41 UTC)",
+  "counts": {
+   "org": 178,
+   "forty": 40
+  }
+ },
+ {
+  "code": "PHI",
+  "short": "Phillies",
+  "name": "Philadelphia Phillies",
+  "league": "NL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Lehigh Valley IronPigs",
+   "AA": "Reading Fightin Phils",
+   "A+": "Jersey Shore BlueClaws",
+   "A": "Clearwater Threshers",
+   "Rk": "FCL Phillies"
+  },
+  "cbtPayroll": 322000000,
+  "payorStatus": 3,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/phillies (read 2026-12-29)",
+  "fortySource": "MLB.com, Philadelphia Phillies 40-man roster, https://www.mlb.com/phillies/roster/40-man (stored copy 2026-12-25 14:24 UTC)",
+  "counts": {
+   "org": 163,
+   "forty": 39
+  }
+ },
+ {
+  "code": "PIT",
+  "short": "Pirates",
+  "name": "Pittsburgh Pirates",
+  "league": "NL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Indianapolis Indians",
+   "AA": "Altoona Curve",
+   "A+": "Greensboro Grasshoppers",
+   "A": "Bradenton Marauders",
+   "Rk": "FCL Pirates"
+  },
+  "cbtPayroll": 130000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/pirates (read 2026-12-29)",
+  "fortySource": "MLB.com, Pittsburgh Pirates 40-man roster, https://www.mlb.com/pirates/roster/40-man (stored copy 2026-12-26 06:41 UTC)",
+  "counts": {
+   "org": 180,
+   "forty": 40
+  }
+ },
+ {
+  "code": "SDP",
+  "short": "Padres",
+  "name": "San Diego Padres",
+  "league": "NL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "El Paso Chihuahuas",
+   "AA": "San Antonio Missions",
+   "A+": "Fort Wayne TinCaps",
+   "A": "Lake Elsinore Storm",
+   "Rk": "ACL Padres"
+  },
+  "cbtPayroll": 304000000,
+  "payorStatus": 3,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/padres (stored copy 2026-12-29 13:48 UTC)",
+  "fortySource": "MLB.com, San Diego Padres 40-man roster, https://www.mlb.com/padres/roster/40-man (stored copy 2026-12-28 16:29 UTC)",
+  "counts": {
+   "org": 172,
+   "forty": 40
+  }
+ },
+ {
+  "code": "SEA",
+  "short": "Mariners",
+  "name": "Seattle Mariners",
+  "league": "AL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "Tacoma Rainiers",
+   "AA": "Arkansas Travelers",
+   "A+": "Everett AquaSox",
+   "A": "Inland Empire 66ers",
+   "Rk": "ACL Mariners"
+  },
+  "cbtPayroll": 178000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/mariners (stored copy 2026-12-29 13:37 UTC)",
+  "fortySource": "MLB.com, Seattle Mariners 40-man roster, https://www.mlb.com/mariners/roster/40-man (stored copy 2026-12-21 01:55 UTC)",
+  "counts": {
+   "org": 165,
+   "forty": 38
+  }
+ },
+ {
+  "code": "SFG",
+  "short": "Giants",
+  "name": "San Francisco Giants",
+  "league": "NL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "Sacramento River Cats",
+   "AA": "Richmond Flying Squirrels",
+   "A+": "Eugene Emeralds",
+   "A": "San Jose Giants",
+   "Rk": "ACL Giants"
+  },
+  "cbtPayroll": 197000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/giants (read 2026-12-29)",
+  "fortySource": "MLB.com, San Francisco Giants 40-man roster, https://www.mlb.com/giants/roster/40-man (stored copy 2026-12-29 12:47 UTC)",
+  "counts": {
+   "org": 183,
+   "forty": 40
+  }
+ },
+ {
+  "code": "STL",
+  "short": "Cardinals",
+  "name": "St. Louis Cardinals",
+  "league": "NL",
+  "division": "Central",
+  "affiliates": {
+   "AAA": "Memphis Redbirds",
+   "AA": "Springfield Cardinals",
+   "A+": "Peoria Chiefs",
+   "A": "Palm Beach Cardinals",
+   "Rk": "FCL Cardinals"
+  },
+  "cbtPayroll": 125000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/cardinals (stored copy 2026-12-29 08:49 UTC)",
+  "fortySource": "MLB.com, St. Louis Cardinals 40-man roster, https://www.mlb.com/cardinals/roster/40-man (stored copy 2026-12-26 06:41 UTC)",
+  "counts": {
+   "org": 172,
+   "forty": 40
+  }
+ },
+ {
+  "code": "TBR",
+  "short": "Rays",
+  "name": "Tampa Bay Rays",
+  "league": "AL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Durham Bulls",
+   "AA": "Montgomery Biscuits",
+   "A+": "Bowling Green Hot Rods",
+   "A": "Charleston RiverDogs",
+   "Rk": "FCL Rays"
+  },
+  "cbtPayroll": 136000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/rays (stored copy 2026-12-29 01:39 UTC)",
+  "fortySource": "MLB.com, Tampa Bay Rays 40-man roster, https://www.mlb.com/rays/roster/40-man (stored copy 2026-12-27 13:10 UTC)",
+  "counts": {
+   "org": 178,
+   "forty": 40
+  }
+ },
+ {
+  "code": "TEX",
+  "short": "Rangers",
+  "name": "Texas Rangers",
+  "league": "AL",
+  "division": "West",
+  "affiliates": {
+   "AAA": "Round Rock Express",
+   "AA": "Frisco RoughRiders",
+   "A+": "Hub City Spartanburgers",
+   "A": "Hickory Crawdads",
+   "Rk": "ACL Rangers"
+  },
+  "cbtPayroll": 220000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/rangers (read 2026-12-29)",
+  "fortySource": "MLB.com, Texas Rangers 40-man roster, https://www.mlb.com/rangers/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 180,
+   "forty": 40
+  }
+ },
+ {
+  "code": "TOR",
+  "short": "Blue Jays",
+  "name": "Toronto Blue Jays",
+  "league": "AL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Buffalo Bisons",
+   "AA": "NH Fisher Cats",
+   "A+": "Vancouver Canadians",
+   "A": "Dunedin Blue Jays",
+   "Rk": "FCL Blue Jays"
+  },
+  "cbtPayroll": 290000000,
+  "payorStatus": 3,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/blue-jays (stored copy 2026-12-29 08:49 UTC)",
+  "fortySource": "MLB.com, Toronto Blue Jays 40-man roster, https://www.mlb.com/bluejays/roster/40-man (stored copy 2026-12-23 05:41 UTC)",
+  "counts": {
+   "org": 173,
+   "forty": 40
+  }
+ },
+ {
+  "code": "WSN",
+  "short": "Nationals",
+  "name": "Washington Nationals",
+  "league": "NL",
+  "division": "East",
+  "affiliates": {
+   "AAA": "Rochester Red Wings",
+   "AA": "Harrisburg Senators",
+   "A+": "Wilmington Blue Rocks",
+   "A": "Fredericksburg Nationals",
+   "Rk": "FCL Nationals"
+  },
+  "cbtPayroll": 99000000,
+  "payorStatus": 1,
+  "loaded": true,
+  "fgSource": "FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/nationals (stored copy 2026-12-28 04:57 UTC)",
+  "fortySource": "MLB.com, Washington Nationals 40-man roster, https://www.mlb.com/nationals/roster/40-man (read 2026-12-29)",
+  "counts": {
+   "org": 167,
+   "forty": 40
+  }
+ }
+]
