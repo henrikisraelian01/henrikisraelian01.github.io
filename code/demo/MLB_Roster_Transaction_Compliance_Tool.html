@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MLB Roster & Transaction Compliance Tool</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; color: #0f172a; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="h-screen flex overflow-hidden">
+  <!-- 30-CLUB SIDEBAR -->
+  <aside class="w-64 bg-slate-950 text-slate-200 flex flex-col border-r border-slate-800 shrink-0">
+    <div class="p-3.5 border-b border-slate-800">
+      <div class="text-xs font-extrabold tracking-wider text-white">MLB OPS COMPLIANCE</div>
+      <div class="text-[11px] text-blue-400 mono">30 CLUBS • 180 AFFILIATES</div>
+      <input id="clubSearch" oninput="renderClubs()" placeholder="Filter 30 clubs..."
+        class="mt-2 w-full px-2.5 py-1.5 text-xs bg-slate-900 border border-slate-700 rounded text-white" />
+    </div>
+    <div id="clubList" class="flex-1 overflow-y-auto divide-y divide-slate-800/60"></div>
+  </aside>
+
+  <!-- MAIN WORKSPACE -->
+  <div class="flex-1 flex flex-col min-w-0 overflow-hidden">
+    <header class="bg-slate-900 text-white px-5 py-3 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 id="hdrClub" class="text-base font-extrabold">New York Yankees</h1>
+        <p id="hdrAffs" class="text-xs text-slate-400">2022-2026 CBA Engine</p>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <select id="payorSel" onchange="setPayor(this.value)" class="bg-slate-800 border border-slate-700 rounded px-2.5 py-1.5">
+          <option value="1">1st-Yr CBT Payor (20%)</option>
+          <option value="2">2nd-Yr CBT Payor (30%)</option>
+          <option value="3">3rd+ Yr CBT Payor (50%)</option>
+        </select>
+        <select id="modeSel" onchange="setMode(this.value)" class="bg-slate-800 border border-slate-700 rounded px-2.5 py-1.5">
+          <option value="REGULAR">Regular (26 / 13P)</option>
+          <option value="SEPT">Sept (28 / 14P)</option>
+          <option value="OFFSEASON">Offseason (No 60-IL Exempt)</option>
+        </select>
+        <span id="statusBadge" class="px-3 py-1 rounded font-bold bg-emerald-500/20 text-emerald-300">COMPLIANT</span>
+      </div>
+    </header>
+
+    <!-- TABS -->
+    <nav class="bg-slate-950 text-xs font-semibold px-5 flex gap-2 border-b border-slate-800 overflow-x-auto">
+      <button onclick="setTab('roster')" id="tab-roster" class="tbtn py-2.5 px-3 border-b-2 border-blue-500 text-white">1. Roster & Affiliates</button>
+      <button onclick="setTab('sim')" id="tab-sim" class="tbtn py-2.5 px-3 border-b-2 border-transparent text-slate-400">2. Transaction Simulator</button>
+      <button onclick="setTab('rule5')" id="tab-rule5" class="tbtn py-2.5 px-3 border-b-2 border-transparent text-slate-400">3. Service, Arb & Rule 5</button>
+      <button onclick="setTab('cbt')" id="tab-cbt" class="tbtn py-2.5 px-3 border-b-2 border-transparent text-slate-400">4. CBT Payroll</button>
+      <button onclick="setTab('ai')" id="tab-ai" class="tbtn py-2.5 px-3 border-b-2 border-transparent text-slate-400">5. CBA Rules Counsel</button>
+      <button onclick="setTab('import')" id="tab-import" class="tbtn py-2.5 px-3 border-b-2 border-transparent text-slate-400">6. Import CBA & Rosters</button>
+    </nav>
+
+    <main class="flex-1 overflow-y-auto p-5 space-y-4">
+      <div id="demoNote" class="px-3 py-2 rounded-lg text-xs border bg-sky-50 border-sky-300 text-sky-900"><strong>Demo data.</strong> Only 14 real players are loaded. The rest of each roster is filled with generated sample players, marked "sample", so payroll, tax and roster counts are illustrative, not actual club figures. Import a roster CSV to replace them.</div>
+      <div id="affStrip" class="grid grid-cols-2 md:grid-cols-6 gap-2"></div>
+      <div id="kpiStrip" class="grid grid-cols-2 md:grid-cols-5 gap-3"></div>
+      <div id="alertsBox" class="space-y-1.5"></div>
+
+      <!-- PANEL 1: ROSTER MATRIX -->
+      <section id="view-roster" class="vpanel bg-white rounded-xl border border-slate-200 overflow-hidden">
+        <div class="p-3 bg-slate-50 border-b flex flex-wrap gap-2 items-center justify-between text-xs">
+          <div id="lvlBtns" class="flex flex-wrap gap-1"></div>
+          <div class="flex gap-2">
+            <select id="fltRisk" onchange="renderRoster()" class="border rounded px-2 py-1 bg-white">
+              <option value="ALL">All CBA Profiles</option>
+              <option value="NO_OPT">Out of Options (0 Left)</option>
+              <option value="SHUTTLE">Shuttle Risk (4-5x)</option>
+              <option value="S2">Super Two Qualifier</option>
+              <option value="R5">Rule 5 Eligible / Pick</option>
+              <option value="VET">5.000+ Consent / 10-5</option>
+            </select>
+            <input id="fltQuery" oninput="renderRoster()" placeholder="Search player..." class="border rounded px-2.5 py-1" />
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="bg-slate-100 text-slate-600 uppercase text-[10px]">
+              <tr>
+                <th class="p-2.5">Player</th><th class="p-2">Pos</th><th class="p-2">Level / Status</th>
+                <th class="p-2">MLS</th><th class="p-2">Control Tier</th><th class="p-2">Options</th>
+                <th class="p-2">Shuttle</th><th class="p-2">Rule 5 / Rights</th><th class="p-2 text-right">CBT AAV</th>
+              </tr>
+            </thead>
+            <tbody id="rosterBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </section>
+      <!-- PANEL 2: TRANSACTION SIMULATOR -->
+      <section id="view-sim" class="vpanel hidden grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-white rounded-xl border p-4 space-y-3 text-xs">
+          <h2 class="text-sm font-bold">Pre-Check & Execute Roster Move</h2>
+          <select id="simAct" onchange="syncSimPlayers()" class="w-full border rounded p-2 font-semibold bg-slate-50">
+            <option value="OPTION">Option to Triple-A (Active -> 40-Man Optioned)</option>
+            <option value="RECALL">Recall to MLB Active (40-Man Opt -> Active)</option>
+            <option value="SELECT">Select Contract (Non-40 MiLB -> Active + 40-Man)</option>
+            <option value="PROTECT">Add to 40-Man Reserve (Rule 5 Protection)</option>
+            <option value="IL15">Place on 10/15-Day IL</option>
+            <option value="IL60">Transfer to 60-Day IL (Frees 40-Man Spot)</option>
+            <option value="ACTIVATE">Activate from IL</option>
+            <option value="DFA">Designate for Assignment (Frees 40-Man Spot)</option>
+            <option value="CLOCK15">Advance Season Clock +15 Days (Service & 20d Opt Burn)</option>
+          </select>
+          <select id="simPly" onchange="evalSim()" class="w-full border rounded p-2 bg-white"></select>
+          <div class="flex flex-col gap-1.5 bg-slate-50 p-2.5 rounded border">
+            <label class="flex items-center gap-2"><input type="checkbox" id="chkConsent" onchange="evalSim()" /> 5.000+ Veteran Option Consent Obtained</label>
+            <label class="flex items-center gap-2"><input type="checkbox" id="chk27th" onchange="evalSim()" /> Doubleheader 27th Man / IL Replacement Waiver</label>
+          </div>
+          <button id="btnExec" onclick="execSim()" class="w-full py-2 rounded bg-blue-600 text-white font-bold disabled:bg-slate-300">Execute Move</button>
+        </div>
+        <div class="bg-white rounded-xl border p-4 space-y-3 text-xs">
+          <div id="simVerdict" class="p-3 rounded font-bold"></div>
+          <ul id="simNotes" class="space-y-1.5"></ul>
+          <div class="border-t pt-2">
+            <div class="font-bold mb-1">Session Transaction Log</div>
+            <div id="txLog" class="space-y-1 text-slate-600 max-h-40 overflow-y-auto"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 3: SERVICE TIME, SUPER TWO & RULE 5 -->
+      <section id="view-rule5" class="vpanel hidden space-y-4 text-xs">
+        <div class="bg-white rounded-xl border p-4 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <div class="font-bold text-sm">Super Two Cutoff Slider (≥86d Prior Yr)</div>
+            <div class="text-slate-500">Adjust cutoff between 2.105 (449d) and 2.155 (499d)</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <input type="range" min="449" max="499" value="469" oninput="STATE.s2Days=+this.value;renderAll()" />
+            <span id="s2Lbl" class="mono font-bold px-2.5 py-1 rounded bg-amber-100 text-amber-900">2.125</span>
+          </div>
+        </div>
+        <div id="r5List" class="bg-white rounded-xl border p-4 space-y-2"></div>
+      </section>
+
+      <!-- PANEL 4: CBT PAYROLL -->
+      <section id="view-cbt" class="vpanel hidden bg-white rounded-xl border p-4 space-y-3 text-xs">
+        <h2 class="text-sm font-bold">2026 Article XXIII Competitive Balance Tax Breakdown ($244M Base)</h2>
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-slate-100 text-[10px] uppercase">
+            <tr><th class="p-2">Tier</th><th class="p-2">Range</th><th class="p-2 text-right">Club Overage</th><th class="p-2 text-right">Rate</th><th class="p-2 text-right">Tax</th></tr>
+          </thead>
+          <tbody id="cbtBody" class="divide-y"></tbody>
+        </table>
+      </section>
+
+      <!-- PANEL 5: DETERMINISTIC CBA RULES COUNSEL -->
+      <section id="view-ai" class="vpanel hidden bg-white rounded-xl border p-4 space-y-3 text-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-sm font-bold">Plain-English CBA Rules Counsel (Live Roster Grounded)</h2>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button onclick="askCounsel('options')" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-blue-50 border">Audit Out-of-Options & Shuttles</button>
+          <button onclick="askCounsel('rule5')" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-blue-50 border">Audit Rule 5 Draft Exposure</button>
+          <button onclick="askCounsel('cbt')" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-blue-50 border">Marginal CBT Cost of $20M FA</button>
+          <button onclick="askCounsel('27th')" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-blue-50 border">27th Man Doubleheader Rules</button>
+        </div>
+        <div id="aiOut" class="p-3.5 rounded-lg bg-slate-50 border min-h-[160px] whitespace-pre-wrap leading-relaxed">Choose an audit or enter a supported topic below. Counsel uses the built-in rules engine.</div>
+        <div class="flex flex-wrap gap-2">
+          <input id="aiQ" placeholder="Enter a topic or question..." class="flex-1 border rounded px-3 py-2" />
+          <button onclick="askCounsel()" class="px-4 py-2 rounded bg-purple-600 text-white font-bold">Ask Counsel</button>
+          <button onclick="askCounsel(undefined, true)" class="px-4 py-2 rounded bg-slate-700 text-white font-bold">Prepare Model Prompt</button>
+        </div>
+        <p class="text-slate-500">Prepare a prompt with the current club audit and pasted CBA text to copy into a model of your choice. No model is called by this tool.</p>
+      </section>
+
+      <!-- PANEL 6: IMPORT CBA TEXT & CSV ROSTERS -->
+      <section id="view-import" class="vpanel hidden grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
+        <div class="bg-white rounded-xl border p-4 space-y-2.5">
+          <div class="font-bold text-sm">Import Roster CSV (1-Club or All 30 Clubs)</div>
+          <p class="text-slate-500">Format: team,name,pos,status,level,mls,optUsed,timesOpt,daysOpt,proSeasons,signAge,signYr,aavM,clubYrs,prevDays (last two optional: consecutive seasons with current club, and MLB service days last season)</p>
+          <textarea id="csvBox" rows="6" class="w-full border rounded p-2 mono bg-slate-50" placeholder="NYY,Spencer Jones,CF,MILB,AAA,0.000,0,0,0,4,21,2022,0,0,0"></textarea>
+          <button onclick="importCsv()" class="px-4 py-2 rounded bg-sky-600 text-white font-bold">Ingest Roster CSV</button>
+        </div>
+        <div class="bg-white rounded-xl border p-4 space-y-2.5">
+          <div class="font-bold text-sm">Paste CBA Clauses for Model Context</div>
+          <p class="text-slate-500">Included in prepared model prompts; does not change the deterministic rules engine.</p>
+          <textarea id="cbaBox" rows="6" oninput="STATE.cbaDoc=this.value" class="w-full border rounded p-2 mono bg-slate-50" placeholder="Paste verbatim MLB CBA text or club notes here..."></textarea>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script>
+    const TEAMS_RAW = [
+      "BAL|Baltimore Orioles|ALE|1|Norfolk Tides|Chesapeake Baysox|Frederick Keys|Delmarva Shorebirds|FCL Orioles",
+      "BOS|Boston Red Sox|ALE|2|Worcester Red Sox|Portland Sea Dogs|Greenville Drive|Salem RidgeYaks|FCL Red Sox",
+      "NYY|New York Yankees|ALE|3|SWB RailRiders|Somerset Patriots|Hudson Valley Renegades|Tampa Tarpons|FCL Yankees",
+      "TB|Tampa Bay Rays|ALE|1|Durham Bulls|Montgomery Biscuits|Bowling Green Hot Rods|Charleston RiverDogs|FCL Rays",
+      "TOR|Toronto Blue Jays|ALE|2|Buffalo Bisons|NH Fisher Cats|Vancouver Canadians|Dunedin Blue Jays|FCL Blue Jays",
+      "CWS|Chicago White Sox|ALC|1|Charlotte Knights|Birmingham Barons|Winston-Salem Dash|Kannapolis Cannon Ballers|ACL White Sox",
+      "CLE|Cleveland Guardians|ALC|1|Columbus Clippers|Akron RubberDucks|Lake County Captains|Lynchburg Hillcats|ACL Guardians",
+      "DET|Detroit Tigers|ALC|1|Toledo Mud Hens|Erie SeaWolves|West Michigan Whitecaps|Lakeland Flying Tigers|FCL Tigers",
+      "KC|Kansas City Royals|ALC|1|Omaha Storm Chasers|NW Arkansas Naturals|Quad Cities River Bandits|Columbia Fireflies|ACL Royals",
+      "MIN|Minnesota Twins|ALC|1|St. Paul Saints|Wichita Wind Surge|Cedar Rapids Kernels|Fort Myers Mighty Mussels|FCL Twins",
+      "ATH|Athletics|ALW|1|Las Vegas Aviators|Midland RockHounds|Lansing Lugnuts|Stockton Ports|ACL Athletics",
+      "HOU|Houston Astros|ALW|3|Sugar Land Space Cowboys|Corpus Christi Hooks|Asheville Tourists|Fayetteville Woodpeckers|FCL Astros",
+      "LAA|Los Angeles Angels|ALW|1|Salt Lake Bees|Rocket City Trash Pandas|Tri-City Dust Devils|Rancho Cucamonga Quakes|ACL Angels",
+      "SEA|Seattle Mariners|ALW|1|Tacoma Rainiers|Arkansas Travelers|Everett AquaSox|Inland Empire 66ers|ACL Mariners",
+      "TEX|Texas Rangers|ALW|2|Round Rock Express|Frisco RoughRiders|Hub City Spartanburgers|Hickory Crawdads|ACL Rangers",
+      "ATL|Atlanta Braves|NLE|3|Gwinnett Stripers|Columbus Clingstones|Rome Emperors|Augusta GreenJackets|FCL Braves",
+      "MIA|Miami Marlins|NLE|1|Jacksonville Jumbo Shrimp|Pensacola Blue Wahoos|Beloit Sky Carp|Jupiter Hammerheads|FCL Marlins",
+      "NYM|New York Mets|NLE|3|Syracuse Mets|Binghamton Rumble Ponies|Brooklyn Cyclones|St. Lucie Mets|FCL Mets",
+      "PHI|Philadelphia Phillies|NLE|3|Lehigh Valley IronPigs|Reading Fightin Phils|Jersey Shore BlueClaws|Clearwater Threshers|FCL Phillies",
+      "WSH|Washington Nationals|NLE|1|Rochester Red Wings|Harrisburg Senators|Wilmington Blue Rocks|Fredericksburg Nationals|FCL Nationals",
+      "CHC|Chicago Cubs|NLC|2|Iowa Cubs|Knoxville Smokies|South Bend Cubs|Myrtle Beach Pelicans|ACL Cubs",
+      "CIN|Cincinnati Reds|NLC|1|Louisville Bats|Chattanooga Lookouts|Dayton Dragons|Daytona Tortugas|ACL Reds",
+      "MIL|Milwaukee Brewers|NLC|1|Nashville Sounds|Biloxi Shuckers|Wisconsin Timber Rattlers|Wilson Warbirds|ACL Brewers",
+      "PIT|Pittsburgh Pirates|NLC|1|Indianapolis Indians|Altoona Curve|Greensboro Grasshoppers|Bradenton Marauders|FCL Pirates",
+      "STL|St. Louis Cardinals|NLC|1|Memphis Redbirds|Springfield Cardinals|Peoria Chiefs|Palm Beach Cardinals|FCL Cardinals",
+      "ARI|Arizona Diamondbacks|NLW|1|Reno Aces|Amarillo Sod Poodles|Hillsboro Hops|Visalia Rawhide|ACL D-backs",
+      "COL|Colorado Rockies|NLW|1|Albuquerque Isotopes|Hartford Yard Goats|Spokane Indians|Fresno Grizzlies|ACL Rockies",
+      "LAD|Los Angeles Dodgers|NLW|3|OKC Comets|Tulsa Drillers|Great Lakes Loons|Ontario Tower Buzzers|ACL Dodgers",
+      "SD|San Diego Padres|NLW|2|El Paso Chihuahuas|San Antonio Missions|Fort Wayne TinCaps|Lake Elsinore Storm|ACL Padres",
+      "SF|San Francisco Giants|NLW|2|Sacramento River Cats|Richmond Flying Squirrels|Eugene Emeralds|San Jose Giants|ACL Giants"
+    ];
+
+    const STARS_RAW = [
+      "NYY|Aaron Judge|RF|ACTIVE|MLB|9.054|1|0|0|12|21|2013|40.0|11|172",
+      "NYY|Gerrit Cole|SP|ACTIVE|MLB|11.158|1|0|0|13|20|2011|36.0|7|172",
+      "NYY|Max Fried|SP|ACTIVE|MLB|7.136|2|0|0|11|18|2012|27.25|2|172",
+      "NYY|Jazz Chisholm Jr.|2B|ACTIVE|MLB|5.098|2|0|0|9|17|2015|11.2|3|172",
+      "NYY|Austin Wells|C|ACTIVE|MLB|2.129|1|0|0|5|21|2020|3.1|4|172",
+      "NYY|Jasson Dominguez|LF|ACTIVE|MLB|1.142|3|1|12|4|16|2019|0.82|3|172",
+      "NYY|Clarke Schmidt|SP|IL60|MLB|4.115|3|0|0|8|21|2017|5.6|6|",
+      "NYY|Spencer Jones|CF|MILB|AAA|0.000|0|0|0|4|21|2022|0|0|0",
+      "LAD|Shohei Ohtani|TWP|ACTIVE|MLB|8.000|0|0|0|9|23|2018|46.08|3|172",
+      "LAD|Mookie Betts|SS|ACTIVE|MLB|11.150|0|0|0|14|18|2011|25.38|7|172",
+      "NYM|Juan Soto|RF|ACTIVE|MLB|7.134|0|0|0|10|16|2015|51.0|2|172",
+      "BAL|Gunnar Henderson|SS|ACTIVE|MLB|3.035|0|0|0|6|18|2019|6.2|5|172",
+      "KC|Bobby Witt Jr.|SS|ACTIVE|MLB|4.000|0|0|0|7|19|2019|26.25|5|172",
+      "PIT|Paul Skenes|SP|ACTIVE|MLB|1.138|0|0|0|3|21|2023|0.85|3|172"
+    ];
+
+    const STATE = { club: 'NYY', mode: 'REGULAR', lvl: 'ALL', s2Days: 469, cbaDoc: '', teams: {}, orgs: {} };
+    const FN = ["Jackson","Brooks","Mason","Gavin","Tanner","Brady","Nolan","Mateo","Luis","Carlos","Rafael","Marco","Yuta","Devon","Reid"];
+    const LN = ["Vance","Mercer","Keller","Dalton","Bauer","Cabrera","Salazar","Navarro","Peralta","Rojas","Sato","Holloway","Bennett","Valdez"];
+    const mlsToDays = (s) => { const [y, d='0'] = String(s).split('.'); return (+y||0)*172 + (+((d+'000').slice(0,3))||0); };
+    const daysToMls = (d) => `${Math.floor(d/172)}.${String(d%172).padStart(3,'0')}`;
+    const fmtM = (n) => '$' + (n/1e6).toFixed(2) + 'M';
+
+    function evalPlayer(p) {
+      const yrs = Math.floor(p.days / 172);
+      // Super Two: 2.000-2.171 service, above the cutoff, AND at least 86 days of MLB service the prior season
+      const s2Band = p.days >= 344 && p.days < 516 && p.days >= STATE.s2Days;
+      const s2Unknown = s2Band && (p.prevDays === null || p.prevDays === undefined);
+      const isS2 = s2Band && !s2Unknown && p.prevDays >= 86;
+      const tier = yrs >= 6 ? 'FA Elig (6.000+)' : (yrs >= 3 ? `Arb ${yrs-2}` : (isS2 ? 'Arb 1 (Super Two)' : (s2Unknown ? 'Pre-Arb (Super Two? prior-yr days unknown)' : 'Pre-Arb')));
+      const fourth = p.proSeasons < 5 && p.optUsed >= 3;
+      const maxOpts = fourth ? 4 : 3;
+      const burned = p.daysOpt >= 20;
+      const outOfOpts = p.optUsed >= maxOpts;
+      const optRem = Math.max(0, maxOpts - p.optUsed - (burned ? 1 : 0));
+      const r5Seas = 2026 - p.signYr + 1;
+      const r5Req = p.signAge <= 18 ? 5 : 4;
+      const r5Elig = p.status === 'MILB' && r5Seas >= r5Req;
+      const optVeto = p.days >= 860;
+      // 10-and-5: 10+ years of MLB service AND the last 5 consecutive seasons with the current club
+      const tenFive = p.days >= 1720 && (p.clubYrs || 0) >= 5;
+      return { mls: daysToMls(p.days), tier, isS2, s2Unknown, maxOpts, optRem, outOfOpts, burned, r5Elig, r5Seas, r5Req, optVeto, tenFive };
+    }
+
+    // 2026 CBT (Art. XXIII): each tier's rate applies only to the dollars inside that tier
+    function cbtTax(payroll, payor) {
+      const baseRate = payor === 1 ? 0.20 : (payor === 2 ? 0.30 : 0.50);
+      const t3Sur = payor === 1 ? 0.425 : 0.45;
+      const brackets = [
+        { name: 'Under Base', min: 0, max: 244e6, rate: 0 },
+        { name: 'Tier 1 (Base)', min: 244e6, max: 264e6, rate: baseRate },
+        { name: 'Tier 2 (+12%)', min: 264e6, max: 284e6, rate: baseRate + 0.12 },
+        { name: 'Tier 3 (Pick Drop)', min: 284e6, max: 304e6, rate: baseRate + t3Sur },
+        { name: 'Tier 4 (+60%)', min: 304e6, max: Infinity, rate: baseRate + 0.60 }
+      ];
+      let tax = 0, marg = 0;
+      const slices = brackets.map((b, i) => {
+        const over = Math.max(0, Math.min(payroll, b.max) - b.min);
+        const st = i === 0 ? 0 : over * b.rate;
+        tax += st;
+        if (payroll > b.min && i > 0) marg = b.rate;
+        return { ...b, over, st };
+      });
+      return { tax, marg, slices };
+    }
+
+    function auditOrg(org) {
+      const act = org.players.filter(p => p.status === 'ACTIVE');
+      const pit = act.filter(p => ['SP','RP','P'].includes(p.pos)); // TWP exempt
+      const il15 = org.players.filter(p => p.status === 'IL15');
+      const il60 = org.players.filter(p => p.status === 'IL60');
+      const opt = org.players.filter(p => p.status === 'OPTIONED');
+      const forty = act.length + il15.length + opt.length + (STATE.mode === 'OFFSEASON' ? il60.length : 0);
+      const maxAct = STATE.mode === 'SEPT' ? 28 : 26;
+      const maxPit = STATE.mode === 'SEPT' ? 14 : 13;
+      const r5 = org.players.filter(p => evalPlayer(p).r5Elig);
+
+      // 2026 CBT Calculation ($244M / $264M / $284M / $304M)
+      let payroll = 19166667 + org.dead; // Benefits + Pre-Arb Pool + Dead Money
+      org.players.forEach(p => {
+        if (['ACTIVE','IL15','IL60'].includes(p.status)) payroll += (p.aav || 780000);
+        else if (p.status === 'OPTIONED') payroll += (p.aav >= 1500000 ? p.aav : (p.optUsed > 0 ? 124200 : 62000));
+      });
+      const { tax, marg, slices } = cbtTax(payroll, org.payor);
+
+      const alerts = [];
+      if (STATE.mode !== 'OFFSEASON' && act.length > maxAct) alerts.push(`VIOLATION: Active Roster ${act.length}/${maxAct}`);
+      if (STATE.mode !== 'OFFSEASON' && pit.length > maxPit) alerts.push(`VIOLATION: Active Pitchers ${pit.length}/${maxPit}`);
+      if (forty > 40) alerts.push(`VIOLATION: 40-Man Reserve ${forty}/40`);
+      if (r5.length) alerts.push(`WATCH: ${r5.length} Rule 5 Eligible MiLB Prospect(s) Unprotected`);
+      return { act: act.length, pit: pit.length, forty, il60: il60.length, maxAct, maxPit, r5, payroll, tax, marg, slices, alerts };
+    }
+
+    function initData() {
+      TEAMS_RAW.forEach(r => {
+        const [code, name, div, py, aaa, aa, ha, a, cpx] = r.split('|');
+        STATE.teams[code] = { code, name, div, aff: { MLB: name, AAA: aaa, AA: aa, 'A+': ha, A: a, CPX: cpx } };
+        STATE.orgs[code] = { payor: +py, dead: +py >= 2 ? 4500000 : 1200000, players: [], log: [] };
+      });
+      STARS_RAW.forEach((r, i) => {
+        const [c, name, pos, status, level, mls, optUsed, timesOpt, daysOpt, proSeasons, signAge, signYr, aavM, clubYrs, prevDays] = r.split('|');
+        STATE.orgs[c].players.push({ id: `${c}_s_${i}`, name, pos, status, level, days: mlsToDays(mls),
+          optUsed: +optUsed, timesOpt: +timesOpt, daysOpt: +daysOpt, stay: 0, proSeasons: +proSeasons,
+          signAge: +signAge, signYr: +signYr, aav: Math.round(+aavM * 1e6), isR5: false,
+          clubYrs: +clubYrs || 0, prevDays: prevDays === '' || prevDays === undefined ? null : +prevDays });
+      });
+      Object.keys(STATE.orgs).forEach(c => {
+        const org = STATE.orgs[c];
+        const mult = org.payor === 3 ? 1.4 : (org.payor === 2 ? 1.1 : 0.75);
+        let n = 1;
+        const mk = () => `${FN[(c.charCodeAt(0)+n)%FN.length]} ${LN[(c.charCodeAt(1)+n*3)%LN.length]}`;
+        while (org.players.filter(p => p.status==='ACTIVE' && ['SP','RP'].includes(p.pos)).length < 13) {
+          const idx = org.players.filter(p => p.status==='ACTIVE' && ['SP','RP'].includes(p.pos)).length;
+          n++;
+          org.players.push({ id:`${c}_p_${n}`, name: mk(), pos: idx<5?'SP':'RP', status:'ACTIVE', level:'MLB',
+            days: mlsToDays(idx===5?'4.090':(idx===8?'2.128':'1.095')), optUsed: idx===5?3:1,
+            timesOpt: idx===11?5:(idx===10?4:1), daysOpt: 18, stay: 0, proSeasons: 5, signAge: 21, signYr: 2020,
+            aav: Math.round((idx<4?7500000:900000)*mult), isR5: idx===12, sample: true, clubYrs: 3, prevDays: 172 });
+        }
+        const hPos = ['C','1B','2B','3B','SS','LF','CF','RF','DH','C','2B','LF','3B'];
+        let hi = 0;
+        while (org.players.filter(p => p.status==='ACTIVE').length < 26) {
+          n++;
+          org.players.push({ id:`${c}_h_${n}`, name: mk(), pos: hPos[hi++%hPos.length], status:'ACTIVE', level:'MLB',
+            days: mlsToDays(hi===1?'6.040':'2.030'), optUsed: hi===3?3:1, timesOpt: 0, daysOpt: 0, stay: 0,
+            proSeasons: hi===3?4:5, signAge: 19, signYr: 2020, aav: Math.round((hi===1?12e6:820000)*mult), isR5: false, sample: true, clubYrs: 3, prevDays: 172 });
+        }
+        org.players.push({ id:`${c}_il1`, name: mk(), pos:'RP', status:'IL15', level:'MLB', days:560, optUsed:2, timesOpt:0, daysOpt:0, stay:0, proSeasons:6, signAge:21, signYr:2019, aav:2100000, isR5:false, sample:true, clubYrs:3, prevDays:172 });
+        if (!org.players.some(p => p.status==='IL60')) org.players.push({ id:`${c}_il6`, name: mk(), pos:'SP', status:'IL60', level:'MLB', days:710, optUsed:2, timesOpt:0, daysOpt:0, stay:0, proSeasons:7, signAge:21, signYr:2018, aav:3500000, isR5:false, sample:true, clubYrs:3, prevDays:120 });
+        while (org.players.filter(p => ['ACTIVE','IL15','OPTIONED'].includes(p.status)).length < 39) {
+          n++;
+          org.players.push({ id:`${c}_o_${n}`, name: mk(), pos: n%2?'RP':'SS', status:'OPTIONED', level: n%3?'AAA':'AA',
+            days: 65, optUsed: 1, timesOpt: 2, daysOpt: 19, stay: n%2?8:0, proSeasons: 4, signAge: 20, signYr: 2022, aav: 0, isR5: false, sample: true, clubYrs: 3, prevDays: 40 });
+        }
+        [['AAA','SP',21,2022],['AAA','RF',18,2022],['AA','SS',18,2022],['AA','C',21,2024],['A+','CF',18,2024],['A','SP',18,2025],['CPX','SS',17,2025]].forEach((f, fi) => {
+          n++;
+          org.players.push({ id:`${c}_m_${fi}`, name: mk(), pos: f[1], status:'MILB', level: f[0], days: 0,
+            optUsed: 0, timesOpt: 0, daysOpt: 0, stay: 0, proSeasons: 2026-f[3]+1, signAge: f[2], signYr: f[3], aav: 0, isR5: false, sample: true, clubYrs: 2026-f[3]+1, prevDays: 0 });
+        });
+      });
+    }
+    function setTab(t) {
+      document.querySelectorAll('.vpanel').forEach(el => el.classList.add('hidden'));
+      document.getElementById('view-' + t).classList.remove('hidden');
+      document.querySelectorAll('.tbtn').forEach(b => b.className = 'tbtn py-2.5 px-3 border-b-2 border-transparent text-slate-400');
+      document.getElementById('tab-' + t).className = 'tbtn py-2.5 px-3 border-b-2 border-blue-500 text-white';
+      if (t === 'sim') syncSimPlayers();
+    }
+    function setPayor(v) { STATE.orgs[STATE.club].payor = +v; renderAll(); }
+    function setMode(v) { STATE.mode = v; renderAll(); }
+
+    function renderClubs() {
+      const q = (document.getElementById('clubSearch').value || '').toLowerCase();
+      document.getElementById('clubList').innerHTML = Object.values(STATE.teams)
+        .filter(t => !q || `${t.code} ${t.name} ${t.div}`.toLowerCase().includes(q))
+        .map(t => {
+          const a = auditOrg(STATE.orgs[t.code]);
+          return `<button onclick="STATE.club='${t.code}';document.getElementById('payorSel').value=STATE.orgs['${t.code}'].payor;renderAll()"
+            class="w-full px-3.5 py-2.5 text-left flex justify-between items-center ${STATE.club===t.code?'bg-blue-600/25 border-l-4 border-blue-500':'hover:bg-slate-900'}">
+            <div><div class="text-xs font-bold text-white">${t.code} • ${t.name}</div><div class="text-[10px] text-slate-400">AAA: ${t.aff.AAA}</div></div>
+            <div class="text-right mono text-[10px]"><div>${a.forty}/40</div><div class="text-slate-400">${fmtM(a.payroll)}</div></div>
+          </button>`;
+        }).join('');
+    }
+
+    function renderAll() {
+      renderClubs();
+      const t = STATE.teams[STATE.club], org = STATE.orgs[STATE.club], a = auditOrg(org);
+      document.getElementById('hdrClub').textContent = `${t.name} (${t.div})`;
+      document.getElementById('hdrAffs').textContent = `AAA ${t.aff.AAA} • AA ${t.aff.AA} • A+ ${t.aff['A+']} • A ${t.aff.A}`;
+      document.getElementById('s2Lbl').textContent = daysToMls(STATE.s2Days);
+
+      const hasViolation = a.alerts.some(x => x.startsWith('VIOLATION'));
+      const sb = document.getElementById('statusBadge');
+      sb.textContent = hasViolation ? 'VIOLATION' : (a.alerts.length ? `${a.alerts.length} WATCH` : 'COMPLIANT');
+      sb.className = `px-3 py-1 rounded font-bold ${hasViolation ? 'bg-rose-500/30 text-rose-200' : 'bg-emerald-500/20 text-emerald-300'}`;
+
+      document.getElementById('affStrip').innerHTML = ['MLB','AAA','AA','A+','A','CPX'].map(l => {
+        const cnt = org.players.filter(p => p.level === l).length;
+        return `<button onclick="STATE.lvl='${l}';setTab('roster');renderAll()" class="p-2.5 rounded-xl border text-left bg-white ${STATE.lvl===l?'ring-2 ring-blue-600':''}">
+          <div class="text-[10px] font-bold text-slate-400">${l} (${cnt})</div>
+          <div class="text-xs font-bold truncate">${t.aff[l]}</div></button>`;
+      }).join('');
+
+      document.getElementById('kpiStrip').innerHTML = [
+        ['Active MLB', `${a.act}/${a.maxAct}`], ['Active Pitchers', `${a.pit}/${a.maxPit} (TWP Ex)`],
+        ['40-Man Reserve', `${a.forty}/40 (60-IL: ${a.il60})`], ['Rule 5 Exposed', `${a.r5.length} Prospects`],
+        ['2026 CBT Payroll (demo)', `${fmtM(a.payroll)} (Tax ${fmtM(a.tax)})`]
+      ].map(k => `<div class="bg-white p-3 rounded-xl border"><div class="text-[10px] uppercase font-bold text-slate-400">${k[0]}</div><div class="text-sm font-extrabold mono mt-1">${k[1]}</div></div>`).join('');
+
+      document.getElementById('alertsBox').innerHTML = a.alerts.map(msg =>
+        `<div class="px-3 py-2 rounded-lg text-xs font-semibold border ${msg.startsWith('VIOLATION')?'bg-rose-50 border-rose-300 text-rose-800':'bg-amber-50 border-amber-300 text-amber-900'}">${msg}</div>`
+      ).join('');
+
+      renderRoster();
+      renderRule5(org, a);
+      renderCbt(a);
+    }
+
+    function renderRoster() {
+      const org = STATE.orgs[STATE.club], t = STATE.teams[STATE.club];
+      document.getElementById('lvlBtns').innerHTML = ['ALL','MLB','AAA','AA','A+','A','CPX'].map(l =>
+        `<button onclick="STATE.lvl='${l}';renderRoster()" class="px-2.5 py-1 rounded font-bold ${STATE.lvl===l?'bg-slate-900 text-white':'bg-white border'}">${l}</button>`
+      ).join('');
+      const risk = document.getElementById('fltRisk').value;
+      const q = (document.getElementById('fltQuery').value || '').toLowerCase();
+      document.getElementById('rosterBody').innerHTML = org.players.filter(p => {
+        const e = evalPlayer(p);
+        if (STATE.lvl !== 'ALL' && p.level !== STATE.lvl) return false;
+        if (risk === 'NO_OPT' && !(e.outOfOpts && p.status !== 'MILB')) return false;
+        if (risk === 'SHUTTLE' && p.timesOpt < 4) return false;
+        if (risk === 'S2' && !(e.isS2 || e.s2Unknown)) return false;
+        if (risk === 'R5' && !(e.r5Elig || p.isR5)) return false;
+        if (risk === 'VET' && !(e.optVeto || e.tenFive)) return false;
+        return !q || `${p.name} ${p.pos} ${p.status}`.toLowerCase().includes(q);
+      }).map(p => {
+        const e = evalPlayer(p);
+        const flags = [
+          p.isR5 ? 'Active Rule 5 Pick' : '', e.r5Elig ? 'RULE 5 ELIGIBLE' : '',
+          e.tenFive ? '10-and-5 Veto' : (e.optVeto ? '5.000+ Consent' : ''), p.pos === 'TWP' ? 'TWP Exempt' : ''
+        ].filter(Boolean).join(' • ') || '—';
+        return `<tr class="hover:bg-slate-50">
+          <td class="p-2.5 font-bold">${p.name}${p.sample ? ' <span class="ml-1 text-[10px] font-normal text-slate-400">sample</span>' : ''}</td><td class="p-2 mono">${p.pos}</td>
+          <td class="p-2"><strong>${p.status}</strong> (${p.level} • ${t.aff[p.level]})</td>
+          <td class="p-2 mono font-bold">${e.mls}</td><td class="p-2">${e.tier}</td>
+          <td class="p-2 mono ${e.outOfOpts && p.status!=='MILB'?'text-rose-600 font-bold':''}">${p.status==='MILB'?'3/3':`${e.optRem}/${e.maxOpts}`}</td>
+          <td class="p-2 mono ${p.timesOpt>=5?'text-rose-600 font-bold':''}">${p.timesOpt}/5 (${p.daysOpt}d)</td>
+          <td class="p-2 text-[11px] font-semibold text-amber-800">${flags}</td>
+          <td class="p-2 text-right mono">${p.aav ? fmtM(p.aav) : '$0'}</td></tr>`;
+      }).join('');
+    }
+
+    function syncSimPlayers() {
+      const act = document.getElementById('simAct').value, ps = STATE.orgs[STATE.club].players;
+      const map = {
+        OPTION: p => p.status==='ACTIVE', RECALL: p => p.status==='OPTIONED',
+        SELECT: p => p.status==='MILB', PROTECT: p => p.status==='MILB',
+        IL15: p => p.status==='ACTIVE', IL60: p => ['ACTIVE','IL15'].includes(p.status),
+        ACTIVATE: p => ['IL15','IL60'].includes(p.status), DFA: p => ['ACTIVE','OPTIONED','IL15'].includes(p.status),
+        CLOCK15: () => false
+      };
+      const list = ps.filter(map[act]);
+      document.getElementById('simPly').innerHTML = act==='CLOCK15'
+        ? '<option value="">All Active / IL / Optioned Players (+15 Days)</option>'
+        : list.map(p => `<option value="${p.id}">${p.name} (${p.pos} • ${p.status} • MLS ${daysToMls(p.days)})</option>`).join('');
+      evalSim();
+    }
+
+    function evalSim(commit = false) {
+      const act = document.getElementById('simAct').value;
+      const org = commit ? STATE.orgs[STATE.club] : JSON.parse(JSON.stringify(STATE.orgs[STATE.club]));
+      const p = org.players.find(x => x.id === document.getElementById('simPly').value);
+      const notes = []; let block = false;
+
+      if (act !== 'CLOCK15' && !p) { block = true; notes.push('No eligible player in starting bucket.'); }
+      else if (act === 'OPTION') {
+        const e = evalPlayer(p);
+        if (p.isR5) { block = true; notes.push('HARD BLOCK: Active Rule 5 pick cannot be optioned.'); }
+        if (e.outOfOpts) { block = true; notes.push(`HARD BLOCK: ${p.name} is out of options (0/${e.maxOpts}); requires outright waivers.`); }
+        if (p.timesOpt >= 5) { block = true; notes.push('HARD BLOCK: Reached 5-option annual shuttle limit (Art. XIX).'); }
+        if (e.optVeto && !document.getElementById('chkConsent').checked) { block = true; notes.push('HARD BLOCK: 5.000+ service veteran requires written option consent.'); }
+        p.status = 'OPTIONED'; p.level = 'AAA'; p.timesOpt++; p.stay = ['SP','RP'].includes(p.pos) ? 15 : 10;
+        notes.push(`Optioned to AAA (${p.stay}-day minimum stay).`);
+      } else if (act === 'RECALL') {
+        const waive = document.getElementById('chk27th').checked;
+        if (p.stay > 0 && !waive) { block = true; notes.push(`HARD BLOCK: ${p.stay} days remaining on minimum MiLB stay.`); }
+        p.status = 'ACTIVE'; p.level = 'MLB'; p.stay = 0; if (waive) p.days += 1;
+        notes.push(waive ? 'Recalled under 27th Man / IL waiver (+1 MLB service day).' : 'Recalled to 26-man active roster.');
+      } else if (act === 'SELECT') { p.status = 'ACTIVE'; p.level = 'MLB'; p.aav = 780000; notes.push('Contract selected to 26-Man & 40-Man.'); }
+      else if (act === 'PROTECT') { p.status = 'OPTIONED'; notes.push('Protected on 40-Man Reserve from Rule 5 Draft.'); }
+      else if (act === 'IL15') { p.status = 'IL15'; notes.push('Placed on 10/15-Day IL (accrues MLB service).'); }
+      else if (act === 'IL60') { p.status = 'IL60'; notes.push('Transferred to 60-Day IL (frees 40-Man spot in-season).'); }
+      else if (act === 'ACTIVATE') { p.status = 'ACTIVE'; p.level = 'MLB'; notes.push('Activated to MLB roster.'); }
+      else if (act === 'DFA') { org.players = org.players.filter(x => x.id !== p.id); org.dead += p.aav; notes.push('Designated for Assignment (40-Man spot opened).'); }
+      else if (act === 'CLOCK15') {
+        org.players.forEach(x => { if (['ACTIVE','IL15','IL60'].includes(x.status)) x.days += 15; else if (x.status==='OPTIONED') { x.daysOpt += 15; x.stay = Math.max(0, x.stay-15); } });
+        notes.push('Advanced season +15 days: Active/IL accrued +15 Base-172 service days; 20-day option burns updated.');
+      }
+
+      const aft = auditOrg(org), bef = auditOrg(STATE.orgs[STATE.club]);
+      const capA = document.getElementById('chk27th').checked && act==='RECALL' ? aft.maxAct + 1 : aft.maxAct;
+      if (STATE.mode !== 'OFFSEASON' && aft.act > capA && aft.act > bef.act) { block = true; notes.push(`HARD BLOCK: Active roster cap exceeded (${aft.act}/${capA}).`); }
+      if (STATE.mode !== 'OFFSEASON' && aft.pit > aft.maxPit && aft.pit > bef.pit) { block = true; notes.push(`HARD BLOCK: Active pitcher cap exceeded (${aft.pit}/${aft.maxPit}).`); }
+      if (aft.forty > 40 && aft.forty > bef.forty) { block = true; notes.push(`HARD BLOCK: 40-Man Reserve full (${aft.forty}/40).`); }
+
+      if (commit && !block) {
+        STATE.orgs[STATE.club].log.unshift(`${act}: ${p ? p.name : '+15d Clock'}`);
+        renderAll(); syncSimPlayers();
+        document.getElementById('txLog').innerHTML = STATE.orgs[STATE.club].log.map(l => `<div>• ${l}</div>`).join('');
+        return;
+      }
+      const v = document.getElementById('simVerdict');
+      v.textContent = block ? 'HARD CBA BLOCK — VIOLATION' : 'COMPLIANT — READY TO EXECUTE';
+      v.className = `p-3 rounded font-bold ${block ? 'bg-rose-100 text-rose-800' : 'bg-emerald-100 text-emerald-800'}`;
+      document.getElementById('btnExec').disabled = block;
+      document.getElementById('simNotes').innerHTML = notes.map(n => `<li class="p-2 rounded bg-slate-50 border">${n}</li>`).join('');
+    }
+    function execSim() { evalSim(true); }
+
+    function renderRule5(org, a) {
+      document.getElementById('r5List').innerHTML = `<div class="font-bold text-sm mb-2">Rule 5 Draft Protection Board (Open 40-Man Spots: ${Math.max(0,40-a.forty)})</div>` +
+        a.r5.map(p => `<div class="p-2.5 rounded border bg-amber-50 flex justify-between items-center">
+          <span><strong>${p.name}</strong> (${p.pos} • ${p.level}) — Signed age ${p.signAge} in ${p.signYr}</span>
+          <span class="font-bold text-amber-900">RULE 5 ELIGIBLE</span></div>`).join('');
+    }
+
+    function renderCbt(a) {
+      document.getElementById('cbtBody').innerHTML = a.slices.map(s => `<tr>
+        <td class="p-2 font-bold">${s.name}</td>
+        <td class="p-2 mono">${s.max===Infinity?'Over $304M':`${fmtM(s.min)} - ${fmtM(s.max)}`}</td>
+        <td class="p-2 text-right mono">${fmtM(s.over)}</td>
+        <td class="p-2 text-right mono">${(s.rate*100).toFixed(1)}%</td>
+        <td class="p-2 text-right mono font-bold">${fmtM(s.st)}</td></tr>`).join('');
+    }
+
+    function askCounsel(topic, preparePrompt = false) {
+      const org = STATE.orgs[STATE.club], t = STATE.teams[STATE.club], a = auditOrg(org);
+      const question = (topic || document.getElementById('aiQ').value || 'options').trim();
+      const q = question.toLowerCase();
+      const noOpt = org.players.filter(p => p.status==='ACTIVE' && evalPlayer(p).outOfOpts).map(p => p.name);
+      const shut = org.players.filter(p => p.timesOpt >= 4).map(p => `${p.name} (${p.timesOpt}/5)`);
+      const summary = `${t.name}: Active ${a.act}/${a.maxAct}, Pitchers ${a.pit}/${a.maxPit}, 40-Man ${a.forty}/40, CBT ${fmtM(a.payroll)} (Tax ${fmtM(a.tax)}, Marginal ${(a.marg*100).toFixed(1)}%). Out-of-options: ${noOpt.join(', ')}. Shuttle 4-5x: ${shut.join(', ')}. Rule 5 exposed: ${a.r5.map(p=>p.name).join(', ')}.`;
+
+      if (preparePrompt) {
+        document.getElementById('aiOut').textContent = `You are assisting with MLB baseball operations and CBA compliance. Use the club audit as provided, distinguish it from verified official roster data, and cite any supplied CBA clauses that support your answer. Flag uncertainties instead of inventing rules.\n\nCurrent club audit: ${summary}\n\nSupplied CBA text:\n${STATE.cbaDoc || '(No CBA text supplied)'}\n\nQuestion: ${question}`;
+        return;
+      }
+      const answers = {
+        options: `[${t.name} Option & Shuttle Audit]\n• Active Out-of-Options (require outright waivers via DFA): ${noOpt.join(', ') || 'None'}\n• Bullpen/Roster 5-Shuttle Risks (Art. XIX max 5 option assignments/season): ${shut.join(', ') || 'None'}`,
+        rule5: `[${t.name} Rule 5 Draft Audit]\n• Open 40-Man Spots: ${Math.max(0,40-a.forty)}\n• Unprotected Eligible Prospects (SignAge <=18 + 5 yrs or >=19 + 4 yrs): ${a.r5.map(p=>`${p.name} (${p.level})`).join(', ') || 'None'}`,
+        cbt: (() => { const after = cbtTax(a.payroll + 20e6, org.payor); return `[${t.name} Marginal $20M Free Agent CBT Analysis]\n• Current 2026 CBT Payroll: ${fmtM(a.payroll)} | Current Tax: ${fmtM(a.tax)} | Marginal Rate: ${(a.marg*100).toFixed(1)}%\n• Adding a $20.00M AAV signing pushes CBT payroll to ${fmtM(a.payroll+20e6)} and the tax to ${fmtM(after.tax)} (+${fmtM(after.tax - a.tax)} added tax, each tier taxed at its own rate). Top rate after signing: ${(after.marg*100).toFixed(1)}%.`; })(),
+        '27th': `[27th Man Doubleheader CBA Mechanics]\n• Clubs may recall a 40-man player as the 27th active player for a scheduled doubleheader.\n• The player accrues 1 full day of Base-172 MLB service time, waives the 10/15-day minimum stay to come up, and returning them post-doubleheader does NOT count toward the 5-option annual shuttle cap.`
+      };
+      const matchedTopic = Object.prototype.hasOwnProperty.call(answers, q) ? q
+        : /rule\s*5/.test(q) ? 'rule5'
+        : /\b(cbt|tax|payroll|aav|free agent)\b/.test(q) ? 'cbt'
+        : /27th|doubleheader/.test(q) ? '27th'
+        : /option|shuttle/.test(q) ? 'options'
+        : null;
+      document.getElementById('aiOut').textContent = matchedTopic
+        ? answers[matchedTopic]
+        : `${summary}\n\nBuilt-in CBA Counsel Summary: This deterministic counsel supports options and shuttle audits, Rule 5 eligibility, CBT, and doubleheader rules. For other questions, consult the CBA text directly.`;
+    }
+
+    function importCsv() {
+      const lines = document.getElementById('csvBox').value.trim().split('\n').filter(Boolean);
+      lines.forEach((ln, i) => {
+        const [team,name,pos,status,level,mls,optUsed,timesOpt,daysOpt,proSeasons,signAge,signYr,aavM,clubYrs,prevDays] = ln.split(',').map(s=>s.trim());
+        if (!STATE.orgs[team]) return;
+        STATE.orgs[team].players.unshift({ id:`imp_${Date.now()}_${i}`, name, pos, status, level, days: mlsToDays(mls),
+          optUsed:+optUsed||0, timesOpt:+timesOpt||0, daysOpt:+daysOpt||0, stay:0, proSeasons:+proSeasons||4,
+          signAge:+signAge||19, signYr:+signYr||2022, aav:Math.round((+aavM||0)*1e6), isR5:false,
+          clubYrs:+clubYrs||0, prevDays: (prevDays===undefined||prevDays==='') ? null : +prevDays });
+      });
+      renderAll();
+    }
+
+    initData();
+    renderAll();
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+# source: MLB.com, Baltimore Orioles 40-man roster, https://www.mlb.com/orioles/roster/40-man (stored copy 2026-12-28 12:15 UTC)
+P|Félix Bautista|74|R/R|06/20/1995
+P|Shane Baz|34|R/R|06/17/1999
+P|Kyle Bradish|38|R/R|09/12/1996
+P|Braxton Bragg||R/R|10/28/2000
+P|Yennier Cano|78|R/R|03/09/1994
+P|Luis De León|81|L/L|04/14/2003
+P|Michael Forret||L/R|04/06/2004
+P|Rico Garcia|50|R/R|01/10/1994
+P|Nestor German||R/R|02/26/2002
+P|Trey Gibson|43|R/R|05/18/2002
+P|Ryan Helsley|21|R/R|07/18/1994
+P|Yaramil Hiraldo|76|R/R|12/31/1995
+P|Alex Hoppe|26|R/R|12/17/1998
+P|Anthony Nunez|66|S/R|07/10/2001
+P|Freddy Peralta|51|R/R|06/04/1996
+P|Cade Povich|37|L/L|04/12/2000
+P|Patrick Reilly||R/R|10/07/2001
+P|Cam Sanders|73|R/R|12/09/1996
+P|Josh Walker|61|L/L|12/01/1994
+P|Levi Wells||R/R|09/21/2001
+P|Grant Wolfram|48|L/L|12/12/1996
+P|Brandon Young|63|R/R|08/19/1998
+C|Samuel Basallo|29|L/R|08/13/2004
+C|Carlos Narváez|75|R/R|11/26/1998
+IF|Blaze Alexander|23|R/R|06/11/1999
+IF|Pete Alonso|25|R/R|12/07/1994
+IF|Christian Encarnacion-Strand|32|R/R|12/01/1999
+IF|Aron Estrada||S/R|01/13/2005
+IF|Gunnar Henderson|2|L/R|06/29/2001
+IF|Jackson Holliday|7|L/R|12/04/2003
+IF|Jeremiah Jackson|82|R/R|03/26/2000
+IF|Coby Mayo|16|R/R|12/10/2001
+IF|Jordan Westburg|11|R/R|02/18/1999
+OF|Dylan Beavers|12|L/R|08/11/2001
+OF|Enrique Bradfield Jr.||L/L|12/02/2001
+OF|Colton Cowser|17|L/R|03/20/2000
+OF|Christian Franklin|27|R/R|11/30/1999
+OF|Tyler O'Neill|9|R/R|06/22/1995
+OF|Luis Robert Jr.|88|R/R|08/03/1997
+OF|Reed Trimble|62|S/R|06/06/2000

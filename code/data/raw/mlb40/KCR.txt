@@ -1,0 +1,41 @@
+# source: MLB.com, Kansas City Royals 40-man roster, https://www.mlb.com/royals/roster/40-man (read 2026-12-29)
+P|Luinder Avila|58|R/R|08/21/2001
+P|Angel Bastardo|66|R/R|06/18/2002
+P|Ryan Bergert|38|R/R|03/08/2000
+P|Lucas Braun|27|R/R|08/26/2001
+P|Noah Cameron|65|L/L|07/17/1999
+P|Steven Cruz|64|R/R|06/15/1999
+P|Jose Cuas|74|R/R|06/28/1994
+P|Randy Dobnak|62|R/R|01/17/1995
+P|Carlos Duran|45|R/R|07/30/2001
+P|Lucas Erceg|60|L/R|05/01/1995
+P|Logan Evans|26|R/R|06/05/2001
+P|José A. Ferrer|47|L/L|03/03/2000
+P|Tony Gonsolin|36|R/R|05/14/1994
+P|Craig Kimbrel|46|R/R|05/28/1988
+P|Stephen Kolek|32|R/R|04/18/1997
+P|Ben Kudrna|59|R/R|01/30/2003
+P|Seth Lugo|67|R/R|11/17/1989
+P|Daniel Lynch IV|41|L/L|11/17/1996
+P|Bryce Miller|50|R/R|08/23/1998
+P|Nate Pearson|61|R/R|08/20/1996
+P|Cole Ragans|55|L/L|12/12/1997
+P|Caleb Thielbar|56|R/L|01/31/1987
+P|Connor Thomas|53|L/L|05/29/1998
+P|Michael Wacha|52|R/R|07/01/1991
+P|Beck Way|44|R/R|08/06/1999
+C|Carter Jensen|22|L/R|07/03/2003
+C|Salvador Perez|13|R/R|05/10/1990
+IF|Alec Bohm|8|R/R|08/03/1996
+IF|Jack Brannigan|21|R/R|03/11/2001
+IF|Nick Loftin|12|R/R|09/25/1998
+IF|Michael Massey|19|L/R|03/22/1998
+IF|Vinnie Pasquantino|9|L/L|10/10/1997
+IF|Tyler Tolbert|2|R/R|01/27/1998
+IF|Bobby Witt Jr.|7|R/R|06/14/2000
+OF|Jac Caglianone|14|L/L|02/09/2003
+OF|Isaac Collins|1|S/R|07/22/1997
+OF|Matthew Lugo|24|R/R|05/09/2001
+OF|John Rave|16|L/L|12/30/1997
+OF|Carson Roccaforte|6|L/L|03/29/2002
+OF|Myles Straw|11|R/R|10/17/1994

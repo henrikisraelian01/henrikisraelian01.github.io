@@ -1,0 +1,41 @@
+# source: MLB.com, Atlanta Braves 40-man roster, https://www.mlb.com/braves/roster/40-man (read 2026-12-29)
+P|Blake Burkhalter|76|R/R|09/19/2000
+P|Cedric De Grandpre||R/R|01/25/2002
+P|Dylan Dodd|46|L/L|06/06/1998
+P|Bryce Elder|55|R/R|05/19/1999
+P|Cameron Foster||R/R|03/17/1999
+P|Didier Fuentes|72|R/R|06/17/2005
+P|Grant Holmes|66|L/R|03/22/1996
+P|Ray Kerr|62|L/L|09/10/1994
+P|Dylan Lee|52|L/L|08/01/1994
+P|Reynaldo López|40|R/R|01/04/1994
+P|Tyler Mahle|54|R/R|09/29/1994
+P|Victor Mederos|58|R/R|06/08/2001
+P|Owen Murphy|73|R/R|09/27/2003
+P|Mitchell Parker||L/L|09/27/1999
+P|Evan Phillips|59|R/R|09/11/1994
+P|Davis Polo||R/R|10/27/2004
+P|JR Ritchie|60|R/R|06/26/2003
+P|Chris Sale|51|L/L|03/30/1989
+P|Spencer Schwellenbach|56|R/R|05/31/2000
+P|AJ Smith-Shawver|32|R/R|11/20/2002
+P|Spencer Strider|99|R/R|10/28/1998
+P|Robert Suarez|75|R/R|03/01/1991
+P|Tyler Uberstine||R/R|06/01/1999
+P|Hurston Waldrep|64|R/R|03/01/2002
+P|Joey Wentz|33|L/L|10/06/1997
+P|Danny Young||L/L|05/27/1994
+C|Drake Baldwin|30|L/R|03/28/2001
+C|Sean Murphy|12|R/R|10/04/1994
+IF|Ozzie Albies|1|S/R|01/07/1997
+IF|Jim Jarvis|74|L/R|11/06/2000
+IF|Matt Olson|28|L/R|03/29/1994
+IF|Austin Riley|27|R/R|04/02/1997
+IF|Brett Wisely||L/R|05/08/1999
+OF|Ronald Acuña Jr.|13|R/R|12/18/1997
+OF|Mauricio Dubón|14|R/R|07/19/1994
+OF|Michael Harris II|23|L/L|03/07/2001
+OF|Brewer Hicklen|53|R/R|02/09/1996
+OF|Jurickson Profar|17|S/R|02/20/1993
+OF|Mike Yastrzemski|18|L/L|08/23/1990
+DH|José Tena||L/R|03/20/2001

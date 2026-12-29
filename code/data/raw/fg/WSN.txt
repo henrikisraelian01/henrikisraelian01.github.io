@@ -1,0 +1,168 @@
+# source: FanGraphs RosterResource depth chart, https://www.fangraphs.com/roster-resource/depth-charts/nationals (stored copy 2026-12-28 04:57 UTC)
+MLB|DH|James Wood|L|24.3|Trade (SDP) Aug'22|3|2.091|2021|SDP|2|62
+MLB|LF|Daylen Lile|L|24.1|Drafted 2nd Rd (47) '21|3|1.129|2021|WSN|2|47
+MLB|RF|Dylan Crews|R|24.8|Drafted 1st Rd (2) '23|2|1.167|2023|WSN|1|2
+MLB|2B|CJ Abrams|L|26.2|Trade (SDP) Aug'22|2|4.130|2019|SDP|1|6
+MLB|1B|Andrés Chaparro|R|27.6|Trade (ARI) Jul'24|1|1.140|JUL 2015|NYY||
+MLB|3B|Brady House|R|23.6|Drafted 1st Rd (11) '21|2|1.052|2021|WSN|1|11
+MLB|C|Keibert Ruiz|S|28.4|Trade (LAD) Jul'21|n/a|5.064|JUL 2014|LAD||
+MLB|CF|Jacob Young|R|27.4|Drafted 7th Rd '21|3|3.037|2021|WSN|7|203
+MLB|SS|Nasim Nuñez|S|26.4|Rule 5 (MIA) Dec'23|2|2.086|2019|MIA|2|46
+MLB|C|Harry Ford|R|23.8|Trade (SEA) Dec'25|2|0.101|2021|SEA|1|12
+MLB|1B/3B|Yohandy Morales|R|25.2|Drafted 2nd Rd (40) '23|3|0.027|2023|WSN|2|40
+MLB|INF|Jorbit Vivas|L|25.8|Trade (NYY) Mar'26|0|1.056|JUL 2017|LAD||
+MLB|OF|Andrew Pinckney|R|26.1|Drafted 4th Rd '23|3|0.055|2023|WSN|4|102
+MLB|SP|Cade Cavalli|R|28.4|Drafted 1st Rd (22) '20|2|3.141|2020|WSN|1|22
+MLB|SP|Nick Pivetta|R|33.9|Free Agent (SDP) Dec'26|n/a|8.166|2013|WSN|4|136
+MLB|SP|Andrew Alvarez|L|27.5|Drafted 12th Rd '21|2|0.159|2021|WSN|12|353
+MLB|SP|Jake Irvin|R|29.9|Drafted 4th Rd '18|2|3.152|2018|WSN|4|131
+MLB|SP|Connelly Early|L|24.7|Trade (BOS) Jul'26|3|1.020|2023|BOS|5|151
+MLB|RP|A.J. Puk|L|31.7|Free Agent (ARI) Nov'26|n/a|6.124|2016|OAK|1|6
+MLB|RP|Orlando Ribalta|R|28.8|Drafted 12th Rd '19|1|1.167|2019|WSN|12|363
+MLB|RP|Taylor Hearn|L|32.3|Free Agent (NPB) Nov'26|0|3.165|2015|WSN|5|164
+MLB|RP|Yovanny Cruz|R|27.3|Trade (NYY) Aug'26|2|0.045|AUG 2016|CHC||
+MLB|RP|Erik Tolman|L|26.3|Drafted 17th Rd '22|3|0.040|2022|WSN|17|501
+MLB|RP|Jake Bird|R|31.1|Trade (NYY) Aug'26|0|3.169|2018|COL|5|156
+MLB|RP|Reiver Sanmartin|L|30.7|Trade (SFG) Nov'26|0|2.117|JUL 2015|TEX||
+MLB|RP|Brad Lord|R|26.9|Drafted 18th Rd '22|3|2.000|2022|WSN|18|531
+AAA|C|Drew Millas|S|28.9|Trade (OAK) Jul'21|1|2.038|2019|OAK|7|224
+AAA|C/2B|Caleb Lomavita|R|24.1|Drafted 1st Rd (39) '24|Dec'27||2024|WSN|1|39
+AAA|C|Maxwell Romero Jr.|L|25.7|Drafted 9th Rd '22|R5||2022|WSN|9|261
+AA|C|Kevin Bazzell|R|23.7|Drafted 3rd Rd (79) '24|Dec'27||2024|WSN|3|79
+AA|C|Caleb Farmer|R|27.3|Free Agent (Indy) Aug'22|R5||AUG 2022|WSN||
+A+|C/1B|Sir Jamison Jones|R|20.6|Drafted 15th Rd '24|Dec'28||2024|WSN|15|440
+A+|C/1B|Brady Cerkownyk|R|23.9|Free Agent (DET) Apr'26|R5||2023|DET|15|440
+A|C|Cashel Dugger|L|21.4|Drafted 9th Rd '26|Dec'29||2026|WSN|9|256
+A|C|Nick Hollifield|R|23.4|Drafted 14th Rd '25|Dec'28||2025|WSN|14|411
+Rk|C|Daniel Hernandez|L|18.9|Amateur FA (VEN) Jan'25|Dec'29||JAN 2025|WSN||
+AAA|1B|Abimelec Ortiz|L|24.8|Trade (TEX) Jan'26|2|0.057|JUL 2021|TEX||
+AAA|1B|Branden Boissiere|L|26.8|Drafted 3rd Rd (82) '21|R5||2021|WSN|3|82
+AA|1B/RF|Ethan Petry|R|22.5|Drafted 2nd Rd (49) '25|Dec'28||2025|WSN|2|49
+AA|1B|Jacob Walsh|L|23.8|Drafted 15th Rd '25|Dec'28||2025|WSN|15|441
+AA|1B/3B/RF|Jackson Ross|R|26.7|Drafted 9th Rd '24|Dec'27||2024|WSN|9|260
+A+|1B|Hunter Hines|L|24.2|Drafted 10th Rd '25|Dec'28||2025|WSN|10|291
+A+|1B|Juan Cruz|R|22.3|Drafted 20th Rd '25|Dec'28||2025|WSN|20|591
+A|1B/LF/RF|Carlos Tavares|L|21.3|Amateur FA (DOM) Jan'23|Dec'27||JAN 2023|WSN||
+Rk|1B/LF/3B|Juan Duran|R|17.8|Amateur FA (DOM) Jan'26|Dec'30||JAN 2026|WSN||
+AAA|2B|Nate Furman|L|25.4|Trade (SFG) Nov'26|3|0.058|2022|CLE|4|121
+AAA|2B/LF/CF|Carlos Mendoza|L|27.0|Free Agent (TOR) Nov'26|R5||MAR 2019|DET||
+AAA|2B/LF/3B|Phillip Glasser|L|27.1|Drafted 10th Rd '23|R5||2023|WSN|10|285
+AA|2B/SS/3B|Devin Fitz-Gerald|S|21.4|Trade (TEX) Jan'26|Dec'28||2024|TEX|5|165
+A+|2B/SS/3B|Chris Hacopian|R|22.3|Drafted 1st Rd (11) '26|Dec'29||2026|WSN|1|11
+A+|2B/CF/SS|Luke Dickerson|R|21.4|Drafted 2nd Rd (44) '24|Dec'28||2024|WSN|2|44
+A+|2B/3B/RF|Rafael Ramirez Jr.|L|21.4|Trade (CLE) Jul'24|R5||JAN 2022|CLE||
+AAA|3B/2B|Cayden Wallace|R|25.4|Trade (KCR) Jul'24|R5||2022|KCR|2|49
+AA|3B/2B/SS|Angel Feliz|R|20.1|Amateur FA (DOM) Jan'24|Dec'28||JAN 2024|WSN||
+A|3B/1B/RF|Daniel Cuvet|R|21.6|Drafted 5th Rd '26|Dec'29||2026|WSN|5|138
+A|3B/1B|Luis Arias|L|21.4|Amateur FA (DOM) Apr'23|Dec'27||APR 2023|WSN||
+Rk|3B/1B|Esnaider Vargas|R|19.2|Amateur FA (DOM) Jan'25|Dec'29||JAN 2025|WSN||
+AAA|SS/2B/3B|Seaver King|R|23.7|Drafted 1st Rd (10) '24|Dec'27||2024|WSN|1|10
+AAA|SS/2B/3B|Trey Lipscomb|R|26.5|Drafted 3rd Rd (84) '22|1|0.112|2022|WSN|3|84
+AAA|SS/2B/1B|Cortland Lawson|R|26.6|Drafted 14th Rd '22|R5||2022|WSN|14|411
+AA|SS/2B|Eli Willits|S|19.0|Drafted 1st Rd (1) '25|Dec'29||2025|WSN|1|1
+AA|SS/3B/2B|Ronny Cruz|S|20.3|Trade (CHC) Jul'25|Dec'28||2024|CHC|3|90
+A+|SS/3B/2B|Coy James|R|19.9|Drafted 5th Rd '25|Dec'29||2025|WSN|5|142
+A+|SS/2B/3B|Avery Ortiz|R|21.5|Drafted 18th Rd '26|Dec'29||2026|WSN|18|526
+A|SS|Luke A. Williams|R|19.0|Drafted 3rd Rd (78) '26|Dec'30||2026|WSN|3|78
+A|SS/2B|Marconi German|S|19.3|Amateur FA (DOM) Jan'25|Dec'29||JAN 2025|WSN||
+A|SS/2B|Brayan Cortesia|R|19.1|Amateur FA (VEN) Jan'25|Dec'29||JAN 2025|WSN||
+Rk|SS/2B/3B|Rony Bello|R|19.2|Amateur FA (DOM) Jan'25|Dec'29||JAN 2025|WSN||
+AAA|CF/LF/RF|Nick Mitchell|L|23.3|Trade (CLE) Aug'26|Dec'27||2024|TOR|4|136
+AAA|LF/1B/RF|Sam Brown|L|25.3|Trade (LAA) Jul'25|R5||2023|LAA|12|354
+AAA|CF/LF/RF|Sam Petersen|R|23.9|Drafted 8th Rd '24|Dec'27||2024|WSN|8|230
+AA|RF/LF/CF|Teo Banks|R|23.5|Drafted 18th Rd '24|Dec'27||2024|WSN|18|530
+AA|LF/RF|T.J. White|S|23.4|Drafted 5th Rd '21|R5||2021|WSN|5|143
+AA|CF/RF/LF|Elijah Green|R|23.1|Drafted 1st Rd (5) '22|R5||2022|WSN|1|5
+A+|CF/RF|Gavin Fien|R|19.8|Trade (TEX) Jan'26|Dec'29||2025|TEX|1|12
+A+|CF/RF/LF|Yeremy Cabrera|L|21.5|Trade (TEX) Jan'26|R5||JAN 2022|TEX||
+A+|CF/3B|Jorgelys Mota|R|21.5|Amateur FA (DOM) Jan'22|R5||JAN 2022|WSN||
+A+|RF/LF|Jack Moroknek|L|23.5|Drafted 11th Rd '25|Dec'28||2025|WSN|11|321
+A+|RF/CF/LF|Cristhian Vaquero|L|22.3|Amateur FA (Cuba) Jan'22|R5||JAN 2022|WSN||
+A+|LF/RF/CF|Jordan Williams|S|26.5|Non-Drafted FA Jul'25|Dec'28||JUL 2025|WSN||
+A+|LF/RF/CF|Elijah Nunez|L|25.1|Drafted 14th Rd '23|R5||2023|WSN|14|405
+A|CF/RF/LF|Nauris De La Cruz|L|19.3|Amateur FA (DOM) Apr'25|Dec'29||APR 2025|WSN||
+A|CF|Chase Brunson|R|21.5|Drafted 2nd Rd (42) '26|Dec'29||2026|WSN|2|42
+A|CF/RF/LF|Dashyll Tejeda|R|20.8|Amateur FA (DOM) Apr'23|Dec'27||APR 2023|WSN||
+A|LF/1B/RF|Elian Soto|L|21.0|Amateur FA (DOM) Jan'23|Dec'27||JAN 2023|WSN||
+A|LF/CF/RF|Nick Williams|R|23.3|Drafted 10th Rd '26|Dec'29||2026|WSN|10|286
+A|LF/RF|Victor Hurtado|L|19.6|Amateur FA (DOM) Jan'24|Dec'28||JAN 2024|WSN||
+A|LF/RF/CF|Browm Martinez|R|20.1|Trade (NYY) Jul'25|Dec'28||JAN 2024|NYY||
+Rk|CF/LF/RF|Isaias Suarez|R|18.0|Amateur FA (DOM) Jan'26|Dec'30||JAN 2026|WSN||
+Rk|CF/LF/RF|Samil Serrano|L|18.2|Amateur FA (DOM) Jan'26|Dec'30||JAN 2026|WSN||
+Rk|RF/LF|Angel Ramirez|S|18.1|Amateur FA (DOM) Jan'26|Dec'30||JAN 2026|WSN||
+Rk|RF/LF|Juan Obispo|R|20.6|Amateur FA (DOM) Jan'23|Dec'27||JAN 2023|WSN||
+AAA|SP|Jarlin Susana|R|22.8|Trade (SDP) Aug'22|3|0.000|JAN 2022|SDP||
+AAA|SP|Travis Sykora|R|22.7|Drafted 3rd Rd (71) '23|3|0.000|2023|WSN|3|71
+AAA|SP|Jackson Kent|L|23.9|Drafted 4th Rd '24|3|0.047|2024|WSN|4|108
+AAA|SP|Luis Perales|R|23.7|Trade (BOS) Dec'25|1|0.033|JUL 2019|BOS||
+AAA|SP/RP|Riley Cornelio|R|26.6|Drafted 7th Rd '22|2|0.068|2022|WSN|7|201
+AAA|SP|DJ Herz|L|26.0|Trade (CHC) Jul'23|2|2.104|2019|CHC|8|252
+AAA|SP/RP|Carson Palmquist|L|26.2|Purchased (COL) May'26|1|0.081|2022|COL|3|88
+AAA|SP/RP|Jared Simpson|L|26.5|Drafted 8th Rd '23|3|0.027|2023|WSN|8|225
+AAA|SP|Jack Cebert|R|24.7|Trade (NYY) Aug'26|Dec'28||2025|NYY|15|464
+AAA|SP|Alex Clemmey|L|21.4|Trade (CLE) Jul'24|Dec'27||2023|CLE|2|58
+AAA|SP|Josh Hartle|L|23.8|Trade (CLE) Aug'26|Dec'27||2024|PIT|3|83
+AAA|SP|Isaac Lyon|R|22.9|Trade (SEA) Dec'25|Dec'28||2025|SEA|10|302
+AAA|SP|Tyler Stuart|R|27.2|Trade (NYM) Jul'24|R5||2022|NYM|6|179
+DFA|SP|Matt Waldron|R|30.3|Waivers (TOR) Aug'26|0|2.107|2019|CLE|18|550
+Inj|SP|Alejandro Rosario|R|25.0|Trade (TEX) Jan'26|3|0.000|2023|TEX|5|144
+Inj|SP|Ken Waldichuk|L|29.0|Waivers (TBR) Feb'26|2|3.150|2019|NYY|5|165
+AA|SP|Davian Garcia|R|23.2|Drafted 6th Rd '24|Dec'27||2024|WSN|6|170
+AA|SP|Yoel Tejeda Jr.|R|23.5|Drafted 14th Rd '24|Dec'27||2024|WSN|14|410
+AA|SP|R.J. Sales|R|23.4|Trade (DET) Jul'25|Dec'27||2024|DET|10|296
+AA|SP|Josh Randall|R|24.2|Trade (DET) Jul'25|Dec'27||2024|DET|3|85
+AA|SP|Riley Maddox|R|24.2|Drafted 8th Rd '25|Dec'28||2025|WSN|8|231
+AA|SP/RP|Bryan Polanco|R|25.3|Amateur FA (DOM) Jul'21|R5||JUL 2021|WSN||
+A+|SP|Landon Harmon|R|20.3|Drafted 3rd Rd (80) '25|Dec'29||2025|WSN|3|80
+A+|SP|Miguel Sime Jr.|R|19.6|Drafted 4th Rd '25|Dec'29||2025|WSN|4|111
+A+|SP/RP|Nolan Hughes|L|24.8|Drafted 16th Rd '24|Dec'27||2024|WSN|16|470
+A+|SP|Carson Fischer|R|24.2|Non-Drafted FA Aug'25|Dec'28||AUG 2025|WSN||
+A+|SP/RP|Grant Manning|R|25.9|Non-Drafted FA Feb'26|Dec'29||FEB 2026|WSN||
+A+|SP|Alexander Meckley|R|23.5|Drafted 12th Rd '24|Dec'27||2024|WSN|12|350
+A+|SP|Liam Sullivan|L|24.6|Drafted 13th Rd '23|R5||2023|WSN|13|375
+A+|SP|Mikey Tepper|R|24.6|Drafted 15th Rd '23|R5||2023|WSN|15|435
+A|SP|Juan Reyes|L|21.8|Amateur FA (PAN) Jan'23|Dec'27||JAN 2023|WSN||
+A|SP|Marlon De La Cruz|R|21.1|Amateur FA (DOM) Jan'24|Dec'28||JAN 2024|WSN||
+A|SP|Noah Millikan|R|23.9|Free Agent (Indy) May'26|Dec'29||MAY 2026|WSN||
+A|SP|Cooper Harris|R|18.5|Drafted 4th Rd '26|Dec'30||2026|WSN|4|106
+A|SP|Cooper Allen|R|22.2|Drafted 6th Rd '26|Dec'29||2026|WSN|6|167
+A|SP/RP|Jonas Uzcategui|L|22.2|Rule 5-AAA (MIA) Dec'26|R5||JUN 2022|MIA||
+A|SP|Gage Peterson|R|21.7|Drafted 7th Rd '26|Dec'29||2026|WSN|7|196
+A|SP/RP|David Bracho|R|21.8|Rule 5-AAA (CHC) Dec'26|R5||FEB 2022|CHC||
+Rk|SP|Jose Feliz|R|21.2|Amateur FA (DOM) Jan'23|Dec'27||JAN 2023|WSN||
+Rk|SP|Max Hansmann|R|22.9|Drafted 8th Rd '26|Dec'29||2026|WSN|8|226
+Rk|SP|Weston Moss|R|22.5|Drafted 11th Rd '26|Dec'29||2026|WSN|11|316
+Rk|SP|Matthew Dallas|L|22.6|Drafted 12th Rd '26|Dec'29||2026|WSN|12|346
+AAA|RP|Eddy Yean|R|25.5|Free Agent (PIT) Nov'25|2|0.034|JUL 2017|WSN||
+AAA|RP|Will Dion|L|26.7|Trade (CLE) Aug'26|2|0.096|2021|CLE|9|246
+AAA|RP|Clayton Beeter|R|28.2|Trade (NYY) Jul'25|1|1.129|2020|LAD|2|66
+AAA|RP|Jack Sinclair|R|27.7|Drafted 16th Rd '21|3|0.024|2021|WSN|16|473
+AAA|RP|Marc Church|R|25.7|Free Agent (TEX) Nov'26|0|0.024|2019|TEX|18|535
+AAA|RP|Tom Cosgrove|L|30.5|Purchased (HOU) Jul'26|0|1.149|2017|SDP|12|348
+AAA|RP|Luis Curvelo|R|26.2|Free Agent (TEX) Nov'26|1|0.119|MAY 2018|SEA||
+AAA|RP|Omar Cruz|L|27.9|Free Agent (SDP) Nov'26|2|0.014|JUL 2017|SDP||
+AAA|RP|Ben Grable|R|24.7|Trade (NYY) Aug'26|Dec'28||2025|NYY|11|344
+AAA|RP|Joe Glassey|R|25.4|Trade (BAL) Aug'26|Dec'27||JUL 2024|BAL||
+AAA|RP|Luke Young|R|25.2|Drafted 11th Rd '22|R5||2022|WSN|11|321
+AAA|RP|Hagen Danner|R|28.2|Free Agent (LAA) Nov'26|0|0.052|2017|TOR|2|61
+AAA|RP|Thomas Schultz|R|27.4|Drafted 9th Rd '23|R5||2023|WSN|9|255
+AA|RP|Kendeglys Virguez|R|22.6|Trade (CLE) Aug'26|R5||MAR 2022|CLE||
+AA|RP|Eriq Swan|R|25.2|Trade (LAD) Jul'25|R5||2023|LAD|4|137
+AA|RP|Noah Dean|L|25.8|Free Agent (BOS) Mar'26|R5||2022|BOS|5|159
+AA|RP|Jhancarlos Lara|R|23.9|Waivers (ATL) Jun'26|2|0.010|JUN 2021|ATL||
+AA|RP|Chance Huff|R|26.7|Drafted 8th Rd '22|R5||2022|WSN|8|231
+AA|RP|Austin Amaral|R|25.1|Drafted 16th Rd '23|R5||2023|WSN|16|465
+AA|RP|Baron Stuart|R|27.4|Free Agent (NYY) May'26|R5||JUL 2022|NYY||
+AA|RP|Brady Hill|R|26.1|Rule 5-AAA (COL) Dec'25|R5||2022|COL|15|446
+AA|RP|Merrick Baldo|R|26.4|Drafted 17th Rd '23|R5||2023|WSN|17|495
+AA|RP|LJ McDonough|R|26.7|Rule 5-AAA (ATL) Dec'26|R5||JUL 2023|ATL||
+A+|RP|Jacob Roberts|R|25.1|Free Agent (Indy) Feb'26|Dec'29||FEB 2026|WSN||
+A+|RP|Gus Hughes|R|24.7|Free Agent (NYY) Apr'26|Dec'27||2024|NYY|18|541
+A+|RP|Tucker Biven|R|22.8|Drafted 13th Rd '25|Dec'28||2025|WSN|13|381
+A+|RP|Jackson Dannelley|R|25.3|Free Agent (ATL) Apr'26|Dec'28||JAN 2025|ATL||
+A+|RP|Adam Bloebaum|L|25.7|Free Agent (Indy) May'24|Dec'27||MAY 2024|WSN||
+A+|RP|Dylan Tebrake|R|27.5|Rule 5-AAA (NYM) Dec'25|R5||2022|NYM|8|239
+A+|RP|Merritt Beeker|L|25.1|Drafted 11th Rd '24|Dec'27||2024|WSN|11|320
+A|RP|Zack Konstantinovsky|R|21.6|Drafted 14th Rd '26|Dec'29||2026|WSN|14|406
+A|RP|Bryant Olson|L|24.0|Drafted 13th Rd '24|Dec'27||2024|WSN|13|380
+A|RP|Brenner Cox|R|22.6|Drafted 4th Rd '22|R5||2022|WSN|4|111
