@@ -1,0 +1,8 @@
+# Versions used to build and test 3.4.1 (Python 3.13.18). The model fits and the page data are
+# reproducible to the byte with these versions. Other versions can change the last digits of fitted values.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+contourpy==1.4.0
+playwright==1.63.0

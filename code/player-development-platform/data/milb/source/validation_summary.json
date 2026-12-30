@@ -1,0 +1,43 @@
+{
+  "total_rows": 284165,
+  "queries": 270,
+  "files": {
+    "MLB_hitting_2006-2026.csv": {
+      "rows": 22681,
+      "players": 5332,
+      "columns": 42
+    },
+    "MLB_pitching_2006-2026.csv": {
+      "rows": 15782,
+      "players": 3884,
+      "columns": 58
+    },
+    "MiLB_hitting_2006-2026.csv": {
+      "rows": 119854,
+      "players": 27349,
+      "columns": 42
+    },
+    "MiLB_pitching_2006-2026.csv": {
+      "rows": 125848,
+      "players": 28131,
+      "columns": 58
+    }
+  },
+  "minor_unique_players": 46126,
+  "mlb_unique_players": 6213,
+  "overlapping_player_ids": 6110,
+  "earliest_mlb_same_or_later_than_earliest_minor": 5655,
+  "earliest_mlb_strictly_later_than_earliest_minor": 4830,
+  "coverage_totals": {
+    "missing_age": 5,
+    "missing_name": 2,
+    "invalid_player_id": 1,
+    "reported_mexican_league": 8700,
+    "missing_team": 0,
+    "multi_team": 15786,
+    "missing_pa_or_bf": 0,
+    "zero_pa_or_bf": 9672,
+    "ip_outs_discrepancies": 0
+  },
+  "empty_queries": []
+}

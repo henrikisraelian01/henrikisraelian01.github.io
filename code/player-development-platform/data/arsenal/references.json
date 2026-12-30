@@ -1,0 +1,422 @@
+{
+ "note": "Independent figures published by Baseball Savant and MLB.com. The build recomputes each one from the pitch data and fails if any differs by more than the stated rounding tolerance. Retrieval dates are the dates the pages were read.",
+ "sources": {
+  "savant_scott_2026": {
+   "title": "Baseball Savant, 2026 Christian Scott Pitcher Visualization Report",
+   "url": "https://baseballsavant.mlb.com/player-scroll?player_id=681035",
+   "retrieved": "2026-12-29"
+  },
+  "savant_slaten_2026": {
+   "title": "Baseball Savant, 2026 Justin Slaten Pitcher Visualization Report",
+   "url": "https://baseballsavant.mlb.com/player-scroll?player_id=686580",
+   "retrieved": "2026-12-29"
+  },
+  "mlb_scott_outlook": {
+   "title": "Theo DeRosa, \"How can Scott get even better for Mets?\" MLB.com, Nov. 22, 2026",
+   "url": "https://www.mlb.com/mets/news/christian-scott-outlook-for-mets-in-2027",
+   "retrieved": "2026-12-29"
+  },
+  "mlb_scott_mix": {
+   "title": "Jared Greenspan, \"Scott's revamped pitch mix key to electric start to '26,\" MLB.com, May 11, 2026",
+   "url": "https://www.mlb.com/mets/news/christian-scott-s-new-pitch-mix-key-to-early-2026-success",
+   "retrieved": "2026-12-29"
+  },
+  "metsmerized_scott_may": {
+   "title": "Robert Colonna, \"Christian Scott, Despite Length Issues, is Growing,\" Metsmerized Online, May 19, 2026",
+   "url": "https://metsmerizedonline.com/christian-scott-despite-length-issues-is-growing/",
+   "retrieved": "2026-12-30"
+  }
+ },
+ "pitch_checks": [
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "FF",
+   "avg_mph": 95.5,
+   "top_mph": 98.3,
+   "spin": 2299,
+   "zone_pct": 54
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "ST",
+   "avg_mph": 81.4,
+   "top_mph": 84.7,
+   "spin": 2517,
+   "zone_pct": 44
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "FC",
+   "avg_mph": 89.6,
+   "top_mph": 94.6,
+   "spin": 2415,
+   "zone_pct": 48
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "CU",
+   "avg_mph": 81.9,
+   "top_mph": 85.6,
+   "spin": 2677,
+   "zone_pct": 46
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "FS",
+   "avg_mph": 84.7,
+   "top_mph": 87.7,
+   "spin": 1181,
+   "zone_pct": 31
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "SI",
+   "avg_mph": 92.2,
+   "top_mph": 96.0,
+   "spin": 2170,
+   "zone_pct": 42
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "FC",
+   "avg_mph": 93.6,
+   "top_mph": 96.7,
+   "spin": 2520,
+   "zone_pct": 60
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "FF",
+   "avg_mph": 96.6,
+   "top_mph": 98.6,
+   "spin": 2464,
+   "zone_pct": 50
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "ST",
+   "avg_mph": 86.1,
+   "top_mph": 88.9,
+   "spin": 2630,
+   "zone_pct": 33
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "SI",
+   "avg_mph": 97.3,
+   "top_mph": 98.9,
+   "spin": 2380,
+   "zone_pct": 58
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "CU",
+   "avg_mph": 84.6,
+   "top_mph": 86.1,
+   "spin": 2711,
+   "zone_pct": 41
+  }
+ ],
+ "season_checks": [
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "strikeouts",
+   "value": 134,
+   "quote": "4-5, 23 GS, 3.85 ERA, 110 IP, 47 BB, 134 K"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "walks",
+   "value": 47,
+   "quote": "4-5, 23 GS, 3.85 ERA, 110 IP, 47 BB, 134 K"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "k_pct",
+   "value": 28.3,
+   "quote": "fanning 28.3% of the batters he faced"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "bb_pct",
+   "value": 9.9,
+   "quote": "It ballooned to 9.9% in '26 from 6.1% in '24"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2024,
+   "metric": "bb_pct",
+   "value": 6.1,
+   "quote": "It ballooned to 9.9% in '26 from 6.1% in '24"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2024,
+   "metric": "k_pct",
+   "value": 19.8,
+   "quote": "his 19.8% clip as a rookie in 2024"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "pitches_per_pa",
+   "value": 4.14,
+   "quote": "He averaged 4.14 pitches per batter faced"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "whiff_pct",
+   "value": 27.0,
+   "quote": "whiffs at an above-average 27.0% clip"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "hard_hit_pct",
+   "value": 34.5,
+   "quote": "His 34.5% hard-hit rate ranked in the 79th percentile"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "hits_ST",
+   "value": 20,
+   "quote": "opponents batted .204 (20-for-98) with 37 strikeouts"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "ab_ST",
+   "value": 98,
+   "quote": "opponents batted .204 (20-for-98) with 37 strikeouts"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "k_ST",
+   "value": 37,
+   "quote": "opponents batted .204 (20-for-98) with 37 strikeouts"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "hits_FC",
+   "value": 9,
+   "quote": "Opponents hit just .118 (9-for-76) against Scott's cutter in 2026"
+  },
+  {
+   "source": "mlb_scott_outlook",
+   "pitcher": 681035,
+   "season": 2026,
+   "metric": "ab_FC",
+   "value": 76,
+   "quote": "Opponents hit just .118 (9-for-76) against Scott's cutter in 2026"
+  },
+  {
+   "source": "mlb_scott_mix",
+   "pitcher": 681035,
+   "season": 2024,
+   "metric": "velo_FF",
+   "value": 94.2,
+   "paraphrase": "The article reports a 94.2 mph four-seam average in 2024."
+  },
+  {
+   "source": "mlb_scott_mix",
+   "pitcher": 681035,
+   "season": 2024,
+   "metric": "velo_ST",
+   "value": 83.2,
+   "quote": "It's thrown slower, down from 83.2 mph to 81.4 mph."
+  }
+ ],
+ "notes": [
+  {
+   "source": "mlb_scott_outlook",
+   "text": "MLB.com lists an 86.8 mph average exit velocity allowed in 2026. The pitch copy has no bunt flag, so its average over all 284 balls in play is 86.0 mph. Removing the 7 bunts at 54.4 mph recorded in the platform's 3.1 registry gives 86.8 mph."
+  },
+  {
+   "source": "mlb_scott_mix",
+   "text": "The May 11 article's 2026 figures cover only the first weeks of the season, so they are not used as season checks."
+  },
+  {
+   "source": "savant_scott_2026",
+   "text": "Savant's pitch pages give horizontal movement in whole inches toward or away from a right-handed batter. For these right-handers, toward is arm side. Savant measures movement its own way, so the check allows 1 inch."
+  },
+  {
+   "source": "metsmerized_scott_may",
+   "text": "The May 19 article covers Scott's first four 2026 starts, so its 2026 figures are checked against those four games (April 23 to May 13). Its 2024 figure is a full-season number."
+  }
+ ],
+ "movement_checks": [
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "FF",
+   "hb": 10,
+   "paraphrase": "moves 10 inches toward a right-handed batter"
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "ST",
+   "hb": -17,
+   "paraphrase": "moves 17 inches away from a right-handed batter"
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "FC",
+   "hb": -2,
+   "paraphrase": "moves 2 inches away from a right-handed batter"
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "CU",
+   "hb": -10,
+   "paraphrase": "moves 10 inches away from a right-handed batter"
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "FS",
+   "hb": 13,
+   "paraphrase": "moves 13 inches toward a right-handed batter"
+  },
+  {
+   "source": "savant_scott_2026",
+   "pitcher": 681035,
+   "season": 2026,
+   "pitch": "SI",
+   "hb": 17,
+   "paraphrase": "moves 17 inches toward a right-handed batter"
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "FC",
+   "hb": -4,
+   "paraphrase": "moves 4 inches away from a right-handed batter"
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "FF",
+   "hb": 1,
+   "paraphrase": "moves 1 inch toward a right-handed batter"
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "ST",
+   "hb": -14,
+   "paraphrase": "moves 14 inches away from a right-handed batter"
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "SI",
+   "hb": 11,
+   "paraphrase": "moves 11 inches toward a right-handed batter"
+  },
+  {
+   "source": "savant_slaten_2026",
+   "pitcher": 686580,
+   "season": 2026,
+   "pitch": "CU",
+   "hb": -6,
+   "paraphrase": "moves 6 inches away from a right-handed batter"
+  }
+ ],
+ "window_checks": [
+  {
+   "source": "metsmerized_scott_may",
+   "pitcher": 681035,
+   "season": 2026,
+   "first_games": 4,
+   "pitch": "FF",
+   "metric": "velo",
+   "value": 95.8,
+   "quote": "Christian Scott is throwing his fastball a lot harder now, averaging 95.8 miles per hour"
+  },
+  {
+   "source": "metsmerized_scott_may",
+   "pitcher": 681035,
+   "season": 2026,
+   "first_games": 4,
+   "pitch": "FF",
+   "metric": "ivb",
+   "value": 14.7,
+   "quote": "He is only generating 14.7 inches of induced vertical break compared to 15.3 inches in 2024."
+  },
+  {
+   "source": "metsmerized_scott_may",
+   "pitcher": 681035,
+   "season": 2024,
+   "first_games": null,
+   "pitch": "FF",
+   "metric": "ivb",
+   "value": 15.3,
+   "quote": "He is only generating 14.7 inches of induced vertical break compared to 15.3 inches in 2024."
+  },
+  {
+   "source": "metsmerized_scott_may",
+   "pitcher": 681035,
+   "season": 2026,
+   "first_games": 4,
+   "pitch": "ST",
+   "metric": "hb_abs",
+   "value": 17.8,
+   "quote": "With 17.8 inches of horizontal break, it is truly a plus pitch."
+  }
+ ]
+}

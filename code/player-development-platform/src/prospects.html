@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prospect development lab · Henrik Israelian</title>
+<meta name="description" content="Every 2026 minor leaguer in the 30 farm systems: record by level, league percentiles, MLB-equivalent lines, comparable players, promotion readiness and development priorities, from MLB Stats API season totals for 2006 to 2026.">
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="author"><svg viewBox="0 0 42 42" aria-hidden="true" width="38" height="38"><path d="M21 1 41 21 21 41 1 21Z" fill="#8ce2c2"/><circle cx="21" cy="21" r="12" fill="#092d37"/><path d="M13 13Q23 21 13 29M29 13Q19 21 29 29" fill="none" stroke="#8ce2c2" stroke-width="2"/></svg><div>Henrik Israelian<small>Baseball operations</small></div></div>
+<div class="mast-end"><span>PLAYER DEVELOPMENT &nbsp; / &nbsp; 3.5</span><a href="https://henrikisraelian01.github.io/#development" target="_blank" rel="noopener">Portfolio ↗</a></div></div>
+<div class="wrap intro"><div class="kicker">Player development planning &nbsp; / &nbsp; MLB Stats API 2006–2026</div>
+<h1>Prospect development lab</h1>
+<p id="lede">Explore 7,883 players across 30 farm systems. Compare 2026 performance, set 2027 targets and check the historical evidence behind each recommendation.</p>
+</div>
+<nav class="wrap" aria-label="Lab pages" id="tabs">
+<button data-tab="board" aria-pressed="true">Board</button><button data-tab="farm">Farm systems</button><button data-tab="depth">Depth charts</button><button data-tab="profile">Profile</button><button data-tab="plan">Development plan</button><button data-tab="whatif">Simulator</button><button data-tab="compare">Compare</button><button data-tab="watch">Watchlist &amp; risk</button><button data-tab="reports">Reports</button><button data-tab="model">Readiness model</button><button data-tab="validation">Validation</button><button data-tab="method">Method</button>
+</nav>
+</header>
+<main class="wrap">
+<div id="loading" class="card center" aria-live="polite">Unpacking the player records…</div>
+
+<section id="v-board" data-view="board" hidden>
+<div class="tools" id="board-tools">
+<div class="seg" role="group" aria-label="Hitters or pitchers" id="kind-seg"><button data-kind="h" aria-pressed="true">Hitters</button><button data-kind="p">Pitchers</button></div>
+<label>Organization<select id="org"></select></label>
+<label>Level<select id="level"></select></label>
+<label>Position<select id="pos"></select></label>
+<label>Sort by<select id="sort"><option value="mlb2">Reaches MLB within two seasons</option><option value="next">Plays higher next season</option><option value="sustain">Sustained MLB time</option><option value="age">Youngest for level</option><option value="prod">Production percentile</option><option value="name">Name</option></select></label>
+<label class="grow">Search<input id="q" type="search" placeholder="Player or team" autocomplete="off"></label>
+<label class="check"><input type="checkbox" id="vets"> Include MLB veterans</label>
+<button type="button" class="primary" id="board-csv">Download list ↓</button>
+</div>
+<div class="kpis" id="board-kpis" aria-live="polite"></div>
+<article class="card board"><div class="blockhead"><div><div class="over" id="board-over">2026 hitters</div><h2 id="board-title">Player board</h2></div><div class="legend small" id="board-legend"></div></div>
+<div class="clip" id="board-table"></div>
+<div id="pages"></div>
+<p class="small muted" id="board-note"></p></article>
+</section>
+
+<section id="v-farm" data-view="farm" hidden>
+<div class="split even">
+<article class="card"><div class="blockhead"><div><div class="over">All 30 clubs</div><h2>Expected MLB players by farm system</h2></div>
+<div class="seg" role="group" aria-label="Measure" id="farm-seg"><button data-farm="sustain" aria-pressed="true">Sustained MLB time</button><button data-farm="mlb2">MLB within two</button></div></div>
+<div id="farm-chart" class="chartbox"></div>
+<p class="small muted" id="farm-note"></p></article>
+<article class="card" id="org-card"><div class="blockhead"><div><div class="over" id="org-over">Organization</div><h2 id="org-title">Club ladder</h2></div>
+<label class="inline">Club<select id="farm-org"></select></label></div>
+<div id="org-ladder"></div>
+<div class="cardfoot"><button type="button" id="org-board">Open on the player board</button><button type="button" class="primary" id="org-print">Front-office summary ⎙</button></div></article>
+</div>
+<article class="card"><div class="over">Comparison</div><h2>Farm system table</h2><div class="clip" id="farm-table"></div>
+<p class="small muted">Expected players add up each player's model probability, so 2.6 means the model expects two or three players from that system to get there. A two-way player counts once, with the higher of his two estimates. Veterans with MLB time beyond the rookie limits are left out. Click a club to see its ladder.</p></article>
+</section>
+
+<section id="v-profile" data-view="profile" hidden>
+<div class="tools picker"><label class="grow">Find a player<input id="pq" type="search" placeholder="Type a name, for example Made or Arias" autocomplete="off" aria-controls="pq-list"></label><div id="pq-list" class="results" role="listbox" hidden></div>
+<button type="button" id="p-compare">Add to compare</button><button type="button" id="p-whatif">Try a what-if</button><button type="button" id="p-csv">Download his rows ↓</button><button type="button" class="primary" id="p-print">Development plan →</button></div>
+<article class="card player-head" id="p-head"></article>
+<div class="ready" id="p-ready"></div>
+<article class="card"><div class="blockhead"><div><div class="over">Risk and upside next season</div><h2>What could go wrong, and what could go right</h2></div></div><div class="ready inner" id="p-risk"></div><p class="small muted" id="p-risk-note"></p></article>
+<div class="split">
+<article class="card"><div class="blockhead"><div><div class="over">What moves the estimate</div><h2 id="drv-title">Drivers</h2></div>
+<div class="seg" role="group" aria-label="Outcome" id="drv-seg"><button data-drv="next">Next level</button><button data-drv="mlb2" aria-pressed="true">MLB in two</button><button data-drv="sustain">Sustained</button></div></div>
+<div id="drv-chart" class="chartbox"></div><p class="small muted" id="drv-note"></p></article>
+<article class="card"><div class="over">Development priorities</div><h2>What to work on and what to check</h2><div id="p-flags"></div></article>
+</div>
+<article class="card"><div class="blockhead"><div><div class="over">Path through the system</div><h2>Level by season</h2></div><div class="legend small" id="path-legend"></div></div>
+<div id="path-chart" class="chartbox"></div><p class="caption" id="path-cap" aria-live="polite">Point at a season for details.</p></article>
+<article class="card"><div class="blockhead"><div><div class="over">Season by season</div><h2>Rates against his levels' league averages</h2></div></div>
+<div class="multiples trends" id="trend-grid"></div>
+<p class="small muted" id="trend-note"></p></article>
+<div class="split even">
+<article class="card"><div class="over">League standing</div><h2 id="pct-title">2026 percentiles</h2><div id="p-pct"></div><p class="small muted" id="pct-note"></p></article>
+<article class="card"><div class="over">Age for level</div><h2>Where his age sits at each 2026 level</h2><div id="age-chart" class="chartbox"></div><p class="small muted">Boxes hold the middle half of 2026 players at each level, weighted by player. Whiskers run from the 10th to the 90th percentile. The diamond is his age.</p></article>
+</div>
+<div class="split even">
+<article class="card"><div class="over">MLB terms</div><h2>MLB-equivalent line</h2><div id="p-mle"></div></article>
+<article class="card"><div class="over">Season to season</div><h2 id="yoy-title">What changed</h2><div class="clip" id="p-yoy"></div></article>
+</div>
+<article class="card"><div class="over">Historical comparables</div><h2 id="comp-title">Players who looked like him, and what happened</h2><p class="note" id="comp-sum"></p><div class="clip" id="p-comps"></div>
+<p class="small muted">Comparables come from 2006 to 2018 players at the same level, matched on age for level, sample size and the same league-relative rates the model uses. Similarity is 100 for an exact match and falls with distance. Later seasons are left out because their MLB outcomes are not complete yet.</p></article>
+<article class="card"><div class="blockhead"><div><div class="over">Historical development pathways</div><h2 id="pw-title">Where similar players were one to three seasons later</h2></div><div class="legend small" id="pw-legend"></div></div>
+<div class="split even"><div><div id="pw-chart" class="chartbox"></div><p class="small muted" id="pw-note"></p></div><div><h3 style="margin-bottom:6px">His six comparables, season by season</h3><div id="pw-comps" class="chartbox"></div><p class="caption" id="pw-cap">Point at a line for the player.</p></div></div></article>
+<article class="card"><div class="over">Record</div><h2>Career by level</h2><div class="clip" id="p-career"></div><div id="p-mlb"></div></article>
+</section>
+
+<section id="v-plan" data-view="plan" hidden>
+<div class="tools picker"><label class="grow">Player<input id="dq" type="search" placeholder="Choose a player for his 2027 plan" autocomplete="off"></label><div id="dq-list" class="results" role="listbox" hidden></div>
+<button type="button" id="plan-profile">Open his profile</button><button type="button" id="plan-sim">Open in the simulator</button><button type="button" id="plan-csv">Download plan ↓</button><button type="button" class="primary" id="plan-print">Print plan ⎙</button></div>
+<article class="card player-head" id="plan-head"></article>
+<article class="card"><div class="over">Timeline</div><h2 id="tl-title">2027 milestones</h2><div id="tl-chart" class="chartbox"></div><ol class="milestones" id="tl-list"></ol><p class="small muted" id="tl-note"></p></article>
+<article class="card"><div class="over">Objectives</div><h2>Measurable benchmarks</h2><p class="note" id="obj-lede"></p><div class="clip" id="obj-table"></div><p class="small muted" id="obj-note"></p></article>
+<div class="split even">
+<article class="card"><div class="over">Keep</div><h2>Strengths to protect</h2><div id="plan-keep"></div></article>
+<article class="card"><div class="over">Check</div><h2>Questions for the staff</h2><div id="plan-check"></div></article>
+</div>
+</section>
+
+<section id="v-depth" data-view="depth" hidden>
+<div class="tools"><label>Club<select id="dc-org"></select></label><div class="seg" role="group" aria-label="Hitters or pitchers" id="dc-kind"><button data-dck="h" aria-pressed="true">Position players</button><button data-dck="p">Pitchers</button></div></div>
+<article class="card"><div class="blockhead"><div><div class="over" id="dc-over">Depth chart</div><h2 id="dc-title">Position by level</h2></div><div class="legend small" id="dc-legend"></div></div><div class="clip" id="dc-table"></div><p class="small muted" id="dc-note"></p></article>
+<article class="card"><div class="over">Screens</div><h2>Where the system is crowded, and where there is room</h2><div class="clip" id="dc-screens"></div><p class="small muted" id="dc-screen-note"></p></article>
+</section>
+
+<section id="v-reports" data-view="reports" hidden>
+<div class="tools"><label>Report<select id="rp-org"></select></label><button type="button" id="rp-csv">Download the data ↓</button><button type="button" class="primary" id="rp-print">Print or save as PDF ⎙</button></div>
+<article class="card report-view" id="rp-body"></article>
+</section>
+
+<section id="v-validation" data-view="validation" hidden>
+<article class="card callout"><div class="over">Validation</div><h2>Does each tool predict what it claims?</h2><p id="va-lede"></p></article>
+<article class="card"><div class="over">Next-season models</div><h2>Appearance, decline and breakout models on unseen seasons</h2><div class="clip" id="va-models"></div><p class="small muted" id="va-models-note"></p><div class="multiples calib" id="va-calib"></div></article>
+<article class="card"><div class="over">Development flags</div><h2>Did flagged players go on to what the flag says?</h2><p class="note" id="va-flags-lede"></p><div class="clip" id="va-flags"></div><p class="small muted" id="va-flags-note"></p></article>
+<article class="card"><div class="over">Plan benchmarks</div><h2>Did reaching a benchmark go with reaching MLB?</h2><div class="clip" id="va-bench"></div><p class="small muted" id="va-bench-note"></p></article>
+<article class="card"><div class="over">Simulator</div><h2>How often players actually change this much</h2><div class="clip" id="va-changes"></div><p class="small muted">Changes from one season to the next for players who stayed at the same level with 150 or more plate appearances or batters faced in both seasons, 2006–2025. The simulator uses these to say how common a simulated change is.</p></article>
+</section>
+
+<section id="v-compare" data-view="compare" hidden>
+<div class="tools picker"><label class="grow">Add a player<input id="cq" type="search" placeholder="Up to three players of the same type" autocomplete="off"></label><div id="cq-list" class="results" role="listbox" hidden></div><div class="chips" id="cmp-chips"></div><button type="button" class="plain" id="cmp-clear">Clear</button></div>
+<div id="cmp-empty" class="card center muted">Add two or three hitters, or two or three pitchers, from the search box or from any profile.</div>
+<div id="cmp-body" hidden>
+<div class="split even">
+<article class="card"><div class="over">Readiness</div><h2>Model probabilities</h2><div id="cmp-ready" class="chartbox"></div></article>
+<article class="card"><div class="over">League standing</div><h2>2026 percentiles at each player's level</h2><div id="cmp-pct" class="chartbox"></div></article>
+</div>
+<article class="card"><div class="over">Side by side</div><h2>Profiles</h2><div class="clip" id="cmp-table"></div></article>
+</div>
+</section>
+
+<section id="v-watch" data-view="watch" hidden>
+<div class="tools"><div class="seg" role="group" aria-label="Hitters or pitchers" id="w-kind"><button data-wkind="h" aria-pressed="true">Hitters</button><button data-wkind="p">Pitchers</button></div>
+<label>Organization<select id="w-org"></select></label></div>
+<div class="watch-grid" id="risk-grid"></div>
+<div class="watch-grid" id="watch-grid"></div>
+<p class="small muted">Each list needs at least 150 plate appearances or batters faced in 2026, and the season-to-season lists need 200 in both seasons. Lists show the top 12.</p>
+</section>
+
+<section id="v-whatif" data-view="whatif" hidden>
+<div class="tools picker"><label class="grow">Player<input id="wq" type="search" placeholder="Choose a player" autocomplete="off"></label><div id="wq-list" class="results" role="listbox" hidden></div><button type="button" class="plain" id="wi-reset">Back to his real line</button></div>
+<div class="split">
+<article class="card"><div class="over" id="wi-over">Inputs</div><h2>Change his 2026 line</h2>
+<p class="small muted">Rates are league-relative marks after allowing for sample size, so 100 is league average for his level. The figure beside each slider is the rate that mark would mean at the level chosen.</p>
+<div id="wi-sliders"></div></article>
+<article class="card"><div class="over">Model response</div><h2>Readiness under these inputs</h2><div id="wi-out"></div>
+<p class="small muted">The what-if runs the same coefficients as the readiness model, so it shows how the model responds to a different line. It cannot say whether a club would make the move, and it does not change the 80% ranges, which are only shown for his real line.</p></article>
+</div>
+<article class="card"><div class="over">Development scenarios</div><h2 id="sc-title">What a realistic change would be worth</h2><p class="note" id="sc-lede"></p><div class="clip" id="sc-table"></div><p class="small muted" id="sc-note"></p></article>
+</section>
+
+<section id="v-model" data-view="model" hidden>
+<article class="card callout"><div class="over">Promotion readiness model</div><h2 id="m-head">Tested on seasons it never saw</h2><p id="m-lede"></p></article>
+<article class="card"><div class="blockhead"><div><div class="over">Test seasons</div><h2>Accuracy against simpler rules</h2></div></div><div class="clip" id="m-table"></div><p class="small muted" id="m-table-note"></p></article>
+<article class="card"><div class="blockhead"><div><div class="over">Calibration</div><h2>Predicted against actual rates in the test seasons</h2></div></div><div class="multiples calib" id="m-calib"></div><p class="small muted">Test players are sorted into ten equal groups by predicted probability. A point on the diagonal means the group reached the outcome as often as the model said. <span id="m-calib-note"></span></p></article>
+<div class="split even">
+<article class="card"><div class="blockhead"><div><div class="over">By level</div><h2 id="m-lvl-title">Test results by level</h2></div><div id="m-seg"></div></div><div class="clip" id="m-level"></div><div class="clip" id="m-season"></div></article>
+<article class="card"><div class="over">Base rates</div><h2>How often players reached MLB within two seasons, 2006–2018</h2><div class="clip" id="m-hist"></div><p class="small muted">Share of players at each level and age for level who appeared in MLB in either of the next two seasons. Players with MLB time beyond the rookie limits and players who were already 23 in 2006 are left out.</p></article>
+</div>
+<article class="card"><div class="over">MLB translations</div><h2>From a minor league line to MLB terms</h2><p id="t-lede" class="note"></p><div class="split even"><div class="clip" id="t-factors"></div><div class="clip" id="t-test"></div></div></article>
+<article class="card"><div class="over">Sample size</div><h2>How fast each rate becomes reliable</h2><div class="clip" id="m-rel"></div><p class="small muted">The correlation compares the same players in back-to-back seasons at the same level with 200 to 600 plate appearances or batters faced in both. Only 2006–2016 pairs are used, the model's training seasons, so the test seasons play no part in how much each rate is trusted. The last column shows the constants from every season for comparison. The shrinkage figure is the sample at which a player's rate counts half and the league average counts half.</p></article>
+</section>
+
+<section id="v-method" data-view="method" hidden>
+<div class="sectiontitle"><div class="over">Method &amp; checks</div><h2>How the lab is built</h2></div>
+<article class="card"><h2>Data</h2><div id="me-data"></div></article>
+<article class="card"><h2>Cleaning</h2><div class="clip" id="me-clean"></div><p class="small muted" id="me-clean-note"></p></article>
+<article class="card"><h2>Clubs and affiliates</h2><p id="me-org-lede"></p><div class="clip" id="me-orgcheck"></div><details><summary>All 2026 teams with their clubs</summary><div class="clip" id="me-teams"></div></details></article>
+<article class="card"><h2>Definitions</h2><dl class="defs" id="me-defs"></dl></article>
+<article class="card"><h2>Checks against other sources</h2><div id="me-checks"></div></article>
+<article class="card"><h2>Limits</h2><ul class="source" id="me-limits"></ul></article>
+<article class="card"><h2>Sources</h2><ul class="source" id="me-sources"></ul></article>
+</section>
+<div id="report" aria-hidden="true"></div>
+</main>
+<footer class="wrap"><span>Henrik Israelian · Player development platform 3.5</span><span>Season totals from the MLB Stats API, collected December 2026. Not affiliated with MLB or any club.</span></footer>
+<div id="tip" role="status" hidden></div>
+<script id="lab" type="application/json">__PAYLOAD__</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

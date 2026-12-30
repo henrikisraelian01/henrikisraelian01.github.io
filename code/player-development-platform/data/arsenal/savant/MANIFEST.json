@@ -1,0 +1,43 @@
+{
+ "seven_pitchers_2024_2026": {
+  "file": "seven_pitchers_2024_2026.csv.gz",
+  "original_name": "savant-seven-pitchers-2024-2026.csv",
+  "original_sha256": "d02ec5559c93317db18a2a8afddc0ce2b6bc5b4f64d1fec5342ec0c20604c603",
+  "rows": 22107,
+  "pitchers": [
+   623167,
+   668933,
+   672282,
+   678368,
+   681035,
+   684320,
+   686580
+  ],
+  "seasons": [
+   2024,
+   2025,
+   2026
+  ],
+  "query": "Pitchers: Scott, Slaten, Ashcraft, Bellozo, Detmers, Flexen, Rodriguez. Seasons 2024-2026. Regular season.",
+  "source": "https://baseballsavant.mlb.com/statcast_search",
+  "downloaded": "2026-12-30",
+  "stored_sha256": "498d88702d333a369b20eafc23b4173c4bcd591a373b8ace97a32a3d5745be07"
+ },
+ "eli_morgan_2021_2022": {
+  "file": "eli_morgan_2021_2022.csv.gz",
+  "original_name": "savant-eli-morgan-2021-2022.csv",
+  "original_sha256": "8ebfc007e23fa6c92ebba9f71e1cc29c8a1bc9fa81033213fb468a5fab755b19",
+  "rows": 2431,
+  "pitchers": [
+   669212
+  ],
+  "seasons": [
+   2021,
+   2022
+  ],
+  "query": "Pitcher: Eli Morgan. Seasons 2021-2022. Regular season.",
+  "source": "https://baseballsavant.mlb.com/statcast_search",
+  "downloaded": "2026-12-30",
+  "stored_sha256": "015b5af4e7d19a34509b1d4887368c75e7fdf87e2d12d0473fd872c90cd1922b"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "package": "MiLB_MLB_Season_Leaderboards_2006-2026.zip",
+ "fetched": "2026-12-30",
+ "source": "https://statsapi.mlb.com/api/v1/stats",
+ "files": {
+  "MiLB_hitting_2006-2026.csv": {
+   "rows": 119854,
+   "sha256": "ee6c81497181457013120a404213b2ce3d4d213d8a11064363d4d795cbdacae2",
+   "duplicate_keys": 0
+  },
+  "MiLB_pitching_2006-2026.csv": {
+   "rows": 125848,
+   "sha256": "252983b9cdf7b478532252eac1c8197c406ea77812eea6996c93d589df99b926",
+   "duplicate_keys": 0
+  },
+  "MLB_hitting_2006-2026.csv": {
+   "rows": 22681,
+   "sha256": "4eed6cbfc74d2a068a76c9c7a757336bb4f5e37f2aab90d990b09ee23bed6223",
+   "duplicate_keys": 0
+  },
+  "MLB_pitching_2006-2026.csv": {
+   "rows": 15782,
+   "sha256": "9d6451aa75da8142c9b03edc1841dde0766984d84859c1321fb9e1030c8cb757",
+   "duplicate_keys": 0
+  }
+ }
+}

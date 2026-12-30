@@ -1,0 +1,7 @@
+data/Pitching.csv
+data/People.csv
+dev/
+**/__pycache__/
+*.pyc
+node_modules/
+dist/

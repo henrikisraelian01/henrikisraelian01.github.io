@@ -1,8 +1,23 @@
 # Henrik Israelian · Baseball Operations Portfolio
 
-My baseball operations portfolio. The featured projects are roster and transaction compliance, a Statcast data quality audit that now runs league-wide, and roster and payroll reports on all 30 clubs. It also has a full-season 2026 Statcast audit checked against Retrosheet, a reliever acquisition model, an arbitration comparables database, a payroll and CBT dashboard for all 30 clubs, six front-office decision memos, a Montreal expansion study, a 166-page paper on a salary floor and writing on the CBA.
+I work in business immigration and conduct independent baseball operations research. My featured projects cover player development, transaction compliance and Statcast data quality. The [portfolio](https://henrikisraelian01.github.io/) also includes 30 club reports, six decision memos, a Montreal expansion study, salary floor research and writing on the CBA.
 
-**Tests** [![tests](https://github.com/henrikisraelian01/henrikisraelian01.github.io/actions/workflows/tests.yml/badge.svg)](https://github.com/henrikisraelian01/henrikisraelian01.github.io/actions/workflows/tests.yml) · every published number is pinned by a test. See [code/REPRODUCE.md](code/REPRODUCE.md).
+## Player Development Platform 3.5
+
+[Open the platform](https://henrikisraelian01.github.io/tools/player-development.html) · [Prospect lab](https://henrikisraelian01.github.io/tools/prospect-lab.html) · [Pitch arsenal](https://henrikisraelian01.github.io/tools/arsenal-lab.html) · [Bullpen study](https://henrikisraelian01.github.io/tools/bullpen-study.html) · [Code, methods and tests](code/player-development-platform/)
+
+The prospect lab covers 7,883 players in 30 farm systems, with 7,891 profiles because eight players have both hitting and pitching records. The 2026 snapshot supports planning for 2027. Depth charts reflect season totals. The next-season appearance estimate is provisional because some appearances drop out during data cleaning.
+
+### Four decisions
+
+| Case | Decision | Explore |
+|---|---|---|
+| [Cleveland](reports/player-development/case-study-guardians-promotion-readiness.pdf) | Where should Ryan Cesarini open 2027? | [Plan](https://henrikisraelian01.github.io/tools/prospect-lab.html#plan-825761) |
+| [Milwaukee](reports/player-development/case-study-brewers-breakout-candidate.pdf) | Does Brock Wilken merit a second scouting look? | [Profile](https://henrikisraelian01.github.io/tools/prospect-lab.html#player-694385) |
+| [New York Mets](reports/player-development/case-study-mets-middle-infield-depth.pdf) | How should the club allocate middle infield playing time? | [Depth chart](https://henrikisraelian01.github.io/tools/prospect-lab.html#depth-NYM) |
+| [Cincinnati](reports/player-development/case-study-reds-pitcher-regression-risk.pdf) | What should the staff check after Graham Ashcraft’s walk spike? | [Pitch trends](https://henrikisraelian01.github.io/tools/arsenal-lab.html#ashcraft-2026/trends) |
+
+**Tests** [![tests](https://github.com/henrikisraelian01/henrikisraelian01.github.io/actions/workflows/tests.yml/badge.svg)](https://github.com/henrikisraelian01/henrikisraelian01.github.io/actions/workflows/tests.yml) · See [reproduction instructions](code/REPRODUCE.md) for the separate platform, compliance and research test suites.
 
 **Live site:** https://henrikisraelian01.github.io
 
@@ -11,11 +26,11 @@ My baseball operations portfolio. The featured projects are roster and transacti
 | Path | What it holds |
 |---|---|
 | `index.html` | The main site. All styling and scripts are inside this one file. |
-| `tools/` | Four interactive pages: the 2026 Statcast Audit, Reliever Targets for 2027, the Arbitration Comparables Database and the Payroll and CBT Dashboard. Each is one self-contained file. |
+| `tools/` | Player development and its three standalone modules, roster compliance, the Statcast audit, reliever targets, arbitration and payroll. |
 | `files/` | My résumé and the full PDFs of the Montreal expansion study and its Excel model. Also the 166-page salary floor paper, its executive summary, the 30 club reports and the six decision memos. The rest are the athlete immigration explainer, the mock arbitration brief, the CBA cheat sheet and four Clause & Effect articles. |
 | `img/` | My photo and cover previews for the PDF cards. |
-| `code/` | The Python and SQL behind the league-wide Statcast audit, the reliever model, the arbitration database, the payroll model, the Christian Scott audit, the Montreal study and the salary floor models. Each project has tests and a data dictionary. See `code/README.md` and `code/REPRODUCE.md`. |
-| `.github/workflows/tests.yml` | Runs every test on GitHub each time the code changes. |
+| `code/` | Source, tests and data for the platform, roster compliance and seven research projects. See [the code index](code/README.md). |
+| `.github/workflows/tests.yml` | Automates the original research checks. The platform has its own test commands. |
 
 ## Publishing on GitHub Pages
 

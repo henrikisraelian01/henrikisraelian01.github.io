@@ -1,6 +1,21 @@
 # Reproducing my results
 
-Every number on this site comes from code in this folder. This page explains how to rerun it and what you should get. The test suite checks the published figures for you, so a change that moves any of them fails a test.
+Use the project-specific instructions below for Player Development 3.5 and [roster compliance](mlb-roster-compliance/). The numbered sections cover the seven original research projects.
+
+## Player Development 3.5
+
+In a fresh Python 3.13 environment, from the repository root, run the following commands.
+
+```sh
+cd code/player-development-platform
+python -m pip install -r requirements.txt
+python -m unittest test_arsenal test_study test_prospects test_development
+python case_studies.py
+python -m playwright install chromium
+python test_browser.py
+```
+
+The Python suite has 85 tests. The browser suite checks the bundled pages. The case script regenerates [the numerical inputs](player-development-platform/case_studies.json) for the four PDF reports. Additional reporting and sources are cited in the PDFs. See the [project guide](player-development-platform/README.md) for model training, limitations and the React build. Use a separate environment for the numbered sections.
 
 ## 1. Set up
 

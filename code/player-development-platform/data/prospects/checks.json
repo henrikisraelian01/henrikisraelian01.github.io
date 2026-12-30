@@ -1,0 +1,2087 @@
+{
+ "clean": [
+  {
+   "file": "MiLB_hitting",
+   "rows": 119854,
+   "unidentified": 0,
+   "mexican_league": 4242,
+   "no_plate_appearances": 5156,
+   "pitchers_batting": 9485,
+   "position_players_pitching": 0,
+   "kept": 100971
+  },
+  {
+   "file": "MiLB_pitching",
+   "rows": 125848,
+   "unidentified": 2,
+   "mexican_league": 4457,
+   "no_plate_appearances": 9,
+   "pitchers_batting": 0,
+   "position_players_pitching": 4218,
+   "kept": 117162
+  }
+ ],
+ "org_check": {
+  "name_check": [
+   {
+    "team": "Syracuse Mets",
+    "named": "NYM",
+    "inferred": "NYM",
+    "passed": true
+   },
+   {
+    "team": "Worcester Red Sox",
+    "named": "BOS",
+    "inferred": "BOS",
+    "passed": true
+   },
+   {
+    "team": "Iowa Cubs",
+    "named": "CHC",
+    "inferred": "CHC",
+    "passed": true
+   },
+   {
+    "team": "Springfield Cardinals",
+    "named": "STL",
+    "inferred": "STL",
+    "passed": true
+   },
+   {
+    "team": "South Bend Cubs",
+    "named": "CHC",
+    "inferred": "CHC",
+    "passed": true
+   },
+   {
+    "team": "St. Lucie Mets",
+    "named": "NYM",
+    "inferred": "NYM",
+    "passed": true
+   },
+   {
+    "team": "Lakeland Flying Tigers",
+    "named": "DET",
+    "inferred": "DET",
+    "passed": true
+   },
+   {
+    "team": "Dunedin Blue Jays",
+    "named": "TOR",
+    "inferred": "TOR",
+    "passed": true
+   },
+   {
+    "team": "Palm Beach Cardinals",
+    "named": "STL",
+    "inferred": "STL",
+    "passed": true
+   },
+   {
+    "team": "Fredericksburg Nationals",
+    "named": "WSH",
+    "inferred": "WSH",
+    "passed": true
+   },
+   {
+    "team": "San Jose Giants",
+    "named": "SF",
+    "inferred": "SF",
+    "passed": true
+   }
+  ],
+  "one_per_level": true,
+  "verified": 201,
+  "agree": 201,
+  "source": "https://mlb.com/milb/about/teams/by-affiliate",
+  "read": "2026-12-30",
+  "renames": [
+   {
+    "team_2026": "Scranton/Wilkes-Barre RailRiders",
+    "name_on_mlb_com": "Scranton/Wilkes-Barre Highlanders",
+    "level": "Triple-A",
+    "club": "NYY",
+    "source_title": "Elevate your Fun: Introducing the SWB Highlanders (MiLB.com)",
+    "source_url": "https://www.milb.com/news/elevate-your-fun-introducing-the-swb-highlanders",
+    "source_date": "2026-11-07"
+   },
+   {
+    "team_2026": "Springfield Cardinals",
+    "name_on_mlb_com": "Ozarks Springbirds",
+    "level": "Double-A",
+    "club": "STL",
+    "source_title": "Cardinals' Double-A club springs to life with new identity (MLB.com)",
+    "source_url": "https://www.mlb.com/reds/news/st-louis-affiliate-unveils-ozarks-springbirds-identity",
+    "source_date": "2026-10-06"
+   },
+   {
+    "team_2026": "Wichita Wind Surge",
+    "name_on_mlb_com": "Wichita Turbo Tubs",
+    "level": "Double-A",
+    "club": "MIN",
+    "source_title": "Gentlemen, start your Turbo Tubs! Twins' affiliate launches new identity for '27 (MLB.com)",
+    "source_url": "https://www.mlb.com/twins/news/twins-double-a-affiliate-unveils-turbo-tubs-logos",
+    "source_date": "2026-12-04"
+   }
+  ]
+ },
+ "lahman": {
+  "checked": 108,
+  "passed": 108,
+  "pitcher_seasons": 12,
+  "rows": [
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "gamesPlayed",
+    "lahman": 18,
+    "stats_api": 18,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "gamesStarted",
+    "lahman": 18,
+    "stats_api": 18,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "outs",
+    "lahman": 268,
+    "stats_api": 268,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "earnedRuns",
+    "lahman": 53,
+    "stats_api": 53,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "homeRuns",
+    "lahman": 20,
+    "stats_api": 20,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "baseOnBalls",
+    "lahman": 22,
+    "stats_api": 22,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "hitBatsmen",
+    "lahman": 4,
+    "stats_api": 4,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "strikeOuts",
+    "lahman": 81,
+    "stats_api": 81,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2021,
+    "stat": "battersFaced",
+    "lahman": 379,
+    "stats_api": 379,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "gamesPlayed",
+    "lahman": 50,
+    "stats_api": 50,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "gamesStarted",
+    "lahman": 1,
+    "stats_api": 1,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "outs",
+    "lahman": 200,
+    "stats_api": 200,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "earnedRuns",
+    "lahman": 25,
+    "stats_api": 25,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "homeRuns",
+    "lahman": 10,
+    "stats_api": 10,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "baseOnBalls",
+    "lahman": 13,
+    "stats_api": 13,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "hitBatsmen",
+    "lahman": 2,
+    "stats_api": 2,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "strikeOuts",
+    "lahman": 72,
+    "stats_api": 72,
+    "passed": true
+   },
+   {
+    "pitcher": "Eli Morgan",
+    "season": 2022,
+    "stat": "battersFaced",
+    "lahman": 256,
+    "stats_api": 256,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "gamesPlayed",
+    "lahman": 15,
+    "stats_api": 15,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "gamesStarted",
+    "lahman": 15,
+    "stats_api": 15,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "outs",
+    "lahman": 232,
+    "stats_api": 232,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "earnedRuns",
+    "lahman": 45,
+    "stats_api": 45,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "homeRuns",
+    "lahman": 11,
+    "stats_api": 11,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "baseOnBalls",
+    "lahman": 27,
+    "stats_api": 27,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "hitBatsmen",
+    "lahman": 6,
+    "stats_api": 6,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "strikeOuts",
+    "lahman": 57,
+    "stats_api": 57,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2024,
+    "stat": "battersFaced",
+    "lahman": 350,
+    "stats_api": 350,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "gamesPlayed",
+    "lahman": 62,
+    "stats_api": 62,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "gamesStarted",
+    "lahman": 0,
+    "stats_api": 0,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "outs",
+    "lahman": 196,
+    "stats_api": 196,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "earnedRuns",
+    "lahman": 29,
+    "stats_api": 29,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "homeRuns",
+    "lahman": 2,
+    "stats_api": 2,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "baseOnBalls",
+    "lahman": 25,
+    "stats_api": 25,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "hitBatsmen",
+    "lahman": 0,
+    "stats_api": 0,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "strikeOuts",
+    "lahman": 64,
+    "stats_api": 64,
+    "passed": true
+   },
+   {
+    "pitcher": "Graham Ashcraft",
+    "season": 2025,
+    "stat": "battersFaced",
+    "lahman": 284,
+    "stats_api": 284,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "gamesPlayed",
+    "lahman": 13,
+    "stats_api": 13,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "gamesStarted",
+    "lahman": 13,
+    "stats_api": 13,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "outs",
+    "lahman": 206,
+    "stats_api": 206,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "earnedRuns",
+    "lahman": 28,
+    "stats_api": 28,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "homeRuns",
+    "lahman": 15,
+    "stats_api": 15,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "baseOnBalls",
+    "lahman": 21,
+    "stats_api": 21,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "hitBatsmen",
+    "lahman": 2,
+    "stats_api": 2,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "strikeOuts",
+    "lahman": 44,
+    "stats_api": 44,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2024,
+    "stat": "battersFaced",
+    "lahman": 295,
+    "stats_api": 295,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "gamesPlayed",
+    "lahman": 32,
+    "stats_api": 32,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "gamesStarted",
+    "lahman": 6,
+    "stats_api": 6,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "outs",
+    "lahman": 244,
+    "stats_api": 244,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "earnedRuns",
+    "lahman": 42,
+    "stats_api": 42,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "homeRuns",
+    "lahman": 15,
+    "stats_api": 15,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "baseOnBalls",
+    "lahman": 23,
+    "stats_api": 23,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "hitBatsmen",
+    "lahman": 4,
+    "stats_api": 4,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "strikeOuts",
+    "lahman": 54,
+    "stats_api": 54,
+    "passed": true
+   },
+   {
+    "pitcher": "Valente Bellozo",
+    "season": 2025,
+    "stat": "battersFaced",
+    "lahman": 348,
+    "stats_api": 348,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "gamesPlayed",
+    "lahman": 17,
+    "stats_api": 17,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "gamesStarted",
+    "lahman": 17,
+    "stats_api": 17,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "outs",
+    "lahman": 262,
+    "stats_api": 262,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "earnedRuns",
+    "lahman": 65,
+    "stats_api": 65,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "homeRuns",
+    "lahman": 18,
+    "stats_api": 18,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "baseOnBalls",
+    "lahman": 38,
+    "stats_api": 38,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "hitBatsmen",
+    "lahman": 2,
+    "stats_api": 2,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "strikeOuts",
+    "lahman": 109,
+    "stats_api": 109,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2024,
+    "stat": "battersFaced",
+    "lahman": 391,
+    "stats_api": 391,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "gamesPlayed",
+    "lahman": 61,
+    "stats_api": 61,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "gamesStarted",
+    "lahman": 0,
+    "stats_api": 0,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "outs",
+    "lahman": 191,
+    "stats_api": 191,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "earnedRuns",
+    "lahman": 28,
+    "stats_api": 28,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "homeRuns",
+    "lahman": 6,
+    "stats_api": 6,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "baseOnBalls",
+    "lahman": 25,
+    "stats_api": 25,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "hitBatsmen",
+    "lahman": 2,
+    "stats_api": 2,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "strikeOuts",
+    "lahman": 80,
+    "stats_api": 80,
+    "passed": true
+   },
+   {
+    "pitcher": "Reid Detmers",
+    "season": 2025,
+    "stat": "battersFaced",
+    "lahman": 266,
+    "stats_api": 266,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "gamesPlayed",
+    "lahman": 33,
+    "stats_api": 33,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "gamesStarted",
+    "lahman": 30,
+    "stats_api": 30,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "outs",
+    "lahman": 480,
+    "stats_api": 480,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "earnedRuns",
+    "lahman": 88,
+    "stats_api": 88,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "homeRuns",
+    "lahman": 24,
+    "stats_api": 24,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "baseOnBalls",
+    "lahman": 63,
+    "stats_api": 63,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "hitBatsmen",
+    "lahman": 2,
+    "stats_api": 2,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "strikeOuts",
+    "lahman": 123,
+    "stats_api": 123,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2024,
+    "stat": "battersFaced",
+    "lahman": 707,
+    "stats_api": 707,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "gamesPlayed",
+    "lahman": 21,
+    "stats_api": 21,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "gamesStarted",
+    "lahman": 1,
+    "stats_api": 1,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "outs",
+    "lahman": 131,
+    "stats_api": 131,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "earnedRuns",
+    "lahman": 15,
+    "stats_api": 15,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "homeRuns",
+    "lahman": 7,
+    "stats_api": 7,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "baseOnBalls",
+    "lahman": 12,
+    "stats_api": 12,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "hitBatsmen",
+    "lahman": 0,
+    "stats_api": 0,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "strikeOuts",
+    "lahman": 22,
+    "stats_api": 22,
+    "passed": true
+   },
+   {
+    "pitcher": "Chris Flexen",
+    "season": 2025,
+    "stat": "battersFaced",
+    "lahman": 178,
+    "stats_api": 178,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "gamesPlayed",
+    "lahman": 21,
+    "stats_api": 21,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "gamesStarted",
+    "lahman": 21,
+    "stats_api": 21,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "outs",
+    "lahman": 260,
+    "stats_api": 260,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "earnedRuns",
+    "lahman": 43,
+    "stats_api": 43,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "homeRuns",
+    "lahman": 11,
+    "stats_api": 11,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "baseOnBalls",
+    "lahman": 40,
+    "stats_api": 40,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "hitBatsmen",
+    "lahman": 3,
+    "stats_api": 3,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "strikeOuts",
+    "lahman": 85,
+    "stats_api": 85,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2024,
+    "stat": "battersFaced",
+    "lahman": 368,
+    "stats_api": 368,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "gamesPlayed",
+    "lahman": 66,
+    "stats_api": 66,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "gamesStarted",
+    "lahman": 1,
+    "stats_api": 1,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "outs",
+    "lahman": 219,
+    "stats_api": 219,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "earnedRuns",
+    "lahman": 25,
+    "stats_api": 25,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "homeRuns",
+    "lahman": 8,
+    "stats_api": 8,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "baseOnBalls",
+    "lahman": 34,
+    "stats_api": 34,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "hitBatsmen",
+    "lahman": 6,
+    "stats_api": 6,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "strikeOuts",
+    "lahman": 66,
+    "stats_api": 66,
+    "passed": true
+   },
+   {
+    "pitcher": "Yariel Rodr\u00edguez",
+    "season": 2025,
+    "stat": "battersFaced",
+    "lahman": 298,
+    "stats_api": 298,
+    "passed": true
+   }
+  ]
+ },
+ "savant": [
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2024,
+   "stat": "gamesPitched",
+   "savant": 33,
+   "stats_api": 33,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2024,
+   "stat": "battersFaced",
+   "savant": 707,
+   "stats_api": 707,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2024,
+   "stat": "strikeOuts",
+   "savant": 123,
+   "stats_api": 123,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2024,
+   "stat": "baseOnBalls",
+   "savant": 63,
+   "stats_api": 63,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2024,
+   "stat": "homeRuns",
+   "savant": 24,
+   "stats_api": 24,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2024,
+   "stat": "hitBatsmen",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2025,
+   "stat": "gamesPitched",
+   "savant": 21,
+   "stats_api": 21,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2025,
+   "stat": "battersFaced",
+   "savant": 178,
+   "stats_api": 178,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2025,
+   "stat": "strikeOuts",
+   "savant": 22,
+   "stats_api": 22,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2025,
+   "stat": "baseOnBalls",
+   "savant": 12,
+   "stats_api": 12,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2025,
+   "stat": "homeRuns",
+   "savant": 7,
+   "stats_api": 7,
+   "passed": true
+  },
+  {
+   "pitcher": "Chris Flexen",
+   "season": 2025,
+   "stat": "hitBatsmen",
+   "savant": 0,
+   "stats_api": 0,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2024,
+   "stat": "gamesPitched",
+   "savant": 15,
+   "stats_api": 15,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2024,
+   "stat": "battersFaced",
+   "savant": 350,
+   "stats_api": 350,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2024,
+   "stat": "strikeOuts",
+   "savant": 57,
+   "stats_api": 57,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2024,
+   "stat": "baseOnBalls",
+   "savant": 27,
+   "stats_api": 27,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2024,
+   "stat": "homeRuns",
+   "savant": 11,
+   "stats_api": 11,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2024,
+   "stat": "hitBatsmen",
+   "savant": 6,
+   "stats_api": 6,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2025,
+   "stat": "gamesPitched",
+   "savant": 62,
+   "stats_api": 62,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2025,
+   "stat": "battersFaced",
+   "savant": 284,
+   "stats_api": 284,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2025,
+   "stat": "strikeOuts",
+   "savant": 64,
+   "stats_api": 64,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2025,
+   "stat": "baseOnBalls",
+   "savant": 25,
+   "stats_api": 25,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2025,
+   "stat": "homeRuns",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2025,
+   "stat": "hitBatsmen",
+   "savant": 0,
+   "stats_api": 0,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2026,
+   "stat": "gamesPitched",
+   "savant": 35,
+   "stats_api": 35,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2026,
+   "stat": "battersFaced",
+   "savant": 151,
+   "stats_api": 151,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2026,
+   "stat": "strikeOuts",
+   "savant": 40,
+   "stats_api": 40,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2026,
+   "stat": "baseOnBalls",
+   "savant": 24,
+   "stats_api": 24,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2026,
+   "stat": "homeRuns",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Graham Ashcraft",
+   "season": 2026,
+   "stat": "hitBatsmen",
+   "savant": 1,
+   "stats_api": 1,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2021,
+   "stat": "gamesPitched",
+   "savant": 18,
+   "stats_api": 18,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2021,
+   "stat": "battersFaced",
+   "savant": 379,
+   "stats_api": 379,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2021,
+   "stat": "strikeOuts",
+   "savant": 81,
+   "stats_api": 81,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2021,
+   "stat": "baseOnBalls",
+   "savant": 22,
+   "stats_api": 22,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2021,
+   "stat": "homeRuns",
+   "savant": 20,
+   "stats_api": 20,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2021,
+   "stat": "hitBatsmen",
+   "savant": 4,
+   "stats_api": 4,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2022,
+   "stat": "gamesPitched",
+   "savant": 50,
+   "stats_api": 50,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2022,
+   "stat": "battersFaced",
+   "savant": 256,
+   "stats_api": 256,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2022,
+   "stat": "strikeOuts",
+   "savant": 72,
+   "stats_api": 72,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2022,
+   "stat": "baseOnBalls",
+   "savant": 13,
+   "stats_api": 13,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2022,
+   "stat": "homeRuns",
+   "savant": 10,
+   "stats_api": 10,
+   "passed": true
+  },
+  {
+   "pitcher": "Eli Morgan",
+   "season": 2022,
+   "stat": "hitBatsmen",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2024,
+   "stat": "gamesPitched",
+   "savant": 17,
+   "stats_api": 17,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2024,
+   "stat": "battersFaced",
+   "savant": 391,
+   "stats_api": 391,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2024,
+   "stat": "strikeOuts",
+   "savant": 109,
+   "stats_api": 109,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2024,
+   "stat": "baseOnBalls",
+   "savant": 38,
+   "stats_api": 38,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2024,
+   "stat": "homeRuns",
+   "savant": 18,
+   "stats_api": 18,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2024,
+   "stat": "hitBatsmen",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2025,
+   "stat": "gamesPitched",
+   "savant": 61,
+   "stats_api": 61,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2025,
+   "stat": "battersFaced",
+   "savant": 266,
+   "stats_api": 266,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2025,
+   "stat": "strikeOuts",
+   "savant": 80,
+   "stats_api": 80,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2025,
+   "stat": "baseOnBalls",
+   "savant": 25,
+   "stats_api": 25,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2025,
+   "stat": "homeRuns",
+   "savant": 6,
+   "stats_api": 6,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2025,
+   "stat": "hitBatsmen",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2026,
+   "stat": "gamesPitched",
+   "savant": 32,
+   "stats_api": 32,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2026,
+   "stat": "battersFaced",
+   "savant": 740,
+   "stats_api": 740,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2026,
+   "stat": "strikeOuts",
+   "savant": 211,
+   "stats_api": 211,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2026,
+   "stat": "baseOnBalls",
+   "savant": 48,
+   "stats_api": 48,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2026,
+   "stat": "homeRuns",
+   "savant": 19,
+   "stats_api": 19,
+   "passed": true
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "season": 2026,
+   "stat": "hitBatsmen",
+   "savant": 5,
+   "stats_api": 5,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2024,
+   "stat": "gamesPitched",
+   "savant": 13,
+   "stats_api": 13,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2024,
+   "stat": "battersFaced",
+   "savant": 295,
+   "stats_api": 295,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2024,
+   "stat": "strikeOuts",
+   "savant": 44,
+   "stats_api": 44,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2024,
+   "stat": "baseOnBalls",
+   "savant": 21,
+   "stats_api": 21,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2024,
+   "stat": "homeRuns",
+   "savant": 15,
+   "stats_api": 15,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2024,
+   "stat": "hitBatsmen",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2025,
+   "stat": "gamesPitched",
+   "savant": 32,
+   "stats_api": 32,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2025,
+   "stat": "battersFaced",
+   "savant": 348,
+   "stats_api": 348,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2025,
+   "stat": "strikeOuts",
+   "savant": 54,
+   "stats_api": 54,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2025,
+   "stat": "baseOnBalls",
+   "savant": 23,
+   "stats_api": 23,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2025,
+   "stat": "homeRuns",
+   "savant": 15,
+   "stats_api": 15,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2025,
+   "stat": "hitBatsmen",
+   "savant": 4,
+   "stats_api": 4,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2026,
+   "stat": "gamesPitched",
+   "savant": 3,
+   "stats_api": 3,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2026,
+   "stat": "battersFaced",
+   "savant": 48,
+   "stats_api": 48,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2026,
+   "stat": "strikeOuts",
+   "savant": 8,
+   "stats_api": 8,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2026,
+   "stat": "baseOnBalls",
+   "savant": 7,
+   "stats_api": 7,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2026,
+   "stat": "homeRuns",
+   "savant": 5,
+   "stats_api": 5,
+   "passed": true
+  },
+  {
+   "pitcher": "Valente Bellozo",
+   "season": 2026,
+   "stat": "hitBatsmen",
+   "savant": 1,
+   "stats_api": 1,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2024,
+   "stat": "gamesPitched",
+   "savant": 9,
+   "stats_api": 9,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2024,
+   "stat": "battersFaced",
+   "savant": 197,
+   "stats_api": 197,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2024,
+   "stat": "strikeOuts",
+   "savant": 39,
+   "stats_api": 39,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2024,
+   "stat": "baseOnBalls",
+   "savant": 12,
+   "stats_api": 12,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2024,
+   "stat": "homeRuns",
+   "savant": 8,
+   "stats_api": 8,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2024,
+   "stat": "hitBatsmen",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2026,
+   "stat": "gamesPitched",
+   "savant": 23,
+   "stats_api": 23,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2026,
+   "stat": "battersFaced",
+   "savant": 474,
+   "stats_api": 474,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2026,
+   "stat": "strikeOuts",
+   "savant": 134,
+   "stats_api": 134,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2026,
+   "stat": "baseOnBalls",
+   "savant": 47,
+   "stats_api": 47,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2026,
+   "stat": "homeRuns",
+   "savant": 12,
+   "stats_api": 12,
+   "passed": true
+  },
+  {
+   "pitcher": "Christian Scott",
+   "season": 2026,
+   "stat": "hitBatsmen",
+   "savant": 9,
+   "stats_api": 9,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2024,
+   "stat": "gamesPitched",
+   "savant": 21,
+   "stats_api": 21,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2024,
+   "stat": "battersFaced",
+   "savant": 368,
+   "stats_api": 368,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2024,
+   "stat": "strikeOuts",
+   "savant": 85,
+   "stats_api": 85,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2024,
+   "stat": "baseOnBalls",
+   "savant": 40,
+   "stats_api": 40,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2024,
+   "stat": "homeRuns",
+   "savant": 11,
+   "stats_api": 11,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2024,
+   "stat": "hitBatsmen",
+   "savant": 3,
+   "stats_api": 3,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2025,
+   "stat": "gamesPitched",
+   "savant": 66,
+   "stats_api": 66,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2025,
+   "stat": "battersFaced",
+   "savant": 298,
+   "stats_api": 298,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2025,
+   "stat": "strikeOuts",
+   "savant": 66,
+   "stats_api": 66,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2025,
+   "stat": "baseOnBalls",
+   "savant": 34,
+   "stats_api": 34,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2025,
+   "stat": "homeRuns",
+   "savant": 8,
+   "stats_api": 8,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2025,
+   "stat": "hitBatsmen",
+   "savant": 6,
+   "stats_api": 6,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2026,
+   "stat": "gamesPitched",
+   "savant": 10,
+   "stats_api": 10,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2026,
+   "stat": "battersFaced",
+   "savant": 45,
+   "stats_api": 45,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2026,
+   "stat": "strikeOuts",
+   "savant": 6,
+   "stats_api": 6,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2026,
+   "stat": "baseOnBalls",
+   "savant": 7,
+   "stats_api": 7,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2026,
+   "stat": "homeRuns",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Yariel Rodr\u00edguez",
+   "season": 2026,
+   "stat": "hitBatsmen",
+   "savant": 1,
+   "stats_api": 1,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2024,
+   "stat": "gamesPitched",
+   "savant": 44,
+   "stats_api": 44,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2024,
+   "stat": "battersFaced",
+   "savant": 224,
+   "stats_api": 224,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2024,
+   "stat": "strikeOuts",
+   "savant": 58,
+   "stats_api": 58,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2024,
+   "stat": "baseOnBalls",
+   "savant": 9,
+   "stats_api": 9,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2024,
+   "stat": "homeRuns",
+   "savant": 4,
+   "stats_api": 4,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2024,
+   "stat": "hitBatsmen",
+   "savant": 2,
+   "stats_api": 2,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2025,
+   "stat": "gamesPitched",
+   "savant": 36,
+   "stats_api": 36,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2025,
+   "stat": "battersFaced",
+   "savant": 137,
+   "stats_api": 137,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2025,
+   "stat": "strikeOuts",
+   "savant": 25,
+   "stats_api": 25,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2025,
+   "stat": "baseOnBalls",
+   "savant": 10,
+   "stats_api": 10,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2025,
+   "stat": "homeRuns",
+   "savant": 3,
+   "stats_api": 3,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2025,
+   "stat": "hitBatsmen",
+   "savant": 0,
+   "stats_api": 0,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2026,
+   "stat": "gamesPitched",
+   "savant": 36,
+   "stats_api": 36,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2026,
+   "stat": "battersFaced",
+   "savant": 137,
+   "stats_api": 137,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2026,
+   "stat": "strikeOuts",
+   "savant": 39,
+   "stats_api": 39,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2026,
+   "stat": "baseOnBalls",
+   "savant": 8,
+   "stats_api": 8,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2026,
+   "stat": "homeRuns",
+   "savant": 4,
+   "stats_api": 4,
+   "passed": true
+  },
+  {
+   "pitcher": "Justin Slaten",
+   "season": 2026,
+   "stat": "hitBatsmen",
+   "savant": 0,
+   "stats_api": 0,
+   "passed": true
+  }
+ ],
+ "reliability": {
+  "h": {
+   "k": {
+    "r": 0.77,
+    "pairs": 4425,
+    "typical_n": 352,
+    "k0": 106
+   },
+   "bb": {
+    "r": 0.603,
+    "pairs": 4425,
+    "typical_n": 352,
+    "k0": 232
+   },
+   "iso": {
+    "r": 0.575,
+    "pairs": 4425,
+    "typical_n": 352,
+    "k0": 261
+   },
+   "babip": {
+    "r": 0.222,
+    "pairs": 4425,
+    "typical_n": 352,
+    "k0": 1235
+   },
+   "ops": {
+    "r": 0.362,
+    "pairs": 4425,
+    "typical_n": 352,
+    "k0": 620
+   },
+   "sba": {
+    "r": 0.756,
+    "pairs": 4425,
+    "typical_n": 352,
+    "k0": 114
+   }
+  },
+  "p": {
+   "k": {
+    "r": 0.452,
+    "pairs": 2971,
+    "typical_n": 328,
+    "k0": 397
+   },
+   "bb": {
+    "r": 0.58,
+    "pairs": 2971,
+    "typical_n": 328,
+    "k0": 237
+   },
+   "hr": {
+    "r": 0.117,
+    "pairs": 2971,
+    "typical_n": 328,
+    "k0": 2475
+   },
+   "gb": {
+    "r": 0.632,
+    "pairs": 2971,
+    "typical_n": 328,
+    "k0": 191
+   },
+   "fip": {
+    "r": 0.264,
+    "pairs": 2971,
+    "typical_n": 328,
+    "k0": 915
+   },
+   "era": {
+    "r": 0.124,
+    "pairs": 2971,
+    "typical_n": 328,
+    "k0": 2317
+   }
+  }
+ }
+}

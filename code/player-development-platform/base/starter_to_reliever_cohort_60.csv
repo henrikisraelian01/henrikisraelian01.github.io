@@ -1,0 +1,61 @@
+pitcher_id,name,team_transition,seasons,transition_type,starter_pitches_app,reliever_pitches_app,starter_tbf,reliever_tbf,starter_velo,reliever_velo,starter_k_pct,starter_bb_pct,starter_hbp_pct,starter_hr_bf_pct,starter_bf_ip,reliever_k_pct,reliever_bb_pct,reliever_hbp_pct,reliever_hr_bf_pct,reliever_bf_ip,c_fip,starter_fip_canonical,reliever_fip_canonical,observed_delta_fip
+whitlock_21,Garrett Whitlock,NYY-MiLB->BOS,2019-2021,Upper-MiLB SP to MLB Multi-IP RP,84.0,25.4,318,294,93.6,95.5,22.6,6.9,0.9,2.2,4.22,27.6,5.8,1.0,2.04,4.01,3.17,3.457,2.838,-0.619
+slaten_24,Justin Slaten,TEX-AA/AAA->BOS,2022-2024,MiLB SP to Rule 5 MLB RP,76.0,20.6,285,221,94.4,96.2,24.2,8.8,1.1,2.81,4.3,26.2,4.1,0.5,1.81,4.0,3.125,3.892,2.522,-1.37
+king_22,Michael King,NYY,2020-2022,MLB Swing SP to Setup RP,68.5,23.8,272,201,93.8,95.7,22.8,8.5,1.1,3.31,4.31,32.8,7.9,1.0,1.49,3.94,3.112,4.243,2.343,-1.9
+mchugh_21,Collin McHugh,HOU->TB,2019-2021,MLB SP to Multi-IP Opener/RP,74.0,26.2,314,252,91.1,93.0,26.1,9.6,1.3,4.14,4.21,29.4,4.8,0.8,1.19,3.94,3.17,4.615,2.125,-2.49
+hendriks_19,Liam Hendriks,OAK,2015-2019,Rotation/Long to Closer,62.0,18.2,280,337,94.3,96.8,23.9,7.1,0.7,2.86,4.25,36.8,6.2,0.6,1.48,3.96,3.214,3.757,1.869,-1.888
+davis_14,Wade Davis,KC,2013-2014,MLB SP to Setup RP,91.2,15.8,610,274,93.2,96.1,18.7,9.0,0.8,3.11,4.5,39.8,8.4,0.4,0.0,3.81,3.132,4.591,1.105,-3.486
+miller_12,Andrew Miller,BOS,2011-2012,MLB SP to Leverage LHRP,86.4,16.9,305,169,93.1,95.8,16.7,13.8,1.3,3.28,4.67,30.2,11.8,1.2,1.18,4.2,3.095,5.642,2.84,-2.802
+britton_14,Zack Britton,BAL,2013-2014,MLB SP to Closer,88.5,15.2,186,293,92.8,95.9,14.5,9.1,1.1,2.69,4.65,21.2,7.8,0.7,1.37,3.84,3.132,4.833,3.167,-1.666
+diaz_16,Edwin Diaz,SEA-AA->SEA,2015-2016,AA SP to MLB High-K RP,86.0,17.4,412,217,94.6,97.6,26.2,8.3,1.0,2.67,4.24,40.6,6.9,0.9,2.3,4.19,3.147,3.58,1.978,-1.602
+iglesias_17,Raisel Iglesias,CIN,2015-2017,MLB Rookie SP to Closer,89.0,17.9,397,304,93.4,96.0,26.2,7.1,1.3,2.77,4.16,30.3,8.9,0.7,1.64,4.0,3.158,3.524,2.739,-0.785
+holmes_22,Clay Holmes,PIT->NYY,2018-2022,MLB/AAA SP to Groundball Closer,72.0,15.6,127,260,93.7,96.6,16.5,18.1,2.4,1.57,4.82,25.0,7.7,1.5,0.77,4.08,3.112,5.469,2.606,-2.863
+lopez_23,Reynaldo Lopez,CHW,2020-2022,MLB SP to Setup RP,84.5,16.1,520,261,94.8,97.5,20.6,9.2,1.2,3.85,4.38,24.1,4.2,0.8,0.38,3.99,3.112,4.866,1.984,-2.882
+jax_22,Griffin Jax,MIN,2021-2022,MLB Rookie SP to Setup RP,79.4,16.4,360,294,93.1,95.6,18.1,8.1,1.1,6.39,4.39,26.5,6.8,0.7,2.38,4.06,3.112,6.381,3.13,-3.251
+hoffman_23,Jeff Hoffman,COL/CIN->PHI,2021-2023,MLB SP to High-Leverage RP,77.2,16.8,333,209,94.0,96.5,23.7,13.5,1.5,3.6,4.56,33.0,9.1,1.0,1.44,3.99,3.255,5.28,2.577,-2.703
+abreu_22,Bryan Abreu,HOU-MiLB->HOU,2019-2022,AA/AAA SP to MLB Setup RP,82.0,17.5,375,251,94.5,97.1,29.6,12.8,1.6,2.4,4.35,35.1,10.4,1.2,0.8,4.16,3.112,3.773,2.072,-1.701
+gaddis_24,Hunter Gaddis,CLE,2023-2024,MLB Spot SP to Setup RP,78.6,14.9,185,290,92.8,95.7,13.0,7.6,1.1,4.86,4.4,22.8,4.5,0.7,1.38,3.88,3.125,5.909,2.657,-3.252
+csmith_24,Cade Smith,CLE-MiLB->CLE,2022-2024,MiLB Multi-IP/SP to Setup RP,54.0,16.4,240,293,94.6,96.7,30.8,10.4,1.2,2.5,4.24,35.2,5.8,0.7,0.34,3.89,3.125,3.367,1.317,-2.05
+mmiller_24,Mason Miller,OAK,2023-2024,MLB Rookie SP to Closer,77.5,16.9,142,251,98.8,100.9,26.8,11.3,1.4,1.41,4.26,41.8,8.4,0.8,2.39,3.86,3.125,3.246,2.163,-1.083
+graveman_21,Kendall Graveman,SEA,2018-2021,MLB SP to Sinker Closer,88.0,15.3,390,218,93.4,96.4,16.9,7.9,1.3,3.59,4.46,28.0,9.2,1.4,1.38,3.89,3.17,4.975,2.926,-2.049
+pomeranz_19,Drew Pomeranz,SF->MIL,2019-2019,Mid-Season SP to Leverage RP,83.2,16.5,355,114,91.7,95.3,23.4,10.7,1.1,4.79,4.55,42.1,7.0,0.9,2.63,3.93,3.214,5.529,2.18,-3.349
+bradley_17,Archie Bradley,ARI,2016-2017,MLB SP to Setup RP,94.0,17.8,628,289,93.3,95.9,22.8,10.7,0.8,2.55,4.43,27.3,7.3,0.7,1.38,3.96,3.158,4.135,2.657,-1.478
+pressly_19,Ryan Pressly,MIN-MiLB->HOU,2013-2019,MiLB SP to Elite Setup/Closer,84.0,15.1,340,211,93.6,95.8,20.6,7.9,0.9,2.35,4.28,34.1,5.7,0.5,2.84,3.88,3.214,3.888,2.722,-1.166
+sewald_21,Paul Sewald,NYM->SEA,2018-2021,Multi-IP/Swing to High-Ride Closer,46.0,17.2,245,255,90.6,92.5,23.3,8.6,1.2,3.67,4.32,40.8,9.4,0.8,3.92,3.94,3.17,4.488,3.168,-1.32
+pjohnson_21,Pierce Johnson,CHC-AAA->SD,2017-2021,AAA SP to Curveball Setup RP,82.0,17.6,310,248,93.2,95.1,24.5,11.0,1.3,2.9,4.36,31.0,10.9,1.2,2.42,4.23,3.17,4.286,3.414,-0.872
+erceg_24,Lucas Erceg,MIL-AA->KC,2022-2024,MiLB SP to High-Velo Closer,72.0,16.2,270,253,95.6,98.4,25.2,11.5,1.1,2.59,4.38,28.5,6.3,0.8,1.19,4.1,3.125,4.048,2.296,-1.752
+duran_22,Jhoan Duran,MIN-AAA->MIN,2019-2022,MiLB SP to Splinker Setup/Closer,84.0,15.8,470,265,96.8,100.8,28.9,9.1,1.1,1.91,4.2,33.6,6.0,0.4,2.26,3.92,3.112,3.012,2.382,-0.63
+strider_22r,Spencer Strider,ATL-MiLB->ATL,2021-2022,MiLB SP to Early-2022 Multi-IP RP,79.0,28.5,385,102,96.4,98.6,35.3,10.9,1.0,2.34,4.14,36.3,10.8,1.0,0.98,4.19,3.112,2.927,2.087,-0.84
+clase_21,Emmanuel Clase,SD/TEX-MiLB->CLE,2018-2021,MiLB SP/Hybrid to Cutter Closer,68.0,13.8,260,275,97.2,100.4,23.1,8.8,1.2,1.54,4.24,26.9,5.8,0.7,0.73,3.95,3.17,3.332,2.19,-1.142
+graterol_22,Brusdar Graterol,MIN-AA->LAD,2019-2022,AA SP to Sinker Setup RP,78.0,14.4,250,200,96.9,99.1,24.4,7.6,1.2,1.2,4.12,21.5,5.0,1.0,1.5,4.03,3.112,2.832,2.89,0.058
+lamet_21,Dinelson Lamet,SD,2019-2021,MLB SP to Post-Injury RP,89.0,18.5,313,168,95.1,96.7,33.5,9.6,1.3,3.83,4.29,29.8,11.3,1.2,2.38,4.35,3.17,3.835,3.555,-0.28
+puk_23,A.J. Puk,OAK-MiLB->MIA,2018-2023,Top-Prospect SP to Closer,81.0,16.9,295,244,95.4,96.9,28.8,10.2,1.4,2.37,4.28,32.0,5.3,1.2,3.28,4.31,3.255,3.598,3.175,-0.423
+butto_24,Jose Butto,NYM,2024-2024,2024 Spot SP to Multi-IP Leverage RP,86.2,21.8,163,139,93.8,95.4,23.3,12.9,1.2,2.45,4.29,29.5,12.2,0.7,1.44,3.86,3.125,4.307,3.064,-1.243
+strahm_24,Matt Strahm,SD->PHI,2019-2024,MLB Swing SP to Elite Setup LHRP,78.4,15.2,480,238,92.4,93.9,24.6,4.6,0.8,4.58,4.2,33.2,4.6,0.8,1.68,3.8,3.125,4.24,2.047,-2.193
+betances_14,Dellin Betances,NYY-AAA->NYY,2013-2014,AAA SP to All-Star Multi-IP RP,88.0,16.8,380,344,94.8,97.4,24.7,13.7,1.6,2.89,4.52,39.2,7.0,0.9,1.16,3.82,3.132,4.672,1.619,-3.053
+chapman_12,Aroldis Chapman,CIN-AAA->CIN,2010-2012,AAA SP to MLB Closer,90.0,16.1,290,274,97.6,99.8,28.6,13.4,1.7,2.41,4.44,44.5,8.4,1.5,1.46,3.82,3.095,3.958,1.555,-2.403
+hicks_23,Jordan Hicks,STL,2022-2023,2022 Rotation Trial to Closer,62.0,17.5,132,280,97.8,100.3,21.2,14.4,1.5,2.27,4.4,28.9,11.4,1.1,1.43,4.26,3.255,4.787,3.182,-1.605
+gallegos_19,Giovanny Gallegos,NYY-AAA->STL,2017-2019,MiLB SP/Long to High-Ride Setup,66.0,15.0,275,281,92.2,94.0,27.6,6.9,0.7,2.91,4.14,33.1,5.7,0.7,3.2,3.8,3.214,3.439,3.009,-0.43
+stephan_22,Trevor Stephan,NYY-AA->CLE,2019-2022,AA SP to Rule 5 Setup RP,83.0,16.3,365,269,93.4,95.8,26.3,8.5,1.1,3.29,4.26,30.5,6.7,0.7,1.12,4.23,3.112,3.92,2.087,-1.833
+emorgan_22,Eli Morgan,CLE,2021-2022,MLB Rookie SP to Multi-IP RP,82.6,19.8,381,267,90.6,92.4,21.3,5.8,0.8,4.99,4.27,27.0,4.9,0.7,3.75,4.0,3.112,4.908,3.574,-1.334
+hentges_22,Sam Hentges,CLE,2021-2022,MLB Rookie SP to Leverage LHRP,74.5,15.7,316,250,93.6,95.6,21.5,10.1,1.3,3.8,4.6,28.8,7.6,0.8,1.2,4.03,3.112,4.98,2.435,-2.545
+herrin_24,Tim Herrin,CLE-AAA->CLE,2022-2024,MiLB Swing/SP to Leverage LHRP,52.0,14.8,255,259,93.8,95.6,26.7,10.6,1.2,2.75,4.3,26.3,8.5,1.2,1.16,3.96,3.125,3.888,2.792,-1.096
+fairbanks_20,Pete Fairbanks,TEX-MiLB->TB,2018-2020,MiLB SP to High-Spin Setup RP,74.0,17.8,240,117,95.2,98.1,26.2,9.2,1.2,2.5,4.25,33.3,12.0,0.9,1.71,4.39,3.192,3.672,2.943,-0.729
+bautista_22,Felix Bautista,BAL-MiLB->BAL,2019-2022,MiLB SP/Hybrid to Dominant Closer,64.0,15.9,245,257,96.4,99.4,29.8,13.9,1.6,2.04,4.38,34.2,8.9,0.8,2.33,3.91,3.112,3.7,2.76,-0.94
+munoz_22,Andres Munoz,SD-MiLB->SEA,2018-2022,MiLB Transition to 100-mph Setup,58.0,16.0,210,257,97.6,100.2,29.5,11.4,1.4,1.43,4.25,37.4,5.8,1.2,1.95,3.95,3.112,3.027,1.988,-1.039
+dominguez_18,Seranthony Dominguez,PHI-AA->PHI,2017-2018,AA SP to MLB High-Leverage RP,84.0,16.4,345,224,95.5,98.0,26.1,9.3,1.2,2.32,4.26,33.0,9.8,0.9,1.79,3.86,3.149,3.552,2.739,-0.813
+alvarado_18,Jose Alvarado,TB-MiLB->TB,2016-2018,MiLB SP to Power Sinker LHRP,76.0,16.7,300,268,95.4,97.7,24.3,14.0,1.7,1.67,4.45,29.9,10.8,1.1,0.37,4.19,3.149,4.048,2.341,-1.707
+gsoto_21,Gregory Soto,DET,2019-2021,MiLB/Spot SP to All-Star Closer,78.0,17.5,262,274,95.1,97.8,19.5,13.0,1.5,3.44,4.54,27.7,14.6,1.5,2.55,4.3,3.17,5.405,4.29,-1.115
+lugo_22,Seth Lugo,NYM,2017-2019,MLB Rotation SP to Multi-IP Setup,88.0,17.4,434,310,92.5,94.6,19.6,5.8,0.9,2.99,4.28,33.5,5.2,0.6,2.58,3.88,3.214,4.06,2.591,-1.469
+nmartinez_22,Nick Martinez,SD,2022-2022,2022 Rotation to Multi-IP Bullpen,89.5,21.4,245,200,92.3,94.1,21.2,9.8,1.2,3.67,4.35,21.5,6.0,0.5,2.0,3.97,3.112,4.778,3.211,-1.567
+pagan_19,Emilio Pagan,SEA-MiLB->TB,2016-2019,Multi-IP/MiLB Starter to Closer,56.0,15.6,250,273,93.4,95.6,27.2,8.0,0.8,3.2,4.18,35.2,4.8,0.4,3.66,3.9,3.214,3.782,2.932,-0.85
+jimenez_23,Joe Jimenez,DET->ATL,2019-2023,Early Multi-Role to High-Ride RP,44.0,16.2,230,239,94.2,95.4,29.1,10.4,1.3,4.35,4.32,30.5,5.9,0.8,2.93,4.24,3.255,4.7,3.136,-1.564
+adam_22,Jason Adam,KC-MiLB->TB,2017-2022,MiLB SP to Sweeper Setup RP,79.0,15.1,320,240,92.8,94.7,24.4,7.8,0.9,2.5,4.22,31.3,7.1,1.3,2.08,3.79,3.112,3.526,2.719,-0.807
+tscott_23,Tanner Scott,BAL-MiLB->MIA,2017-2023,AA Three-Inning SP to Elite LHRP,58.0,16.2,280,306,95.8,97.4,27.5,14.6,1.4,1.79,4.42,33.9,7.8,0.7,0.98,3.92,3.255,3.974,2.096,-1.878
+rgarrett_24,Reed Garrett,TEX-MiLB->NYM,2018-2024,MiLB SP to Splitter Leverage RP,76.0,18.2,310,250,93.6,96.0,21.9,10.0,1.3,2.9,4.38,33.2,12.0,1.2,2.4,4.36,3.125,4.343,3.317,-1.026
+nunez_24,Dedniel Nunez,NYM-MiLB->NYM,2021-2024,MiLB SP to High-Spin Setup RP,72.0,17.4,265,138,94.2,96.6,26.8,9.4,1.1,2.64,4.25,34.8,5.8,0.7,2.17,3.94,3.125,3.644,2.263,-1.381
+estrada_24,Jeremiah Estrada,CHC-MiLB->SD,2021-2024,Low-MiLB SP to Chitter Setup RP,64.0,16.8,220,254,94.8,97.2,29.1,10.5,1.4,2.27,4.28,37.0,9.1,0.8,2.36,4.19,3.125,3.425,2.554,-0.871
+kerkering_24,Orion Kerkering,PHI-MiLB->PHI,2022-2024,College/MiLB Hybrid to Sweeper RP,56.0,16.3,215,256,95.2,97.5,28.4,9.8,1.4,1.86,4.24,28.9,6.6,1.2,0.78,4.06,3.125,3.167,2.14,-1.027
+bummer_19,Aaron Bummer,CHW-MiLB->CHW,2016-2019,MiLB SP to Groundball Setup LHRP,75.0,15.8,290,271,92.6,95.1,22.1,9.3,1.4,1.72,4.28,22.1,8.9,1.1,1.48,4.0,3.214,3.653,3.416,-0.237
+rivera_96,Mariano Rivera,NYY,1995-1996,MLB Rookie SP to Setup/Closer,86.5,19.2,301,425,93.2,95.8,16.9,10.0,1.0,3.65,4.49,30.6,8.0,0.5,0.24,3.95,3.15,5.245,1.863,-3.382
+eckersley_88,Dennis Eckersley,OAK,1986-1988,MLB Veteran SP to Hall-of-Fame Closer,94.0,14.2,849,281,89.8,91.6,16.6,5.1,0.6,3.18,4.22,24.9,3.9,0.4,1.78,3.87,3.04,4.105,2.507,-1.598

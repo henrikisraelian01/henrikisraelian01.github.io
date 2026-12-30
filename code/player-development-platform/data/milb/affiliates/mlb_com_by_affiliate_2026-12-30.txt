@@ -1,0 +1,33 @@
+# Source: MLB.com, "Minor League Baseball teams by affiliate", https://mlb.com/milb/about/teams/by-affiliate
+# Read Dec. 30, 2026. Page copyright line: "(c) 2026 MLB Advanced Media, LP." The page lists no Rookie or complex teams by club.
+# Club | Triple-A | Double-A | High-A | Single-A
+Baltimore Orioles | Norfolk Tides | Chesapeake Baysox | Frederick Keys | Delmarva Shorebirds
+Boston Red Sox | Worcester Red Sox | Portland Sea Dogs | Greenville Drive | Salem RidgeYaks
+New York Yankees | Scranton/Wilkes-Barre Highlanders | Somerset Patriots | Hudson Valley Renegades | Tampa Tarpons
+Tampa Bay Rays | Durham Bulls | Montgomery Biscuits | Bowling Green Hot Rods | Charleston RiverDogs
+Toronto Blue Jays | Buffalo Bisons | New Hampshire Fisher Cats | Vancouver Canadians | Dunedin Blue Jays
+Chicago White Sox | Charlotte Knights | Birmingham Barons | Winston-Salem Dash | Kannapolis Cannon Ballers
+Cleveland Guardians | Columbus Clippers | Akron RubberDucks | Lake County Captains | Hill City Howlers
+Detroit Tigers | Toledo Mud Hens | Erie SeaWolves | West Michigan Whitecaps | Lakeland Flying Tigers
+Kansas City Royals | Omaha Storm Chasers | Northwest Arkansas Naturals | Quad Cities River Bandits | Columbia Fireflies
+Minnesota Twins | St. Paul Saints | Wichita Turbo Tubs | Cedar Rapids Kernels | Fort Myers Mighty Mussels
+Athletics | Las Vegas Aviators | Midland RockHounds | Lansing Lugnuts | Stockton Ports
+Houston Astros | Sugar Land Space Cowboys | Corpus Christi Hooks | Asheville Tourists | Fayetteville Woodpeckers
+Los Angeles Angels | Salt Lake Bees | Rocket City Trash Pandas | Tri-City Dust Devils | Rancho Cucamonga Quakes
+Seattle Mariners | Tacoma Rainiers | Arkansas Travelers | Everett AquaSox | Inland Empire 66ers
+Texas Rangers | Round Rock Express | Frisco RoughRiders | Hub City Spartanburgers | Hickory Crawdads
+Atlanta Braves | Gwinnett Stripers | Columbus Clingstones | Rome Emperors | Augusta GreenJackets
+Miami Marlins | Jacksonville Jumbo Shrimp | Pensacola Blue Wahoos | Beloit Sky Carp | Jupiter Hammerheads
+New York Mets | Syracuse Mets | Binghamton Rumble Ponies | Brooklyn Cyclones | St. Lucie Mets
+Philadelphia Phillies | Lehigh Valley IronPigs | Reading Fightin Phils | Jersey Shore BlueClaws | Clearwater Threshers
+Washington Nationals | Rochester Red Wings | Harrisburg Senators | Wilmington Blue Rocks | Fredericksburg Nationals
+Chicago Cubs | Iowa Cubs | Knoxville Smokies | South Bend Cubs | Myrtle Beach Pelicans
+Cincinnati Reds | Louisville Bats | Chattanooga Lookouts | Dayton Dragons | Daytona Tortugas
+Milwaukee Brewers | Nashville Sounds | Biloxi Shuckers | Wisconsin Timber Rattlers | Wilson Warbirds
+Pittsburgh Pirates | Indianapolis Indians | Altoona Curve | Greensboro Grasshoppers | Bradenton Marauders
+St. Louis Cardinals | Memphis Redbirds | Ozarks Springbirds | Peoria Chiefs | Palm Beach Cardinals
+Arizona Diamondbacks | Reno Aces | Amarillo Sod Poodles | Hillsboro Hops | Visalia Rawhide
+Colorado Rockies | Albuquerque Isotopes | Hartford Yard Goats | Spokane Indians | Fresno Grizzlies
+Los Angeles Dodgers | Oklahoma City Comets | Tulsa Drillers | Great Lakes Loons | Ontario Tower Buzzers
+San Diego Padres | El Paso Chihuahuas | San Antonio Missions | Fort Wayne TinCaps | Lake Elsinore Storm
+San Francisco Giants | Sacramento River Cats | Richmond Flying Squirrels | Eugene Emeralds | San Jose Giants

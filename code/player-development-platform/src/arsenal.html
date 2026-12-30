@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pitch arsenal lab · Henrik Israelian</title>
+<meta name="description" content="Statcast pitches for eight pitchers from Baseball Savant: arsenal, movement against league pitch types, locations, game trends, release point and spin axis, count usage, whiff models and source checks.">
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="author"><svg viewBox="0 0 42 42" aria-hidden="true" width="38" height="38"><path d="M21 1 41 21 21 41 1 21Z" fill="#8ce2c2"/><circle cx="21" cy="21" r="12" fill="#092d37"/><path d="M13 13Q23 21 13 29M29 13Q19 21 29 29" fill="none" stroke="#8ce2c2" stroke-width="2"/></svg><div>Henrik Israelian<small>Baseball operations</small></div></div>
+<div class="mast-end"><span>PLAYER DEVELOPMENT &nbsp; / &nbsp; 3.3.1</span><a href="https://henrikisraelian01.github.io/" target="_blank" rel="noopener">Portfolio ↗</a></div></div>
+<div class="wrap intro"><div class="kicker">Pitching research &nbsp; / &nbsp; Statcast 2021–2026</div>
+<h1>Pitch arsenal lab</h1>
+<p id="lede">Every regular-season pitch thrown by eight pitchers, compared with every pitcher in the league who throws the same pitch.</p>
+</div>
+<nav class="wrap" aria-label="Lab pages" id="tabs">
+<button data-tab="arsenal" aria-pressed="true">Arsenal</button><button data-tab="movement">Movement</button><button data-tab="locations">Locations</button><button data-tab="trends">Game trends</button><button data-tab="release">Release &amp; spin</button><button data-tab="results">Results &amp; counts</button><button data-tab="relief">Rotation to relief</button><button data-tab="model">Whiff model</button><button data-tab="method">Method &amp; checks</button>
+</nav>
+</header>
+<main class="wrap">
+<div class="tools" id="controls">
+<label>Pitcher<select id="pitcher"></select></label>
+<label>Season<select id="season"></select></label>
+<label>Batter<select id="side"><option value="A">Both sides</option><option value="L">Left-handed</option><option value="R">Right-handed</option></select></label>
+<label>Count<select id="count"><option value="all">All counts</option><option value="first">0-0</option><option value="ahead">Pitcher ahead</option><option value="even">Even (after 0-0)</option><option value="behind">Pitcher behind</option><option value="two">Two strikes</option></select></label>
+<button type="button" class="plain" id="reset">Reset</button>
+<button type="button" id="print">Coaching report ⎙</button>
+<button type="button" class="primary" id="export">Download pitches ↓</button>
+</div>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<p class="filterline" id="filterline"></p>
+
+<section id="v-arsenal" data-view="arsenal">
+<article class="card"><div class="blockhead"><div><div class="over" id="ars-over">Arsenal</div><h2>Pitch by pitch type</h2></div><div class="legend small" id="ars-note"></div></div>
+<div class="clip" id="ars-table"></div>
+<p class="small muted">Horizontal break is shown from the pitcher's side: positive numbers move toward his arm side, negative toward his glove side. Induced vertical break is the movement spin adds or removes, without gravity. Rates are per pitch except whiffs, which are per swing.</p></article>
+<article class="card"><div class="blockhead"><div><div class="over">League standing</div><h2 id="pct-title">Where each pitch ranks</h2></div></div>
+<p class="small muted" id="pct-note"></p>
+<div id="pct-strips"></div></article>
+<article class="card" id="change-card"><div class="blockhead"><div><div class="over">Season to season</div><h2 id="change-title">What changed</h2></div></div><div class="clip" id="change-table"></div></article>
+</section>
+
+<section id="v-movement" data-view="movement" hidden>
+<div class="split">
+<article class="card"><div class="blockhead"><div><div class="over">Pitch shape</div><h2>Movement profile</h2></div>
+<div class="seg" role="group" aria-label="Color points by"><button data-color="type" aria-pressed="true">Pitch type</button><button data-color="result">Result</button></div></div>
+<div class="chips" id="type-chips" aria-label="Show or hide pitch types"></div>
+<div id="mov-chart" class="chartbox"></div><p class="caption" id="mov-cap" aria-live="polite"></p>
+<p class="small muted">Each dot is one pitch, seen from the pitcher's side. Solid outlines hold the middle 50% of every pitch of that type thrown by same-handed pitchers that season; dashed outlines hold 90%. Labels sit at each pitch's average.</p></article>
+<article class="card"><div class="over">Pitch pairs</div><h2>How far apart two pitches finish</h2>
+<div class="pairpick"><label>First<select id="pairA"></select></label><label>Second<select id="pairB"></select></label></div>
+<div id="pair-chart"></div><div id="pair-table"></div>
+<p class="small muted">Gaps compare the two pitches' averages. League figures use same-handed pitchers who threw both pitches at least 50 times that season.</p></article>
+</div>
+<article class="card"><div class="over">Averages</div><h2>Shape table</h2><div class="clip" id="shape-table"></div></article>
+</section>
+
+<section id="v-locations" data-view="locations" hidden>
+<article class="card"><div class="blockhead"><div><div class="over">Catcher's view</div><h2>Where each pitch crossed the plate</h2></div>
+<div class="seg" role="group" aria-label="Pitches shown"><button data-loc="all" aria-pressed="true">All pitches</button><button data-loc="whiff">Whiffs</button><button data-loc="called">Called strikes</button><button data-loc="contact">Balls in play</button></div></div>
+<p class="note" id="loc-note"></p>
+<div class="multiples" id="loc-grid"></div>
+<p class="small muted">Darker cells hold a larger share of that pitch's locations. The box is the average strike zone for the batters he faced. The plate is 17 inches wide.</p></article>
+</section>
+
+<section id="v-trends" data-view="trends" hidden>
+<article class="card"><div class="blockhead"><div><div class="over">Game by game</div><h2 id="trend-title">Velocity</h2></div>
+<label class="inline">Measure<select id="trend-metric"><option value="velo">Average velocity</option><option value="top">Top velocity</option><option value="ivb">Induced vertical break</option><option value="hb">Horizontal break</option><option value="usage">Share of pitches</option></select></label></div>
+<div id="trend-chart" class="chartbox"></div><p class="caption" id="trend-cap" aria-live="polite"></p>
+<p class="small muted">Starts are marked S on the strip above the chart. A pitch type needs three pitches in a game to be plotted for that game.</p></article>
+<article class="card"><div class="over">Game log</div><h2>Every appearance</h2><div class="clip" id="game-table"></div></article>
+</section>
+
+<section id="v-release" data-view="release" hidden>
+<article class="card"><div class="blockhead"><div><div class="over" id="rel-over">Release</div><h2>Where each pitch leaves his hand</h2></div>
+<div class="seg" role="group" aria-label="Compare with"><button data-relcmp="none" aria-pressed="true">This season</button><button data-relcmp="prev">Against previous season</button></div></div>
+<div class="relgrid"><div id="rel-chart" class="chartbox"></div><div id="rel-kpis"></div></div>
+<p class="small muted">Seen from behind the pitcher, so his arm side is always to the right. Each dot is one pitch. Large dots are each pitch type's average. Release points that sit close together make pitches harder to tell apart out of the hand.</p></article>
+<article class="card"><div class="over">By pitch type</div><h2>Release, approach and spin</h2><div class="clip" id="rel-table"></div>
+<p class="small muted">Heights and sides are in feet. The gap from the fastball is the distance in inches between average release points. Approach angle is the angle the pitch enters the zone at, where 0° is flat. Total drop, in inches, includes gravity. Perceived velocity adjusts for extension. Spin axis and the axis the pitch moved like use clock time from behind the pitcher, so 12:00 is pure backspin. A large gap between them, in minutes, is possible evidence of seam-shifted wake. Measurement error can also produce one, so treat it as something to check, not a finding.</p></article>
+<div class="split even">
+<article class="card"><div class="over">Spin axis</div><h2>Spin direction against observed movement</h2><div id="axis-chart"></div>
+<p class="small muted">Lines point where the spin alone would push the pitch. Hollow circles show where the pitch actually moved, worked out from its movement.</p></article>
+<article class="card"><div class="over">Consistency</div><h2>How repeatable each pitch is</h2><div class="clip" id="cons-table"></div>
+<p class="small muted">Standard deviation within the season. Smaller is more repeatable. With the previous-season view on, the small number is the change, green when it got tighter.</p></article>
+</div>
+<article class="card"><div class="blockhead"><div><div class="over">Game by game</div><h2 id="rel-trend-title">Release height</h2></div>
+<label class="inline">Measure<select id="rel-metric"><option value="height">Release height</option><option value="side">Release side</option><option value="ext">Extension</option><option value="arm">Arm angle</option><option value="vaa">Fastball approach angle</option></select></label></div>
+<div id="rel-trend" class="chartbox"></div><p class="caption" id="rel-trend-cap"></p></article>
+</section>
+
+<section id="v-results" data-view="results" hidden>
+<article class="card"><div class="blockhead"><div><div class="over" id="res-over">Outcomes</div><h2>Results by pitch</h2></div></div><div class="clip" id="res-table"></div>
+<p class="small muted">CSW is called strikes plus whiffs per pitch. Chase is swings at pitches outside the zone. Put-away is strikeouts per two-strike pitch. xwOBA on contact uses exit velocity and launch angle. Run value is from the pitcher's side, so positive numbers are good for him.</p></article>
+<div class="split">
+<article class="card"><div class="over">Against the league</div><h2>Whiff rate with its margin of error</h2><div id="whiff-chart" class="chartbox"></div>
+<p class="small muted">Bars show the 95% interval for the pitcher's rate given his number of swings. The tick is the league rate for that pitch type, same-handed pitchers, same season.</p></article>
+<article class="card"><div class="over">Sequencing</div><h2>Pitch mix by count</h2><div id="count-chart"></div>
+<p class="small muted">Each bar adds to 100%. Two strikes overlaps the other rows.</p></article>
+</div>
+</section>
+
+<section id="v-relief" data-view="relief" hidden>
+<div class="sectiontitle"><div class="over">Links to the 3.2 bullpen study</div><h2>From rotation to relief, pitch by pitch</h2>
+<p>The 3.2 study measured FIP before and after a move to the bullpen using season totals. Six pitchers in the study made that move inside the seasons these pitch files cover, five in 2025 and Eli Morgan in 2022, so their pitches show what changed in the arsenal itself.</p></div>
+<div id="relief-cards"></div>
+<div class="split even">
+<article class="card"><div class="over">Primary fastball</div><h2>Velocity, before and after the move</h2><div id="relief-velo"></div></article>
+<article class="card"><div class="over">Season totals from 3.2</div><h2>FIP, before and after the move</h2><div id="relief-fip"></div></article>
+</div>
+<article class="card"><div class="over">Arsenal</div><h2>Pitch mix, before and after the move</h2><div class="clip" id="relief-mix"></div></article>
+<aside class="take" id="relief-take"></aside>
+</section>
+
+<section id="v-model" data-view="model" hidden>
+<div class="split">
+<article class="card"><div class="over">Shape against results</div><h2 id="mx-title">Expected and actual whiffs</h2><div id="mx-chart" class="chartbox"></div>
+<p class="small muted" id="mx-note"></p></article>
+<article class="card" id="sandbox"><div class="over">Pitch design sandbox</div><h2>What if the shape changed?</h2>
+<label>Pitch<select id="sb-type"></select></label>
+<div id="sb-sliders"></div><div id="sb-out" aria-live="polite"></div>
+<p class="small muted">The model shows how swings against similar shapes have gone. It cannot say what a change would do to command, health or how hitters adjust.</p></article>
+</div>
+<article class="card"><div class="over">Model card</div><h2>Six tests of the whiff models</h2><div id="model-card"></div></article>
+</section>
+
+<section id="v-method" data-view="method" hidden>
+<div class="sectiontitle"><div class="over">Data, definitions and checks</div><h2>Every number traces to a pitch</h2><p id="method-lede"></p></div>
+<div class="split">
+<article class="card"><div class="over">Source</div><h2>Where the pitches come from</h2><div id="m-source"></div></article>
+<article class="card"><div class="over">Definitions</div><h2>How each measure is calculated</h2><div id="m-defs"></div></article>
+</div>
+<article class="card"><div class="blockhead"><div><div class="over">Independent checks</div><h2 id="ref-title">Published figures, recomputed</h2></div></div><div class="clip" id="m-ref"></div></article>
+<article class="card"><div class="over">Two pitch sources</div><h2>Savant's export against the public copy</h2><div id="m-savant"></div></article>
+<div class="split">
+<article class="card"><div class="over">Data checks</div><h2>Each pitcher-season</h2><div class="clip" id="m-int"></div></article>
+<article class="card"><div class="over">Measurement changes</div><h2>What is not comparable across years</h2><div id="m-change"></div></article>
+</div>
+<article class="card"><div class="blockhead"><div><div class="over">Platform profile audit</div><h2 id="plat-title">Stored values against the pitches</h2></div></div><p class="note" id="plat-note"></p><div class="clip" id="m-plat"></div></article>
+<article class="card"><div class="over">Limits and sources</div><h2>What this lab cannot tell you</h2><div id="m-limits"></div></article>
+</section>
+<section id="report" aria-label="Coaching report"></section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<footer class="wrap">Henrik Israelian &nbsp; · &nbsp; Player development 3.3.1 <span>Pitch data from <a href="https://baseballsavant.mlb.com/statcast_search" target="_blank" rel="noopener">Baseball Savant ↗</a>. League baselines from a <a href="https://github.com/aidaneichman/the-tell" target="_blank" rel="noopener">checksummed public copy ↗</a></span></footer>
+<script id="lab" type="application/json">__PAYLOAD__</script>
+<script>/*__JS__*/</script></body>
+</html>

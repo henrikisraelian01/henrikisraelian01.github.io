@@ -1,6 +1,14 @@
 # Code
 
-Python, SQL and JavaScript behind eight projects on the site. Every project has tests that pin its published figures, a data dictionary and run steps.
+Python, SQL, JavaScript and TypeScript behind nine projects. The player development platform and compliance tool have separate setup and test instructions.
+
+## player-development-platform/
+
+[Player Development 3.5](player-development-platform/) includes the prospect lab, pitch arsenal, bullpen study, model evaluations, data and printable plans. The [four cases](../reports/player-development/) pair recommendations with the outputs in [case_studies.json](player-development-platform/case_studies.json). Run [case_studies.py](player-development-platform/case_studies.py) in the platform folder to reproduce those calculations. The [project guide](player-development-platform/README.md) explains model limitations and how to rebuild the app.
+
+## Original Python and SQL projects
+
+Run these commands from the code folder for the seven research projects.
 
 ```
 pip install -r requirements.txt     # exact versions the results were produced with

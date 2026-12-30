@@ -1,0 +1,202 @@
+team_id,team,level,org,links,next_best,verified,method,source,parent_mlb_id,agrees,inferred,org_name
+431,Gwinnett Stripers,Triple-A,ATL,49.0,0.0,ATL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,144,True,ATL,Atlanta Braves
+1410,Lehigh Valley IronPigs,Triple-A,PHI,46.0,0.0,PHI,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,143,True,PHI,Philadelphia Phillies
+561,Salt Lake Bees,Triple-A,LAA,54.0,0.0,LAA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,108,True,LAA,Los Angeles Angels
+484,Indianapolis Indians,Triple-A,PIT,54.0,1.0,PIT,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,134,True,PIT,Pittsburgh Pirates
+512,Toledo Mud Hens,Triple-A,DET,48.0,1.0,DET,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,116,True,DET,Detroit Tigers
+102,Round Rock Express,Triple-A,TEX,43.0,0.0,TEX,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,140,True,TEX,Texas Rangers
+2310,Reno Aces,Triple-A,ARI,44.0,0.0,ARI,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,109,True,ARI,Arizona Diamondbacks
+541,Omaha Storm Chasers,Triple-A,KC,29.0,0.0,KC,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,118,True,KC,Kansas City Royals
+416,Louisville Bats,Triple-A,CIN,33.0,0.0,CIN,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,113,True,CIN,Cincinnati Reds
+238,Oklahoma City Comets,Triple-A,LAD,19.0,0.0,LAD,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,119,True,LAD,Los Angeles Dodgers
+552,Syracuse Mets,Triple-A,NYM,82.0,2.0,NYM,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,121,True,NYM,New York Mets
+400,Las Vegas Aviators,Triple-A,ATH,40.0,0.0,ATH,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,133,True,ATH,Athletics
+494,Charlotte Knights,Triple-A,CWS,45.0,0.0,CWS,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,145,True,CWS,Chicago White Sox
+234,Durham Bulls,Triple-A,TB,44.0,1.0,TB,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,139,True,TB,Tampa Bay Rays
+533,Worcester Red Sox,Triple-A,BOS,28.0,1.0,BOS,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,111,True,BOS,Boston Red Sox
+235,Memphis Redbirds,Triple-A,STL,31.0,1.0,STL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,138,True,STL,St. Louis Cardinals
+342,Albuquerque Isotopes,Triple-A,COL,37.0,0.0,COL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,115,True,COL,Colorado Rockies
+529,Tacoma Rainiers,Triple-A,SEA,24.0,1.0,SEA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,136,True,SEA,Seattle Mariners
+4904,El Paso Chihuahuas,Triple-A,SD,44.0,0.0,SD,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,135,True,SD,San Diego Padres
+422,Buffalo Bisons,Triple-A,TOR,71.0,1.0,TOR,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,141,True,TOR,Toronto Blue Jays
+5434,Sugar Land Space Cowboys,Triple-A,HOU,49.0,1.0,HOU,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,117,True,HOU,Houston Astros
+445,Columbus Clippers,Triple-A,CLE,37.0,0.0,CLE,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,114,True,CLE,Cleveland Guardians
+564,Jacksonville Jumbo Shrimp,Triple-A,MIA,22.0,1.0,MIA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,146,True,MIA,Miami Marlins
+531,Scranton/Wilkes-Barre RailRiders,Triple-A,NYY,37.0,0.0,NYY,"MLB.com list, 2027 name Scranton/Wilkes-Barre Highlanders",https://www.milb.com/news/elevate-your-fun-introducing-the-swb-highlanders,147,True,NYY,New York Yankees
+451,Iowa Cubs,Triple-A,CHC,26.0,0.0,CHC,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,112,True,CHC,Chicago Cubs
+534,Rochester Red Wings,Triple-A,WSH,46.0,2.0,WSH,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,120,True,WSH,Washington Nationals
+1960,St. Paul Saints,Triple-A,MIN,46.0,0.0,MIN,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,142,True,MIN,Minnesota Twins
+556,Nashville Sounds,Triple-A,MIL,32.0,0.0,MIL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,158,True,MIL,Milwaukee Brewers
+105,Sacramento River Cats,Triple-A,SF,60.0,0.0,SF,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,137,True,SF,San Francisco Giants
+568,Norfolk Tides,Triple-A,BAL,55.0,0.0,BAL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,110,True,BAL,Baltimore Orioles
+505,Binghamton Rumble Ponies,Double-A,NYM,98.0,0.0,NYM,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,121,True,NYM,New York Mets
+6325,Columbus Clingstones,Double-A,ATL,69.0,1.0,ATL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,144,True,ATL,Atlanta Braves
+546,Portland Sea Dogs,Double-A,BOS,53.0,0.0,BOS,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,111,True,BOS,Boston Red Sox
+1350,Northwest Arkansas Naturals,Double-A,KC,44.0,0.0,KC,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,118,True,KC,Kansas City Royals
+540,Frisco RoughRiders,Double-A,TEX,57.0,0.0,TEX,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,140,True,TEX,Texas Rangers
+1956,Somerset Patriots,Double-A,NYY,61.0,1.0,NYY,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,147,True,NYY,New York Yankees
+418,Chesapeake Baysox,Double-A,BAL,76.0,1.0,BAL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,110,True,BAL,Baltimore Orioles
+522,Reading Fightin Phils,Double-A,PHI,72.0,1.0,PHI,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,143,True,PHI,Philadelphia Phillies
+510,San Antonio Missions,Double-A,SD,59.0,0.0,SD,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,135,True,SD,San Diego Padres
+106,Erie SeaWolves,Double-A,DET,67.0,0.0,DET,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,116,True,DET,Detroit Tigers
+482,Corpus Christi Hooks,Double-A,HOU,76.0,1.0,HOU,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,117,True,HOU,Houston Astros
+440,Springfield Cardinals,Double-A,STL,61.0,1.0,STL,"MLB.com list, 2027 name Ozarks Springbirds",https://www.mlb.com/reds/news/st-louis-affiliate-unveils-ozarks-springbirds-identity,138,True,STL,St. Louis Cardinals
+452,Altoona Curve,Double-A,PIT,81.0,0.0,PIT,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,134,True,PIT,Pittsburgh Pirates
+463,New Hampshire Fisher Cats,Double-A,TOR,87.0,2.0,TOR,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,141,True,TOR,Toronto Blue Jays
+421,Montgomery Biscuits,Double-A,TB,41.0,1.0,TB,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,139,True,TB,Tampa Bay Rays
+5368,Amarillo Sod Poodles,Double-A,ARI,62.0,0.0,ARI,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,109,True,ARI,Arizona Diamondbacks
+247,Birmingham Barons,Double-A,CWS,62.0,1.0,CWS,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,145,True,CWS,Chicago White Sox
+547,Harrisburg Senators,Double-A,WSH,70.0,0.0,WSH,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,120,True,WSH,Washington Nationals
+538,Hartford Yard Goats,Double-A,COL,38.0,0.0,COL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,115,True,COL,Colorado Rockies
+4124,Pensacola Blue Wahoos,Double-A,MIA,37.0,3.0,MIA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,146,True,MIA,Miami Marlins
+5015,Biloxi Shuckers,Double-A,MIL,47.0,0.0,MIL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,158,True,MIL,Milwaukee Brewers
+237,Midland RockHounds,Double-A,ATH,60.0,1.0,ATH,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,133,True,ATH,Athletics
+559,Rocket City Trash Pandas,Double-A,LAA,44.0,1.0,LAA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,108,True,LAA,Los Angeles Angels
+553,Knoxville Smokies,Double-A,CHC,47.0,0.0,CHC,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,112,True,CHC,Chicago Cubs
+260,Tulsa Drillers,Double-A,LAD,26.0,1.0,LAD,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,119,True,LAD,Los Angeles Dodgers
+402,Akron RubberDucks,Double-A,CLE,54.0,1.0,CLE,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,114,True,CLE,Cleveland Guardians
+498,Chattanooga Lookouts,Double-A,CIN,49.0,0.0,CIN,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,113,True,CIN,Cincinnati Reds
+574,Arkansas Travelers,Double-A,SEA,33.0,0.0,SEA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,136,True,SEA,Seattle Mariners
+3898,Wichita Wind Surge,Double-A,MIN,58.0,1.0,MIN,"MLB.com list, 2027 name Wichita Turbo Tubs",https://www.mlb.com/twins/news/twins-double-a-affiliate-unveils-turbo-tubs-logos,142,True,MIN,Minnesota Twins
+3410,Richmond Flying Squirrels,Double-A,SF,61.0,2.0,SF,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,137,True,SF,San Francisco Giants
+419,Hillsboro Hops,High-A,ARI,68.0,1.0,ARI,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,109,True,ARI,Arizona Diamondbacks
+459,Dayton Dragons,High-A,CIN,55.0,0.0,CIN,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,113,True,CIN,Cincinnati Reds
+453,Brooklyn Cyclones,High-A,NYM,113.0,0.0,NYM,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,121,True,NYM,New York Mets
+427,Jersey Shore BlueClaws,High-A,PHI,94.0,1.0,PHI,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,143,True,PHI,Philadelphia Phillies
+403,Everett AquaSox,High-A,SEA,40.0,0.0,SEA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,136,True,SEA,Seattle Mariners
+432,Rome Emperors,High-A,ATL,74.0,3.0,ATL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,144,True,ATL,Atlanta Braves
+2498,Bowling Green Hot Rods,High-A,TB,54.0,2.0,TB,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,139,True,TB,Tampa Bay Rays
+572,Wisconsin Timber Rattlers,High-A,MIL,60.0,0.0,MIL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,158,True,MIL,Milwaukee Brewers
+580,Winston-Salem Dash,High-A,CWS,84.0,1.0,CWS,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,145,True,CWS,Chicago White Sox
+499,Lansing Lugnuts,High-A,ATH,56.0,0.0,ATH,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,133,True,ATH,Athletics
+460,Tri-City Dust Devils,High-A,LAA,48.0,0.0,LAA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,108,True,LAA,Los Angeles Angels
+493,Frederick Keys,High-A,BAL,94.0,1.0,BAL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,110,True,BAL,Baltimore Orioles
+573,Asheville Tourists,High-A,HOU,66.0,0.0,HOU,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,117,True,HOU,Houston Astros
+582,West Michigan Whitecaps,High-A,DET,79.0,2.0,DET,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,116,True,DET,Detroit Tigers
+6324,Hub City Spartanburgers,High-A,TEX,62.0,0.0,TEX,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,140,True,TEX,Texas Rangers
+426,Wilmington Blue Rocks,High-A,WSH,74.0,0.0,WSH,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,120,True,WSH,Washington Nationals
+461,Eugene Emeralds,High-A,SF,54.0,0.0,SF,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,137,True,SF,San Francisco Giants
+435,Vancouver Canadians,High-A,TOR,74.0,1.0,TOR,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,141,True,TOR,Toronto Blue Jays
+554,Beloit Sky Carp,High-A,MIA,50.0,0.0,MIA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,146,True,MIA,Miami Marlins
+486,Spokane Indians,High-A,COL,54.0,0.0,COL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,115,True,COL,Colorado Rockies
+550,South Bend Cubs,High-A,CHC,54.0,0.0,CHC,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,112,True,CHC,Chicago Cubs
+477,Greensboro Grasshoppers,High-A,PIT,66.0,0.0,PIT,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,134,True,PIT,Pittsburgh Pirates
+565,Quad Cities River Bandits,High-A,KC,29.0,0.0,KC,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,118,True,KC,Kansas City Royals
+492,Cedar Rapids Kernels,High-A,MIN,77.0,0.0,MIN,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,142,True,MIN,Minnesota Twins
+437,Lake County Captains,High-A,CLE,58.0,0.0,CLE,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,114,True,CLE,Cleveland Guardians
+537,Hudson Valley Renegades,High-A,NYY,52.0,2.0,NYY,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,147,True,NYY,New York Yankees
+456,Great Lakes Loons,High-A,LAD,35.0,1.0,LAD,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,119,True,LAD,Los Angeles Dodgers
+584,Fort Wayne TinCaps,High-A,SD,66.0,1.0,SD,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,135,True,SD,San Diego Padres
+443,Peoria Chiefs,High-A,STL,61.0,2.0,STL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,138,True,STL,St. Louis Cardinals
+428,Greenville Drive,High-A,BOS,50.0,0.0,BOS,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,111,True,BOS,Boston Red Sox
+507,St. Lucie Mets,Single-A,NYM,132.0,0.0,NYM,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,121,True,NYM,New York Mets
+526,Rancho Cucamonga Quakes,Single-A,LAA,57.0,1.0,LAA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,108,True,LAA,Los Angeles Angels
+570,Lakeland Flying Tigers,Single-A,DET,96.0,0.0,DET,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,116,True,DET,Detroit Tigers
+566,Clearwater Threshers,Single-A,PHI,86.0,2.0,PHI,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,143,True,PHI,Philadelphia Phillies
+424,Dunedin Blue Jays,Single-A,TOR,122.0,1.0,TOR,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,141,True,TOR,Toronto Blue Jays
+279,Palm Beach Cardinals,Single-A,STL,85.0,0.0,STL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,138,True,STL,St. Louis Cardinals
+3390,Bradenton Marauders,Single-A,PIT,119.0,1.0,PIT,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,134,True,PIT,Pittsburgh Pirates
+233,Charleston RiverDogs,Single-A,TB,57.0,0.0,TB,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,139,True,TB,Tampa Bay Rays
+524,Stockton Ports,Single-A,ATH,45.0,0.0,ATH,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,133,True,ATH,Athletics
+436,Fredericksburg Nationals,Single-A,WSH,86.0,1.0,WSH,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,120,True,WSH,Washington Nationals
+401,Inland Empire 66ers,Single-A,SEA,33.0,0.0,SEA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,136,True,SEA,Seattle Mariners
+103,Lake Elsinore Storm,Single-A,SD,65.0,0.0,SD,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,135,True,SD,San Diego Padres
+509,Fort Myers Mighty Mussels,Single-A,MIN,92.0,0.0,MIN,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,142,True,MIN,Minnesota Twins
+548,Delmarva Shorebirds,Single-A,BAL,80.0,0.0,BAL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,110,True,BAL,Baltimore Orioles
+259,Fresno Grizzlies,Single-A,COL,44.0,0.0,COL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,115,True,COL,Colorado Rockies
+516,Visalia Rawhide,Single-A,ARI,60.0,0.0,ARI,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,109,True,ARI,Arizona Diamondbacks
+587,Tampa Tarpons,Single-A,NYY,59.0,0.0,NYY,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,147,True,NYY,New York Yankees
+6482,Ontario Tower Buzzers,Single-A,LAD,49.0,0.0,LAD,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,119,True,LAD,Los Angeles Dodgers
+478,Augusta GreenJackets,Single-A,ATL,57.0,1.0,ATL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,144,True,ATL,Atlanta Braves
+476,San Jose Giants,Single-A,SF,54.0,1.0,SF,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,137,True,SF,San Francisco Giants
+487,Kannapolis Cannon Ballers,Single-A,CWS,51.0,0.0,CWS,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,145,True,CWS,Chicago White Sox
+448,Hickory Crawdads,Single-A,TEX,44.0,0.0,TEX,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,140,True,TEX,Texas Rangers
+3712,Fayetteville Woodpeckers,Single-A,HOU,53.0,0.0,HOU,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,117,True,HOU,Houston Astros
+414,Salem RidgeYaks,Single-A,BOS,44.0,0.0,BOS,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,111,True,BOS,Boston Red Sox
+450,Daytona Tortugas,Single-A,CIN,51.0,0.0,CIN,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,113,True,CIN,Cincinnati Reds
+479,Jupiter Hammerheads,Single-A,MIA,58.0,0.0,MIA,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,146,True,MIA,Miami Marlins
+3705,Columbia Fireflies,Single-A,KC,30.0,1.0,KC,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,118,True,KC,Kansas City Royals
+249,Wilson Warbirds,Single-A,MIL,44.0,0.0,MIL,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,158,True,MIL,Milwaukee Brewers
+481,Hill City Howlers,Single-A,CLE,41.0,0.0,CLE,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,114,True,CLE,Cleveland Guardians
+521,Myrtle Beach Pelicans,Single-A,CHC,52.0,0.0,CHC,MLB.com list,https://mlb.com/milb/about/teams/by-affiliate,112,True,CHC,Chicago Cubs
+464,FCL Braves,Rookie,ATL,,,ATL,team name,,144,True,ATL,Atlanta Braves
+469,FCL Phillies,Rookie,PHI,,,PHI,team name,,143,True,PHI,Philadelphia Phillies
+412,ACL Royals,Rookie,KC,,,KC,team name,,118,True,KC,Kansas City Royals
+1991,ACL D-backs,Rookie,ARI,,,ARI,team name,,109,True,ARI,Arizona Diamondbacks
+468,FCL Mets,Rookie,NYM,,,NYM,team name,,121,True,NYM,New York Mets
+1998,FCL Astros,Rookie,HOU,,,HOU,team name,,117,True,HOU,Houston Astros
+2003,FCL Rays,Rookie,TB,,,TB,team name,,139,True,TB,Tampa Bay Rays
+1390,FCL Blue Jays,Rookie,TOR,,,TOR,team name,,141,True,TOR,Toronto Blue Jays
+473,FCL Tigers,Rookie,DET,,,DET,team name,,116,True,DET,Detroit Tigers
+409,ACL Mariners,Rookie,SEA,,,SEA,team name,,136,True,SEA,Seattle Mariners
+470,FCL Pirates,Rookie,PIT,,,PIT,team name,,134,True,PIT,Pittsburgh Pirates
+5374,ACL Guardians,Rookie,CLE,,,CLE,team name,,114,True,CLE,Cleveland Guardians
+3430,ACL Reds,Rookie,CIN,,,CIN,team name,,113,True,CIN,Cincinnati Reds
+406,ACL Brewers,Rookie,MIL,,,MIL,team name,,158,True,MIL,Milwaukee Brewers
+1994,ACL Rockies,Rookie,COL,,,COL,team name,,115,True,COL,Colorado Rockies
+471,FCL Red Sox,Rookie,BOS,,,BOS,team name,,111,True,BOS,Boston Red Sox
+1997,ACL White Sox,Rookie,CWS,,,CWS,team name,,145,True,CWS,Chicago White Sox
+467,FCL Marlins,Rookie,MIA,,,MIA,team name,,146,True,MIA,Miami Marlins
+404,ACL Angels,Rookie,LAA,,,LAA,team name,,108,True,LAA,Los Angeles Angels
+410,ACL Padres,Rookie,SD,,,SD,team name,,135,True,SD,San Diego Padres
+5427,ACL Dodgers,Rookie,LAD,,,LAD,team name,,119,True,LAD,Los Angeles Dodgers
+599,FCL Orioles,Rookie,BAL,,,BAL,team name,,110,True,BAL,Baltimore Orioles
+466,FCL Nationals,Rookie,WSH,,,WSH,team name,,120,True,WSH,Washington Nationals
+411,ACL Rangers,Rookie,TEX,,,TEX,team name,,140,True,TEX,Texas Rangers
+5426,ACL Athletics,Rookie,ATH,,,ATH,team name,,133,True,ATH,Athletics
+408,ACL Giants,Rookie,SF,,,SF,team name,,137,True,SF,San Francisco Giants
+1370,FCL Cardinals,Rookie,STL,,,STL,team name,,138,True,STL,St. Louis Cardinals
+474,FCL Twins,Rookie,MIN,,,MIN,team name,,142,True,MIN,Minnesota Twins
+2134,DSL Giants Black,Rookie,SF,,,SF,team name,,137,True,SF,San Francisco Giants
+475,FCL Yankees,Rookie,NYY,,,NYY,team name,,147,True,NYY,New York Yankees
+407,ACL Cubs,Rookie,CHC,,,CHC,team name,,112,True,CHC,Chicago Cubs
+621,DSL Orioles Black,Rookie,BAL,,,BAL,team name,,110,True,BAL,Baltimore Orioles
+601,DSL Astros Blue,Rookie,HOU,,,HOU,team name,,117,True,HOU,Houston Astros
+616,DSL CLE Mendoza,Rookie,CLE,,,CLE,team name,,114,True,CLE,Cleveland Guardians
+634,DSL NYY Bombers,Rookie,NYY,,,NYY,team name,,147,True,NYY,New York Yankees
+2132,DSL Tigers 2,Rookie,DET,,,DET,team name,,116,True,DET,Detroit Tigers
+631,DSL Tigers 1,Rookie,DET,,,DET,team name,,116,True,DET,Detroit Tigers
+2270,DSL Cubs Red,Rookie,CHC,,,CHC,team name,,112,True,CHC,Chicago Cubs
+2101,DSL Brewers Gold,Rookie,MIL,,,MIL,team name,,158,True,MIL,Milwaukee Brewers
+3130,DSL Orioles Orange,Rookie,BAL,,,BAL,team name,,110,True,BAL,Baltimore Orioles
+618,DSL Mariners,Rookie,SEA,,,SEA,team name,,136,True,SEA,Seattle Mariners
+610,DSL Arizona Black,Rookie,ARI,,,ARI,team name,,109,True,ARI,Arizona Diamondbacks
+2412,DSL Rojos,Rookie,CIN,,,CIN,team name,,113,True,CIN,Cincinnati Reds
+629,DSL Rockies,Rookie,COL,,,COL,team name,,115,True,COL,Colorado Rockies
+2127,DSL Miami,Rookie,MIA,,,MIA,team name,,146,True,MIA,Miami Marlins
+628,DSL Reds,Rookie,CIN,,,CIN,team name,,113,True,CIN,Cincinnati Reds
+5005,DSL Astros Orange,Rookie,HOU,,,HOU,team name,,117,True,HOU,Houston Astros
+604,DSL Blue Jays Blue,Rookie,TOR,,,TOR,team name,,141,True,TOR,Toronto Blue Jays
+608,DSL Cardinals,Rookie,STL,,,STL,team name,,138,True,STL,St. Louis Cardinals
+624,DSL Pirates Black,Rookie,PIT,,,PIT,team name,,134,True,PIT,Pittsburgh Pirates
+619,DSL Marlins,Rookie,MIA,,,MIA,team name,,146,True,MIA,Miami Marlins
+5506,DSL CLE Goryl,Rookie,CLE,,,CLE,team name,,114,True,CLE,Cleveland Guardians
+602,DSL Athletics,Rookie,ATH,,,ATH,team name,,133,True,ATH,Athletics
+2117,DSL Mets Orange,Rookie,NYM,,,NYM,team name,,121,True,NYM,New York Mets
+609,DSL Cubs Blue,Rookie,CHC,,,CHC,team name,,112,True,CHC,Chicago Cubs
+607,DSL Brewers Blue,Rookie,MIL,,,MIL,team name,,158,True,MIL,Milwaukee Brewers
+600,DSL Angels,Rookie,LAA,,,LAA,team name,,108,True,LAA,Los Angeles Angels
+625,DSL Rangers Blue,Rookie,TEX,,,TEX,team name,,140,True,TEX,Texas Rangers
+630,DSL Royals Ventura,Rookie,KC,,,KC,team name,,118,True,KC,Kansas City Royals
+615,DSL Giants Orange,Rookie,SF,,,SF,team name,,137,True,SF,San Francisco Giants
+5087,DSL Arizona Red,Rookie,ARI,,,ARI,team name,,109,True,ARI,Arizona Diamondbacks
+2122,DSL Padres Gold,Rookie,SD,,,SD,team name,,135,True,SD,San Diego Padres
+2128,DSL Royals Fortuna,Rookie,KC,,,KC,team name,,118,True,KC,Kansas City Royals
+612,DSL LAD Mega,Rookie,LAD,,,LAD,team name,,119,True,LAD,Los Angeles Dodgers
+2413,DSL Rangers Red,Rookie,TEX,,,TEX,team name,,140,True,TEX,Texas Rangers
+635,DSL NYY Yankees,Rookie,NYY,,,NYY,team name,,147,True,NYY,New York Yankees
+1610,DSL Blue Jays Red,Rookie,TOR,,,TOR,team name,,141,True,TOR,Toronto Blue Jays
+611,DSL LAD Bautista,Rookie,LAD,,,LAD,team name,,119,True,LAD,Los Angeles Dodgers
+623,DSL Phillies,Rookie,PHI,,,PHI,team name,,143,True,PHI,Philadelphia Phillies
+4404,DSL Pirates Gold,Rookie,PIT,,,PIT,team name,,134,True,PIT,Pittsburgh Pirates
+1611,DSL Rays,Rookie,TB,,,TB,team name,,139,True,TB,Tampa Bay Rays
+2131,DSL Colorado,Rookie,COL,,,COL,team name,,115,True,COL,Colorado Rockies
+1270,DSL Nationals,Rookie,WSH,,,WSH,team name,,120,True,WSH,Washington Nationals
+632,DSL Twins,Rookie,MIN,,,MIN,team name,,142,True,MIN,Minnesota Twins
+5086,DSL Tampa Bay,Rookie,TB,,,TB,team name,,139,True,TB,Tampa Bay Rays
+633,DSL White Sox,Rookie,CWS,,,CWS,team name,,145,True,CWS,Chicago White Sox
+620,DSL Mets Blue,Rookie,NYM,,,NYM,team name,,121,True,NYM,New York Mets
+605,DSL Braves,Rookie,ATL,,,ATL,team name,,144,True,ATL,Atlanta Braves
+622,DSL Padres Brown,Rookie,SD,,,SD,team name,,135,True,SD,San Diego Padres
+626,DSL Red Sox Blue,Rookie,BOS,,,BOS,team name,,111,True,BOS,Boston Red Sox
+627,DSL Red Sox Red,Rookie,BOS,,,BOS,team name,,111,True,BOS,Boston Red Sox

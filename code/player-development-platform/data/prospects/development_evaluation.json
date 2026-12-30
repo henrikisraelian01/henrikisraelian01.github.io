@@ -1,0 +1,1373 @@
+{
+ "models": {
+  "h": {
+   "exit": {
+    "label": "Out of affiliated baseball next season",
+    "train": 34837,
+    "train_rate": 0.229,
+    "valid": {
+     "n": 7349,
+     "rate": 0.2549,
+     "auc": {
+      "level_age": 0.7178,
+      "model": 0.8351
+     },
+     "logloss": {
+      "level_age": 0.51094,
+      "model": 0.42363
+     },
+     "gain_lo": 0.07796,
+     "gain_hi": 0.09644
+    },
+    "test": {
+     "n": 16778,
+     "rate": 0.226,
+     "auc": {
+      "level_age": 0.6995,
+      "model": 0.8422
+     },
+     "logloss": {
+      "level_age": 0.49104,
+      "model": 0.39854
+     },
+     "gain_lo": 0.08639,
+     "gain_hi": 0.09847,
+     "calibration": [
+      [
+       0.0078,
+       0.0113,
+       1678
+      ],
+      [
+       0.0221,
+       0.0274,
+       1678
+      ],
+      [
+       0.0398,
+       0.0495,
+       1678
+      ],
+      [
+       0.0626,
+       0.0656,
+       1677
+      ],
+      [
+       0.092,
+       0.1097,
+       1678
+      ],
+      [
+       0.1324,
+       0.1615,
+       1678
+      ],
+      [
+       0.1891,
+       0.2499,
+       1677
+      ],
+      [
+       0.2745,
+       0.3594,
+       1678
+      ],
+      [
+       0.4156,
+       0.5215,
+       1678
+      ],
+      [
+       0.694,
+       0.7038,
+       1678
+      ]
+     ],
+     "top50": {
+      "model": 0.832,
+      "level_age": 0.664,
+      "seasons": 5,
+      "players": 250
+     }
+    }
+   },
+   "decline": {
+    "label": "Production falls next season",
+    "train": 10691,
+    "train_rate": 0.3614,
+    "valid": {
+     "n": 2019,
+     "rate": 0.3754,
+     "auc": {
+      "level_age": 0.5702,
+      "model": 0.8081
+     },
+     "logloss": {
+      "level_age": 0.65758,
+      "model": 0.5103
+     },
+     "gain_lo": 0.12737,
+     "gain_hi": 0.16616
+    },
+    "test": {
+     "n": 3669,
+     "rate": 0.393,
+     "auc": {
+      "level_age": 0.5711,
+      "model": 0.8066
+     },
+     "logloss": {
+      "level_age": 0.66698,
+      "model": 0.52301
+     },
+     "gain_lo": 0.13026,
+     "gain_hi": 0.15729,
+     "calibration": [
+      [
+       0.0454,
+       0.0381,
+       367
+      ],
+      [
+       0.0977,
+       0.1144,
+       367
+      ],
+      [
+       0.1516,
+       0.1608,
+       367
+      ],
+      [
+       0.2106,
+       0.2262,
+       367
+      ],
+      [
+       0.2763,
+       0.3215,
+       367
+      ],
+      [
+       0.3457,
+       0.4153,
+       366
+      ],
+      [
+       0.429,
+       0.515,
+       367
+      ],
+      [
+       0.5199,
+       0.6185,
+       367
+      ],
+      [
+       0.642,
+       0.673,
+       367
+      ],
+      [
+       0.8225,
+       0.8474,
+       367
+      ]
+     ],
+     "top50": {
+      "model": 0.908,
+      "level_age": 0.536,
+      "seasons": 5,
+      "players": 250
+     }
+    }
+   },
+   "breakout": {
+    "label": "Breaks out next season",
+    "train": 12234,
+    "train_rate": 0.064,
+    "valid": {
+     "n": 2547,
+     "rate": 0.0554,
+     "auc": {
+      "level_age": 0.6495,
+      "model": 0.7282
+     },
+     "logloss": {
+      "level_age": 0.20667,
+      "model": 0.19651
+     },
+     "gain_lo": 0.00485,
+     "gain_hi": 0.01534
+    },
+    "test": {
+     "n": 4796,
+     "rate": 0.0469,
+     "auc": {
+      "level_age": 0.6144,
+      "model": 0.6961
+     },
+     "logloss": {
+      "level_age": 0.18796,
+      "model": 0.17855
+     },
+     "gain_lo": 0.00535,
+     "gain_hi": 0.01376,
+     "calibration": [
+      [
+       0.0069,
+       0.0104,
+       480
+      ],
+      [
+       0.0165,
+       0.0083,
+       480
+      ],
+      [
+       0.0244,
+       0.0313,
+       479
+      ],
+      [
+       0.0326,
+       0.0229,
+       480
+      ],
+      [
+       0.042,
+       0.0334,
+       479
+      ],
+      [
+       0.0523,
+       0.0479,
+       480
+      ],
+      [
+       0.0642,
+       0.0585,
+       479
+      ],
+      [
+       0.0787,
+       0.0667,
+       480
+      ],
+      [
+       0.1004,
+       0.0752,
+       479
+      ],
+      [
+       0.1615,
+       0.1146,
+       480
+      ]
+     ],
+     "top50": {
+      "model": 0.172,
+      "level_age": 0.116,
+      "seasons": 5,
+      "players": 250
+     }
+    }
+   }
+  },
+  "p": {
+   "exit": {
+    "label": "Out of affiliated baseball next season",
+    "train": 37399,
+    "train_rate": 0.2624,
+    "valid": {
+     "n": 8288,
+     "rate": 0.2796,
+     "auc": {
+      "level_age": 0.6909,
+      "model": 0.8032
+     },
+     "logloss": {
+      "level_age": 0.54494,
+      "model": 0.46902
+     },
+     "gain_lo": 0.06735,
+     "gain_hi": 0.08469
+    },
+    "test": {
+     "n": 20053,
+     "rate": 0.2766,
+     "auc": {
+      "level_age": 0.6697,
+      "model": 0.7785
+     },
+     "logloss": {
+      "level_age": 0.55431,
+      "model": 0.49445
+     },
+     "gain_lo": 0.0542,
+     "gain_hi": 0.06513,
+     "calibration": [
+      [
+       0.0334,
+       0.0613,
+       2006
+      ],
+      [
+       0.0806,
+       0.0888,
+       2005
+      ],
+      [
+       0.1268,
+       0.1132,
+       2005
+      ],
+      [
+       0.1769,
+       0.1367,
+       2005
+      ],
+      [
+       0.2338,
+       0.1685,
+       2006
+      ],
+      [
+       0.2987,
+       0.2389,
+       2005
+      ],
+      [
+       0.3756,
+       0.3137,
+       2005
+      ],
+      [
+       0.4717,
+       0.396,
+       2005
+      ],
+      [
+       0.5997,
+       0.5387,
+       2005
+      ],
+      [
+       0.8009,
+       0.7099,
+       2006
+      ]
+     ],
+     "top50": {
+      "model": 0.836,
+      "level_age": 0.668,
+      "seasons": 5,
+      "players": 250
+     }
+    }
+   },
+   "decline": {
+    "label": "Production falls next season",
+    "train": 8807,
+    "train_rate": 0.3588,
+    "valid": {
+     "n": 1524,
+     "rate": 0.3766,
+     "auc": {
+      "level_age": 0.5471,
+      "model": 0.7872
+     },
+     "logloss": {
+      "level_age": 0.65989,
+      "model": 0.53152
+     },
+     "gain_lo": 0.10546,
+     "gain_hi": 0.1484
+    },
+    "test": {
+     "n": 2732,
+     "rate": 0.369,
+     "auc": {
+      "level_age": 0.5395,
+      "model": 0.7696
+     },
+     "logloss": {
+      "level_age": 0.65738,
+      "model": 0.54662
+     },
+     "gain_lo": 0.09604,
+     "gain_hi": 0.12562,
+     "calibration": [
+      [
+       0.0577,
+       0.0547,
+       274
+      ],
+      [
+       0.1181,
+       0.1355,
+       273
+      ],
+      [
+       0.172,
+       0.1978,
+       273
+      ],
+      [
+       0.224,
+       0.2418,
+       273
+      ],
+      [
+       0.2797,
+       0.3077,
+       273
+      ],
+      [
+       0.3377,
+       0.381,
+       273
+      ],
+      [
+       0.4066,
+       0.4322,
+       273
+      ],
+      [
+       0.4917,
+       0.4872,
+       273
+      ],
+      [
+       0.6001,
+       0.6593,
+       273
+      ],
+      [
+       0.7744,
+       0.792,
+       274
+      ]
+     ],
+     "top50": {
+      "model": 0.808,
+      "level_age": 0.448,
+      "seasons": 5,
+      "players": 250
+     }
+    }
+   },
+   "breakout": {
+    "label": "Breaks out next season",
+    "train": 12471,
+    "train_rate": 0.0479,
+    "valid": {
+     "n": 2469,
+     "rate": 0.0458,
+     "auc": {
+      "level_age": 0.6211,
+      "model": 0.6956
+     },
+     "logloss": {
+      "level_age": 0.18223,
+      "model": 0.17444
+     },
+     "gain_lo": 0.00313,
+     "gain_hi": 0.01227
+    },
+    "test": {
+     "n": 4927,
+     "rate": 0.0424,
+     "auc": {
+      "level_age": 0.6596,
+      "model": 0.6878
+     },
+     "logloss": {
+      "level_age": 0.16908,
+      "model": 0.16536
+     },
+     "gain_lo": 0.00076,
+     "gain_hi": 0.00669,
+     "calibration": [
+      [
+       0.0095,
+       0.0041,
+       493
+      ],
+      [
+       0.0158,
+       0.0142,
+       493
+      ],
+      [
+       0.0207,
+       0.0244,
+       492
+      ],
+      [
+       0.0253,
+       0.0385,
+       493
+      ],
+      [
+       0.0301,
+       0.0264,
+       493
+      ],
+      [
+       0.0356,
+       0.0549,
+       492
+      ],
+      [
+       0.0425,
+       0.0345,
+       493
+      ],
+      [
+       0.0514,
+       0.0488,
+       492
+      ],
+      [
+       0.0667,
+       0.0568,
+       493
+      ],
+      [
+       0.11,
+       0.1217,
+       493
+      ]
+     ],
+     "top50": {
+      "model": 0.148,
+      "level_age": 0.12,
+      "seasons": 5,
+      "players": 250
+     }
+    }
+   }
+  }
+ },
+ "flags": {
+  "h": [
+   {
+    "n": 16763,
+    "compared": 35673,
+    "flagged": 0.0375,
+    "others": 0.0611,
+    "diff": -0.0236,
+    "lo": -0.0277,
+    "hi": -0.0197,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "contact",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0223,
+     "lo": -0.0268,
+     "hi": -0.0172,
+     "n": 10461
+    },
+    "late": {
+     "diff": -0.0281,
+     "lo": -0.0367,
+     "hi": -0.0195,
+     "n": 4177
+    }
+   },
+   {
+    "n": 3425,
+    "compared": 12954,
+    "flagged": 0.6196,
+    "others": 0.1278,
+    "diff": 0.4918,
+    "lo": 0.4715,
+    "hi": 0.5124,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "contact",
+    "outcome": "still_contact",
+    "label": "still in the bottom quarter for contact the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.4998,
+     "lo": 0.475,
+     "hi": 0.5222,
+     "n": 2294
+    },
+    "late": {
+     "diff": 0.4612,
+     "lo": 0.4178,
+     "hi": 0.4993,
+     "n": 727
+    }
+   },
+   {
+    "n": 16097,
+    "compared": 36339,
+    "flagged": 0.0501,
+    "others": 0.0671,
+    "diff": -0.017,
+    "lo": -0.0216,
+    "hi": -0.0125,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "discipline",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0168,
+     "lo": -0.0226,
+     "hi": -0.012,
+     "n": 10164
+    },
+    "late": {
+     "diff": -0.0196,
+     "lo": -0.0289,
+     "hi": -0.0095,
+     "n": 3843
+    }
+   },
+   {
+    "n": 3878,
+    "compared": 12501,
+    "flagged": 0.5232,
+    "others": 0.1709,
+    "diff": 0.3523,
+    "lo": 0.3315,
+    "hi": 0.3719,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "discipline",
+    "outcome": "still_discipline",
+    "label": "still in the bottom quarter for walks the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.3394,
+     "lo": 0.3153,
+     "hi": 0.3632,
+     "n": 2628
+    },
+    "late": {
+     "diff": 0.3644,
+     "lo": 0.3142,
+     "hi": 0.4089,
+     "n": 814
+    }
+   },
+   {
+    "n": 9756,
+    "compared": 42680,
+    "flagged": 0.026,
+    "others": 0.0456,
+    "diff": -0.0195,
+    "lo": -0.0239,
+    "hi": -0.0151,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "power",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0178,
+     "lo": -0.0228,
+     "hi": -0.0118,
+     "n": 5972
+    },
+    "late": {
+     "diff": -0.0208,
+     "lo": -0.0307,
+     "hi": -0.0108,
+     "n": 2554
+    }
+   },
+   {
+    "n": 1471,
+    "compared": 14908,
+    "flagged": 0.4147,
+    "others": 0.2402,
+    "diff": 0.1745,
+    "lo": 0.1433,
+    "hi": 0.2026,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "power",
+    "outcome": "still_power",
+    "label": "still in the bottom quarter for power the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.1573,
+     "lo": 0.1196,
+     "hi": 0.1948,
+     "n": 991
+    },
+    "late": {
+     "diff": 0.208,
+     "lo": 0.1379,
+     "hi": 0.2762,
+     "n": 302
+    }
+   },
+   {
+    "n": 479,
+    "compared": 51957,
+    "flagged": 0.0585,
+    "others": 0.053,
+    "diff": 0.0054,
+    "lo": -0.0139,
+    "hi": 0.0264,
+    "expected": -1,
+    "verdict": "Not clear",
+    "code": "power_drop",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.0017,
+     "lo": -0.0206,
+     "hi": 0.0246,
+     "n": 330
+    },
+    "late": {
+     "diff": 0.0507,
+     "lo": -0.0149,
+     "hi": 0.1197,
+     "n": 76
+    }
+   },
+   {
+    "n": 1869,
+    "compared": 14510,
+    "flagged": -0.0605,
+    "others": -0.01,
+    "diff": -0.0505,
+    "lo": -0.0529,
+    "hi": -0.0483,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "babip",
+    "outcome": "babip_change",
+    "label": "change in average on balls in play the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0507,
+     "lo": -0.0539,
+     "hi": -0.0481,
+     "n": 1263
+    },
+    "late": {
+     "diff": -0.0498,
+     "lo": -0.056,
+     "hi": -0.0443,
+     "n": 373
+    }
+   },
+   {
+    "n": 3676,
+    "compared": 12703,
+    "flagged": 0.8643,
+    "others": 0.3203,
+    "diff": 0.5439,
+    "lo": 0.5283,
+    "hi": 0.5591,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "speed",
+    "outcome": "still_speed",
+    "label": "still in the top 40% for steal attempts the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.5473,
+     "lo": 0.5281,
+     "hi": 0.5674,
+     "n": 2404
+    },
+    "late": {
+     "diff": 0.5242,
+     "lo": 0.4864,
+     "hi": 0.5588,
+     "n": 823
+    }
+   },
+   {
+    "n": 4472,
+    "compared": 51777,
+    "flagged": 0.7095,
+    "others": 0.3537,
+    "diff": 0.3558,
+    "lo": 0.3432,
+    "hi": 0.3689,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "promote",
+    "outcome": "moved_up",
+    "label": "played at a higher level the next season",
+    "strata": [
+     "lvl",
+     "ab"
+    ],
+    "early": {
+     "diff": 0.3418,
+     "lo": 0.3255,
+     "hi": 0.3567,
+     "n": 3061
+    },
+    "late": {
+     "diff": 0.4168,
+     "lo": 0.3893,
+     "hi": 0.4417,
+     "n": 820
+    }
+   },
+   {
+    "n": 1648,
+    "compared": 50789,
+    "flagged": 0.0218,
+    "others": 0.063,
+    "diff": -0.0411,
+    "lo": -0.0494,
+    "hi": -0.0328,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "old",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0402,
+     "lo": -0.0485,
+     "hi": -0.0306,
+     "n": 1092
+    },
+    "late": {
+     "diff": -0.0577,
+     "lo": -0.0864,
+     "hi": -0.0287,
+     "n": 299
+    }
+   },
+   {
+    "n": 4387,
+    "compared": 48050,
+    "flagged": 0.2311,
+    "others": 0.077,
+    "diff": 0.1541,
+    "lo": 0.1418,
+    "hi": 0.1661,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "young",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.1362,
+     "lo": 0.1217,
+     "hi": 0.1487,
+     "n": 3219
+    },
+    "late": {
+     "diff": 0.2323,
+     "lo": 0.1964,
+     "hi": 0.2698,
+     "n": 635
+    }
+   },
+   {
+    "n": 4932,
+    "compared": 16379,
+    "flagged": 58.297,
+    "others": 26.8976,
+    "diff": 31.3994,
+    "lo": 29.7948,
+    "hi": 33.009,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "small",
+    "outcome": "abs_change",
+    "label": "size of the change in production the next season",
+    "strata": [
+     "lvl",
+     "ab"
+    ],
+    "early": {
+     "diff": 33.751,
+     "lo": 31.6169,
+     "hi": 36.0167,
+     "n": 2742
+    },
+    "late": {
+     "diff": 26.9816,
+     "lo": 24.2398,
+     "hi": 30.2492,
+     "n": 1659
+    }
+   }
+  ],
+  "p": [
+   {
+    "n": 19276,
+    "compared": 37953,
+    "flagged": 0.0484,
+    "others": 0.0553,
+    "diff": -0.007,
+    "lo": -0.0112,
+    "hi": -0.003,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "command",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0043,
+     "lo": -0.0095,
+     "hi": 0.0004,
+     "n": 11535
+    },
+    "late": {
+     "diff": -0.0125,
+     "lo": -0.0222,
+     "hi": -0.0038,
+     "n": 5253
+    }
+   },
+   {
+    "n": 2327,
+    "compared": 10736,
+    "flagged": 0.4899,
+    "others": 0.1462,
+    "diff": 0.3437,
+    "lo": 0.3188,
+    "hi": 0.3688,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "command",
+    "outcome": "still_command",
+    "label": "still in the bottom quarter for control the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.3451,
+     "lo": 0.3169,
+     "hi": 0.3762,
+     "n": 1590
+    },
+    "late": {
+     "diff": 0.3499,
+     "lo": 0.2952,
+     "hi": 0.4016,
+     "n": 463
+    }
+   },
+   {
+    "n": 17648,
+    "compared": 39581,
+    "flagged": 0.0371,
+    "others": 0.0547,
+    "diff": -0.0175,
+    "lo": -0.0223,
+    "hi": -0.0128,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "bats",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0179,
+     "lo": -0.0258,
+     "hi": -0.0117,
+     "n": 10578
+    },
+    "late": {
+     "diff": -0.013,
+     "lo": -0.0227,
+     "hi": -0.0016,
+     "n": 4705
+    }
+   },
+   {
+    "n": 2928,
+    "compared": 10135,
+    "flagged": 0.4836,
+    "others": 0.2303,
+    "diff": 0.2533,
+    "lo": 0.2261,
+    "hi": 0.2788,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "bats",
+    "outcome": "still_bats",
+    "label": "still in the bottom quarter for strikeouts the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.2305,
+     "lo": 0.2039,
+     "hi": 0.2663,
+     "n": 1971
+    },
+    "late": {
+     "diff": 0.2927,
+     "lo": 0.2397,
+     "hi": 0.3474,
+     "n": 582
+    }
+   },
+   {
+    "n": 2366,
+    "compared": 10697,
+    "flagged": -0.0101,
+    "others": 0.0054,
+    "diff": -0.0154,
+    "lo": -0.016,
+    "hi": -0.0149,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "hr",
+    "outcome": "hr_change",
+    "label": "change in home runs per batter faced the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0148,
+     "lo": -0.0154,
+     "hi": -0.0142,
+     "n": 1605
+    },
+    "late": {
+     "diff": -0.0166,
+     "lo": -0.018,
+     "hi": -0.0151,
+     "n": 507
+    }
+   },
+   {
+    "n": 907,
+    "compared": 12156,
+    "flagged": -2.2539,
+    "others": 0.3601,
+    "diff": -2.614,
+    "lo": -2.7404,
+    "hi": -2.4913,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "luck",
+    "outcome": "era_change",
+    "label": "change in ERA the next season",
+    "strata": [
+     "lvl",
+     "ab",
+     "tier"
+    ],
+    "early": {
+     "diff": -2.6854,
+     "lo": -2.8589,
+     "hi": -2.5532,
+     "n": 584
+    },
+    "late": {
+     "diff": -2.5775,
+     "lo": -2.8501,
+     "hi": -2.3406,
+     "n": 221
+    }
+   },
+   {
+    "n": 4131,
+    "compared": 61608,
+    "flagged": 0.2019,
+    "others": 0.2091,
+    "diff": -0.0072,
+    "lo": -0.0203,
+    "hi": 0.0063,
+    "expected": 1,
+    "verdict": "Not clear",
+    "code": "innings",
+    "outcome": "exit",
+    "label": "out of affiliated baseball the next season",
+    "strata": [
+     "lvl",
+     "ab"
+    ],
+    "early": {
+     "diff": 0.0134,
+     "lo": -0.0035,
+     "hi": 0.033,
+     "n": 1760
+    },
+    "late": {
+     "diff": -0.0303,
+     "lo": -0.0478,
+     "hi": -0.0117,
+     "n": 1899
+    }
+   },
+   {
+    "n": 3158,
+    "compared": 58760,
+    "flagged": 0.6976,
+    "others": 0.3606,
+    "diff": 0.337,
+    "lo": 0.3206,
+    "hi": 0.3526,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "promote",
+    "outcome": "moved_up",
+    "label": "played at a higher level the next season",
+    "strata": [
+     "lvl",
+     "ab"
+    ],
+    "early": {
+     "diff": 0.3335,
+     "lo": 0.3151,
+     "hi": 0.3539,
+     "n": 2163
+    },
+    "late": {
+     "diff": 0.3631,
+     "lo": 0.3324,
+     "hi": 0.3972,
+     "n": 641
+    }
+   },
+   {
+    "n": 1649,
+    "compared": 55581,
+    "flagged": 0.0376,
+    "others": 0.066,
+    "diff": -0.0284,
+    "lo": -0.0379,
+    "hi": -0.0185,
+    "expected": -1,
+    "verdict": "Supported",
+    "code": "old",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "tier"
+    ],
+    "early": {
+     "diff": -0.0262,
+     "lo": -0.0353,
+     "hi": -0.0158,
+     "n": 1117
+    },
+    "late": {
+     "diff": -0.0432,
+     "lo": -0.0738,
+     "hi": -0.0107,
+     "n": 298
+    }
+   },
+   {
+    "n": 3591,
+    "compared": 53639,
+    "flagged": 0.247,
+    "others": 0.1063,
+    "diff": 0.1407,
+    "lo": 0.1259,
+    "hi": 0.1544,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "young",
+    "outcome": "mlb2",
+    "label": "reached MLB within two seasons",
+    "strata": [
+     "lvl",
+     "tier"
+    ],
+    "early": {
+     "diff": 0.1352,
+     "lo": 0.1163,
+     "hi": 0.1551,
+     "n": 2316
+    },
+    "late": {
+     "diff": 0.1419,
+     "lo": 0.111,
+     "hi": 0.1745,
+     "n": 773
+    }
+   },
+   {
+    "n": 6584,
+    "compared": 13063,
+    "flagged": 10.5405,
+    "others": 5.2563,
+    "diff": 5.2842,
+    "lo": 5.0344,
+    "hi": 5.5328,
+    "expected": 1,
+    "verdict": "Supported",
+    "code": "small",
+    "outcome": "abs_change",
+    "label": "size of the change in production the next season",
+    "strata": [
+     "lvl",
+     "ab"
+    ],
+    "early": {
+     "diff": 4.9718,
+     "lo": 4.7165,
+     "hi": 5.2881,
+     "n": 3637
+    },
+    "late": {
+     "diff": 5.4381,
+     "lo": 4.9323,
+     "hi": 5.9254,
+     "n": 2201
+    }
+   }
+  ]
+ },
+ "benchmarks": {
+  "h": [
+   {
+    "n": 1336,
+    "compared": 5785,
+    "flagged": 0.1101,
+    "others": 0.0851,
+    "diff": 0.025,
+    "lo": 0.0084,
+    "hi": 0.0419,
+    "expected": 1,
+    "verdict": "Supported",
+    "metric": "k"
+   },
+   {
+    "n": 1734,
+    "compared": 5807,
+    "flagged": 0.124,
+    "others": 0.113,
+    "diff": 0.011,
+    "lo": -0.0072,
+    "hi": 0.0282,
+    "expected": 1,
+    "verdict": "Not clear",
+    "metric": "bb"
+   },
+   {
+    "n": 1970,
+    "compared": 4845,
+    "flagged": 0.1438,
+    "others": 0.0868,
+    "diff": 0.057,
+    "lo": 0.0419,
+    "hi": 0.072,
+    "expected": 1,
+    "verdict": "Supported",
+    "metric": "iso"
+   }
+  ],
+  "p": [
+   {
+    "n": 1450,
+    "compared": 4745,
+    "flagged": 0.1493,
+    "others": 0.0812,
+    "diff": 0.0681,
+    "lo": 0.0499,
+    "hi": 0.0866,
+    "expected": 1,
+    "verdict": "Supported",
+    "metric": "k"
+   },
+   {
+    "n": 1481,
+    "compared": 3913,
+    "flagged": 0.142,
+    "others": 0.1173,
+    "diff": 0.0247,
+    "lo": 0.0047,
+    "hi": 0.0428,
+    "expected": 1,
+    "verdict": "Supported",
+    "metric": "bb"
+   },
+   {
+    "n": 1982,
+    "compared": 4174,
+    "flagged": 0.1544,
+    "others": 0.1134,
+    "diff": 0.041,
+    "lo": 0.0244,
+    "hi": 0.059,
+    "expected": 1,
+    "verdict": "Supported",
+    "metric": "hr"
+   }
+  ]
+ }
+}

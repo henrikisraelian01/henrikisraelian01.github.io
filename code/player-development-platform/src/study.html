@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From rotation to relief · Henrik Israelian</title>
+<meta name="description" content="Explore MLB pitchers who moved from the rotation to the bullpen. Compare season outcomes and test forecasts against later seasons.">
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="author"><svg viewBox="0 0 42 42" aria-hidden="true" width="38" height="38"><path d="M21 1 41 21 21 41 1 21Z" fill="#8ce2c2"/><circle cx="21" cy="21" r="12" fill="#092d37"/><path d="M13 13Q23 21 13 29M29 13Q19 21 29 29" fill="none" stroke="#8ce2c2" stroke-width="2"/></svg><div>Henrik Israelian<small>Baseball operations</small></div></div>
+<div class="mast-end"><span>PLAYER DEVELOPMENT &nbsp; / &nbsp; 3.2</span><a href="https://henrikisraelian01.github.io/" target="_blank" rel="noopener">Portfolio ↗</a></div></div>
+<div class="wrap intro"><div class="kicker">Pitching research &nbsp; / &nbsp; MLB regular season</div>
+<h1>From rotation to relief</h1>
+<p>How often did pitchers improve after moving to the bullpen? Compare consecutive seasons, then see how well the first season predicted the second.</p>
+<svg class="diamond" viewBox="0 0 270 182" aria-hidden="true"><g stroke="currentColor" fill="none"><path d="M8 33 Q135 -50 262 33 L135 160Z" stroke-width="1.7"/><path d="M23 48 Q135 -28 247 48 M40 65 Q135 0 230 65 M61 86 Q135 30 209 86" stroke-dasharray="3 4"/><path d="M135 159V0M70 95 135 30 200 95" stroke-width="1.5"/><circle cx="135" cy="95" r="13"/><path d="M125 95h20" stroke-width="5"/></g><g fill="#83d8bb"><path d="m135 23 7 7-7 7-7-7zm-65 65 7 7-7 7-7-7zm130 0 7 7-7 7-7-7zM128 152h14v8l-7 7-7-7z"/></g></svg>
+</div>
+<nav class="wrap" aria-label="Study pages"><button data-panel="explore" aria-pressed="true">Outcomes</button><button data-panel="models">Forecast test</button><button data-panel="method">Method &amp; sources</button></nav>
+</header>
+<main class="wrap">
+<section id="explore" aria-label="Historical outcomes">
+<div class="tools">
+<label>Outcome seasons<select id="period"><option value="all">1971–2025</option><option value="early">1971–2014</option><option value="late">2015–2025</option><option value="recent">2021–2025</option></select></label>
+<label>Role share<select id="role"><option value="80">80% or more</option><option value="100">100% in both roles</option></select></label>
+<label>Second-season innings<select id="floor"><option value="20">20+ IP</option><option value="0">All workloads</option><option value="40">40+ IP</option></select></label>
+<button type="button" class="plain" id="reset">Reset</button>
+<button class="primary" id="export">Download CSV ↓</button>
+</div>
+<div class="kpis" id="stats" aria-live="polite"></div>
+<div class="split">
+<article class="card plot"><div class="blockhead"><div><div class="over">Pitcher transitions</div><h2>FIP before and after</h2></div><div class="legend"><span class="pos">● Lower</span><span class="neg">◆ Higher</span></div></div>
+<p class="muted tip">Lower FIP is better. Select a point or a table row to inspect a pitcher.</p>
+<div id="graph"></div><p id="hover" class="caption" aria-live="polite"></p>
+</article>
+<article class="card player" id="detail" aria-live="polite"></article>
+</div>
+<aside class="take" id="cutline"></aside>
+<article class="card board" id="ledger">
+<div class="blockhead"><div><div class="over">Season ledger</div><h2 id="tabTitle">All transitions</h2></div>
+<div class="search"><input type="search" aria-label="Find pitcher or team" placeholder="Pitcher or team code" id="q"><select id="direction" aria-label="Order transitions"><option value="last">Latest first</option><option value="better">Biggest improvement</option><option value="worse">Biggest decline</option><option value="miss">Biggest forecast miss</option></select></div></div>
+<div id="records"></div><div id="pages"></div>
+</article>
+</section>
+<section id="models" hidden></section>
+<section id="method" hidden></section>
+</main>
+<footer class="wrap">Henrik Israelian &nbsp; · &nbsp; Player development 3.2 <span>Season totals from the <a href="https://sabr.org/lahman-database/" target="_blank" rel="noopener">SABR Lahman Database ↗</a></span></footer>
+<script id="study" type="application/json">__PAYLOAD__</script>
+<script>/*__JS__*/</script></body>
+</html>
