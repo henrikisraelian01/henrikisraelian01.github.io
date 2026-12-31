@@ -7,9 +7,33 @@ Version 3.5 turns the prospect lab from an evaluation tool into a planning tool.
 
 [Open the platform](https://henrikisraelian01.github.io/tools/player-development.html) · [Prospect lab](https://henrikisraelian01.github.io/tools/prospect-lab.html) · [Four case studies](https://henrikisraelian01.github.io/#case-studies)
 
-The 2026 snapshot has 7,891 profiles for 7,883 individual players. Eight players have both a hitting and a pitching record. The public pages use the supplied 3.5 model outputs. The portfolio release updates the browser title, navigation and wording about participation.
+The 2026 snapshot has 7,891 profiles for 7,883 individual players. Eight players have both a hitting and a pitching record. The public pages include a correction to next-season participation and the historical paths that use it.
 
-**Participation estimates are provisional.** The field called `exit` in the original analysis tracks absence from the filtered season files. A review found 108 player-season observations with activity in the raw records that may be misclassified, including 23 in the holdout period. This affects the participation model and can also affect historical paths. Roster status and reasons for missing time cannot be determined from this measure. Verify appearances using the raw files before relying on those estimates.
+### What counts as participation
+
+For each player and season, I count a recorded game, plate appearance or batter faced in MLB or affiliated minor league baseball. The four MLB Stats API season files are checked against their SHA-256 hashes. The count uses player ID and season before applying role or playing-time filters for performance analysis. A pinch runner with no plate appearances still counts. Players who change roles, teams or levels count once per season. The highest recorded level determines the historical path, with MLB taking precedence. The Mexican League, unidentified players and rows with no evidence of play are excluded.
+
+**No recorded appearance** means the four files have no such record in the following season. The data cannot say whether a player was released, injured or still under contract. The internal key `exit` is retained for compatibility. Club CSVs use `p_no_recorded_appearance` for this probability, expressed from 0 to 1. The cancelled 2020 minor league season leaves 2019 snapshots without a comparable next-season outcome. The 2026 snapshots have no follow-up yet. Neither is labeled an absence.
+
+### Participation audit
+
+The [audit](data/prospects/participation_audit.json) counts 169,952 distinct player-seasons from 284,165 source rows, 219 more than the filtered count. Of the 124 model labels corrected, 108 have at least one plate appearance or batter faced. Another 16 have a recorded game alone. The two models use separate hitter and pitcher snapshots.
+
+| Group | Training corrections, 2006–16 | Validation corrections, 2017–18 | Test corrections, 2021–25 | Total | 2026 profiles scored |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hitters | 58 | 6 | 24 | 88 | 3,159 |
+| Pitchers | 32 | 3 | 1 | 36 | 3,962 |
+
+The [validation results](data/prospects/development_evaluation.json) compare each refit with a level-and-age model using the same corrected outcomes. Training stops in 2016. The test reuses the original 2021–2025 time split, with no change to model settings. These are held-out seasons, although the split has been reviewed before. Each confidence interval resamples players 1,000 times, keeping a player's seasons together.
+
+| Group | No appearance in test | AUC, baseline / model | Log loss, baseline / model | 95% interval for log loss improvement | Brier score, baseline / model |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hitters | 3,767 of 16,778 | .6997 / .8414 | .48932 / .39894 | .08430 to .09659 | .15914 / .12750 |
+| Pitchers | 5,545 of 20,053 | .6696 / .7784 | .55437 / .49431 | .05442 to .06534 | .18580 / .16074 |
+
+The hitter model predicted 19.0% on average against 22.5% observed. The pitcher model predicted 31.9% against 27.7% observed. Use the probabilities as estimates with those calibration limits in mind. After evaluation, the live models were fit on all eligible snapshots with follow-up, 58,964 hitter seasons and 65,740 pitcher seasons. No 2027 results are available to evaluate the live forecasts.
+
+The recalculation also updates the historical pathways, comparable players’ paths and the starter workload test. The workload finding remains inconclusive. The other readiness, decline and breakout estimates are unchanged. The participation refit uses the environment recorded in `dev.participation_versions` in the payload. The original readiness and tree comparison outputs retain their build versions in `meta.versions`.
 
 ### Case studies
 
@@ -29,7 +53,7 @@ Run `python case_studies.py` from this directory with the platform dependencies 
 | Intervention simulator | Preset scenarios (for hitters, three fewer strikeout points, two more walk points, .030 more ISO, all three, or the same line one level up) applied to his real estimate, with how often players at his level actually made a change that large. The 3.4 sliders stay. | The change distributions come from 2006–2025 players who stayed at the same level in back-to-back seasons. |
 | Depth charts | Each club's 2026 MLB players and minor leaguers by position and level, with screens for crowded positions and openings. | Screens are rules on 2026 data, stated on the page. They are a starting point, not roster decisions. |
 | Historical pathways | Where 2006–2016 players at the same level, age for level and production tier were one, two and three seasons later, plus the paths of his six comparables. | Built only from seasons with complete follow-up. |
-| Risk assessment | The chance of no appearance next season in the filtered data, and the chance his production falls. | Logistic models fit on 2006–2016, tuned on 2017–2018 and tested on 2021–2025, against a level-and-age rule. |
+| Risk assessment | The chance of no recorded MLB or affiliated minor league appearance next season, and the chance his production falls. | Logistic models fit on 2006–2016, tuned on 2017–2018 and tested on 2021–2025, against a level-and-age rule. |
 | Breakout candidates | The chance a player below the breakout line makes a large jump next season, and a list of candidates the readiness model rates low. | Same test design as the risk models. |
 | Organizational reporting | A printable report for each club (rankings, top 15, depth screens, breakouts, decline watch, plans for the top 10) and a league report, each with a CSV. | Report figures come from the same functions as the views, and the browser tests check them. |
 | Recommendation validation | A historical test of every development flag and every plan benchmark. | Flagged players against unflagged players at the same level, age for level and production tier, with 95% ranges from resampling players. |
@@ -40,14 +64,14 @@ Next-season models, test seasons 2021–2025. AUC is the chance a player who rea
 
 | Group | Outcome | Test player-seasons | Rate | AUC, level + age | AUC, model | Top 50, level + age | Top 50, model |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Hitters | No recorded appearance next season (provisional) | 16,778 | 22.6% | 0.700 | 0.842 | 66% | 83% |
+| Hitters | No recorded appearance next season | 16,778 | 22.5% | 0.700 | 0.841 | 66% | 83% |
 | Hitters | Production falls next season | 3,669 | 39.3% | 0.571 | 0.807 | 54% | 91% |
 | Hitters | Breaks out next season | 4,796 | 4.7% | 0.614 | 0.696 | 12% | 17% |
-| Pitchers | No recorded appearance next season (provisional) | 20,053 | 27.7% | 0.670 | 0.778 | 67% | 84% |
+| Pitchers | No recorded appearance next season | 20,053 | 27.7% | 0.670 | 0.778 | 68% | 83% |
 | Pitchers | Production falls next season | 2,732 | 36.9% | 0.539 | 0.770 | 45% | 81% |
 | Pitchers | Breaks out next season | 4,927 | 4.2% | 0.660 | 0.688 | 12% | 15% |
 
-Every model beat the simpler rule, and the 95% range of every gain in log loss sits above zero. The breakout models are the weakest, especially for pitchers, so the breakout list is a short list for scouts rather than a forecast. Fit on 2006–2016, the pitcher exit model ran about 4 points high on 2021–2025, a shift after the 2021 reorganization of the minors. The live estimates come from models refit on every season with an outcome, 2021–2025 included.
+Every model beat the simpler rule, and the 95% range of every gain in log loss sits above zero. The breakout models are the weakest, especially for pitchers, so the breakout list is a short list for scouts rather than a forecast. The live estimates come from models refit on every season with an outcome, 2021–2025 included.
 
 Development flags: 22 of 24 tests hold up in past seasons, and none is contradicted. For example, hitters flagged for contact reached MLB within two seasons 2.4 points less often than similar unflagged hitters, and were still in the bottom quarter for contact the next season 49 points more often. Pitchers whose ERA ran 1.5 runs above their FIP saw their ERA fall 2.6 runs more than similar pitchers the next season. Two are not clear and are marked that way on profiles:
 
@@ -201,16 +225,20 @@ By expected sustained MLB players, the deepest systems in the 2026 data are St. 
 | `requirements.txt`, `.python-version` | 3.4.1: the pinned versions used to build and test. |
 | `development.py`, `src/development.js`, `test_development.py` | 3.5: the risk, breakout, pathway, benchmark, validation and depth chart code, the page code for the new views, and their tests. |
 | `test_prospects.py` | 32 tests of the data, clubs, models, translations, player records, outside checks and page, including one for each 3.4.1 correction. |
-| `test_browser.py` | Adds 18 checks of the prospect lab and its place in the platform. |
+| `test_browser.py` | Adds 21 checks of the prospect lab and its place in the platform. |
 | `src/PlayerDevelopmentPlatform_v3_3.tsx`, `make_portable.py`, `package.json` | The new tab and overview card, the portable file and the version number. The source file keeps its 3.3 name so existing imports still work. |
 
 ## Reproduction
 
-Python 3.13 with the versions in `requirements.txt` (`pip install -r requirements.txt`). Other versions run, but they can change the last digits of fitted values. The prospect build takes about three minutes.
+Use Python 3.13 with the versions in `requirements.txt` (`pip install -r requirements.txt`). Other versions run, but they can change the last digits of fitted values. The prospect build takes about three minutes.
+
+To verify just the participation refit against the included outputs, use Python 3.12.16 with NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 and scikit-learn 1.8.0. Run `python audit_participation.py`. It checks a second count from the raw files, rebuilds the validation and test scores, and verifies all 7,121 rounded predictions in the published payload. A full build in a different environment can change benchmark trees or the ordering of tied comparable players.
 
 ```sh
 # Prospect lab: data, models and page
 python build_prospects.py
+python audit_participation.py
+python case_studies.py
 # Arsenal lab page from the included data
 python build_arsenal.py
 # Re-run the profile audit (add --apply to write corrections into the platform source)
@@ -236,10 +264,10 @@ python make_portable.py
 
 Test results for this release:
 
-- 75 of 75 published-figure checks and 85 Python tests for data, models, the audit, the study, the prospect lab and the 3.5 planning tools (`test_development.py` has 16)
+- 75 of 75 published-figure checks and 89 Python tests for data, models, the audit, the study, the prospect lab and the 3.5 planning tools (`test_development.py` has 20)
 - 24 study page filter checks
 - 54 platform tests, plus 160 checks of the profile audit and report flags
-- 54 browser checks. They cover all 189 pitcher-season and view combinations in the arsenal lab, every prospect lab view and seven kinds of player profile, the CSV downloads, the printed report, tablet and phone widths and the platform tabs.
+- 57 browser checks. They cover all 189 pitcher-season and view combinations in the arsenal lab, every prospect lab view and seven kinds of player profile, the CSV downloads, the printed report, tablet and phone widths and the platform tabs.
 
 Rebuilding the portable file from a clean copy of the zip gives an identical file.
 

@@ -9,13 +9,14 @@ In a fresh Python 3.13 environment, from the repository root, run the following 
 ```sh
 cd code/player-development-platform
 python -m pip install -r requirements.txt
-python -m unittest test_arsenal test_study test_prospects test_development
+python audit_participation.py
 python case_studies.py
+python -m unittest test_arsenal test_study test_prospects test_development
 python -m playwright install chromium
 python test_browser.py
 ```
 
-The Python suite has 85 tests. The browser suite checks the bundled pages. The case script regenerates [the numerical inputs](player-development-platform/case_studies.json) for the four PDF reports. Additional reporting and sources are cited in the PDFs. See the [project guide](player-development-platform/README.md) for model training, limitations and the React build. Use a separate environment for the numbered sections.
+The Python suite has 89 tests. The [participation audit](player-development-platform/data/prospects/participation_audit.json) reconciles the raw season totals, held-out metrics and current estimates. The project guide records the separate environment used for the participation refit. The browser suite checks the bundled pages. The case script regenerates [the numerical inputs](player-development-platform/case_studies.json) for the four PDF reports. Additional reporting and sources are cited in the PDFs. See the [project guide](player-development-platform/README.md) for model training, limitations and the React build. Use a separate environment for the numbered sections.
 
 ## 1. Set up
 

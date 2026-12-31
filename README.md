@@ -6,7 +6,7 @@ I work in business immigration and conduct independent baseball operations resea
 
 [Open the platform](https://henrikisraelian01.github.io/tools/player-development.html) · [Prospect lab](https://henrikisraelian01.github.io/tools/prospect-lab.html) · [Pitch arsenal](https://henrikisraelian01.github.io/tools/arsenal-lab.html) · [Bullpen study](https://henrikisraelian01.github.io/tools/bullpen-study.html) · [Code, methods and tests](code/player-development-platform/)
 
-The prospect lab covers 7,883 players in 30 farm systems, with 7,891 profiles because eight players have both hitting and pitching records. The 2026 snapshot supports planning for 2027. Depth charts reflect season totals. The next-season appearance estimate is provisional because some appearances drop out during data cleaning.
+The prospect lab covers 7,883 players in 30 farm systems, with 7,891 profiles because eight players have both hitting and pitching records. The 2026 snapshot supports planning for 2027. Depth charts reflect season totals. The next-season participation model counts recorded MLB and affiliated minor league games before performance filters. A gap alone cannot establish roster status. See the [participation audit](code/player-development-platform/data/prospects/participation_audit.json).
 
 ### Four decisions
 

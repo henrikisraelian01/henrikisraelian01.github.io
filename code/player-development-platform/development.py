@@ -2,10 +2,10 @@
 
 Everything here works from the same season snapshots as the readiness model in build_prospects.py
 (one row per player and season, at his highest level) and follows the same rules for testing:
-fit on 2006-2016, tune on 2017-2018, test once on 2021 onward, and leave 2019 out because 2020 had
+fit on 2006-2016, tune on 2017-2018, test on 2021 onward, and leave 2019 out because 2020 had
 no minor league season. The pieces:
 
-- next-season outcomes: out of affiliated baseball, a production decline, a breakout
+- next-season outcomes: no recorded appearance, a production decline, a breakout
 - three logistic models for those outcomes, each tested against a level-and-age rule
 - historical pathways: where players at each level, age and production tier were 1-3 seasons later
 - later paths for every comparable player
@@ -42,7 +42,7 @@ def production(s, d, kind):
 def add_next(s, d, kind, present):
     """Next-season level, sample and production, and the three new outcomes.
 
-    `present` holds every (player, season) with a minor league or MLB appearance, from both files.
+    `present` holds every (player, season) with a minor league or MLB appearance, across all four raw leaderboards.
     """
     s = s.copy()
     s['pv'] = production(s, d, kind)
@@ -52,8 +52,12 @@ def add_next(s, d, kind, present):
     nx = s[['player_id', 'season', 'lvl', 'n_top', 'pv']].assign(season=s.season - 1).rename(
         columns={'lvl': 'lvl_n', 'n_top': 'n_n', 'pv': 'pv_n'})
     s = s.merge(nx, on=['player_id', 'season'], how='left')
-    s['exit'] = [0 if (pid, y + 1) in present else 1 for pid, y in zip(s.player_id, s.season)]
-    base = ~s.veteran & ~s.censored & (s.season != 2019) & (s.season < B.CURRENT)
+    # 'exit' is the legacy storage key for no recorded appearance. No 2020
+    # minor season and no follow-up for current profiles: leave these unknown.
+    observed = (s.season != 2019) & (s.season < B.CURRENT)
+    following = zip(s.player_id, s.season + 1)
+    s['exit'] = pd.Series([int(key not in present) for key in following], index=s.index).where(observed)
+    base = ~s.veteran & ~s.censored & observed
     s['c_exit'] = base
     s['c_decline'] = base & (s.n_top >= 150) & (s.n_n >= 150)
     s['y_decline'] = ((s.pv_n - s.pv) <= DECLINE[kind]).astype(int)
@@ -85,7 +89,7 @@ def dev_design(s, kind):
     else:
         X['luck_era'] = ((s.era_raw - s.fip_raw) / 3).fillna(0).clip(-3, 3)
         X['pv_raw'] = (s.pv / 10).fillna(0).clip(-3, 3)
-    X['age'] = s.age.fillna(s.age.median())
+    X['age'] = s.age.fillna(s.loc[s.season <= B.TRAIN_END, 'age'].median())
     # MLB time this season and before it. Without these, a player who spent most of the season in MLB looks
     # like a fringe minor leaguer with a small sample.
     vol = s.mlb_pa if kind == 'h' else s.mlb_bf
@@ -97,7 +101,7 @@ def dev_design(s, kind):
 
 
 DEV_OUT = {
-    'exit': dict(c='c_exit', y='exit', s='s_exit', label='Out of affiliated baseball next season'),
+    'exit': dict(c='c_exit', y='exit', s='s_exit', label='No recorded appearance next season'),
     'decline': dict(c='c_decline', y='y_decline', s='s_decline', label='Production falls next season'),
     'breakout': dict(c='c_breakout', y='y_breakout', s='s_breakout', label='Breaks out next season'),
 }
@@ -125,6 +129,11 @@ def fit_dev(s, kind):
                        auc=dict(level_age=round(float(roc_auc_score(yy, pb)), 4), model=round(float(roc_auc_score(yy, p)), 4)),
                        logloss=dict(level_age=round(float(lb.mean()), 5), model=round(float(lm.mean()), 5)))
             out['gain_lo'], out['gain_hi'] = B._boot(lb - lm, s.loc[mask, 'player_id'].to_numpy(), rng)
+            if key == 'exit':
+                out['events'] = int(yy.sum())
+                out['mean_prediction'] = round(float(p.mean()), 6)
+                out['brier'] = dict(level_age=round(float(np.mean((pb - yy) ** 2)), 6),
+                                    model=round(float(np.mean((p - yy) ** 2)), 6))
             if name == 'test':
                 out['calibration'] = B._calib(yy, p)
                 # how many of the 50 highest-rated players each test season reached the outcome, against the simpler rule
@@ -144,6 +153,8 @@ def fit_dev(s, kind):
         sc = s[o['s']]
         pred[key] = pd.Series(B._pred_lr(mf, X[sc]), index=s.index[sc])
         models[key] = dict(fit_rows=int(fit.sum()), rate=round(float(y[fit].mean()), 4))
+        if key == 'exit':
+            models[key].update(events=int(y[fit].sum()), scored=int(sc.sum()))
     return ev, pred, models
 
 
@@ -196,7 +207,7 @@ def pathways(s, kind, tier, agebin, lvl_any, mlb_any, present):
             continue
         rows = []
         for off in (1, 2, 3):
-            cnt = [0, 0, 0, 0, 0]          # out, same or lower, up one, up two or more, MLB
+            cnt = [0, 0, 0, 0, 0]          # no recorded appearance, same or lower, up one, up two or more, MLB
             for pid, y in zip(g.player_id, g.season):
                 st = state_of(pid, y + off, lvl_any, mlb_any, present)
                 if st is None:
@@ -377,7 +388,7 @@ def validate(s, pc, kind, tier, agebin):
                     ('bats', 'mlb2', -1, full, 'reached MLB within two seasons'), ('bats', 'still_bats', 1, full, 'still in the bottom quarter for strikeouts the next season'),
                     ('hr', 'hr_change', -1, full, 'change in home runs per batter faced the next season'),
                     ('luck', 'era_change', -1, full, 'change in ERA the next season'),
-                    ('innings', 'exit', 1, ['lvl', 'ab'], 'out of affiliated baseball the next season'),
+                    ('innings', 'exit', 1, ['lvl', 'ab'], 'no recorded appearance the next season'),
                     ('promote', 'moved_up', 1, ['lvl', 'ab'], 'played at a higher level the next season')])[kind]
     tests += [('old', 'mlb2', -1, ['lvl', 'tier'], 'reached MLB within two seasons'), ('young', 'mlb2', 1, ['lvl', 'tier'], 'reached MLB within two seasons'),
               ('small', 'abs_change', 1, ['lvl', 'ab'], 'size of the change in production the next season')]

@@ -1,0 +1,196 @@
+{
+  "definition": "No recorded MLB or affiliated MiLB appearance in the following season",
+  "source_rows": 284165,
+  "previous_player_seasons": 169733,
+  "recorded_player_seasons": 169952,
+  "recovered_player_seasons": 219,
+  "note": "Previous metrics use the old labels. Compare corrected metrics against level_age on the same corrected labels.",
+  "groups": {
+    "h": {
+      "splits": {
+        "train": {
+          "n": 34837,
+          "previous_absences": 7976,
+          "corrected_absences": 7918,
+          "recovered": 58,
+          "via_pa_or_bf": 47,
+          "games_only": 11
+        },
+        "validation": {
+          "n": 7349,
+          "previous_absences": 1873,
+          "corrected_absences": 1867,
+          "recovered": 6,
+          "via_pa_or_bf": 5,
+          "games_only": 1
+        },
+        "test": {
+          "n": 16778,
+          "previous_absences": 3791,
+          "corrected_absences": 3767,
+          "recovered": 24,
+          "via_pa_or_bf": 22,
+          "games_only": 2
+        },
+        "all_fit": {
+          "n": 58964,
+          "previous_absences": 13640,
+          "corrected_absences": 13552,
+          "recovered": 88,
+          "via_pa_or_bf": 74,
+          "games_only": 14
+        }
+      },
+      "test": {
+        "previous": {
+          "auc": 0.842233,
+          "logloss": 0.398541,
+          "brier": 0.127444,
+          "observed": 0.225951,
+          "predicted": 0.192991
+        },
+        "level_age": {
+          "auc": 0.699711,
+          "logloss": 0.489317,
+          "brier": 0.159138,
+          "observed": 0.22452,
+          "predicted": 0.234596
+        },
+        "corrected": {
+          "auc": 0.841381,
+          "logloss": 0.398943,
+          "brier": 0.127497,
+          "observed": 0.22452,
+          "predicted": 0.189584
+        }
+      },
+      "corrected_test_by_season": {
+        "2021": {
+          "n": 3499,
+          "observed": 0.212346,
+          "predicted": 0.172218,
+          "auc": 0.833822
+        },
+        "2022": {
+          "n": 3481,
+          "observed": 0.22235,
+          "predicted": 0.215319,
+          "auc": 0.829197
+        },
+        "2023": {
+          "n": 3423,
+          "observed": 0.235466,
+          "predicted": 0.207058,
+          "auc": 0.849024
+        },
+        "2024": {
+          "n": 3199,
+          "observed": 0.234448,
+          "predicted": 0.182127,
+          "auc": 0.853948
+        },
+        "2025": {
+          "n": 3176,
+          "observed": 0.218514,
+          "predicted": 0.169191,
+          "auc": 0.845179
+        }
+      },
+      "live_scores_checked": 3159,
+      "mean_absolute_change_points": 0.19792
+    },
+    "p": {
+      "splits": {
+        "train": {
+          "n": 37399,
+          "previous_absences": 9814,
+          "corrected_absences": 9782,
+          "recovered": 32,
+          "via_pa_or_bf": 30,
+          "games_only": 2
+        },
+        "validation": {
+          "n": 8288,
+          "previous_absences": 2317,
+          "corrected_absences": 2314,
+          "recovered": 3,
+          "via_pa_or_bf": 3,
+          "games_only": 0
+        },
+        "test": {
+          "n": 20053,
+          "previous_absences": 5546,
+          "corrected_absences": 5545,
+          "recovered": 1,
+          "via_pa_or_bf": 1,
+          "games_only": 0
+        },
+        "all_fit": {
+          "n": 65740,
+          "previous_absences": 17677,
+          "corrected_absences": 17641,
+          "recovered": 36,
+          "via_pa_or_bf": 34,
+          "games_only": 2
+        }
+      },
+      "test": {
+        "previous": {
+          "auc": 0.77855,
+          "logloss": 0.494454,
+          "brier": 0.160809,
+          "observed": 0.276567,
+          "predicted": 0.31982
+        },
+        "level_age": {
+          "auc": 0.669637,
+          "logloss": 0.554367,
+          "brier": 0.185801,
+          "observed": 0.276517,
+          "predicted": 0.269627
+        },
+        "corrected": {
+          "auc": 0.77844,
+          "logloss": 0.494311,
+          "brier": 0.160738,
+          "observed": 0.276517,
+          "predicted": 0.319054
+        }
+      },
+      "corrected_test_by_season": {
+        "2021": {
+          "n": 4054,
+          "observed": 0.23853,
+          "predicted": 0.267664,
+          "auc": 0.767178
+        },
+        "2022": {
+          "n": 4160,
+          "observed": 0.273798,
+          "predicted": 0.341399,
+          "auc": 0.785293
+        },
+        "2023": {
+          "n": 4119,
+          "observed": 0.300073,
+          "predicted": 0.344645,
+          "auc": 0.779333
+        },
+        "2024": {
+          "n": 3839,
+          "observed": 0.28471,
+          "predicted": 0.323314,
+          "auc": 0.787205
+        },
+        "2025": {
+          "n": 3881,
+          "observed": 0.286009,
+          "predicted": 0.317409,
+          "auc": 0.769446
+        }
+      },
+      "live_scores_checked": 3962,
+      "mean_absolute_change_points": 0.07751
+    }
+  }
+}

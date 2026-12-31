@@ -6,6 +6,7 @@ Input: the MLB Stats API season leaderboards in data/milb (2006-2026, MiLB and M
 pitching), checked against data/milb/MANIFEST.json. Everything here is season-level: one row per
 player, season and level. There are no game logs, transactions or scouting grades.
 """
+import gzip
 import hashlib
 import json
 import math
@@ -66,7 +67,11 @@ def load():
     man = json.loads((MILB / 'MANIFEST.json').read_text())
     raw = {}
     for f, m in man['files'].items():
-        d = pd.read_csv(MILB / (f + '.gz'), encoding='utf-8-sig', low_memory=False)
+        path = MILB / (f + '.gz')
+        with gzip.open(path, 'rb') as raw_csv:
+            if hashlib.file_digest(raw_csv, 'sha256').hexdigest() != m['sha256']:
+                raise ValueError(f'{f}: source checksum differs from MANIFEST.json')
+        d = pd.read_csv(path, encoding='utf-8-sig', low_memory=False)
         if len(d) != m['rows']:
             raise SystemExit(f'{f}: {len(d)} rows, manifest says {m["rows"]}')
         raw[f.split('_2006')[0]] = d
@@ -78,6 +83,30 @@ def load():
         d['lvl'] = d.sport_id.map(RANK)
         out[key] = d
     return out
+
+
+def participation(src):
+    """Index recorded appearances before role, sample-size and performance filters.
+
+    Season leaderboards have no roster history. A game counts even with zero PA/BF.
+    Deduplicate both roles by MLBAM ID and season, retaining the highest minor
+    level separately so an MLB appearance can take precedence in historical paths.
+    """
+    minor, majors = {}, set()
+    for league in ('MiLB', 'MLB'):
+        for role, games, volume in (('hitting', 'gamesPlayed', 'plateAppearances'),
+                                    ('pitching', 'gamesPitched', 'battersFaced')):
+            d = src[f'{league}_{role}']
+            valid = d.player_id.gt(0) & d.season.notna() & d.lvl.notna() & d.reported_league_id.ne(MEX)
+            played = d[games].gt(0) | d[volume].gt(0)
+            rows = d.loc[valid & played, ['player_id', 'season', 'lvl']]
+            for pid, year, level in rows.itertuples(index=False, name=None):
+                key = (int(pid), int(year))
+                if league == 'MLB':
+                    majors.add(key)
+                else:
+                    minor[key] = max(minor.get(key, -1), int(level))
+    return set(minor) | majors, minor, majors
 
 
 def clean(src):
@@ -901,6 +930,7 @@ def r3(v, k=3):
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     src = load()
+    present, lvl_any, mlb_any = participation(src)
     res, clean_log = clean(src)
     h = hit_rates(res['MiLB_hitting'])
     p = pit_rates(res['MiLB_pitching'])
@@ -920,18 +950,7 @@ def build():
     agree = sum(r['agrees'] for r in affil)
     print('clubs from MLB.com:', len(org), 'teams; the inferred match agrees on', agree, 'of', len(affil))
     data = {'h': (h, mh), 'p': (p, mp)}
-    # 3.5: who appeared where, for exits and pathways
     import development as DV
-    present, lvl_any = set(), {}
-    for d_ in (h, p):
-        for pid, yr, lv in zip(d_.player_id, d_.season, d_.lvl):
-            present.add((pid, yr))
-            if lv > lvl_any.get((pid, yr), -1):
-                lvl_any[(pid, yr)] = lv
-    mh_any = mh[mh.plateAppearances > 0][['player_id', 'season']]
-    mp_any = mp[mp.battersFaced > 0][['player_id', 'season']]
-    mlb_any = set(zip(mh_any.player_id, mh_any.season)) | set(zip(mp_any.player_id, mp_any.season))
-    present |= mlb_any
     dev = dict(eval={}, models={}, pathways={}, changes={}, bench={}, achieve={}, flagval={}, benchval={}, pace={})
     evals, models, trans, lg_mlb, players, comps_table, comp_ix, driver_groups = {}, {}, {}, {}, [], [], {}, {}
     team_names = []
@@ -1063,6 +1082,7 @@ def build():
     dev['depth'] = DV.mlb_depth(src['MLB_hitting'], src['MLB_pitching'], mh, mp)
     dev['bench_pct'] = DV.BENCH_PCT
     dev['definitions'] = dict(decline=DV.DECLINE, breakout=DV.BREAK)
+    dev['participation_versions'] = versions()
     payload = dict(meta=meta, dev=dev, level_league=lvl_lg, eval=evals, models=models, translations=trans, hist_rates=hist_rates, age_dist=age_dist, team_names=team_names, driver_groups=driver_groups,
                    pct_defs=dict(h=[[d[0], d[3], d[4]] for d in PCT_H], p=[[d[0], d[3], d[4]] for d in PCT_P]), players=players, comps=comps_table,
                    mlb_league={k: {str(int(y)): {c: r3(v.loc[y, c], 4) for c in (TR_H if k == 'h' else TR_P)} for y in [CURRENT]} for k, v in lg_mlb.items()})

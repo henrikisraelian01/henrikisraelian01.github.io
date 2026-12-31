@@ -21,7 +21,7 @@ BY_NAME = {r['n']: r for r in P['players']}
 PCT = {k: [d[1] for d in v] for k, v in P['pct_defs'].items()}
 BIN_LAB = ['2+ younger', '1-2 younger', '0-1 younger', '0-1 older', '1-2 older', '2+ older']
 TIER_LAB = ['bottom third', 'middle third', 'top third']
-STATE = ['out of affiliated ball', 'same or lower level', 'up one level', 'up two or more', 'MLB']
+STATE = ['no recorded appearance', 'same or lower level', 'up one level', 'up two or more', 'MLB']
 OUT = {}
 
 
@@ -167,7 +167,8 @@ OUT['case4_hist'] = dict(
                  partly_back=int((((pitched.bb_n - pitched.bb_p) > 0.02) & ((pitched.bb_n - pitched.bb_p) < 0.04)).sum()),
                  still_high=int(((pitched.bb_n - pitched.bb_p) >= 0.04).sum()),
                  under_100=int((spike.battersFaced_n.fillna(0) < 100).sum())))
-OUT['case4_hist_rows'] = spike[['player_id', 'player_name', 'season', 'bb_p', 'bb', 'bb_n', 'battersFaced_n']].round(3).to_dict('records')
+history = spike[['player_id', 'player_name', 'season', 'bb_p', 'bb', 'bb_n', 'battersFaced_n']].round(3)
+OUT['case4_hist_rows'] = history.astype(object).where(history.notna(), None).to_dict('records')
 
 s = pd.read_csv('data/arsenal/savant/seven_pitchers_2024_2026.csv.gz')
 s = s[s.pitcher == 668933].copy()
@@ -218,9 +219,6 @@ OUT['case4_league_rates'] = L['rates']
 c4p = BY_NAME['Graham Ashcraft']
 OUT['case4_milb'] = c4p['h']
 
-json.dump(OUT, open('case_studies.json', 'w'), indent=1, default=str, ensure_ascii=False)
-
-
 # ----------------------------------------------------------------------------- case 2 add-on: what a normal BABIP would have done
 d = pd.read_csv('data/milb/MiLB_hitting_2006-2026.csv.gz')
 
@@ -243,5 +241,5 @@ for label, target in (('career', career), ('shrunk_to_league', lg_babip + wt * (
     adj[label] = dict(babip=round(float(target), 3), extra_hits=round(float(extra), 1), avg=round(float(h / ab), 3), obp=round(float(obp), 3), slg=round(float(slg), 3))
 OUT['case2_babip'] = dict(lg_babip=round(float(lg_babip), 3), career=round(float(career), 3), bip=int(bip),
                           actual=dict(avg=float(w26.avg), obp=float(w26.obp), slg=float(w26.slg)), adjusted=adj)
-json.dump(OUT, open('case_studies.json', 'w'), indent=1, default=str, ensure_ascii=False)
+json.dump(OUT, open('case_studies.json', 'w'), indent=1, default=str, ensure_ascii=False, allow_nan=False)
 print(json.dumps(OUT['case2_babip'], indent=1))

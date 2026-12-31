@@ -19,6 +19,72 @@ PL = P['players']
 KEYS = ('exit', 'decline', 'breakout')
 
 
+class Participation(unittest.TestCase):
+    def test_games_and_role_changes_survive_performance_filters(self):
+        import pandas as pd
+        def rows(role, values):
+            stats = ['gamesPlayed', 'plateAppearances'] if role == 'h' else ['gamesPitched', 'battersFaced']
+            return pd.DataFrame(values, columns=['player_id', 'lvl', 'reported_league_id'] + stats).assign(season=2025)
+        raw = {
+            'MiLB_hitting': rows('h', [(1, 2, 1, 1, 0), (1, 4, 1, 1, 0), (2, 3, 1, 1, 1),
+                                       (-1, 2, 1, 3, 4), (3, 5, B.MEX, 4, 6), (4, 2, 1, 0, 0),
+                                       (5, None, 1, 10, 24), (6, 0, 1, 0, 1)]).assign(position='P'),
+            'MiLB_pitching': rows('p', [(2, 5, 1, 1, 0), (7, 3, 1, 1, 1)]).assign(position='SS'),
+            'MLB_hitting': rows('h', [(1, 6, 1, 1, 0)]),
+            'MLB_pitching': rows('p', [(8, 6, 1, 1, 0), (9, 6, 1, 0, 1)])
+        }
+        present, minor, mlb = B.participation(raw)
+        self.assertEqual(present, {(i, 2025) for i in [1, 2, 6, 7, 8, 9]})
+        self.assertEqual(minor, {(1, 2025): 4, (2, 2025): 5, (6, 2025): 0, (7, 2025): 3})
+        self.assertEqual(mlb, {(1, 2025), (8, 2025), (9, 2025)})
+        self.assertEqual(DV.state_of(1, 2025, minor, mlb, present), 6)
+        self.assertEqual(DV.state_of(2, 2025, minor, mlb, present), 5)
+
+    def test_observation_window_and_missing_seasons(self):
+        import pandas as pd
+        s = pd.DataFrame(dict(player_id=[1, 1, 2, 1], season=[2019, 2025, 2025, B.CURRENT], lvl=3,
+                              ops_i_raw=100, veteran=False, censored=False, n_top=100,
+                              **{k: 100 for k in B.PERF_H}))
+        present = {(1, 2026)}
+        out = DV.add_next(s, s.assign(lg_babip=0.3), 'h', present)
+        self.assertEqual(out.c_exit.tolist(), [False, True, True, False])
+        self.assertEqual(out.s_exit.tolist(), [False, False, False, True])
+        self.assertEqual(out.loc[out.c_exit, 'exit'].tolist(), [0, 1])
+        self.assertTrue(out.loc[~out.c_exit, 'exit'].isna().all())
+        self.assertEqual(DV.comp_path(1, 2018, {}, {(1, 2021)}, {(1, 2021)}), [-1, None, 6, -1, -1])
+        self.assertIsNone(DV.state_of(1, B.CURRENT + 1, {}, set(), set()))
+
+    def test_appearance_audit_reconciles_training_and_holdout(self):
+        audit = json.loads((B.OUT / 'participation_audit.json').read_text())
+        self.assertEqual(audit['recorded_player_seasons'], 169952)
+        self.assertEqual(audit['recovered_player_seasons'], 219)
+        for kind, changes in [('h', (58, 6, 24)), ('p', (32, 3, 1))]:
+            a = audit['groups'][kind]
+            splits = a['splits']
+            self.assertEqual(tuple(splits[k]['recovered'] for k in ('train', 'validation', 'test')), changes)
+            fit = DEV['models'][kind]['exit']
+            self.assertEqual(fit['events'], splits['all_fit']['corrected_absences'])
+            self.assertEqual(fit['fit_rows'], sum(splits[k]['n'] for k in ('train', 'validation', 'test')))
+            self.assertEqual(a['live_scores_checked'], sum(r['k'] == kind and r['rk'][0] is not None for r in PL))
+            t = DEV['eval'][kind]['exit']['test']
+            self.assertEqual(t['events'], splits['test']['corrected_absences'])
+            self.assertLess(t['brier']['model'], t['brier']['level_age'])
+            self.assertAlmostEqual(t['auc']['model'], a['test']['corrected']['auc'], places=4)
+
+    def test_case_study_inputs_match_appearances_and_paths(self):
+        cases = json.loads((ROOT / 'case_studies.json').read_text())
+        for name, player_id, estimate, absent in [('case1', 825761, 2.9, 19), ('case2', 694385, 15.7, 146)]:
+            case = cases[name]
+            record = next(r for r in PL if r['id'] == player_id and r['k'] == 'h')
+            self.assertEqual(record['rk'][0] / 10, estimate)
+            self.assertEqual(case['risk']['exit'], estimate)
+            n, *paths = DEV['pathways']['h'][case['pathway']['key']]
+            self.assertEqual(paths[0][0], absent)
+            for i, row in enumerate(paths, 1):
+                self.assertEqual(sum(row), n)
+                self.assertEqual(case['pathway']['offsets'][str(i)]['no recorded appearance'], round(100 * row[0] / n, 1))
+
+
 class Models(unittest.TestCase):
     def test_each_model_beats_level_and_age_on_unseen_seasons(self):
         for k in 'hp':
@@ -34,7 +100,7 @@ class Models(unittest.TestCase):
             for key in KEYS:
                 c = np.array(DEV['eval'][k][key]['test']['calibration'])
                 pred, act = (c[:, 0] * c[:, 2]).sum() / c[:, 2].sum(), (c[:, 1] * c[:, 2]).sum() / c[:, 2].sum()
-                # The pitcher exit model, fit on 2006-2016, runs about 4 points high on 2021-2025 (see the Validation page).
+                # The pitcher participation model, fit on 2006-2016, runs about 4 points high on 2021-2025 (see the Validation page).
                 self.assertLess(abs(pred - act), 0.05, (k, key, pred, act))
 
     def test_estimates_follow_the_cohort_rules(self):
@@ -167,7 +233,7 @@ class FlagRules(unittest.TestCase):
         mh, mp = B.hit_rates(res['MLB_hitting']), B.pit_rates(res['MLB_pitching'])
         s, mlb = B.player_seasons(h, mh, mp, 'h')
         s = B.outcomes(s, mlb, 'h')
-        present = set(zip(h.player_id, h.season))
+        present, _, _ = B.participation(src)
         s = DV.add_next(s, h, 'h', present)
         pc = DV.pct_all(s, 'h')
         F = DV.flag_frame(s, pc, 'h')

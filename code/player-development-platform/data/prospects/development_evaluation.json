@@ -2,90 +2,102 @@
  "models": {
   "h": {
    "exit": {
-    "label": "Out of affiliated baseball next season",
+    "label": "No recorded appearance next season",
     "train": 34837,
-    "train_rate": 0.229,
+    "train_rate": 0.2273,
     "valid": {
      "n": 7349,
-     "rate": 0.2549,
+     "rate": 0.254,
      "auc": {
-      "level_age": 0.7178,
-      "model": 0.8351
+      "level_age": 0.717,
+      "model": 0.8345
      },
      "logloss": {
-      "level_age": 0.51094,
-      "model": 0.42363
+      "level_age": 0.51057,
+      "model": 0.4239
      },
-     "gain_lo": 0.07796,
-     "gain_hi": 0.09644
+     "gain_lo": 0.07747,
+     "gain_hi": 0.09562,
+     "events": 1867,
+     "mean_prediction": 0.21788,
+     "brier": {
+      "level_age": 0.168578,
+      "model": 0.134714
+     }
     },
     "test": {
      "n": 16778,
-     "rate": 0.226,
+     "rate": 0.2245,
      "auc": {
-      "level_age": 0.6995,
-      "model": 0.8422
+      "level_age": 0.6997,
+      "model": 0.8414
      },
      "logloss": {
-      "level_age": 0.49104,
-      "model": 0.39854
+      "level_age": 0.48932,
+      "model": 0.39894
      },
-     "gain_lo": 0.08639,
-     "gain_hi": 0.09847,
+     "gain_lo": 0.0843,
+     "gain_hi": 0.09659,
+     "events": 3767,
+     "mean_prediction": 0.189584,
+     "brier": {
+      "level_age": 0.159138,
+      "model": 0.127497
+     },
      "calibration": [
       [
-       0.0078,
+       0.0077,
        0.0113,
        1678
       ],
       [
-       0.0221,
-       0.0274,
+       0.0215,
+       0.031,
        1678
       ],
       [
-       0.0398,
-       0.0495,
+       0.0388,
+       0.0477,
        1678
       ],
       [
-       0.0626,
+       0.0609,
        0.0656,
        1677
       ],
       [
-       0.092,
-       0.1097,
+       0.0895,
+       0.1067,
        1678
       ],
       [
-       0.1324,
-       0.1615,
+       0.1288,
+       0.1609,
        1678
       ],
       [
-       0.1891,
-       0.2499,
+       0.1845,
+       0.2481,
        1677
       ],
       [
-       0.2745,
-       0.3594,
+       0.2682,
+       0.3576,
        1678
       ],
       [
-       0.4156,
-       0.5215,
+       0.4082,
+       0.5173,
        1678
       ],
       [
-       0.694,
-       0.7038,
+       0.6877,
+       0.699,
        1678
       ]
      ],
      "top50": {
-      "model": 0.832,
+      "model": 0.828,
       "level_age": 0.664,
       "seasons": 5,
       "players": 250
@@ -277,91 +289,103 @@
   },
   "p": {
    "exit": {
-    "label": "Out of affiliated baseball next season",
+    "label": "No recorded appearance next season",
     "train": 37399,
-    "train_rate": 0.2624,
+    "train_rate": 0.2616,
     "valid": {
      "n": 8288,
-     "rate": 0.2796,
+     "rate": 0.2792,
      "auc": {
-      "level_age": 0.6909,
+      "level_age": 0.6906,
       "model": 0.8032
      },
      "logloss": {
-      "level_age": 0.54494,
-      "model": 0.46902
+      "level_age": 0.54488,
+      "model": 0.46884
      },
-     "gain_lo": 0.06735,
-     "gain_hi": 0.08469
+     "gain_lo": 0.0675,
+     "gain_hi": 0.08482,
+     "events": 2314,
+     "mean_prediction": 0.290901,
+     "brier": {
+      "level_age": 0.18199,
+      "model": 0.150748
+     }
     },
     "test": {
      "n": 20053,
-     "rate": 0.2766,
+     "rate": 0.2765,
      "auc": {
-      "level_age": 0.6697,
-      "model": 0.7785
+      "level_age": 0.6696,
+      "model": 0.7784
      },
      "logloss": {
-      "level_age": 0.55431,
-      "model": 0.49445
+      "level_age": 0.55437,
+      "model": 0.49431
      },
-     "gain_lo": 0.0542,
-     "gain_hi": 0.06513,
+     "gain_lo": 0.05442,
+     "gain_hi": 0.06534,
+     "events": 5545,
+     "mean_prediction": 0.319054,
+     "brier": {
+      "level_age": 0.185801,
+      "model": 0.160738
+     },
      "calibration": [
       [
-       0.0334,
+       0.0332,
        0.0613,
        2006
       ],
       [
-       0.0806,
-       0.0888,
+       0.0801,
+       0.0913,
        2005
       ],
       [
-       0.1268,
-       0.1132,
+       0.1261,
+       0.1112,
        2005
       ],
       [
-       0.1769,
+       0.1762,
        0.1367,
        2005
       ],
       [
-       0.2338,
-       0.1685,
+       0.233,
+       0.168,
        2006
       ],
       [
-       0.2987,
-       0.2389,
+       0.2978,
+       0.2409,
        2005
       ],
       [
-       0.3756,
-       0.3137,
+       0.3746,
+       0.3112,
        2005
       ],
       [
-       0.4717,
-       0.396,
+       0.4706,
+       0.3965,
        2005
       ],
       [
-       0.5997,
-       0.5387,
+       0.5987,
+       0.5377,
        2005
       ],
       [
-       0.8009,
-       0.7099,
+       0.8002,
+       0.7104,
        2006
       ]
      ],
      "top50": {
-      "model": 0.836,
-      "level_age": 0.668,
+      "model": 0.832,
+      "level_age": 0.676,
       "seasons": 5,
       "players": 250
      }
@@ -1143,24 +1167,24 @@
    {
     "n": 4131,
     "compared": 61608,
-    "flagged": 0.2019,
-    "others": 0.2091,
-    "diff": -0.0072,
+    "flagged": 0.2016,
+    "others": 0.2088,
+    "diff": -0.0071,
     "lo": -0.0203,
-    "hi": 0.0063,
+    "hi": 0.0064,
     "expected": 1,
     "verdict": "Not clear",
     "code": "innings",
     "outcome": "exit",
-    "label": "out of affiliated baseball the next season",
+    "label": "no recorded appearance the next season",
     "strata": [
      "lvl",
      "ab"
     ],
     "early": {
      "diff": 0.0134,
-     "lo": -0.0035,
-     "hi": 0.033,
+     "lo": -0.0037,
+     "hi": 0.0324,
      "n": 1760
     },
     "late": {

@@ -7,7 +7,7 @@ const RISK_TXT={exit:'No recorded appearance next season',decline:'Production fa
 const METRIC_DIR={h:{k:-1,bb:1,iso:1},p:{k:1,bb:-1,hr:-1}};
 const METRIC_NAME={h:{k:'Strikeout rate',bb:'Walk rate',iso:'Isolated power'},p:{k:'Strikeout rate',bb:'Walk rate',hr:'Home runs per batter faced'}};
 const METRIC_PCT={h:{k:0,bb:1,iso:2},p:{k:0,bb:1,hr:3}};
-const PW_STATES=['No qualifying appearance','Same level or lower','Up one level','Up two or more','MLB'];
+const PW_STATES=['No recorded appearance','Same level or lower','Up one level','Up two or more','MLB'];
 const PW_COL=['#c4cccb','#9fb3af','#5f8f95','#257de0','#0b303b'];
 const LINE_COL=['#257de0','#f47230','#00b894','#f2a600','#ee7fac','#008a17'];
 const POS_ROWS={h:['C','MI','CI','OF','DH'],p:['SP','RP']};
@@ -20,7 +20,7 @@ function riskOf(r){const o={};if(r.rk)RISK_KEYS.forEach((k,i)=>{if(r.rk[i]!=null
 function riskBase(k,key){const m=D.dev.models[k][key];return m?m.rate:null}
 function defText(k,key){
  const b=D.dev.definitions.breakout[k],dc=D.dev.definitions.decline[k];
- if(key==='exit')return 'the filtered data show no qualifying minor league or MLB appearance the next season. Some recorded appearances are lost during filtering. These estimates are provisional and cannot establish roster status';
+ if(key==='exit')return 'the MLB and affiliated minor league season totals show no game, plate appearance or batter faced for the player the following year. A missing appearance alone cannot establish roster status';
  if(key==='decline')return k==='h'?'his OPS+ falls '+(-dc)+' or more points the next season, among players with 150 or more plate appearances in both seasons':'his K−BB% falls '+(-dc)+' or more points against his league the next season, among pitchers with 150 or more batters faced in both seasons';
  return k==='h'?'a hitter below '+b.below+' OPS+ reaches '+b.reach+' or better, up at least '+b.gain+' points, over '+b.n+' or more plate appearances at the same or a higher level':'a pitcher less than '+b.below+' points of K−BB% above his league reaches '+b.reach+' or more, up at least '+b.gain+' points, over '+b.n+' or more batters faced at the same or a higher level';
 }
@@ -48,9 +48,9 @@ function verdictTag(v,short){return '<span class="badge '+(v==='Supported'?'':v=
 function riskCard(){
  const r=sel(),R=riskOf(r),k=r.k;
  const why=key=>r.vet?'Not estimated for MLB veterans.':r.early?'Not estimated for players whose careers began before 2006.':key==='decline'?'Needs 150 or more '+unitLong(k)+' at his top level in 2026.':key==='breakout'?(r.nt<150?'Needs 150 or more '+unitLong(k)+' at his top level in 2026.':'Only estimated for players below the breakout line. His 2026 production is already above it.'):'Not estimated.';
- const title={exit:'No qualifying appearance in 2027',decline:'His production drops off',breakout:'His production jumps'};
+ const title={exit:'No recorded appearance in 2027',decline:'His production drops off',breakout:'His production jumps'};
  $('p-risk').innerHTML=RISK_KEYS.map(key=>{const v=R[key];if(v==null)return '<div class="rbox na"><div class="over">'+RISK_TXT[key]+'</div><div class="big">No estimate</div><p>'+why(key)+'</p></div>';
-  const b=riskBase(k,key);return '<div class="rbox"><div class="over">'+RISK_TXT[key]+'</div><h3>'+title[key]+'</h3><div class="big">'+pct(v)+'</div>'+bar01(v,null,null,b)+'<p>Dashed line: '+pct(b)+', the rate among all players the model was fit on.</p></div>'}).join('');
+  const b=riskBase(k,key);return '<div class="rbox"><div class="over">'+RISK_TXT[key]+'</div><h3>'+title[key]+'</h3><div class="big">'+rate(v)+'</div>'+bar01(v,null,null,b)+'<p>Dashed line: '+rate(b)+', the rate among all players the model was fit on.</p></div>'}).join('');
  const e=D.dev.eval[k];
  $('p-risk-note').textContent='Appearance measure: '+defText(k,'exit')+'. Production falls: '+defText(k,'decline')+'. Breaks out: '+defText(k,'breakout')+'. Each model was tested on 2021–2025 seasons it never saw (AUC '+e.exit.test.auc.model.toFixed(2)+', '+e.decline.test.auc.model.toFixed(2)+' and '+e.breakout.test.auc.model.toFixed(2)+'; the Validation page has the details).';
 }
@@ -66,20 +66,20 @@ function pathwaysCard(){
   for(const t of [0,.25,.5,.75,1])s+='<text class="charttext" x="'+x(t)+'" y="'+(Hh-4)+'" text-anchor="middle" font-size="10">'+100*t+'%</text>';
   $('pw-chart').innerHTML=s+'</svg>';
   hover($('pw-chart'),t=>{const [i,j]=t.split('|').map(Number),cnt=P[i+1],tot=cnt.reduce((a,b)=>a+b,0);return '<b>'+(i+1)+' season'+(i?'s':'')+' later</b><br>'+PW_STATES[j]+': '+cnt[j]+' of '+tot+' ('+Math.round(100*cnt[j]/tot)+'%)'});
-  $('pw-note').textContent='Based on '+num(P[0])+' players from 2006–2016 at '+LV[r.lv]+', '+BINS[r.tg[0]].replace('younger','years younger').replace('older','years older')+' than the level and in the '+TIER[r.tg[1]]+' for production at the level, as he is.  A season with no minor league or MLB appearance counts as not in affiliated ball. Rookie to Single-A counts as one step.';
+  $('pw-note').textContent='Based on '+num(P[0])+' players from 2006–2016 at '+LV[r.lv]+', '+BINS[r.tg[0]].replace('younger','years younger').replace('older','years older')+' than the level and in the '+TIER[r.tg[1]]+' for production at the level, as he is. The chart uses the highest level with a recorded appearance. A gap does not establish that the player left baseball. Rookie to Single-A counts as one step.';
  }
  // comparables' paths
  const C=compsOf(r).filter(c=>c.path);
  if(!C.length){$('pw-comps').innerHTML='<p class="note">No comparables for this player.</p>';return}
  const W=boxW('pw-comps',520,640),L=60,R=16,T=10,rowH=26,levels=[6,5,4,3,2,1,0,-1],Hh=T+levels.length*rowH+26,x=lin(0,5,L,W-R),y=st=>T+levels.indexOf(st)*rowH+rowH/2;
  let s='<svg viewBox="0 0 '+W+' '+Hh+'" role="img" aria-label="Comparables, season by season">';
- levels.forEach(l=>{s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(l)+'" y2="'+y(l)+'" stroke="var(--grid)"/><text class="axislabel" x="'+(L-8)+'" y="'+(y(l)+4)+'" text-anchor="end" font-size="11">'+(l===-1?'Out':l===6?'MLB':LVS[l])+'</text>'});
+ levels.forEach(l=>{s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(l)+'" y2="'+y(l)+'" stroke="var(--grid)"/><text class="axislabel" x="'+(L-8)+'" y="'+(y(l)+4)+'" text-anchor="end" font-size="11">'+(l===-1?'No game':l===6?'MLB':LVS[l])+'</text>'});
  for(let o=0;o<=5;o++)s+='<text class="charttext" x="'+x(o)+'" y="'+(Hh-6)+'" text-anchor="middle" font-size="10.5">'+(o?'+'+o:'then')+'</text>';
  C.forEach((c,i)=>{const pts=[[0,c.lv]].concat(c.path.map((st,j)=>[j+1,st])).filter(p=>p[1]!=null);const d=pts.map((p,j)=>(j?'L':'M')+x(p[0]).toFixed(1)+' '+(y(p[1])+(i-2.5)*3).toFixed(1)).join(' ');
   s+='<g data-tip="'+i+'"><path d="'+d+'" fill="none" stroke="'+LINE_COL[i]+'" stroke-width="2.2" stroke-linejoin="round"/>'+pts.map(p=>'<circle cx="'+x(p[0])+'" cy="'+(y(p[1])+(i-2.5)*3)+'" r="3.2" fill="'+LINE_COL[i]+'"/>').join('')+'</g>';
 });
  $('pw-comps').innerHTML=s+'</svg><p class="legend small">'+C.map((c,i)=>'<span><span class="sw" style="background:'+LINE_COL[i]+'"></span>'+esc(c.name)+' '+c.season+'</span>').join('')+'</p>';
- hover($('pw-comps'),i=>{const c=C[+i];const st=c.path.map((v,j)=>(c.season+j+1)+': '+(v==null?'no data':v===-1?'out':v===6?'MLB':LVS[v])).join('<br>');$('pw-cap').textContent=c.name+' ('+c.season+', '+LV[c.lv]+')';return '<b>'+esc(c.name)+'</b> '+c.season+' '+LV[c.lv]+'<br>'+st});
+ hover($('pw-comps'),i=>{const c=C[+i];const st=c.path.map((v,j)=>(c.season+j+1)+': '+(v==null?'no data':v===-1?'no recorded appearance':v===6?'MLB':LVS[v])).join('<br>');$('pw-cap').textContent=c.name+' ('+c.season+', '+LV[c.lv]+')';return '<b>'+esc(c.name)+'</b> '+c.season+' '+LV[c.lv]+'<br>'+st});
 }
 
 // ---------- simulation of a changed line ----------
@@ -152,7 +152,7 @@ function plan(){
  const r=BYID[state.plan],k=r.k;
  $('plan-head').innerHTML='<div><div class="over">2027 development plan · '+(k==='h'?'Hitter':'Pitcher')+' · '+POS[r.pos]+'</div><h2>'+esc(r.n)+'</h2><p class="line">'+esc(D.meta.orgs[r.o])+' · '+esc(r.team)+' ('+LV[r.lv]+') · age '+r.a+' '+ageChip(r.ar2)+'</p></div><dl>'+
   OUTS.map(key=>'<div><dt>'+OUT_COL[key]+'</dt><dd>'+(r.p[key]?pct(r.p[key].p):noEst(r,key).short)+'</dd></div>').join('')+
-  RISK_KEYS.map(key=>{const v=riskOf(r)[key];return '<div><dt>'+({exit:'No recorded appearance (provisional)',decline:'Decline risk',breakout:'Breakout'})[key]+'</dt><dd>'+(v==null?'—':pct(v))+'</dd></div>'}).join('')+'</dl>';
+  RISK_KEYS.map(key=>{const v=riskOf(r)[key];return '<div><dt>'+({exit:'No recorded appearance in 2027',decline:'Decline risk',breakout:'Breakout'})[key]+'</dt><dd>'+(v==null?'—':rate(v))+'</dd></div>'}).join('')+'</dl>';
  if(r.vet){$('tl-chart').innerHTML='';$('tl-list').innerHTML='';$('tl-note').textContent='';$('obj-lede').textContent='MLB veterans are outside the models, so there is no plan for him.';$('obj-table').innerHTML='';$('plan-keep').innerHTML='';$('plan-check').innerHTML='';return}
  const O=objectives(r),MS=milestones(r,O),tl=planTarget(r),mo=mainOutcome(r);
  // timeline strip
@@ -217,7 +217,7 @@ function riskLists(){
  const L=[
   ['Breakout candidates','Highest chance of a breakout next season among players the readiness model rates below 25% for sustained MLB time. '+cap1(defText(K,'breakout'))+'.',P.filter(r=>R(r).breakout!=null&&(r.p.sustain?.p??0)<0.25).sort((a,b)=>R(b).breakout-R(a).breakout),r=>[LVS[r.lv],ageChip(r.ar2),r.prod==null?'—':ord(r.prod),pct(R(r).breakout)],['Level','Age','Prod.','Breakout']],
   ['Production most likely to fall','Highest chance of a decline next season among Single-A to Triple-A players at the 70th percentile or better for production. Most of the risk comes from luck in the 2026 line and from tougher leagues after a promotion. Rookie-level players are left out because short complex-league seasons fill the list otherwise.',P.filter(r=>R(r).decline!=null&&r.prod>=70&&r.lv>=2).sort((a,b)=>R(b).decline-R(a).decline),r=>[LVS[r.lv],ageChip(r.ar2),ord(r.prod),pct(R(r).decline)],['Level','Age','Prod.','Decline']],
-  ['Appearance risk','Highest estimated chance of no appearance in the filtered data next season among players the readiness model gives at least a 10% chance of sustained MLB time. Check participation against unfiltered game records before drawing conclusions.',P.filter(r=>R(r).exit!=null&&(r.p.sustain?.p??0)>=0.1).sort((a,b)=>R(b).exit-R(a).exit),r=>[LVS[r.lv],ageChip(r.ar2),pct(r.p.sustain?.p),pct(R(r).exit)],['Level','Age','Sustained','Exit']]
+  ['Participation in 2027','Highest estimated chance of no recorded MLB or affiliated minor league appearance in 2027 among players with at least a 10% chance of sustained MLB time. Check roster and injury records before interpreting a gap.',P.filter(r=>R(r).exit!=null&&(r.p.sustain?.p??0)>=0.1).sort((a,b)=>R(b).exit-R(a).exit),r=>[LVS[r.lv],ageChip(r.ar2),pct(r.p.sustain?.p),rate(R(r).exit)],['Level','Age','Sustained','No appearance']]
  ];
  $('risk-grid').innerHTML=L.map(([t,note,list,cells,heads],i)=>'<article class="card'+(i===2?' wide':'')+'"><div class="over">Model list · '+(K==='h'?'Hitters':'Pitchers')+(o==='all'?'':' · '+o)+'</div><h2>'+t+'</h2><p class="note">'+note+'</p>'+(list.length?'<div class="clip"><table><thead><tr><th class="l">Player</th><th class="l">Org</th>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+
   list.slice(0,12).map(r=>'<tr data-id="'+r.u+'"><td class="l"><button type="button" class="jump" data-id="'+r.u+'">'+esc(r.n)+'</button></td><td class="l">'+r.o+'</td>'+cells(r).map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':'<p class="muted">No players meet this test.</p>')+'</article>').join('');
@@ -294,7 +294,7 @@ function reportCsv(){
  const o=state.rpo;
  if(o==='league'){const R=farmRows().sort((a,b)=>b.sustain-a.sustain);download('farm-systems-2026.csv',[['club','players','expected_sustained','expected_mlb_within_2','reached_mlb_2026','two_plus_years_young','club_history_flags'],...R.map(r=>[r.o,r.n,+r.sustain.toFixed(2),+r.mlb2.toFixed(2),r.inm,r.young,r.moved])]);return}
  const P=orgPlayers(o);
- download(o.toLowerCase()+'-development-report-2026.csv',[['player_id','name','type','position','level','team','age','age_vs_level','p_next_level','p_mlb_within_2','p_sustained_mlb','p_exit','p_decline','p_breakout','plan_level_2027','objective_1','objective_2','objective_3','mlb_eta','flags'],
+ download(o.toLowerCase()+'-development-report-2026.csv',[['player_id','name','type','position','level','team','age','age_vs_level','p_next_level','p_mlb_within_2','p_sustained_mlb','p_no_recorded_appearance','p_decline','p_breakout','plan_level_2027','objective_1','objective_2','objective_3','mlb_eta','flags'],
   ...P.map(r=>{const {O,E,tl}=planRows(r),R=riskOf(r);return [r.id,r.n,r.k,r.pos,LV[r.lv],r.team,r.a,r.ar2,r.p.next?.p,r.p.mlb2?.p,r.p.sustain?.p,R.exit,R.decline,R.breakout,LV[tl],...[0,1,2].map(i=>O[i]?O[i].name+' to '+(O[i].m==='iso'?O[i].b.toFixed(3):(100*O[i].b).toFixed(1)+'%'):''),r.inMLB?'in MLB':E.med?CUR+E.med:'',flagItems(r).map(f=>f.title).join('; ')]})]);
 }
 function reportPrint(){reports();$('report').innerHTML='<div class="plan">'+$('rp-body').innerHTML+'</div>';window.print()}
@@ -307,6 +307,8 @@ function validation(){
  $('va-models').innerHTML='<table><thead><tr><th class="l">Group</th><th class="l">Outcome</th><th>Test player-seasons</th><th>Rate</th><th>AUC level + age</th><th>AUC model</th><th>Log loss level + age</th><th>Log loss model</th><th>95% range of the gain</th><th>Hit rate of the top 50 each season</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>';
  const weak=[];for(const k of ['h','p'])for(const key of RISK_KEYS){const t=E[k][key].test;if(t.auc.model-t.auc.level_age<0.05)weak.push((k==='h'?'hitters':'pitchers')+' '+RISK_TXT[key].toLowerCase())}
  $('va-models-note').textContent='"Level + age" uses only level and age for level, the way most people read a roster. The top-50 column takes the 50 players each model rates highest in each test season and counts how many reached the outcome. '+(weak.length?'The gain is small for '+weak.join(' and ')+', so treat those lists as a short list for scouts rather than a forecast. ':'')+'Definitions: no recorded appearance means '+defText('h','exit')+'. Decline means, for hitters, '+defText('h','decline')+', and for pitchers, '+defText('p','decline')+'. Breakout means '+defText('h','breakout')+', or '+defText('p','breakout')+'.';
+ const gap=['h','p'].map(k=>{const t=E[k].exit.test;return (k==='h'?'hitters':'pitchers')+' averaged '+rate(t.mean_prediction)+' predicted versus '+rate(t.events/t.n)+' observed'});
+ $('va-models-note').textContent+=' For no recorded appearance in the 2021–2025 test, '+gap.join(' and ')+'. The current forecasts use a separate fit that includes those seasons.';
  $('va-calib').innerHTML=[['h','exit'],['h','decline'],['h','breakout'],['p','exit'],['p','decline'],['p','breakout']].map(([k,key])=>{const c=E[k][key].test.calibration,mx=Math.max(...c.map(z=>Math.max(z[0],z[1])))*1.08,W=300,Hh=230,L=40,B=30,x=lin(0,mx,L,W-10),y=lin(0,mx,Hh-B,10);
   let s='<svg viewBox="0 0 '+W+' '+Hh+'">';for(const t of ticks(0,mx,4)){s+='<line x1="'+L+'" x2="'+(W-10)+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="var(--grid)"/><text class="charttext" x="'+(L-5)+'" y="'+(y(t)+4)+'" text-anchor="end" font-size="10">'+Math.round(100*t)+'%</text><text class="charttext" x="'+x(t)+'" y="'+(Hh-14)+'" text-anchor="middle" font-size="10">'+Math.round(100*t)+'%</text>'}
   s+='<line x1="'+x(0)+'" y1="'+y(0)+'" x2="'+x(mx)+'" y2="'+y(mx)+'" stroke="#8a9a97" stroke-dasharray="4 3"/><polyline points="'+c.map(z=>x(z[0])+','+y(z[1])).join(' ')+'" fill="none" stroke="#257de0" stroke-width="2"/>'+c.map(z=>'<circle cx="'+x(z[0])+'" cy="'+y(z[1])+'" r="4.5" fill="#257de0" stroke="#fff" stroke-width="1.5"/>').join('')+'<text class="charttext" x="'+((L+W)/2)+'" y="'+(Hh-1)+'" text-anchor="middle" font-size="10">predicted</text></svg>';

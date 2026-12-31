@@ -250,6 +250,7 @@ with sync_playwright() as pw:
     lines = Path(d.value.path()).read_text(encoding='utf-8-sig').strip().split('\n')
     people = page.evaluate("window.__lab.PL.filter(r=>r.o==='NYM'&&!r.vet).length")
     check('the Mets report has its sections and the CSV has every Mets minor leaguer', 'ranks' in body and 'Development plans for the top 10' in body and len(lines) - 1 == people, (len(lines) - 1, people))
+    check('report CSV names the measured outcome', 'p_no_recorded_appearance' in lines[0] and 'p_exit' not in lines[0])
     page.evaluate("(()=>{const L=window.__lab;L.state.rpo='league';L.setTab('reports')})()")
     check('the league report ranks all 30 clubs', page.locator('#rp-body table').first.locator('tbody tr').count() == 30)
     page.evaluate("window.__lab.setTab('validation')")
@@ -257,6 +258,13 @@ with sync_playwright() as pw:
     check('the validation page shows every flag test and six model tests', page.locator('#va-flags tbody tr').count() == n_flags and page.locator('#va-models tbody tr').count() == 6)
     page.evaluate(f'window.__lab.openPlayer("{mid}")')
     check('the profile shows risk estimates and historical pathways', page.locator('#p-risk .rbox').count() == 3 and page.locator('#pw-chart svg').count() == 1)
+    for player, estimate in [(825761, '2.9%'), (694385, '15.7%')]:
+        page.evaluate(f'window.__lab.openPlayer({player})')
+        box = page.locator('#p-risk .rbox').first.inner_text().lower()
+        check(f'corrected participation estimate for {player}',
+              'no recorded appearance' in box and estimate in box and
+              'No recorded appearance' in page.inner_text('#pw-legend') and
+              'provisional' not in page.inner_text('#p-risk-note').lower(), box)
     # Model page numbers come straight from the evaluation file
     page.evaluate("window.__lab.setTab('model')")
     ev = json.loads((ROOT / 'data' / 'prospects' / 'model_evaluation.json').read_text())
